@@ -1,0 +1,12 @@
+{
+  "name": "trending-radar",
+  "version": "1.0.0",
+  "private": true,
+  "description": "热榜雷达 · 把 GitHub Trending 变成一份能刷的中文情报速报",
+  "type": "module",
+  "scripts": {
+    "dev": "npx --yes serve . -l 4321",
+    "build": "node scripts/build.mjs",
+    "data": "node scripts/fetch-trending.mjs"
+  }
+}

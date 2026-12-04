@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>热榜雷达 Trending Radar · GitHub 每日热点中文情报站</title>
+<meta name="description" content="把 GitHub Trending 变成一份能刷的中文情报速报：真实趋势榜、实时新星速览、话题归类与 README 速读。">
+<meta name="theme-color" content="#07090f">
+<meta property="og:title" content="热榜雷达 Trending Radar">
+<meta property="og:description" content="GitHub 每日热点中文情报站：趋势榜、新星速览、话题归类。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%237c8cff'/%3E%3Cstop offset='1' stop-color='%23b388ff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3Cpath d='M9 21l5-7 3 4 6-8' stroke='%23fff' stroke-width='2.4' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>
+(function(){try{var t=localStorage.getItem('tr.theme');if(!t){t=window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
+</script>
+</head>
+<body>
+<div class="bg-fx" aria-hidden="true">
+  <span class="orb orb-a"></span>
+  <span class="orb orb-b"></span>
+  <span class="orb orb-c"></span>
+  <span class="grain"></span>
+</div>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="./" aria-label="热榜雷达 首页">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="26" height="26"><path d="M6 22l6-8 4 5 5-9 5 12" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+      <span class="brand-text">
+        <b>热榜雷达</b>
+        <i>Trending&nbsp;Radar</i>
+      </span>
+    </a>
+
+    <div class="search" role="search">
+      <svg class="search-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <input id="searchInput" type="search" autocomplete="off" spellcheck="false" placeholder="搜索项目 / 作者 / 话题  按 / 聚焦">
+      <kbd class="search-kbd">/</kbd>
+    </div>
+
+    <div class="topbar-actions">
+      <button id="refreshBtn" class="icon-btn" type="button" title="重新拉取数据（R）" aria-label="重新拉取数据">
+        <svg viewBox="0 0 24 24" width="17" height="17"><path d="M20 12a8 8 0 1 1-2.6-5.9M20 4v4h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <button id="themeBtn" class="icon-btn" type="button" title="切换主题（T）" aria-label="切换主题">
+        <svg class="icon-moon" viewBox="0 0 24 24" width="17" height="17"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" width="17" height="17"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <a class="ghost-btn" id="ghRepoLink" href="https://github.com/" target="_blank" rel="noopener">GitHub 仓库</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="pulse-dot" aria-hidden="true"></span>每日自动抓取 · GitHub Trending 官方榜</p>
+      <h1>GitHub 热点<br><span class="grad">情报速报</span></h1>
+      <p class="hero-sub">把开发者社区最火的项目，翻译成一份中文速报：真实趋势榜、实时新星速览、话题归类、README 速读——刷三分钟，知道今天该关注什么。</p>
+      <div class="hero-meta">
+        <span class="meta-chip" id="updatedChip" title="数据快照更新时间">数据加载中…</span>
+        <span class="meta-chip" id="sourceChip">数据源 · GitHub Trending + REST API</span>
+      </div>
+    </div>
+    <div class="stat-grid" id="statGrid">
+      <div class="stat-tile"><span class="stat-num" data-count="0">0</span><span class="stat-label">今日上榜项目</span></div>
+      <div class="stat-tile"><span class="stat-num" data-count="0">0</span><span class="stat-label">榜单累计 Star</span></div>
+      <div class="stat-tile"><span class="stat-num" data-count="0">0</span><span class="stat-label">覆盖语言</span></div>
+      <div class="stat-tile"><span class="stat-num" data-count="0">0</span><span class="stat-label">中文话题</span></div>
+    </div>
+  </section>
+
+  <section class="wrap layout">
+    <aside class="sidebar">
+      <div class="panel">
+        <h2 class="panel-title">大家都在聊<span class="panel-hint" id="topicCount"></span></h2>
+        <div class="topic-list" id="topicList"></div>
+      </div>
+
+      <div class="panel">
+        <h2 class="panel-title">星标 Top 10<span class="panel-hint">累计 ★</span></h2>
+        <div class="rank-chart" id="rankChart"></div>
+      </div>
+
+      <div class="panel">
+        <h2 class="panel-title">我的收藏<span class="panel-hint" id="favCount">0</span></h2>
+        <div class="fav-list" id="favList"></div>
+      </div>
+    </aside>
+
+    <div class="content">
+      <div class="tabs" role="tablist" aria-label="数据视图">
+        <button class="tab is-active" role="tab" data-view="trending" aria-selected="true">
+          <span class="tab-ico">🔥</span><span class="tab-txt">趋势榜</span><em>真实 Trending</em>
+        </button>
+        <button class="tab" role="tab" data-view="rising" aria-selected="false">
+          <span class="tab-ico">⚡</span><span class="tab-txt">新星速览</span><em>REST API 实时</em>
+        </button>
+        <button class="tab" role="tab" data-view="sustained" aria-selected="false">
+          <span class="tab-ico">🔥</span><span class="tab-txt">持续高热</span><em>老项目回潮</em>
+        </button>
+      </div>
+
+      <div class="toolbar">
+        <div class="seg" id="windowSeg" role="group" aria-label="时间范围">
+          <button class="seg-btn is-active" data-window="daily">日榜</button>
+          <button class="seg-btn" data-window="weekly">周榜</button>
+          <button class="seg-btn" data-window="monthly">月榜</button>
+        </div>
+        <div class="tool-right">
+          <label class="select">
+            <span>语言</span>
+            <select id="langSelect"><option value="all">全部</option></select>
+          </label>
+          <label class="select">
+            <span>排序</span>
+            <select id="sortSelect">
+              <option value="hot">按热度</option>
+              <option value="stars">按 Star</option>
+              <option value="growth">按增长</option>
+              <option value="new">按最近更新</option>
+            </select>
+          </label>
+          <span class="result-count" id="resultCount"></span>
+        </div>
+      </div>
+
+      <div class="grid" id="grid" aria-live="polite"></div>
+      <div class="state-box" id="stateBox" hidden>
+        <div class="state-ico" id="stateIco">🛰</div>
+        <p class="state-title" id="stateTitle">正在加载…</p>
+        <p class="state-desc" id="stateDesc"></p>
+        <button class="solid-btn" id="stateRetry" type="button">重试</button>
+      </div>
+      <p class="footnote" id="footnote"></p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot wrap">
+  <div class="foot-grid">
+    <div>
+      <p class="foot-title">热榜雷达 · Trending Radar</p>
+      <p class="foot-desc">趋势榜数据由 GitHub Actions 每日抓取 github.com/trending 生成；新星速览与持续高热来自 GitHub REST Search API 实时查询，全部数据仅用于信息聚合展示。</p>
+    </div>
+    <ul class="foot-links">
+      <li><a href="https://github.com/trending" target="_blank" rel="noopener">GitHub Trending ↗</a></li>
+      <li><a href="https://docs.github.com/en/rest/search/search" target="_blank" rel="noopener">Search API 文档 ↗</a></li>
+      <li><a href="https://github.com/" id="footRepo" target="_blank" rel="noopener">源码仓库 ↗</a></li>
+    </ul>
+  </div>
+  <p class="foot-note">键盘快捷键：<kbd>/</kbd> 搜索 · <kbd>T</kbd> 主题 · <kbd>R</kbd> 刷新 · <kbd>Esc</kbd> 关闭面板</p>
+</footer>
+
+<div class="scrim" id="scrim" hidden></div>
+
+<aside class="drawer" id="drawer" aria-hidden="true" aria-label="项目详情">
+  <div class="drawer-inner" id="drawerInner"></div>
+</aside>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="assets/vendor/marked.min.js"></script>
+<script src="assets/js/topics.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
