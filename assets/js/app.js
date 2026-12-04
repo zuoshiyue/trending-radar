@@ -66,6 +66,7 @@
   function loadSnapshot(force) {
     state.loading = true;
     state.error = "";
+    renderGrid([]);
     paintState();
     var opts = force ? { cache: "no-store" } : { cache: "no-cache" };
     fetch(SNAPSHOT_URL, opts)
@@ -135,6 +136,7 @@
     }
     state.loading = true;
     state.error = "";
+    renderGrid([]);
     paintState();
     var url = API_SEARCH + "?q=" + encodeURIComponent(query) + "&sort=stars&order=desc&per_page=30";
     fetch(url, { headers: { "Accept": "application/vnd.github+json" } })
