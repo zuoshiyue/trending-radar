@@ -1,0 +1,65 @@
+name: Update & Deploy
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    # 每天 UTC 03:17（北京时间 11:17）刷新一次趋势榜快照
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  update:
+    name: 刷新快照并构建
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: 抓取 GitHub Trending 快照
+        run: node scripts/fetch-trending.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: 构建静态站点
+        run: node scripts/build.mjs
+
+      - name: 提交快照
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "data: 更新 GitHub 趋势榜快照"
+          file_pattern: data/trending.json
+          branch: main
+
+      - name: 配置 Pages
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - name: 上传站点产物
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    name: 发布到 GitHub Pages
+    needs: update
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
