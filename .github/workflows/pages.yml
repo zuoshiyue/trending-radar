@@ -4,8 +4,9 @@ on:
   push:
     branches: [main]
   schedule:
-    # 每天 UTC 03:17（北京时间 11:17）刷新一次趋势榜快照
-    - cron: "17 3 * * *"
+    # 每 2 小时刷新一次趋势榜快照（UTC 每小时的 :23）。
+    # GitHub 的定时调度常被延迟甚至丢弃，密度拉高后实际落地次数明显变多。
+    - cron: "23 */2 * * *"
   workflow_dispatch:
 
 permissions:

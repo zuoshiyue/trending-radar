@@ -467,7 +467,7 @@
       var lines = [];
       if (state.note) lines.push(state.note);
       if (state.view === "trending") {
-        lines.push("趋势榜 = GitHub 官方 Trending 页面抓取快照，每天 UTC 03:17 由 CI 自动更新；");
+        lines.push("趋势榜 = GitHub 官方 Trending 页面抓取快照，每 2 小时由 CI 自动更新；");
         lines.push("新星速览 / 持续高热 = GitHub Search API 实时查询，未登录时每分钟 10 次配额，已做本地缓存。");
       } else {
         lines.push("查询式：" + buildLiveQuery() + "（未登录 API 限速，本地缓存 10 分钟）");
