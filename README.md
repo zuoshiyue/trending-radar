@@ -8,7 +8,7 @@
 
 | 模块 | 说明 |
 | --- | --- |
-| 🔥 趋势榜 | 抓取 [github.com/trending](https://github.com/trending) 的日榜 / 周榜 / 月榜，每 2 小时 CI 自动更新快照 |
+| 🔥 趋势榜 | 抓取 [github.com/trending](https://github.com/trending) 的日榜 / 周榜 / 月榜，常驻调度每 15 分钟更新快照 |
 | ⚡ 新星速览 | 调用 GitHub Search API 实时查询近 24 小时 / 近 7 天 / 近 30 天新建的高星仓库 |
 | 🔁 持续高热 | 查询近期仍在更新、且星标量极高的"老项目回潮" |
 | 🗂 中文话题 | 自动把项目归入 AI 智能体、大模型训练、自托管、安全审计等 12 个中文话题 |
@@ -30,7 +30,8 @@
 │   ├── fetch-trending.mjs   # 抓取 Trending + REST API 补全元数据
 │   └── build.mjs            # 汇总 _site/ 供 Pages 发布
 └── .github/workflows/
-    └── pages.yml             # 每 2 小时刷新快照并发布到 GitHub Pages
+    ├── pages.yml             # 抓取快照并发布到 GitHub Pages
+    └── keepalive.yml         # 常驻调度，每 15 分钟触发一次 pages.yml
 ```
 
 ## 本地开发
