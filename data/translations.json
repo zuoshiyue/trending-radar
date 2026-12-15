@@ -1062,5 +1062,19 @@
     "en": "Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting.",
     "from": "description",
     "at": "2026-12-15T05:04:36.093Z"
+  },
+  "walidboulanouar/freefall": {
+    "key": "fc5e836677f5",
+    "zh": "OpenAI Skydive.Talk 的排名第一的开源替代品，它点击。适用于 macOS 的语音 + 屏幕代理，可与任何型号配合使用。",
+    "en": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+    "from": "description",
+    "at": "2026-12-15T05:10:23.712Z"
+  },
+  "facebookresearch/universal-brain": {
+    "key": "ed2a8254d7d6",
+    "zh": "通用脑模型：EEG、MEG、iEEG、fMRI 和 fNIRS 的单一基础模型",
+    "en": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+    "from": "description",
+    "at": "2026-12-15T05:10:24.457Z"
   }
 }
