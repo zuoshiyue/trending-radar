@@ -1342,5 +1342,19 @@
     "en": "Analog Obsession Pre F00 is a preamp emulation plugin from the independent developer, modeled on classic console input stages and usable on Windows setups for tracking and mixing duties.",
     "from": "description",
     "at": "2026-12-15T17:51:28.260Z"
+  },
+  "geohot0199/JEPA": {
+    "key": "e83493ec99ac",
+    "zh": "这就是您所需要的。",
+    "en": "Here is it what you need.",
+    "from": "description",
+    "at": "2026-12-15T18:21:35.533Z"
+  },
+  "future-agi/omega": {
+    "key": "dfba8548e86d",
+    "zh": "用于长期运行、自我改进的自主 AI 代理和代理团队的下一代开源框架 (Apache-2.0)",
+    "en": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+    "from": "description",
+    "at": "2026-12-15T18:21:36.677Z"
   }
 }
