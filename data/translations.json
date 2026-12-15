@@ -1286,5 +1286,12 @@
     "en": "GTA 6 GTA 6 GTA6 GTA6 GTA6 GTAVI GTAVI GTAVI GTAVI GTA VI GTA VI GTA VI GTA VI GTA 6 GTA6 GTA VI GTA 6 GTA6 GTA VI PC PORT KYTY PS5",
     "from": "description",
     "at": "2026-12-15T15:21:07.674Z"
+  },
+  "Mooncoolcache/chaos-vray-6-for-maya": {
+    "key": "11ff45581a48",
+    "zh": "Chaos Vray 6 For Maya；适用于Win32的离线CPU和GPU渲染器；V-Ray帧缓冲区、自适应采样、光照缓存。3D艺术家和建筑可视化工作室。",
+    "en": "Chaos Vray 6 For Maya; offline CPU and GPU renderer for Win32; V-Ray frame buffer, adaptive sampling, light caching. 3D artists and archviz studios.",
+    "from": "description",
+    "at": "2026-12-15T15:51:09.480Z"
   }
 }
