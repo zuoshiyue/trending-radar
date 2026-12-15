@@ -1146,5 +1146,19 @@
     "en": "Steinberg Nuendo 14 is a digital audio workstation for post-production, music and game audio on Windows. Includes Atmos rendering, dialogue editing tools, and game audio middleware integration.",
     "from": "description",
     "at": "2026-12-15T09:20:43.448Z"
+  },
+  "shyamplus7185/videocopilot-heat-distortion": {
+    "key": "4148c4f305a0",
+    "zh": "Videocopilot 热变形；适用于 Windows 桌面的热雾和变形插件；湍流折射、基于深度的衰减、动画噪声模式。动态图形和 VFX 艺术家。",
+    "en": "Videocopilot Heat Distortion; heat haze and distortion plugin for the Windows desktop; turbulent refraction, depth-based falloff, animated noise patterns. Motion graphics and VFX artists.",
+    "from": "description",
+    "at": "2026-12-15T09:35:45.021Z"
+  },
+  "nasserbailey/antares-sybil": {
+    "key": "a917c31defa3",
+    "zh": "Antares Sybil 是一个音频插件，可以实时分析声音录音，并根据目标音阶显示音调精度，以进行调音工作。",
+    "en": "Antares Sybil is an audio plugin that analyzes vocal recordings in real time and displays pitch accuracy against a target scale for tuning work.",
+    "from": "description",
+    "at": "2026-12-15T09:35:45.265Z"
   }
 }
