@@ -1328,5 +1328,12 @@
     "en": "Native Instruments Passive EQ is a passive equalizer plugin modeled on vintage tube hardware. Covers four-band EQ sections, dual-channel operation and flexible frequency selection on Windows.",
     "from": "description",
     "at": "2026-12-15T16:51:22.322Z"
+  },
+  "Owl-rock2006/unfiltered-audio-lion": {
+    "key": "659ae9ddfc8f",
+    "zh": "Unfiltered Audio Lion；适用于 Windows 桌面的模块化合成器插件；双振荡器引擎、拖放式调制矩阵、内置效果。面向声音设计师和制作人。",
+    "en": "Unfiltered Audio Lion; modular synthesis plugin for the Windows desktop; dual oscillator engine, drag-and-drop modulation matrix, built-in effects. Sound designers and producers.",
+    "from": "description",
+    "at": "2026-12-15T17:06:37.438Z"
   }
 }
