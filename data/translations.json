@@ -1363,5 +1363,19 @@
     "en": "Open-source alternative to OpenAI Skydive: local-first, cross-platform computer-use runtime (early development).",
     "from": "description",
     "at": "2026-12-15T18:50:50.326Z"
+  },
+  "slowloudsnow20/pixologic-zbrush-2025": {
+    "key": "6c6fd4af3756",
+    "zh": "ZBrush 2025 是一款数字雕刻和绘画软件，3D 艺术家使用它在 Windows 上用虚拟黏土构建精细的模型。",
+    "en": "ZBrush 2025 is digital sculpting and painting software used by 3D artists to build detailed models with virtual clay on Windows.",
+    "from": "description",
+    "at": "2026-12-15T19:05:52.184Z"
+  },
+  "t3amch/ptc-windchill-13": {
+    "key": "f0f8b3adf6d1",
+    "zh": "Ptc Windchill 13 是一款产品生命周期管理软件，可让工程团队在整个 Windows 企业中管理 CAD 文档和变更工作流程。",
+    "en": "Ptc Windchill 13 is product lifecycle management software that lets engineering teams manage CAD documents and change workflows across a Windows enterprise.",
+    "from": "description",
+    "at": "2026-12-15T19:05:55.010Z"
   }
 }
