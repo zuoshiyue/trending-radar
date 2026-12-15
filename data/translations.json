@@ -1321,5 +1321,12 @@
     "en": "Tal Togu Vocoder is a Windows audio plugin that applies robotic vocoder effects to vocal tracks in real time.",
     "from": "description",
     "at": "2026-12-15T16:36:26.567Z"
+  },
+  "owlsandopen1989/native-instruments-passive-eq": {
+    "key": "8b2c9ffe905f",
+    "zh": "Native Instruments Passive EQ是一款以老式电子管硬件为原型的无源均衡器插件。它在Windows上提供四段均衡器、双声道操作和灵活的频率选择。",
+    "en": "Native Instruments Passive EQ is a passive equalizer plugin modeled on vintage tube hardware. Covers four-band EQ sections, dual-channel operation and flexible frequency selection on Windows.",
+    "from": "description",
+    "at": "2026-12-15T16:51:22.322Z"
   }
 }
