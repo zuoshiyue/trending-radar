@@ -1314,5 +1314,12 @@
     "en": "Manages PostgreSQL databases with query building, data modeling and migration tools in the Windows desktop app Navicat For Postgresql 17.",
     "from": "description",
     "at": "2026-12-15T16:21:16.680Z"
+  },
+  "parkeromkar1/tal-togu-vocoder": {
+    "key": "40f6152f536f",
+    "zh": "Tal Togu Vocoder是一款Windows音频插件，可实时将机器人声码器效果应用于人声轨道。",
+    "en": "Tal Togu Vocoder is a Windows audio plugin that applies robotic vocoder effects to vocal tracks in real time.",
+    "from": "description",
+    "at": "2026-12-15T16:36:26.567Z"
   }
 }
