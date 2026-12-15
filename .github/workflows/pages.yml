@@ -33,6 +33,9 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: 生成中文解析说明
+        run: node scripts/translate-trending.mjs
+
       - name: 构建静态站点
         run: node scripts/build.mjs
 
@@ -40,7 +43,7 @@ jobs:
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "data: 更新 GitHub 趋势榜快照"
-          file_pattern: data/trending.json
+          file_pattern: data/
           branch: main
 
       - name: 配置 Pages
