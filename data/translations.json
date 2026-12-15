@@ -1258,5 +1258,12 @@
     "en": "Audiothing Outer Space is a tape echo plugin that recreates vintage reel-to-reel delay units for music production on Windows.",
     "from": "description",
     "at": "2026-12-15T14:05:53.676Z"
+  },
+  "Oilacrosswinch/Lossless-Scaling-2026": {
+    "key": "caa855178e83",
+    "zh": "无损缩放是一款多功能应用程序，可在不损失质量的情况下调整图像和视频的大小，支持多种格式和算法，同时确保跨平台的任何分辨率的清晰度",
+    "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+    "from": "description",
+    "at": "2026-12-15T14:35:51.671Z"
   }
 }
