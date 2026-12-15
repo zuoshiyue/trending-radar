@@ -1,304 +1,304 @@
 {
   "heygen-com/hyperframes": {
-    "key": "7ec326056b70",
-    "zh": "开源AI视频编辑器：使用Claude Code、Codex或免费的Studio应用编辑您自己的素材，或创作和重制任何视频。编写HTML，渲染MP4。由HeyGen提供。",
+    "key": "f0b59728f25f",
+    "zh": "开源 AI 视频编辑器：编辑您自己的素材，或者使用 Claude Code、Codex 或免费的 Studio 应用程序创建和重制任何视频。编写 HTML、渲染 MP4。由 HeyGen 提供。",
     "en": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
     "from": "description",
-    "at": "2026-12-15T04:48:27.083Z"
+    "at": "2026-12-15T05:17:11.554Z"
   },
   "mksglu/context-mode": {
-    "key": "26c295f4d5ce",
-    "zh": "免费的本地插件，可将工具输出内容排除在您的编码代理上下文窗口之外。沙盒和 SQLite FTS5 搜索，上下文中的字节数减少 99%。可与 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 和另外 4 个代理配合使用。零遥测。",
+    "key": "f7fb265f8717",
+    "zh": "免费的本地插件，可将工具输出保留在编码代理的上下文窗口之外。沙箱和 SQLite FTS5 搜索，上下文中的字节数减少 99%。可与 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 和另外 4 个代理一起使用。零遥测。",
     "en": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
     "from": "description",
-    "at": "2026-12-15T04:48:39.022Z"
+    "at": "2026-12-15T05:17:13.170Z"
   },
   "abhinavxd/libredesk": {
-    "key": "551858813916",
-    "zh": "开源、自托管的客户支持服务台，采用单个二进制文件。是 Intercom、Zendesk、Chatwoot 的轻量级替代方案。",
+    "key": "f76da7e1000d",
+    "zh": "单个二进制文件中的开源、自托管客户支持台。Intercom、Zendesk、Chatwoot 的轻量级替代品。",
     "en": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
     "from": "description",
-    "at": "2026-12-15T04:48:49.542Z"
+    "at": "2026-12-15T05:17:13.806Z"
   },
   "horizon-rust/horizon": {
-    "key": "391388b21e97",
-    "zh": "用 Rust 重写的 Minecraft 26.3。",
+    "key": "bbb11aaf08e2",
+    "zh": "Minecraft 26.3 用 Rust 重写。",
     "en": "Minecraft 26.3 rewritten in Rust.",
     "from": "description",
-    "at": "2026-12-15T04:48:50.447Z"
+    "at": "2026-12-15T05:17:15.063Z"
   },
   "openai/skills": {
-    "key": "0fb9414ed214",
-    "zh": "Codex 技能目录",
+    "key": "3acf97ba4df3",
+    "zh": "法典技能目录",
     "en": "Skills Catalog for Codex",
     "from": "description",
-    "at": "2026-12-15T04:48:51.361Z"
+    "at": "2026-12-15T05:17:15.374Z"
   },
   "Alishahryar1/free-claude-code": {
-    "key": "a682f23009ad",
-    "zh": "通过终端、应用程序、IDE 或手机，以及现在通过浏览器（使用 OpenClaw 等原生浏览器会话（多接口 + 多模型）（支持语音 + 符合服务条款））免费使用 Claude Code、Codex、Antigravity、VSCode、Pi 和 OpenCode（以及其他 6 个接口）（超过 13 亿个免费代币）",
+    "key": "b89da9aae0cf",
+    "zh": "从您的终端、应用程序、IDE 或手机免费使用 Claude Code、Codex、Antigravity、VSCode、Pi 和 OpenCode（以及 6 个其他线束）（1.3B+ 免费代币），现在从具有本机浏览器会话（多线束 + 多模型）的浏览器（如 OpenClaw）（支持语音 + ToS 友好）",
     "en": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
     "from": "description",
-    "at": "2026-12-15T04:48:52.867Z"
+    "at": "2026-12-15T05:17:16.911Z"
   },
   "twobirdsfly/Hentai-Park": {
-    "key": "6168ecc6788d",
-    "zh": "跨平台成人内容客户端，提供图片、视频、ASMR、小说和游戏资源；统一的搜索、排名、阅读、播放、订阅、离线下载和隐私控制功能",
+    "key": "f44ab349eb90",
+    "zh": "跨平台成人内容客户端，图片、视频、asmr、小说、游戏资源；统一搜索、排名、阅读、播放、订阅、离线下载和隐私控制",
     "en": "Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
     "from": "native",
-    "at": "2026-12-15T04:48:54.104Z"
+    "at": "2026-12-15T05:17:18.393Z"
   },
   "AlexsJones/llmfit": {
-    "key": "2a9691f8b1f4",
-    "zh": "数百种模型和提供商。一条命令即可找到适用于您硬件的选项。",
+    "key": "3da2ffd2402e",
+    "zh": "数百个模型和提供商。一个命令即可查找您的硬件上运行的内容。",
     "en": "Hundreds of models & providers. One command to find what runs on your hardware.",
     "from": "description",
-    "at": "2026-12-15T04:48:55.139Z"
+    "at": "2026-12-15T05:17:19.417Z"
   },
   "KeygraphHQ/shannon": {
-    "key": "c05ed5a2c68e",
-    "zh": "Shannon 是一款用于 Web 应用程序和 API 的 AI 渗透测试工具。它会分析您的源代码，识别攻击向量，并执行真实漏洞利用，以便在漏洞进入生产环境之前证明其存在。",
+    "key": "96baabb31a01",
+    "zh": "Shannon 是一款针对 Web 应用程序和 API 的 AI 渗透测试程序。它会分析您的源代码、识别攻击向量，并在漏洞到达生产环境之前执行真实的漏洞利用以证明漏洞。",
     "en": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
     "from": "description",
-    "at": "2026-12-15T04:48:56.400Z"
+    "at": "2026-12-15T05:17:19.932Z"
   },
   "NousResearch/hermes-agent": {
-    "key": "6eb4d1ab3a37",
+    "key": "c26b1a7cdd92",
     "zh": "与您共同成长的代理商",
     "en": "The agent that grows with you",
     "from": "description",
-    "at": "2026-12-15T04:48:57.341Z"
+    "at": "2026-12-15T05:17:20.235Z"
   },
   "qbittorrent/qBittorrent": {
-    "key": "2a4c7c60d9ac",
+    "key": "0ae2877c6903",
     "zh": "qBittorrent BitTorrent 客户端",
     "en": "qBittorrent BitTorrent client",
     "from": "description",
-    "at": "2026-12-15T04:48:58.239Z"
+    "at": "2026-12-15T05:17:20.542Z"
   },
   "openai/openai-cookbook": {
-    "key": "fdf0ad2b0320",
+    "key": "ffe580a58b7e",
     "zh": "使用 OpenAI API 的示例和指南",
     "en": "Examples and guides for using the OpenAI API",
     "from": "description",
-    "at": "2026-12-15T04:48:59.164Z"
+    "at": "2026-12-15T05:17:20.865Z"
   },
   "Genymobile/scrcpy": {
-    "key": "4d2daebf3354",
+    "key": "4cb1ab0751c7",
     "zh": "显示和控制您的 Android 设备",
     "en": "Display and control your Android device",
     "from": "description",
-    "at": "2026-12-15T04:49:00.030Z"
+    "at": "2026-12-15T05:17:21.162Z"
   },
   "magnitudedev/magnitude": {
-    "key": "cca71acd5135",
-    "zh": "开源推理引擎，可将模型分布在您的 GPU、RAM 和 SSD 上，以便在日常使用的 Mac 和 PC 上运行。适用于 Apple Silicon、NVIDIA、AMD、Intel 或仅使用 CPU。",
+    "key": "a03a83dd906c",
+    "zh": "开源推理引擎，可将模型分布在 GPU、RAM 和 SSD 上，以便它们在日常 Mac 和 PC 上运行。适用于 Apple Silicon、NVIDIA、AMD、Intel 或仅 CPU。",
     "en": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
     "from": "description",
-    "at": "2026-12-15T04:49:01.074Z"
+    "at": "2026-12-15T05:17:23.000Z"
   },
   "RinDig/icm-architect": {
-    "key": "67e0af12dbcd",
-    "zh": "代理技能：将任何流程、想法或问题设计成 ICM 工作区（文件夹结构作为代理架构），或将现有文件夹重构为一个工作区",
+    "key": "532a40f46237",
+    "zh": "代理技能：将任何流程、想法或问题设计到 ICM 工作区（文件夹结构作为代理架构），或将现有文件夹重组为一个",
     "en": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
     "from": "description",
-    "at": "2026-12-15T04:49:02.117Z"
+    "at": "2026-12-15T05:17:24.180Z"
   },
   "BitterSecurity/Decepticon": {
-    "key": "8c0f635c43f8",
-    "zh": "用于红队的自主黑客代理",
+    "key": "67acb3c9faed",
+    "zh": "红队自主黑客代理",
     "en": "Autonomous Hacking Agent for Red Team",
     "from": "description",
-    "at": "2026-12-15T04:49:03.830Z"
+    "at": "2026-12-15T05:17:24.480Z"
   },
   "jesdga95/basalt": {
-    "key": "696d46b76c2c",
+    "key": "6b2f93be8107",
     "zh": "针对 NVIDIA Blackwell 优化的本地推理引擎",
     "en": "Local inference engine optimized for NVIDIA Blackwell",
     "from": "description",
-    "at": "2026-12-15T04:49:04.771Z"
+    "at": "2026-12-15T05:17:25.895Z"
   },
   "koala73/worldmonitor": {
-    "key": "8a4094916299",
-    "zh": "开源实时全球情报仪表板、REST API和MCP服务器——实时地缘政治、冲突、航运咽喉要道、市场和国家风险。",
+    "key": "fe9324e726d1",
+    "zh": "开源实时全球情报仪表板、REST API 和 MCP 服务器 — 实时地缘政治、冲突、运输瓶颈、市场和国家风险。",
     "en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
     "from": "description",
-    "at": "2026-12-15T04:49:06.000Z"
+    "at": "2026-12-15T05:17:27.527Z"
   },
   "stablyai/orca": {
-    "key": "705ad490836d",
-    "zh": "Orca 让您可以使用自己的订阅（例如 Claude Code、Grok、Agy、Codex）来运行一组机器人。适用于桌面端、移动端和远程运行时。",
+    "key": "0c627aabcd3a",
+    "zh": "Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远程运行时使用。",
     "en": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
     "from": "description",
-    "at": "2026-12-15T04:49:07.127Z"
+    "at": "2026-12-15T05:17:28.201Z"
   },
   "Niko1221/Strata": {
-    "key": "acf62063c509",
-    "zh": "在任何消费级硬件上运行大型 AI 模型：一键安装，适用于 Windows/Linux/Mac。Strata 推理引擎支持所有英特尔、AMD、Nvidia 和苹果硬件。",
+    "key": "d538cc31fc6e",
+    "zh": "任何消费类硬件上的大人工智能模型：适用于 Windows / Linux / Mac 的一键安装。Strata 推理引擎支持所有 Intel、AMD、Nvidia 和 Apple 硬件。",
     "en": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
     "from": "description",
-    "at": "2026-12-15T04:49:08.272Z"
+    "at": "2026-12-15T05:17:29.607Z"
   },
   "PurpleDoubleD/locally-uncensored": {
-    "key": "6378b4a16fdb",
-    "zh": "适用于您桌面的一体化本地 AI 工作室：聊天、图像和视频生成以及编码代理，全部集成在一个免费的开源应用程序中。支持 Windows 和 Linux。无需 Docker，无需终端，无需云。",
+    "key": "3b545ee86c0f",
+    "zh": "适用于桌面的一体化本地 AI 工作室：聊天、图像和视频生成以及编码代理在一个免费的开源应用程序中。Windows 和 Linux。无需 Docker，无需终端，无需云。",
     "en": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
     "from": "description",
-    "at": "2026-12-15T04:49:09.434Z"
+    "at": "2026-12-15T05:17:31.034Z"
   },
   "thesysdev/openui": {
-    "key": "55404b3ba627",
-    "zh": "生成式UI的开放标准",
+    "key": "9325d7fc6354",
+    "zh": "生成式 UI 的开放标准",
     "en": "The Open Standard for Generative UI",
     "from": "description",
-    "at": "2026-12-15T04:49:10.294Z"
+    "at": "2026-12-15T05:17:31.339Z"
   },
   "unslothai/unsloth": {
-    "key": "f65e1bfc36f5",
-    "zh": "本地 UI，可快速运行和训练 LLM 和扩散模型。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。",
+    "key": "5b63bbf62085",
+    "zh": "本地 UI 可快速运行和训练 LLM 和扩散模型。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。",
     "en": "Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
     "from": "description",
-    "at": "2026-12-15T04:49:11.320Z"
+    "at": "2026-12-15T05:17:32.002Z"
   },
   "andrewyng/openworker": {
-    "key": "363492284fdc",
-    "zh": "OpenWorker一款适用于日常工作的桌面应用程序。OpenWorker 代理利用 SDK 为您的 AI 创意提供支持。openworker.com · 桌面应用程序 · OpenWorker 利用 SDK · 问题使用 OpenWorker 桌面应用程序进行研究、编写、审核代码，并在您已使用的工具中执行任务。或者构建您自己的应用程序",
+    "key": "672d64126466",
+    "zh": "OpenWorker 用于日常工作的桌面应用程序。OpenWorker 代理利用 SDK 为您的 AI 创意提供支持。openworker.com · 桌面应用程序 · OpenWorker 利用 SDK · 问题 使用 OpenWorker 桌面应用程序来研究、编写、审查代码，并跨您已使用的工具执行任务。或者构建您自己的工具",
     "en": "OpenWorker A Desktop App for everyday work. OpenWorker agent harness SDK to power your AI ideas. openworker.com · Desktop App · OpenWorker harness SDK · Issues Use the OpenWorker Desktop App to research, write, review code, and carry out tasks across the tools you already use. Or build your own",
     "from": "readme",
-    "at": "2026-12-15T04:49:12.483Z"
+    "at": "2026-12-15T05:17:32.977Z"
   },
   "hindsightai/hindsight": {
-    "key": "9ca67cf52b52",
-    "zh": "Hindsight：会学习的代理记忆",
+    "key": "fe6c6652c8ee",
+    "zh": "事后诸葛亮：学习的智能体记忆",
     "en": "Hindsight: Agent Memory That Learns",
     "from": "description",
-    "at": "2026-12-15T04:49:13.377Z"
+    "at": "2026-12-15T05:17:34.018Z"
   },
   "forcedotcom/sf-skills": {
-    "key": "388a393ee382",
-    "zh": "Salesforce 精选的用于构建应用程序的代理技能集合。针对 Agentforce Vibes 进行了优化，兼容所有 AI 工具。",
+    "key": "654fa69987b7",
+    "zh": "Salesforce 精选的用于构建应用程序的座席技能集合。针对 Agentforce Vibes 进行了优化，与所有 AI 工具兼容。",
     "en": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
     "from": "description",
-    "at": "2026-12-15T04:49:14.454Z"
+    "at": "2026-12-15T05:17:34.848Z"
   },
   "tt-a1i/archify": {
-    "key": "55edeb401920",
-    "zh": "将任何想法、计划或代码库转化为交互式图表或单页答案：10 种图表类型、架构诊断、故事视频和 PR 演练。适用于 Claude Code、Codex、Cursor 等的 Agent Skill。",
+    "key": "2ca482eb53a6",
+    "zh": "将任何想法、计划或代码库转化为交互式图表或一页答案：10 种图表类型、架构诊断、故事视频和 PR 演练。克劳德代码、Codex、光标等的代理技能。",
     "en": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
     "from": "description",
-    "at": "2026-12-15T04:49:16.548Z"
+    "at": "2026-12-15T05:17:35.780Z"
   },
   "ethanplusai/sellbird": {
-    "key": "61e64b8380a1",
-    "zh": "Sellbird（前身为Harvey）：一款基于您的Claude或ChatGPT套餐运行的开源外联平台。它可以查找公司和决策者、验证电子邮件、撰写个性化的陌生拜访电子邮件、发送邮件并处理回复。",
+    "key": "e43b24d9f676",
+    "zh": "Sellbird（以前称为 Harvey）：在 Claude 或 ChatGPT 计划上运行的开源外展平台。查找公司和决策者、验证电子邮件、撰写个人冷电子邮件、发送并处理回复。",
     "en": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
     "from": "description",
-    "at": "2026-12-15T04:49:17.761Z"
+    "at": "2026-12-15T05:17:37.163Z"
   },
   "xtool-org/xtool": {
-    "key": "78b72efe5bc7",
-    "zh": "跨平台 Xcode 替代品。使用 SwiftPM 在 Linux、Windows、macOS 上构建和部署 iOS 应用。",
+    "key": "e7812132f6bb",
+    "zh": "跨平台 Xcode 替换。在 Linux、Windows、macOS 上使用 SwiftPM 构建和部署 iOS 应用程序。",
     "en": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
     "from": "description",
-    "at": "2026-12-15T04:49:18.851Z"
+    "at": "2026-12-15T05:17:38.012Z"
   },
   "BaaRai/ARTEX": {
-    "key": "7295c0e90465",
-    "zh": "ARTEX：AI 自动化渗透测试系统。自托管、模型无关、有证据支持的发现。Autumn-27/ARTEX 的社区延续，AGPL-3.0。",
+    "key": "0017ac89299c",
+    "zh": "ARTEX：人工智能自主渗透测试系统。自托管、模型不可知、有证据支持的结果。Autumn-27/ARTEX、AGPL-3.0 的社区延续。",
     "en": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
     "from": "description",
-    "at": "2026-12-15T04:49:19.868Z"
+    "at": "2026-12-15T05:17:38.681Z"
   },
   "elementalsouls/Claude-BugHunter": {
-    "key": "5a0d46ada8bf",
-    "zh": "用于漏洞挖掘和外部红队工作的 Claude Code 技能包——85 项技能、16 个斜杠命令、681 个披露报告模式（涵盖 24 个核心漏洞类别），以及企业身份 + 基础设施攻击矩阵。",
+    "key": "249f51fd2509",
+    "zh": "用于错误搜寻和外部红队工作的 Claude Code 技能包 - 85 项技能、16 个斜杠命令、涵盖 24 个核心漏洞类别的 681 个披露报告模式，以及企业身份 + 基础设施攻击矩阵。",
     "en": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
     "from": "description",
-    "at": "2026-12-15T04:49:21.282Z"
+    "at": "2026-12-15T05:17:39.782Z"
   },
   "p-e-w/heretic": {
-    "key": "2ba46d97ba71",
-    "zh": "无需训练的语言模型修改：去除审查、抑制胡言乱语、减少谄媚等",
+    "key": "7b2607788a93",
+    "zh": "免训练语言模型修改：消除审查、抑制言论、减少阿谀奉承等",
     "en": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
     "from": "description",
-    "at": "2026-12-15T04:49:22.295Z"
+    "at": "2026-12-15T05:17:40.849Z"
   },
   "google-labs-code/stitch-skills": {
-    "key": "34d5de198bb0",
-    "zh": "一个专为与 Stitch MCP 服务器配合使用的代理技能库。每项技能均遵循代理技能开放标准，以兼容 Antigravity、Gemini CLI、Claude Code、Cursor 等编码代理。",
+    "key": "9168d61fd1da",
+    "zh": "旨在与 Stitch MCP 服务器配合使用的代理技能库。每个技能都遵循代理技能开放标准，以与 Antigravity、Gemini CLI、Claude Code、Cursor 等编码代理兼容。",
     "en": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
     "from": "description",
-    "at": "2026-12-15T04:49:23.364Z"
+    "at": "2026-12-15T05:17:41.410Z"
   },
   "mvanhorn/last30days-skill": {
-    "key": "eefb6e9ee596",
-    "zh": "排名第一的智能社交搜索引擎。具备AI代理技能，可在Reddit、X、YouTube、TikTok、HN、Polymarket及15个以上来源中研究任何主题。",
+    "key": "bae7ea3255e1",
+    "zh": "排名第一的代理社交搜索引擎。人工智能代理技能，可研究 Reddit、X、YouTube、TikTok、HN、Polymarket 和 15 多个来源中的任何主题。",
     "en": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
     "from": "description",
-    "at": "2026-12-15T04:49:24.399Z"
+    "at": "2026-12-15T05:17:41.800Z"
   },
   "EL4CTEO/blender-skills": {
-    "key": "fc62dd628b23",
-    "zh": "专业 Blender 5.3 工作流程，作为 Claude Code、Codex、Gemini CLI、Copilot 和 Cursor 的代理技能：建模、UV、PBR、烘焙、骨架绑定、动画、导出和 QA。",
+    "key": "887e015e9eee",
+    "zh": "专业 Blender 5.3 工作流程作为 Claude Code、Codex、Gemini CLI、Copilot 和 Cursor 的代理技能：建模、UV、PBR、烘焙、绑定、动画、导出和 QA。",
     "en": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
     "from": "description",
-    "at": "2026-12-15T04:49:25.402Z"
+    "at": "2026-12-15T05:17:42.401Z"
   },
   "HKUDS/CLI-Anything": {
-    "key": "4fbd3b7592b7",
-    "zh": "“CLI-Anything：让所有软件都原生支持代理” -- CLI-Hub：https://clianything.cc/",
+    "key": "037293bb9b20",
+    "zh": "“CLI-Anything：使所有软件代理原生”--CLI-Hub：https://clianything.cc/",
     "en": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
     "from": "description",
-    "at": "2026-12-15T04:49:26.394Z"
+    "at": "2026-12-15T05:17:43.385Z"
   },
   "pingdotgg/t3code": {
-    "key": "fd92bf9485d9",
-    "zh": "从任何电脑或手机控制 Claude Code、Codex 等的最佳方式",
+    "key": "76c1f8200bf7",
+    "zh": "从任何计算机或手机控制 Claude Code、Codex 等的最佳方式",
     "en": "The best way to control Claude Code, Codex and more from any computer or phone",
     "from": "description",
-    "at": "2026-12-15T04:49:28.204Z"
+    "at": "2026-12-15T05:17:44.214Z"
   },
   "kajisho5/ffmpeg-skill": {
-    "key": "7d00abe71643",
-    "zh": "面向编码代理的本地视频编辑器：41 款 FFmpeg 工具，配备机器可读合约和 MCP 服务器，适用于 Claude Code、Cursor 和 Codex。剪辑、字幕、重构、音量、平台导出。无需云端，无需 API 密钥。",
+    "key": "9a844f1c4b06",
+    "zh": "用于编码代理的本地视频编辑器：41 个 FFmpeg 工具，具有机器可读合约和 MCP 服务器，适用于 Claude Code、Cursor 和 Codex。剪切、字幕、重构、响度、平台导出。无云，无 API 密钥。",
     "en": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
     "from": "description",
-    "at": "2026-12-15T04:49:30.587Z"
+    "at": "2026-12-15T05:17:44.742Z"
   },
   "cursor/plugins": {
-    "key": "3007c3718907",
-    "zh": "Cursor 插件规范和官方插件",
+    "key": "87cbe2567bbc",
+    "zh": "光标插件规范和官方插件",
     "en": "Cursor plugin specification and official plugins",
     "from": "description",
-    "at": "2026-12-15T04:49:31.620Z"
+    "at": "2026-12-15T05:17:45.046Z"
   },
   "anthropics/skills": {
-    "key": "517a6cd8cb2d",
-    "zh": "客服代表技能的公共存储库",
+    "key": "55b993d22419",
+    "zh": "代理技能的公共存储库",
     "en": "Public repository for Agent Skills",
     "from": "description",
-    "at": "2026-12-15T04:49:32.449Z"
+    "at": "2026-12-15T05:17:45.354Z"
   },
   "obra/superpowers": {
-    "key": "406416e89aff",
-    "zh": "一个行之有效的代理技能框架和软件开发方法。",
+    "key": "aa98c139b597",
+    "zh": "有效的代理技能框架和软件开发方法。",
     "en": "An agentic skills framework & software development methodology that works.",
     "from": "description",
-    "at": "2026-12-15T04:49:33.425Z"
+    "at": "2026-12-15T05:17:45.649Z"
   },
   "arjun988/blender-skills": {
-    "key": "c42df6bd0403",
-    "zh": "94 项适用于 Cursor、Claude Code、Kiro 和 Codex 的专业 Blender 技能 -> 由 MCP 驱动的生产管线，从粗模到引擎导出。",
+    "key": "75ca53865c83",
+    "zh": "94 种专业搅拌机技能，适用于 Cursor、Claude Code、Kiro 和 Codex -> MCP 驱动的生产管道（从封锁到引擎导出）。",
     "en": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
     "from": "description",
-    "at": "2026-12-15T04:49:34.473Z"
+    "at": "2026-12-15T05:17:46.367Z"
   },
   "LadybirdBrowser/ladybird": {
-    "key": "5bc87e85c8ba",
+    "key": "88fe2d5dee69",
     "zh": "真正独立的网络浏览器",
     "en": "Truly independent web browser",
     "from": "description",
-    "at": "2026-12-15T04:49:35.408Z"
+    "at": "2026-12-15T05:17:47.356Z"
   },
   "philschmidd/veyra-wallet": {
     "key": "ef92c1b1b54a",
@@ -1076,5 +1076,12 @@
     "en": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
     "from": "description",
     "at": "2026-12-15T05:10:24.457Z"
+  },
+  "sandlake30/jetbrains-aqua-2024-3": {
+    "key": "eb8d33c3fa92",
+    "zh": "JetBrains Aqua 2024.3 是该公司适用于 Windows 的专用测试自动化 IDE，专为通过多语言编辑器和内置测试运行器跨 Web、API 和移动设备创建和运行自动化测试而构建。",
+    "en": "JetBrains Aqua 2024.3 is the company's dedicated test automation IDE for Windows, built for creating and running automated tests across web, API, and mobile with a multi-language editor and built-in test runner.",
+    "from": "description",
+    "at": "2026-12-15T05:17:56.249Z"
   }
 }
