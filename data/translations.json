@@ -1160,5 +1160,12 @@
     "en": "Antares Sybil is an audio plugin that analyzes vocal recordings in real time and displays pitch accuracy against a target scale for tuning work.",
     "from": "description",
     "at": "2026-12-15T09:35:45.265Z"
+  },
+  "BioVista-ai/faceswap": {
+    "key": "534055b88001",
+    "zh": "换脸，会议换脸，一键换脸，实时换脸，网络摄像头换脸，换脸ai，换脸deepfake，会议换脸，换脸，视频参考工具换脸，ai网络摄像头，网络摄像头换脸",
+    "en": "face swap, face swap on meeting, one click face swap, real time face swap, webcam face swap, face swap ai, face swap deepfake, face changer on meeting, face change, face swap with video referencing tool, ai webcam, webcam face swap",
+    "from": "description",
+    "at": "2026-12-15T09:50:46.004Z"
   }
 }
