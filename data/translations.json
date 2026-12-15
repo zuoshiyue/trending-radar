@@ -1384,5 +1384,19 @@
     "en": "Rob Papen's Rp Amod is an amplitude modulation synth plugin from the Dutch sound designer, used for rhythmic pulsing textures and motion-heavy pads on Windows setups.",
     "from": "description",
     "at": "2026-12-15T19:20:54.986Z"
+  },
+  "DensitySummoner/Lossless-Scaling-2026": {
+    "key": "caa855178e83",
+    "zh": "Lossless Scaling 是一款多功能应用程序，可无损地调整图像和视频大小，支持多种格式和算法，同时确保在各种平台上以任何分辨率呈现清晰画质。",
+    "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+    "from": "description",
+    "at": "2026-12-15T19:50:58.954Z"
+  },
+  "merge-online/sql-prompt-11": {
+    "key": "16d6f7bdc9e9",
+    "zh": "Red Gate 的 Sql Prompt 11 为 Windows 开发人员提供了 T-SQL 代码补全和格式化工具，并新增了一个建议引擎，该引擎可根据上下文对候选代码进行排名，还提供了一个用于重新格式化现有脚本的选项。",
+    "en": "Red Gate's Sql Prompt 11 brings its T-SQL code completion and formatting tools to Windows developers, adding a suggestion engine that ranks candidates by context and a reformatting option for existing scripts.",
+    "from": "description",
+    "at": "2026-12-15T19:51:02.142Z"
   }
 }
