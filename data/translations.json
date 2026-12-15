@@ -1223,5 +1223,12 @@
     "en": "Open Source AI employee: Not a chatbot. A hire. The Open Source Alternative to Viktor.",
     "from": "description",
     "at": "2026-12-15T11:21:15.285Z"
+  },
+  "nunesveronika132/baby-audio-comeback-kid": {
+    "key": "433427ff693a",
+    "zh": "Baby Audio Comeback Kid 为 Windows 混音器提供了该公司的延迟插件，具有闪避控制和用于雕刻回声尾部的湿/干混合。",
+    "en": "Baby Audio Comeback Kid delivers the company's delay plugin for Windows mixers, with a ducking control and a wet/dry blend for sculpting echo tails.",
+    "from": "description",
+    "at": "2026-12-15T11:51:23.560Z"
   }
 }
