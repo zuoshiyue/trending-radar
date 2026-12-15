@@ -210,11 +210,11 @@
     "at": "2026-12-15T05:17:38.681Z"
   },
   "elementalsouls/Claude-BugHunter": {
-    "key": "249f51fd2509",
-    "zh": "用于错误搜寻和外部红队工作的 Claude Code 技能包 - 85 项技能、16 个斜杠命令、涵盖 24 个核心漏洞类别的 681 个披露报告模式，以及企业身份 + 基础设施攻击矩阵。",
-    "en": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+    "key": "469e4594eafe",
+    "zh": "用于漏洞挖掘和外部红队工作的 Claude Code 技能包——86 项技能、16 个斜杠命令、681 个披露报告模式（涵盖 24 个核心漏洞类别），以及企业身份 + 基础设施攻击矩阵。",
+    "en": "A Claude Code skill bundle for bug hunting and external red-team work - 86 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
     "from": "description",
-    "at": "2026-12-15T05:17:39.782Z"
+    "at": "2026-12-15T20:20:59.924Z"
   },
   "p-e-w/heretic": {
     "key": "7b2607788a93",
