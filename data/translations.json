@@ -1356,5 +1356,12 @@
     "en": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
     "from": "description",
     "at": "2026-12-15T18:21:36.677Z"
+  },
+  "icodehq/icode-dive": {
+    "key": "72b09967f3d9",
+    "zh": "OpenAI Skydive 的开源替代方案：本地优先、跨平台计算机使用运行时（早期开发）。",
+    "en": "Open-source alternative to OpenAI Skydive: local-first, cross-platform computer-use runtime (early development).",
+    "from": "description",
+    "at": "2026-12-15T18:50:50.326Z"
   }
 }
