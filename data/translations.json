@@ -1405,5 +1405,12 @@
     "en": "Audiothing Vinyl Strip gives producers the company's record and tape emulation plugin on Windows, with adjustable wow and flutter, crackle, and saturation stages.",
     "from": "description",
     "at": "2026-12-15T20:36:12.598Z"
+  },
+  "os6/nocamera": {
+    "key": "a21fbbe19677",
+    "zh": "在摄像头关闭的情况下，将任何物品靠近MacBook屏幕，即可读取其颜色",
+    "en": "read the color of anything you hold to your macbook's screen, with the camera off",
+    "from": "description",
+    "at": "2026-12-15T21:21:21.835Z"
   }
 }
