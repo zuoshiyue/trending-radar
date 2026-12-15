@@ -1412,5 +1412,12 @@
     "en": "read the color of anything you hold to your macbook's screen, with the camera off",
     "from": "description",
     "at": "2026-12-15T21:21:21.835Z"
+  },
+  "Get455by/crypto-trading-bots": {
+    "key": "1b51af21dadd",
+    "zh": "☁️ 适用于Bybit、币安和OKX的云端加密货币交易机器人。使用可定制的策略、实时分析和透明的交易统计数据，全天候自动化现货和期货交易。",
+    "en": "☁️ Cloud-based crypto trading bots for Bybit, Binance & OKX. Automate spot and futures trading 24/7 with customizable strategies, real-time analytics and transparent trading statistics.",
+    "from": "description",
+    "at": "2026-12-15T23:06:36.058Z"
   }
 }
