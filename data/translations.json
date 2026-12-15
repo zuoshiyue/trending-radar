@@ -1293,5 +1293,19 @@
     "en": "Chaos Vray 6 For Maya; offline CPU and GPU renderer for Win32; V-Ray frame buffer, adaptive sampling, light caching. 3D artists and archviz studios.",
     "from": "description",
     "at": "2026-12-15T15:51:09.480Z"
+  },
+  "owens-denise/audio-imperia-nucleus": {
+    "key": "0999e34553e0",
+    "zh": "Audio Imperia Nucleus 将该公司的管弦乐采样库打包提供给电影和游戏作曲家使用，内置琶音器和合奏音色分层功能，可安装在 Windows 上。",
+    "en": "Audio Imperia Nucleus packages the company's orchestral sample library for film and game composers, with a built-in arpeggiator and ensemble patch layering, installed on Windows.",
+    "from": "description",
+    "at": "2026-12-15T16:07:24.582Z"
+  },
+  "Thompsonjessica1995/cinesamples-cinewinds": {
+    "key": "58d36b06f427",
+    "zh": "对于电影和游戏作曲家来说，Cinesamples Cinewinds是一个木管乐器采样音色库，通过Native Instruments Kontakt在Windows上演奏各种演奏技巧。",
+    "en": "For film and game composers, Cinesamples Cinewinds is the sampled woodwind library that plays articulations through Native Instruments Kontakt on Windows.",
+    "from": "description",
+    "at": "2026-12-15T16:07:27.609Z"
   }
 }
