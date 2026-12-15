@@ -1335,5 +1335,12 @@
     "en": "Unfiltered Audio Lion; modular synthesis plugin for the Windows desktop; dual oscillator engine, drag-and-drop modulation matrix, built-in effects. Sound designers and producers.",
     "from": "description",
     "at": "2026-12-15T17:06:37.438Z"
+  },
+  "smallquietdata/analog-obsession-pre-f00": {
+    "key": "bd3025ff3bb7",
+    "zh": "Analog Obsession Pre F00 是来自独立开发人员的前置放大器仿真插件，以经典控制台输入阶段为模型，可在 Windows 设置上用于跟踪和混音任务。",
+    "en": "Analog Obsession Pre F00 is a preamp emulation plugin from the independent developer, modeled on classic console input stages and usable on Windows setups for tracking and mixing duties.",
+    "from": "description",
+    "at": "2026-12-15T17:51:28.260Z"
   }
 }
