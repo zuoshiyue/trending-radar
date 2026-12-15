@@ -1272,5 +1272,12 @@
     "en": "Boris Fx Optics 2024 is a video effects plugin suite for editors who apply compositing, keying and motion graphics inside Windows post-production workflows.",
     "from": "description",
     "at": "2026-12-15T14:50:58.642Z"
+  },
+  "romerogabriel6/klevgrand-knorr-bass": {
+    "key": "2f047c0f2d22",
+    "zh": "Klevgrand Knorr Bass是一款适用于Windows DAW的贝斯合成器插件。它包括双振荡器贝斯合成、内置滤波器部分和内置调制矩阵。",
+    "en": "Klevgrand Knorr Bass is a bass synthesizer plugin for Windows DAWs. Includes dual-oscillator bass synthesis, an onboard filter section and a built-in modulation matrix.",
+    "from": "description",
+    "at": "2026-12-15T15:05:58.304Z"
   }
 }
