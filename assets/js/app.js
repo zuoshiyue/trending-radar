@@ -9,6 +9,7 @@
   var FAV_KEY = "tr.favs";
 
   var state = {
+    translations: {},
     view: "trending",
     window: "daily",
     lang: "all",
@@ -76,6 +77,7 @@
       })
       .then(function (json) {
         state.snapshot = json;
+        state.translations = (json && json.translations) || {};
         state.loading = false;
         if (!state.snapshot || !state.snapshot.windows) throw new Error("快照格式异常");
         var list = state.snapshot.windows[state.window] || [];
@@ -169,8 +171,11 @@
 
   function normalizeApi(it) {
     var owner = it.owner || {};
+    var zh = state.translations[it.full_name] || {};
     return {
       fullName: it.full_name,
+      descriptionZh: zh.zh || "",
+      descriptionEn: zh.en || "",
       owner: (it.owner && it.owner.login) || "",
       name: it.name,
       description: it.description || "",
@@ -219,7 +224,7 @@
         if (!found) continue;
       }
       if (q) {
-        var hay = (r.fullName + " " + (r.description || "") + " " + (r.topics || []).join(" ") + " " + (r.language || "")).toLowerCase();
+        var hay = (r.fullName + " " + (r.description || "") + " " + (r.descriptionZh || "") + " " + (r.topics || []).join(" ") + " " + (r.language || "")).toLowerCase();
         if (hay.indexOf(q) < 0) continue;
       }
       out.push(r);
@@ -268,6 +273,8 @@
       '<span class="meta-i">⑂ ' + TR.fmtNum(repo.forks) + "</span>" +
       growth;
     var score = hotScore(repo);
+    var zh = repo.descriptionZh || "";
+    var en = repo.descriptionEn || "";
     var star = isFav(repo.fullName) ? " is-on" : "";
     var starGlyph = isFav(repo.fullName) ? "★" : "☆";
     return '<article class="card" data-repo="' + esc(repo.fullName) + '" style="animation-delay:' + Math.min(index * 35, 420) + 'ms">' +
@@ -278,7 +285,8 @@
         "</a>" +
         '<button class="fav-btn' + star + '" data-fav="' + esc(repo.fullName) + '" title="收藏到本地" aria-label="收藏">' + starGlyph + "</button>" +
       "</div>" +
-      '<p class="card-desc">' + esc(repo.description || "这个项目还没有写描述，去 GitHub 看看吧。") + "</p>" +
+      '<p class="card-desc' + (zh ? " card-desc-zh" : "") + '">' + esc(zh || repo.description || "这个项目还没有写描述，去 GitHub 看看吧。") + "</p>" +
+      (zh && en ? '<p class="card-desc-en">' + esc(en) + "</p>" : "") +
       '<div class="tags">' + tagHtml + "</div>" +
       '<div class="card-meta">' + meta + "</div>" +
       '<div class="card-foot"><div class="heat-track"><div class="heat-fill" style="width:' + Math.round(Math.min(100, score * 1.6)) + '%"></div></div>' +
@@ -537,7 +545,8 @@
         '<button class="d-btn primary" id="drawerStar">☆ ' + (isFav(repo.fullName) ? "已收藏" : "收藏") + "</button>" +
         '<a class="d-btn" href="' + esc(repo.htmlUrl || ("https://github.com/" + repo.fullName)) + '" target="_blank" rel="noopener">在 GitHub 打开 ↗</a>' +
       "</div>" +
-      '<p class="d-desc">' + esc(repo.description || "作者还没写描述。") + "</p>" +
+      '<p class="d-desc' + (repo.descriptionZh ? " d-desc-zh" : "") + '">' + esc(repo.descriptionZh || repo.description || "作者还没写描述。") + "</p>" +
+      (repo.descriptionZh && repo.descriptionEn ? '<p class="d-desc-en">' + esc(repo.descriptionEn) + "</p>" : "") +
       '<div class="d-stats">' +
         '<div class="d-stat"><b>' + TR.fmtNum(repo.stars) + "</b><span>Stars</span></div>" +
         '<div class="d-stat"><b>' + TR.fmtNum(repo.forks) + "</b><span>Forks</span></div>" +
