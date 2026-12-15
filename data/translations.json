@@ -1398,5 +1398,12 @@
     "en": "Red Gate's Sql Prompt 11 brings its T-SQL code completion and formatting tools to Windows developers, adding a suggestion engine that ranks candidates by context and a reformatting option for existing scripts.",
     "from": "description",
     "at": "2026-12-15T19:51:02.142Z"
+  },
+  "santiagorastogi2008/audiothing-vinyl-strip": {
+    "key": "49bafcc32b66",
+    "zh": "Audiothing Vinyl Strip为Windows上的制作人提供了该公司的唱片和磁带模拟插件，具有可调节的哇音和颤动、爆裂声和饱和度阶段。",
+    "en": "Audiothing Vinyl Strip gives producers the company's record and tape emulation plugin on Windows, with adjustable wow and flutter, crackle, and saturation stages.",
+    "from": "description",
+    "at": "2026-12-15T20:36:12.598Z"
   }
 }
