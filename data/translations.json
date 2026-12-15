@@ -1118,5 +1118,12 @@
     "en": "Flash Crypto Software Generator and simulated crypto transactions. Support Multiple Wallet; verify on blockchain explorers. Guide/testing: WhatsApp: https://wa.me/4368054000719 Telegram: https://t.me/Cryptonic5252",
     "from": "description",
     "at": "2026-12-15T07:50:29.057Z"
+  },
+  "icodehq/opensky": {
+    "key": "72b09967f3d9",
+    "zh": "OpenAI Skydive 的开源替代方案：本地优先、跨平台计算机使用运行时（早期开发）。",
+    "en": "Open-source alternative to OpenAI Skydive: local-first, cross-platform computer-use runtime (early development).",
+    "from": "description",
+    "at": "2026-12-15T08:20:33.464Z"
   }
 }
