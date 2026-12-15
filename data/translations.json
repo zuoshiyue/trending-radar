@@ -1139,5 +1139,12 @@
     "en": "AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions. They report broken flows, translation, layout and accessibility bugs.",
     "from": "description",
     "at": "2026-12-15T08:35:37.510Z"
+  },
+  "morganting23/steinberg-nuendo-14": {
+    "key": "6ec83575d19c",
+    "zh": "Steinberg Nuendo 14 是一款用于 Windows 上的后期制作、音乐和游戏音频的数字音频工作站。包括 Atmos 渲染、对话编辑工具和游戏音频中间件集成。",
+    "en": "Steinberg Nuendo 14 is a digital audio workstation for post-production, music and game audio on Windows. Includes Atmos rendering, dialogue editing tools, and game audio middleware integration.",
+    "from": "description",
+    "at": "2026-12-15T09:20:43.448Z"
   }
 }
