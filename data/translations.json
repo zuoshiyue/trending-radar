@@ -1265,5 +1265,12 @@
     "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
     "from": "description",
     "at": "2026-12-15T14:35:51.671Z"
+  },
+  "Matthewjoshi/boris-fx-optics-2024": {
+    "key": "a66f8fadf7bf",
+    "zh": "Boris Fx Optics 2024 是一款视频特效插件套件，适用于在 Windows 后期制作工作流程中进行合成、抠像和动态图形处理的剪辑师。",
+    "en": "Boris Fx Optics 2024 is a video effects plugin suite for editors who apply compositing, keying and motion graphics inside Windows post-production workflows.",
+    "from": "description",
+    "at": "2026-12-15T14:50:58.642Z"
   }
 }
