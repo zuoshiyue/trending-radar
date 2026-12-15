@@ -31,6 +31,7 @@ const CACHE = resolve(ROOT, "data", "translations.json");
 
 const CHUNK = 420;          // 单次请求的最大字符数（MyMemory 上限约 500）
 const MAX_CACHE = 400;       // 翻译缓存与词典最多保留多少条
+const TRANSLATE_VERSION = "v2";   // 换翻译引擎/改提示时 +1，缓存会自动失效重译
 const GOOGLE = "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=zh-CN&dt=t&q=";
 const MYMEMORY = "https://api.mymemory.translated.net/get?langpair=en|zh-CN&q=";
 const LIBRE = [
@@ -49,7 +50,7 @@ const CJK = /[\u4e00-\u9fa5\u3040-\u30ff]/;
 /* ---------------- 文本处理 ---------------- */
 
 function hash(text) {
-  return createHash("sha1").update(text).digest("hex").slice(0, 12);
+  return createHash("sha1").update(TRANSLATE_VERSION + "|" + text).digest("hex").slice(0, 12);
 }
 
 /** README → 纯文本首段：去掉徽章、图片、HTML、代码块、标题符号 */
