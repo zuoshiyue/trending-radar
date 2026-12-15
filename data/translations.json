@@ -1125,5 +1125,19 @@
     "en": "Open-source alternative to OpenAI Skydive: local-first, cross-platform computer-use runtime (early development).",
     "from": "description",
     "at": "2026-12-15T08:20:33.464Z"
+  },
+  "MakarovFarai/toontrack-ezguitar": {
+    "key": "9723411af49b",
+    "zh": "Toontrack EzGuitar 是一款吉他放大器和效果器插件，可为制作人在 Windows 上的 DAW 中提供摇滚和金属曲目的现成音色。",
+    "en": "Toontrack EzGuitar is a guitar amp and effects plugin that gives producers ready-made tones for rock and metal tracks in a DAW on Windows.",
+    "from": "description",
+    "at": "2026-12-15T08:35:36.381Z"
+  },
+  "pierridotite/mobile-agent-testers": {
+    "key": "708f1e96d34d",
+    "zh": "AI 测试人员像真实用户一样使用您的移动应用程序。20 个 Claude Code 代理在 20 部 iOS 和 Android 手机上同时在 GitHub Actions 上报告。他们报告了损坏的流程、翻译、布局和可访问性错误。",
+    "en": "AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions. They report broken flows, translation, layout and accessibility bugs.",
+    "from": "description",
+    "at": "2026-12-15T08:35:37.510Z"
   }
 }
