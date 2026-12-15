@@ -1377,5 +1377,12 @@
     "en": "Ptc Windchill 13 is product lifecycle management software that lets engineering teams manage CAD documents and change workflows across a Windows enterprise.",
     "from": "description",
     "at": "2026-12-15T19:05:55.010Z"
+  },
+  "Ssokol0v04/rob-papen-rp-amod": {
+    "key": "fed4e6b8699e",
+    "zh": "Rob Papen的Rp Amod是一款来自荷兰声音设计师的振幅调制合成器插件，用于在Windows配置中实现有节奏的脉动音色和动感十足的垫音。",
+    "en": "Rob Papen's Rp Amod is an amplitude modulation synth plugin from the Dutch sound designer, used for rhythmic pulsing textures and motion-heavy pads on Windows setups.",
+    "from": "description",
+    "at": "2026-12-15T19:20:54.986Z"
   }
 }
