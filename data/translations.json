@@ -1083,5 +1083,33 @@
     "en": "JetBrains Aqua 2024.3 is the company's dedicated test automation IDE for Windows, built for creating and running automated tests across web, API, and mobile with a multi-language editor and built-in test runner.",
     "from": "description",
     "at": "2026-12-15T05:17:56.249Z"
+  },
+  "inspatio/InSpatio-R2S2R": {
+    "key": "a8566026a14d",
+    "zh": "一种用于机器人操作的开源“实-虚-实”系统，涵盖从工作单元重建和模拟演示到真实机器人部署的各个环节。",
+    "en": "An open-source Real-to-Sim-to-Real system for robot manipulation, from workcell reconstruction and simulated demonstrations to real-robot deployment.",
+    "from": "description",
+    "at": "2026-12-15T07:35:25.829Z"
+  },
+  "Intelfy-Co/rbx-headless": {
+    "key": "e0f2776c9e09",
+    "zh": "在不打开Studio的情况下运行Roblox Luau测试。并行工作线程、模拟客户端、DataStore故障注入和本地MCP服务器，均使用Rust编写。",
+    "en": "Run Roblox Luau tests without opening Studio. Parallel workers, simulated clients, DataStore fault injection and a local MCP server, built in Rust.",
+    "from": "description",
+    "at": "2026-12-15T07:35:28.502Z"
+  },
+  "perryirina/klevgrand-squaad": {
+    "key": "c9d63c037f6c",
+    "zh": "Klevgrand Squaad将这家瑞典插件制造商的多抽头延迟和调制引擎带到Windows平台，提供与速度同步的抽头和每个抽头的滤波功能，以实现dub风格的回声效果。",
+    "en": "Klevgrand Squaad brings the Swedish plugin maker's multi-tap delay and modulation engine to Windows, with tempo-synced taps and per-tap filtering for dub-style echoes.",
+    "from": "description",
+    "at": "2026-12-15T07:35:31.626Z"
+  },
+  "cayden970207/nb3-pixel-character-craft": {
+    "key": "865280337968",
+    "zh": "开源Nano Banana 3 Agent Skill，用于制作真像素2D游戏角色精灵：12个工作室风格的入门模板 + 100% CC0 2骨骼IK 8向等距和4向俯视视角模型 + 无损网格提取器和自动镜像图集组装器。",
+    "en": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
+    "from": "description",
+    "at": "2026-12-15T07:35:34.850Z"
   }
 }
