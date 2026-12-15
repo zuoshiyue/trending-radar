@@ -1307,5 +1307,12 @@
     "en": "For film and game composers, Cinesamples Cinewinds is the sampled woodwind library that plays articulations through Native Instruments Kontakt on Windows.",
     "from": "description",
     "at": "2026-12-15T16:07:27.609Z"
+  },
+  "ruthbhatia/navicat-for-postgresql-17": {
+    "key": "e9d5cc9f6afd",
+    "zh": "使用 Windows 桌面应用程序 Navicat For Postgresql 17 中的查询构建、数据建模和迁移工具管理 PostgreSQL 数据库。",
+    "en": "Manages PostgreSQL databases with query building, data modeling and migration tools in the Windows desktop app Navicat For Postgresql 17.",
+    "from": "description",
+    "at": "2026-12-15T16:21:16.680Z"
   }
 }
