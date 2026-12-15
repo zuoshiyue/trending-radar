@@ -882,11 +882,11 @@
     "at": "2026-12-15T05:03:25.055Z"
   },
   "mattpocock/skills": {
-    "key": "be3c361f31f8",
-    "zh": "适合真正工程师的技能。直接来自我的.agents目录。",
+    "key": "1e3161ec0161",
+    "zh": "真正工程师的技能。直接来自我的 .agents 目录。",
     "en": "Skills for Real Engineers. Straight from my .agents directory.",
     "from": "description",
-    "at": "2026-12-15T05:03:27.773Z"
+    "at": "2026-12-15T11:05:53.100Z"
   },
   "awesome-selfhosted/awesome-selfhosted": {
     "key": "3487cdf14ba2",
@@ -973,11 +973,11 @@
     "at": "2026-12-15T05:03:59.197Z"
   },
   "DietrichGebert/ponytail": {
-    "key": "0a977cb7f34a",
-    "zh": "让您的 AI 代理像房间里最懒的高级开发人员一样思考。最好的代码是您从未写过的代码。",
+    "key": "bfe92bdbc2b5",
+    "zh": "让你的人工智能代理像房间里最懒的高级开发人员一样思考。最好的代码是你从未编写过的代码。",
     "en": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
     "from": "description",
-    "at": "2026-12-15T05:04:01.813Z"
+    "at": "2026-12-15T11:05:58.184Z"
   },
   "microsoft/markitdown": {
     "key": "c4b38bf05417",
@@ -1174,5 +1174,47 @@
     "en": "The open source alternative to OpenAI Skydive: audio computer use for Mac, Windows and Linux, all on your machine. Talk to your computer. A decision model picks each action, Deixis points and clicks, Moonshine listens, VoxCPM or another local voice talks back, and a language model answers when you want one. Use all four parts or only the clicker.",
     "from": "description",
     "at": "2026-12-15T10:36:00.120Z"
+  },
+  "shiyu-coder/Kronos": {
+    "key": "08bb4813f10e",
+    "zh": "Kronos：金融市场语言的基础模型",
+    "en": "Kronos: A Foundation Model for the Language of Financial Markets",
+    "from": "description",
+    "at": "2026-12-15T11:05:52.409Z"
+  },
+  "danieldaeschle/rusty-teams": {
+    "key": "f3b9e6d88dac",
+    "zh": "快速、原生的 Microsoft Teams 聊天客户端。",
+    "en": "A fast, native Microsoft Teams chat client.",
+    "from": "description",
+    "at": "2026-12-15T11:05:53.634Z"
+  },
+  "openai/plugins": {
+    "key": "0c52a3a12e65",
+    "zh": "OpenAI 插件",
+    "en": "OpenAI Plugins",
+    "from": "description",
+    "at": "2026-12-15T11:05:53.923Z"
+  },
+  "flectar/mail": {
+    "key": "adc16bc9b479",
+    "zh": "为提高速度而从头开始构建。Flectar Mail 提供本机性能、即时启动以及闲置时约 20 MB 的专用内存。",
+    "en": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+    "from": "description",
+    "at": "2026-12-15T11:05:57.298Z"
+  },
+  "VoltAgent/awesome-design-md": {
+    "key": "0e252c41a135",
+    "zh": "由流行品牌设计系统分析的 DESIGN.md 文件集合。将其中一个放入您的项目中，让编码代理生成匹配的 UI。",
+    "en": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+    "from": "description",
+    "at": "2026-12-15T11:06:03.176Z"
+  },
+  "querybestcool/tal-noisemaker": {
+    "key": "4201fb9ec1ad",
+    "zh": "对于音乐制作人和声音设计师来说，Tal Noisemaker 是一个 Windows 插件，可以为曲目生成基于噪音的纹理和打击乐。",
+    "en": "For music producers and sound designers, Tal Noisemaker is a Windows plugin that generates noise-based textures and percussion for tracks.",
+    "from": "description",
+    "at": "2026-12-15T11:06:12.375Z"
   }
 }
