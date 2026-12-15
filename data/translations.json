@@ -1244,5 +1244,19 @@
     "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
     "from": "description",
     "at": "2026-12-15T13:20:40.232Z"
+  },
+  "CircleWarden/jenny-mod-redesigned": {
+    "key": "f73171337a9d",
+    "zh": "为 Minecraft Forge 重新设计的 Jenny Mod 中心。新的 UI、改进的 AI 以及 1.18 - 1.21.11 的工作文件。",
+    "en": "A redesigned Jenny Mod hub for Minecraft Forge. New UI, improved AI, and working files for 1.18 - 1.21.11.",
+    "from": "description",
+    "at": "2026-12-15T14:05:53.189Z"
+  },
+  "ramto04/audiothing-outer-space": {
+    "key": "4013d7f855b5",
+    "zh": "Audiothing Outer Space 是一个磁带回声插件，可以为 Windows 上的音乐制作重现老式的卷轴到卷轴延迟单元。",
+    "en": "Audiothing Outer Space is a tape echo plugin that recreates vintage reel-to-reel delay units for music production on Windows.",
+    "from": "description",
+    "at": "2026-12-15T14:05:53.676Z"
   }
 }
