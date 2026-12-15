@@ -1167,5 +1167,12 @@
     "en": "face swap, face swap on meeting, one click face swap, real time face swap, webcam face swap, face swap ai, face swap deepfake, face changer on meeting, face change, face swap with video referencing tool, ai webcam, webcam face swap",
     "from": "description",
     "at": "2026-12-15T09:50:46.004Z"
+  },
+  "EschatiaLabs/localdive": {
+    "key": "519082d6b323",
+    "zh": "OpenAI Skydive 的开源替代品：适用于 Mac、Windows 和 Linux 的音频计算机，全部在您的机器上。与您的计算机对话。决策模型选择每个动作，Deixis 指向并单击，Moonshine 聆听，VoxCPM 或其他本地语音回复，语言模型在您需要时回答。使用所有四个部分或仅使用答题器。",
+    "en": "The open source alternative to OpenAI Skydive: audio computer use for Mac, Windows and Linux, all on your machine. Talk to your computer. A decision model picks each action, Deixis points and clicks, Moonshine listens, VoxCPM or another local voice talks back, and a language model answers when you want one. Use all four parts or only the clicker.",
+    "from": "description",
+    "at": "2026-12-15T10:36:00.120Z"
   }
 }
