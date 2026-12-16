@@ -1636,5 +1636,12 @@
     "en": "🪂 Can Skydive control robots? An open collection of experiments, demos, and benchmarks exploring computer use for embodied AI.",
     "from": "description",
     "at": "2026-12-16T07:59:46.588Z"
+  },
+  "DLSS5-Developer/DLSS-5-Manager": {
+    "key": "c5fb5d36bc34",
+    "zh": "一体式 NVIDIA DLSS 5 DLL 管理器、预设切换器和帧生成工具包，适用于 Windows PC 游戏。",
+    "en": "All-in-one NVIDIA DLSS 5 DLL manager, preset switcher, and Frame Generation toolkit for Windows PC gaming.",
+    "from": "description",
+    "at": "2026-12-16T10:14:42.144Z"
   }
 }
