@@ -1580,5 +1580,12 @@
     "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
     "from": "description",
     "at": "2026-12-16T00:50:57.782Z"
+  },
+  "zqkra/cloudglide": {
+    "key": "21495740c84d",
+    "zh": "基于 Swift 6 + Metal 的原生 macOS 语音优先、模型无关型桌面助手",
+    "en": "Native macOS voice-first, model-agnostic desktop assistant in Swift 6 + Metal",
+    "from": "description",
+    "at": "2026-12-16T01:51:07.871Z"
   }
 }
