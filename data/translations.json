@@ -1748,5 +1748,12 @@
     "en": "Caramel-2, a voice model that runs on your MacBook",
     "from": "description",
     "at": "2026-12-16T14:45:40.583Z"
+  },
+  "11charts/11charts-app": {
+    "key": "b3a6281ba6a8",
+    "zh": "免费的加密货币订单流终端。足迹、δ群集、CVD、TPO、DOM、TICK重放。Windows和macOS。",
+    "en": "Free order flow terminal for crypto. Footprints, delta clusters, CVD, TPO, DOM, tick replay. Windows and macOS.",
+    "from": "description",
+    "at": "2026-12-16T15:56:33.661Z"
   }
 }
