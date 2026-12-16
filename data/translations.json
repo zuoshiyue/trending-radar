@@ -1741,5 +1741,12 @@
     "en": "Lossless Scaling is a versatile Windows graphics application designed to expand the visual capabilities of PC games and other desktop content.",
     "from": "description",
     "at": "2026-12-16T14:31:08.881Z"
+  },
+  "naklecha/caramel-2": {
+    "key": "bb707aec930c",
+    "zh": "Caramel-2，一款在您的MacBook上运行的语音模型",
+    "en": "Caramel-2, a voice model that runs on your MacBook",
+    "from": "description",
+    "at": "2026-12-16T14:45:40.583Z"
   }
 }
