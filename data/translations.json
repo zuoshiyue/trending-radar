@@ -1587,5 +1587,12 @@
     "en": "Native macOS voice-first, model-agnostic desktop assistant in Swift 6 + Metal",
     "from": "description",
     "at": "2026-12-16T01:51:07.871Z"
+  },
+  "kendrekaran/freefall": {
+    "key": "7cd950154518",
+    "zh": "通过语音或文本实现的开源实时 Mac 控制。兼容 Claude Code、DeepSeek、Kimi、OpenRouter、OpenAI、Gemini、Groq、MiniMax、Ollama 等。",
+    "en": "Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRouter, OpenAI, Gemini, Groq, MiniMax, Ollama and more.",
+    "from": "description",
+    "at": "2026-12-16T02:06:07.456Z"
   }
 }
