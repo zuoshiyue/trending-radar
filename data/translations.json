@@ -1615,5 +1615,12 @@
     "en": "???? GPU ???????????:???????????4-bit KV ?????????????????",
     "from": "description",
     "at": "2026-12-16T04:44:17.611Z"
+  },
+  "free-dam-man/cf-borrowed-exit": {
+    "key": "41f767eb0334",
+    "zh": "Muse技能：部署带有筛选着陆池的Cloudflare Pages网关——包括香港住宅案例",
+    "en": "Muse skill: deploy a Cloudflare Pages gateway with a screened landing pool — Hong Kong residential case included",
+    "from": "description",
+    "at": "2026-12-16T06:14:33.401Z"
   }
 }
