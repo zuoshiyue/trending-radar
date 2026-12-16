@@ -1622,5 +1622,12 @@
     "en": "Muse skill: deploy a Cloudflare Pages gateway with a screened landing pool — Hong Kong residential case included",
     "from": "description",
     "at": "2026-12-16T06:14:33.401Z"
+  },
+  "remyweinstein/bizlink": {
+    "key": "c9375dbafd38",
+    "zh": "适用于 macOS 的非官方 Skype for Business 服务器客户端（SIPE + SwiftUI）",
+    "en": "Unofficial Skype for Business Server client for macOS (SIPE + SwiftUI)",
+    "from": "description",
+    "at": "2026-12-16T07:44:32.515Z"
   }
 }
