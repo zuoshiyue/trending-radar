@@ -1790,5 +1790,12 @@
     "en": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
     "from": "description",
     "at": "2026-12-16T18:11:50.593Z"
+  },
+  "fablinoo/kelvaroq": {
+    "key": "f7e881f5d6a6",
+    "zh": "Kelvaroq 引擎和启动器源代码（0.3.1-test.46，GPL-3.0）",
+    "en": "Kelvaroq engine and launcher sources (0.3.1-test.46, GPL-3.0)",
+    "from": "description",
+    "at": "2026-12-16T22:41:52.997Z"
   }
 }
