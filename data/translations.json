@@ -1601,5 +1601,12 @@
     "en": "A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive your desktop, a web page or a robot arm. ~900 lines, no app, no training.",
     "from": "description",
     "at": "2026-12-16T02:36:12.821Z"
+  },
+  "qiao/openpiano": {
+    "key": "7e650ed26e09",
+    "zh": "具备逼真渲染、自动指法和MCP控制的WebGL MIDI钢琴演奏器",
+    "en": "WebGL MIDI piano player with photorealistic render, automated fingering, and MCP control",
+    "from": "description",
+    "at": "2026-12-16T02:51:20.851Z"
   }
 }
