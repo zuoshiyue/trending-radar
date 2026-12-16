@@ -1720,5 +1720,19 @@
     "en": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
     "from": "description",
     "at": "2026-12-16T11:14:40.963Z"
+  },
+  "huizhi-ai/AI-IAM": {
+    "key": "72125ec1a473",
+    "zh": "人类和人工智能代理的企业身份、RBAC 和网关治理（OIDC/JWT、令牌交换、sk_live 密钥、APISIX 和 MCP 网关）",
+    "en": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
+    "from": "description",
+    "at": "2026-12-16T13:00:08.830Z"
+  },
+  "lmdk321321/AI-API-Gateway-Rankings": {
+    "key": "05dc4953c3ab",
+    "zh": "AI API网关排名 · OpenAI API经销商 · Claude API中继 · 最便宜的OpenAI API网关 · Claude API折扣 · AI API代理排名 · 全球GPT API网关 · Codex API网关 · Claude Code API中继 · AI API网关比较 · 最佳AI API网关 · AI API提供商排名 · 第三方AI API提供商 · LLM API提供商比较",
+    "en": "AI API gateway ranking · OpenAI API reseller · Claude API relay · cheapest OpenAI API gateway · Claude API discount · AI API proxy ranking · GPT API gateway worldwide · Codex API gateway · Claude Code API relay · AI API gateway comparison · best AI API gateways · AI API provider rankings · third-party AI API providers · LLM API provider comparison",
+    "from": "description",
+    "at": "2026-12-16T13:00:09.476Z"
   }
 }
