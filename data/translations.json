@@ -1650,5 +1650,75 @@
     "en": "Open Source Skydive",
     "from": "description",
     "at": "2026-12-16T10:59:46.070Z"
+  },
+  "shanraisshan/claude-code-best-practice": {
+    "key": "113bf07ec38b",
+    "zh": "从氛围编码到代理工程 - 实践使克劳德变得完美",
+    "en": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "from": "description",
+    "at": "2026-12-16T11:14:27.539Z"
+  },
+  "Zaneris/passenger": {
+    "key": "cdafd3c584c6",
+    "zh": "用于 C# 和 .NET 的开源 IDE，使用 Avalonia 构建，适用于 Windows、macOS 和 Linux：Roslyn 支持的编辑器、带热重载功能的自己的调试器、CPU 和内存分析器、适用于 Avalonia 和 WPF 的 XAML 工具以及用于编码代理的 MCP 服务器。",
+    "en": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+    "from": "description",
+    "at": "2026-12-16T11:14:28.608Z"
+  },
+  "jamwithai/production-agentic-rag-course": {
+    "key": "98935b4de963",
+    "zh": "AI 项目之母第一阶段 RAG Systems：arXiv Paper Curator 以学习者为中心的生产之旅 RAG Systems 学习通过实践实施从头开始构建现代 AI 系统 掌握最受欢迎的 AI 工程技能：RAG（检索增强生成）📖 关于",
+    "en": "The Mother of AI Project Phase 1 RAG Systems: arXiv Paper Curator A Learner-Focused Journey into Production RAG Systems Learn to build modern AI systems from the ground up through hands-on implementation Master the most in-demand AI engineering skills: RAG (Retrieval-Augmented Generation) 📖 About",
+    "from": "readme",
+    "at": "2026-12-16T11:14:29.399Z"
+  },
+  "vllm-project/vllm-ascend": {
+    "key": "0e9018f85489",
+    "zh": "社区维护的华为 Ascend 上的 vLLM 硬件插件",
+    "en": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+    "from": "description",
+    "at": "2026-12-16T11:14:29.992Z"
+  },
+  "aquasecurity/trivy": {
+    "key": "aab73fac4f43",
+    "zh": "查找容器、Kubernetes、代码存储库、云等中的漏洞、错误配置、秘密、SBOM",
+    "en": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+    "from": "description",
+    "at": "2026-12-16T11:14:30.393Z"
+  },
+  "gofiber/fiber": {
+    "key": "cfdb2a025855",
+    "zh": "⚡️ 用 Go 编写的受 Express 启发的 Web 框架",
+    "en": "⚡️ Express inspired web framework written in Go",
+    "from": "description",
+    "at": "2026-12-16T11:14:30.677Z"
+  },
+  "MiniMax-AI/minimax-code": {
+    "key": "45d41fc6189d",
+    "zh": "MiniMax 代码：在成本和注意力约束下提供情报",
+    "en": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+    "from": "description",
+    "at": "2026-12-16T11:14:32.086Z"
+  },
+  "ArnasDon/wacrm": {
+    "key": "30741350f171",
+    "zh": "适用于 WhatsApp 的自托管 CRM 模板 — 共享收件箱、联系人、销售渠道、广播和无代码自动化。分叉它、品牌化、托管它。",
+    "en": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+    "from": "description",
+    "at": "2026-12-16T11:14:35.668Z"
+  },
+  "Tencent/LoopForge": {
+    "key": "ae05f5c73c08",
+    "zh": "用于编码代理交付的自托管工作流程。使用脚本和人工审批门来编排 CodeBuddy、Codex 和 Claude 代码。包括用于编码助理的本地工作流程。",
+    "en": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
+    "from": "description",
+    "at": "2026-12-16T11:14:38.128Z"
+  },
+  "MengTo/Skills": {
+    "key": "416cc489db5e",
+    "zh": "使用 Codex、Claude、Cursor 和其他 AI 编码代理的设计师和构建者的代理技能",
+    "en": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
+    "from": "description",
+    "at": "2026-12-16T11:14:40.963Z"
   }
 }
