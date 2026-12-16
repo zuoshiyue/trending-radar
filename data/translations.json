@@ -1629,5 +1629,12 @@
     "en": "Unofficial Skype for Business Server client for macOS (SIPE + SwiftUI)",
     "from": "description",
     "at": "2026-12-16T07:44:32.515Z"
+  },
+  "LambdaHumanoid/Awesome-skydive-robotics": {
+    "key": "a90af0326695",
+    "zh": "🪂 Skydive 可以控制机器人吗？探索计算机在具体人工智能中的使用的开放实验、演示和基准测试集。",
+    "en": "🪂 Can Skydive control robots? An open collection of experiments, demos, and benchmarks exploring computer use for embodied AI.",
+    "from": "description",
+    "at": "2026-12-16T07:59:46.588Z"
   }
 }
