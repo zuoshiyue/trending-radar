@@ -1594,5 +1594,12 @@
     "en": "Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRouter, OpenAI, Gemini, Groq, MiniMax, Ollama and more.",
     "from": "description",
     "at": "2026-12-16T02:06:07.456Z"
+  },
+  "TianyuCodings/NanoSkydive": {
+    "key": "b5b2e9dc13d0",
+    "zh": "适用于 macOS 和 Linux 的 nano Skydive：两个现成的视觉模型和一个微型循环，可驱动您的桌面、网页或机械臂。约 900 行代码，无需应用，无需训练。",
+    "en": "A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive your desktop, a web page or a robot arm. ~900 lines, no app, no training.",
+    "from": "description",
+    "at": "2026-12-16T02:36:12.821Z"
   }
 }
