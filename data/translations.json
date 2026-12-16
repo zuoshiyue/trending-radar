@@ -1755,5 +1755,12 @@
     "en": "Free order flow terminal for crypto. Footprints, delta clusters, CVD, TPO, DOM, tick replay. Windows and macOS.",
     "from": "description",
     "at": "2026-12-16T15:56:33.661Z"
+  },
+  "n4wmachine/creator-distill": {
+    "key": "46cd4bff47c2",
+    "zh": "将任何从业者 YouTube 频道提炼为可重复使用、可更新的 Claude Code、Codex 和 Antigravity 创作者大脑。",
+    "en": "Distill any practitioner YouTube channel into a reusable, updatable Creator Brain for Claude Code, Codex, and Antigravity.",
+    "from": "description",
+    "at": "2026-12-16T16:11:38.183Z"
   }
 }
