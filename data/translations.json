@@ -1643,5 +1643,12 @@
     "en": "All-in-one NVIDIA DLSS 5 DLL manager, preset switcher, and Frame Generation toolkit for Windows PC gaming.",
     "from": "description",
     "at": "2026-12-16T10:14:42.144Z"
+  },
+  "castor639/airglide": {
+    "key": "1d1ddec7f8b7",
+    "zh": "开源跳伞",
+    "en": "Open Source Skydive",
+    "from": "description",
+    "at": "2026-12-16T10:59:46.070Z"
   }
 }
