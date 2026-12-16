@@ -1419,5 +1419,159 @@
     "en": "☁️ Cloud-based crypto trading bots for Bybit, Binance & OKX. Automate spot and futures trading 24/7 with customizable strategies, real-time analytics and transparent trading statistics.",
     "from": "description",
     "at": "2026-12-15T23:06:36.058Z"
+  },
+  "rfgplk/fibmalloc": {
+    "key": "ef44a681d4e6",
+    "zh": "一种超低延迟的Fibonacci Forest内存分配器",
+    "en": "an ultra low-latency, Fibonacci Forest memory allocator",
+    "from": "description",
+    "at": "2026-12-16T00:20:54.026Z"
+  },
+  "CharlieDreemur/Anyone3D": {
+    "key": "31cc81e631f1",
+    "zh": "Blender 中可编辑的 3D 头像。用于表情表、面部贴合、形状关键帧和建模嘴部几何体的代理技能。",
+    "en": "A portrait to an editable 3D head in Blender. An agent skill for expression sheets, face fitting, shape keys and modeled mouth geometry.",
+    "from": "description",
+    "at": "2026-12-16T00:20:56.931Z"
+  },
+  "0xSero/obliterate-model": {
+    "key": "c38fdc2dc343",
+    "zh": "适用于任何大语言模型（LLM）（BF16/FP8/MXFP4/NVFP4、MoE、超连接、CoT、推测性解码）的本地格式拒绝-定向消融（OBLITERATUS）代理技能，具备网格感知量化和HuggingFace看门狗发布功能。",
+    "en": "Agent skill for native-format refusal-direction ablation (OBLITERATUS) on any LLM (BF16/FP8/MXFP4/NVFP4, MoE, Hyper-Connections, CoT, speculative decoding) with Grid-Aware quantization and watchdog HuggingFace publishing.",
+    "from": "description",
+    "at": "2026-12-16T00:20:59.944Z"
+  },
+  "teee000/Roll-JEPA": {
+    "key": "ff1074e75aaf",
+    "zh": "Roll-JEPA 在 40 项联合训练的 LIBERO 任务中实现了 96.7% 的成功率，并且仅用 2 小时就在单块 RTX 5090 上训练出了一个 2000 万参数的策略。",
+    "en": "Roll-JEPA achieves 96.7% success across 40 jointly trained LIBERO tasks with a 20M-parameter policy trained in just 2 hours on a single RTX 5090.",
+    "from": "description",
+    "at": "2026-12-16T00:21:02.517Z"
+  },
+  "UnternAI/ZAIC2026-LifeMate": {
+    "key": "b4069c6b78e6",
+    "zh": "2026年Zalo AI挑战赛 · LifeMate | Fusion-in-Thought，来自TrustedAI团队",
+    "en": "Zalo AI Challenge 2026 · LifeMate | Fusion-in-Thought by Team TrustedAI",
+    "from": "description",
+    "at": "2026-12-16T00:21:04.896Z"
+  },
+  "lymvista/DeskDive": {
+    "key": "60213b980e26",
+    "zh": "适用于Linux、Windows和macOS的开源16 MB Rust版OpenAI Skydive替代品。<6毫秒捕获，DeepSeek/Gemini Live/Ollama/任何模型+stdio MCP。",
+    "en": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+    "from": "description",
+    "at": "2026-12-16T00:21:07.323Z"
+  },
+  "RitOnchain/awesome-claude-certifications": {
+    "key": "ca334e73efab",
+    "zh": "涵盖所有 Claude 认证和徽章的完整免费指南：5 门考试、10 个徽章、30 门免费课程、150 多个练习题，以及在所有内容中均设有“询问 Claude”按钮。",
+    "en": "The complete free guide to every Claude certification and badge: 5 exams, 10 badges, 30 free courses, 150+ practice questions and an Ask Claude button on everything.",
+    "from": "description",
+    "at": "2026-12-16T00:21:09.875Z"
+  },
+  "xoreaxeaxeax/brainfuck-inside": {
+    "key": "d1473f3e6fb2",
+    "zh": "**硬件加速的Brainfuck**",
+    "en": "** hardware-accelerated brainfuck **",
+    "from": "description",
+    "at": "2026-12-16T00:21:12.037Z"
+  },
+  "gongnyang/awesome-ai-infographics": {
+    "key": "d2d3f23c67cb",
+    "zh": "AI 에이전트가 덱·대시보드를 만들 때 가져다 쓰는 시각화 조각 모음 · AI 代理在创建演示文稿和仪表板时使用的可视化组件集合",
+    "en": "AI 에이전트가 덱·대시보드를 만들 때 가져다 쓰는 시각화 조각 모음 · Visualization pieces for AI agents building decks and dashboards",
+    "from": "description",
+    "at": "2026-12-16T00:21:14.325Z"
+  },
+  "stuible/disbar": {
+    "key": "5a2abf6f1eed",
+    "zh": "隐藏 macOS 27.3+ 系统和应用保护覆盖实时活动和备用菜单栏图标",
+    "en": "Hide macOS 27.3+ System & App Protection Override Live Activity and fallback menu bar icon",
+    "from": "description",
+    "at": "2026-12-16T00:21:16.607Z"
+  },
+  "AustinAWay/Darian-Voice": {
+    "key": "5e489f57981e",
+    "zh": "Darian 是一个超轻量级离线文本转语音模型系列，专为边缘设备打造。仅需 93K 个参数，即可在单个 AMD EPYC CPU 线程和 2 MB 内存上实现 410 倍实时语音生成速度。无需 GPU。",
+    "en": "Darian is a family of ultra-lightweight, offline text-to-speech models built for edge devices. Just 93K parameters, 410× real-time speech generation on a single AMD EPYC CPU thread, and 2 MB of memory. No GPU required.",
+    "from": "description",
+    "at": "2026-12-16T00:21:19.332Z"
+  },
+  "zicojiao/opendive": {
+    "key": "5795e77d8d7e",
+    "zh": "打造适用于 macOS 的 OpenAI Skydive 开源替代方案。",
+    "en": "Building an open-source alternative to OpenAI Skydive for macOS.",
+    "from": "description",
+    "at": "2026-12-16T00:21:21.518Z"
+  },
+  "gready-job/gready-documentation": {
+    "key": "a1c180ed8a58",
+    "zh": "Gready.io — 搭载人工智能招聘工具的IT和数字岗位聚合平台。公开文档（俄语/英语）：https://docs.gready.io/",
+    "en": "Gready.io — IT and Digital job aggregator with an AI recruiter. Public documentation (RU/EN): https://docs.gready.io/",
+    "from": "description",
+    "at": "2026-12-16T00:21:23.819Z"
+  },
+  "anomalyco/thorn": {
+    "key": "387b1b1a1747",
+    "zh": "一个使用JavaScript配方、用Blood编写的包管理器和构建系统",
+    "en": "a package manager and build system with JavaScript recipes, written in Blood",
+    "from": "description",
+    "at": "2026-12-16T00:21:26.127Z"
+  },
+  "Valen-Team/open-skydive": {
+    "key": "3d4ddb32a5f7",
+    "zh": "适用于 macOS、Windows 和 Linux 的 OpenAI Skydive 开源跨平台替代方案。使用本地 ASR、OCR 和点击批准功能，通过语音或文本来操控桌面并添加注释。",
+    "en": "Open-source, cross-platform alternative to OpenAI Skydive for macOS, Windows and Linux. Steer and annotate your desktop by voice or text with local ASR, OCR and click approval.",
+    "from": "description",
+    "at": "2026-12-16T00:21:28.576Z"
+  },
+  "IIIIOvOIIII/LynxVOIP": {
+    "key": "e93678592c59",
+    "zh": "Lynx VOIP 系统",
+    "en": "Lynx VOIP systems",
+    "from": "description",
+    "at": "2026-12-16T00:21:30.816Z"
+  },
+  "0xm3trix/elden-native": {
+    "key": "d273f646ca5c",
+    "zh": "Elden Native是《艾尔登法环：褪色者版》（Nintendo Switch 2）的非官方Android移植版，基于Banana Native构建。具备设备端游戏准备、着色器预编译、捆绑的Turnip驱动程序以及Vulkan渲染优化等功能。需要您自行提供游戏文件。",
+    "en": "Elden Native is an unofficial Android port of Elden Ring Tarnished Edition for Nintendo Switch 2, built on Banana Native. Features on-device game preparation, shader precompilation, bundled Turnip drivers, and Vulkan rendering optimizations. Requires your own game files.",
+    "from": "description",
+    "at": "2026-12-16T00:21:33.501Z"
+  },
+  "pradeepxkapoor/above-the-forgotten-kingdom": {
+    "key": "300901ce561b",
+    "zh": "《遗忘王国之上》——一款适用于Windows 11的骑龙飞行游戏。从“版本”中下载便携式游戏，然后运行Play.cmd。",
+    "en": "Above the Forgotten Kingdom — a dragon flight game for Windows 11. Download the portable game from Releases and run Play.cmd.",
+    "from": "description",
+    "at": "2026-12-16T00:21:35.955Z"
+  },
+  "Sadsnake1/libri": {
+    "key": "b618acaca94b",
+    "zh": "适用于Android的图书和有声读物",
+    "en": "Books & Audiobooks for Android",
+    "from": "description",
+    "at": "2026-12-16T00:21:38.143Z"
+  },
+  "lovisdotio/cloud-lab": {
+    "key": "c338bf75da6d",
+    "zh": "WebGL 2 中的体积云。种子形成、动画气流和实时光照管线。",
+    "en": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
+    "from": "description",
+    "at": "2026-12-16T00:21:41.013Z"
+  },
+  "Exploit-Garbage/Plumb": {
+    "key": "ad0777f6a4b3",
+    "zh": "用于闭源、自托管软件的自主多智能体0-day漏洞研究系统——真实部署、实时RCE验证和完整推理跟踪。",
+    "en": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
+    "from": "description",
+    "at": "2026-12-16T00:21:43.488Z"
+  },
+  "xsser/agx": {
+    "key": "c96298da94d9",
+    "zh": "将您的 Antigravity 和 Gemini 配额增加 1 倍——将 Gemini Web Agent（4 Carbon Deep Think）桥接到 Antigravity 子代理、Tailscale HTTPS MCP、Vertex AI SDK 和 Terminal TUI。",
+    "en": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
+    "from": "description",
+    "at": "2026-12-16T00:21:45.895Z"
   }
 }
