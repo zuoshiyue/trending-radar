@@ -2000,5 +2000,12 @@
     "en": "Rob Run Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Money Cheat, Speed Hack. External. Undetected. Working 16 December 2026.",
     "from": "description",
     "at": "2026-12-17T01:54:55.403Z"
+  },
+  "xzx34/PaperDraw": {
+    "key": "5fc43bf1ead3",
+    "zh": "PaperDraw 是一款用于绘制研究论文中的图表和表格的工具，由 Claude Code 和 Codex 等代理操作。",
+    "en": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
+    "from": "description",
+    "at": "2026-12-17T03:55:11.944Z"
   }
 }
