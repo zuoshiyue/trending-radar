@@ -2014,5 +2014,12 @@
     "en": "Skydive foreground prototype for stock Android",
     "from": "description",
     "at": "2026-12-17T07:10:05.926Z"
+  },
+  "ozgurdesign/irogasane": {
+    "key": "bd7aecc01454",
+    "zh": "一款原生 Mac 应用程序，用于从一种颜色构建调色板。",
+    "en": "A native Mac app for building colour palettes from one colour.",
+    "from": "description",
+    "at": "2026-12-17T08:25:12.079Z"
   }
 }
