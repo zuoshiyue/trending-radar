@@ -1659,11 +1659,11 @@
     "at": "2026-12-16T11:14:27.539Z"
   },
   "Zaneris/passenger": {
-    "key": "cdafd3c584c6",
-    "zh": "用于 C# 和 .NET 的开源 IDE，使用 Avalonia 构建，适用于 Windows、macOS 和 Linux：Roslyn 支持的编辑器、带热重载功能的自己的调试器、CPU 和内存分析器、适用于 Avalonia 和 WPF 的 XAML 工具以及用于编码代理的 MCP 服务器。",
-    "en": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+    "key": "4dfe3516ccfb",
+    "zh": "适用于 Windows、macOS 和 Linux 上的 C# 和 .NET 的免费开源 IDE：逐步调试、热重载、CPU 和内存分析器、数据库工具、实时 XAML 预览、Godot 游戏、Aspire 和容器以及 AI 编码代理可以使用的工具。",
+    "en": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
     "from": "description",
-    "at": "2026-12-16T11:14:28.608Z"
+    "at": "2026-12-17T15:38:32.480Z"
   },
   "jamwithai/production-agentic-rag-course": {
     "key": "98935b4de963",
