@@ -2049,5 +2049,12 @@
     "en": "Lossless 4x NVIDIA DGX Spark TP4 inference engine for DeepSeek-V4.1-Flash-1214",
     "from": "description",
     "at": "2026-12-17T16:23:59.994Z"
+  },
+  "howtomakeaname/dsh-cua-turbo": {
+    "key": "35710cba50e6",
+    "zh": "DSH 插件可在 DeepSeek Harness.Stream 命令和授权窗口中的批处理操作中更快地使用计算机。",
+    "en": "DSH plugin for faster computer use in DeepSeek Harness. Stream commands and batch actions in an authorized window.",
+    "from": "description",
+    "at": "2026-12-17T17:08:18.050Z"
   }
 }
