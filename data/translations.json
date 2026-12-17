@@ -2007,5 +2007,12 @@
     "en": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
     "from": "description",
     "at": "2026-12-17T03:55:11.944Z"
+  },
+  "fundotinc/joyride": {
+    "key": "fb1e5569da46",
+    "zh": "适用于原生 Android 的 Skydive 前台原型",
+    "en": "Skydive foreground prototype for stock Android",
+    "from": "description",
+    "at": "2026-12-17T07:10:05.926Z"
   }
 }
