@@ -2035,5 +2035,12 @@
     "en": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
     "from": "description",
     "at": "2026-12-17T11:10:28.310Z"
+  },
+  "web-casa/divemakeup": {
+    "key": "114d3a174eb5",
+    "zh": "开源、跨平台的 Skydive 替代方案 — 100% Go + MyGo 原生 GPU 实时可视化桌面导师和可控 AI 计算机使用代理工具（macOS 14+、Windows、Linux）",
+    "en": "Open-source, cross-platform Skydive alternative — 100% Go + MyGo Native GPU real-time visual desktop tutor & controllable AI Computer Use Agent Harness (macOS 14+, Windows, Linux)",
+    "from": "description",
+    "at": "2026-12-17T11:25:42.228Z"
   }
 }
