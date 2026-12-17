@@ -2056,5 +2056,12 @@
     "en": "DSH plugin for faster computer use in DeepSeek Harness. Stream commands and batch actions in an authorized window.",
     "from": "description",
     "at": "2026-12-17T17:08:18.050Z"
+  },
+  "Borix-FX-Download/.github": {
+    "key": "8b77c92c8045",
+    "zh": "Boris FX是一家专业的创意软件开发商，以其视频编辑、视觉特效、动态图形、合成和音频制作工具而闻名。",
+    "en": "Boris FX is a professional creative software developer known for its tools for video editing, visual effects, motion graphics, compositing, and audio production.",
+    "from": "description",
+    "at": "2026-12-17T23:50:24.284Z"
   }
 }
