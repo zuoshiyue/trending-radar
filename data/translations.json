@@ -2042,5 +2042,12 @@
     "en": "Open-source, cross-platform Skydive alternative — 100% Go + MyGo Native GPU real-time visual desktop tutor & controllable AI Computer Use Agent Harness (macOS 14+, Windows, Linux)",
     "from": "description",
     "at": "2026-12-17T11:25:42.228Z"
+  },
+  "knapcio/ds41-fast": {
+    "key": "f14e403a95fc",
+    "zh": "适用于 DeepSeek-V4.1-Flash-1214 的无损 4x NVIDIA DGX Spark TP4 推理引擎",
+    "en": "Lossless 4x NVIDIA DGX Spark TP4 inference engine for DeepSeek-V4.1-Flash-1214",
+    "from": "description",
+    "at": "2026-12-17T16:23:59.994Z"
   }
 }
