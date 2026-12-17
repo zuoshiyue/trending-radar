@@ -1797,5 +1797,166 @@
     "en": "Kelvaroq engine and launcher sources (0.3.1-test.46, GPL-3.0)",
     "from": "description",
     "at": "2026-12-16T22:41:52.997Z"
+  },
+  "deonmenezes/hinge-skillAll": {
+    "key": "316f6da836af",
+    "zh": "适用于 Claude Code 和 Codex 的 Hinge 写作技能。以您自己的语气撰写个性化评论和回复。",
+    "en": "A Hinge writing skill for Claude Code and Codex. Draft personalized comments and replies in your own voice.",
+    "from": "description",
+    "at": "2026-12-17T00:12:04.842Z"
+  },
+  "DanielOu1208/stardive": {
+    "key": "672bfa88465a",
+    "zh": "语音驱动的代理，实时操作iPhone，在手机上运行。",
+    "en": "Voice-driven agent that operates an iPhone in real time, running on the phone.",
+    "from": "description",
+    "at": "2026-12-17T00:12:07.333Z"
+  },
+  "witnesstodark/broken-sky": {
+    "key": "e585eb9ae83b",
+    "zh": "《World of Oldcraft：The Broken Sky》。一款基于虚幻引擎5.9、由AI代理构建的在线MMO游戏。您可以游玩、拆解、在此基础上进行构建。",
+    "en": "World of Oldcraft: The Broken Sky. An online MMO in Unreal Engine 5.9, built with AI agents. Play it, take it apart, build on it.",
+    "from": "description",
+    "at": "2026-12-17T00:12:10.011Z"
+  },
+  "wesbos/freshbos": {
+    "key": "c51fe80c1444",
+    "zh": "面向Freshbooks用户的自托管发票和会计软件",
+    "en": "Self-hosted invoicing and accounting software for Freshbooks refugees",
+    "from": "description",
+    "at": "2026-12-17T00:12:12.200Z"
+  },
+  "TeamBitChord/BitChord-PC": {
+    "key": "892a3816daca",
+    "zh": "适用于电脑的 BitChord - 一款现代化的 YouTube 音乐客户端，其简洁美观的设计灵感源自 Apple Music",
+    "en": "BitChord for PC - A modern YouTube music client with clean aesthetics inspired from Apple Music",
+    "from": "description",
+    "at": "2026-12-17T00:12:14.703Z"
+  },
+  "TKasperczyk/jarvis-arc": {
+    "key": "3a3accefac5e",
+    "zh": "ESP32-S3 语音和 USB Windows 越权固件 + OpenAI Skydive 协议研究和 WebRTC 工具",
+    "en": "ESP32-S3 voice & USB Windows overtake firmware + OpenAI Skydive protocol research and WebRTC tooling",
+    "from": "description",
+    "at": "2026-12-17T00:12:17.105Z"
+  },
+  "MiG-NJU/MiniSkydive": {
+    "key": "144ee913930a",
+    "zh": "MiniSkydive：对 OpenAI 的 Skydive 进行的开源探索",
+    "en": "MiniSkydive: An Open-Source Exploration of OpenAI's Skydive",
+    "from": "description",
+    "at": "2026-12-17T00:12:19.437Z"
+  },
+  "saudid0s/1404hen": {
+    "key": "5a0c73d008e2",
+    "zh": "适用于 PS4 固件 14.04 的一键式 HEN",
+    "en": "One-button HEN for PS4 firmware 14.04",
+    "from": "description",
+    "at": "2026-12-17T00:12:21.651Z"
+  },
+  "kaicianflone/LoomNano": {
+    "key": "6ca4c2713931",
+    "zh": "三个从小规模训练而成的小型Transformer，用于数字任务和英文字符预测。包括一个离线浏览器演示。",
+    "en": "Three small transformers trained from scratch for digit tasks and English character prediction. Includes an offline browser demo.",
+    "from": "description",
+    "at": "2026-12-17T00:12:24.158Z"
+  },
+  "phannho1232/bct-compliance": {
+    "key": "6c2051f1f9e9",
+    "zh": "Skill AI 根据第 248/2026 号法令对越南电子商务网站进行标准化：根据 online.gov.vn 门户网站的规定，设置 8 个政策页面、法人页脚、导出档案 PDF、验证真实网站",
+    "en": "Skill AI chuẩn hóa website TMĐT Việt Nam theo NĐ 248/2026: 8 trang chính sách theo cổng online.gov.vn, footer pháp nhân, xuất PDF hồ sơ, xác minh web thật",
+    "from": "description",
+    "at": "2026-12-17T00:12:26.739Z"
+  },
+  "voyager-so/physika": {
+    "key": "52c3d747ccf5",
+    "zh": "用于 AI 代理的物理引擎。Blender 的刚体、断裂和破坏功能，速度比 Blender 烘焙快 15 倍，且更准确。",
+    "en": "Physics engine for AI agents. Rigid bodies, fracture and destruction for Blender, up to 15x faster and more correct than Blender bake",
+    "from": "description",
+    "at": "2026-12-17T00:12:29.228Z"
+  },
+  "AlphaPilotHQ/apilot": {
+    "key": "7b5d8b69d494",
+    "zh": "AlphaPilot背后的策略、回测和因子引擎",
+    "en": "The strategy, backtest and factor engine behind AlphaPilot",
+    "from": "description",
+    "at": "2026-12-17T00:12:31.455Z"
+  },
+  "apekshik/anywater": {
+    "key": "a85867167ec1",
+    "zh": "任何水体——在 Three.js、Blender 和虚幻引擎中进行海洋渲染、浮力相机和同步波浪研究。",
+    "en": "Any Water — ocean rendering, buoyant cameras and synchronized wave studies in Three.js, Blender and Unreal Engine.",
+    "from": "description",
+    "at": "2026-12-17T00:12:33.832Z"
+  },
+  "howtomakeaname/dsh-skydive": {
+    "key": "35710cba50e6",
+    "zh": "DSH 插件，用于在 DeepSeek Harness 中更快地使用计算机。在授权窗口中执行流命令和批量操作。",
+    "en": "DSH plugin for faster computer use in DeepSeek Harness. Stream commands and batch actions in an authorized window.",
+    "from": "description",
+    "at": "2026-12-17T00:12:36.158Z"
+  },
+  "RosanaL/TokenGotchi": {
+    "key": "28effdab738a",
+    "zh": "一款面向 AI 编程代理的 macOS 虚拟宠物游戏。为它们提供代币，与它们交谈，并让它们在并行 Git 工作区中协作。",
+    "en": "A macOS virtual pet game for AI coding agents. Feed them tokens, talk to them, and let them collaborate in parallel Git worktrees.",
+    "from": "description",
+    "at": "2026-12-17T00:12:38.663Z"
+  },
+  "M1ck0/halcyon": {
+    "key": "10a08229f2bb",
+    "zh": "适用于 Home Assistant 的 Calm 主题，以及与其页面相匹配的外观",
+    "en": "Calm themes for Home Assistant, and a matching look for its own pages",
+    "from": "description",
+    "at": "2026-12-17T00:12:40.914Z"
+  },
+  "Prithvi-Web/cinematic-city-blender": {
+    "key": "9cef4ddf1292",
+    "zh": "一段10秒钟的曼哈顿8K影片，完全使用Blender中的代码制作而成。提供完整指南、源代码以及让您能够制作更多类似影片的Claude Code技能。",
+    "en": "A 10 second 8K film of Manhattan, built entirely with code in Blender. With the full guide, the source, and the Claude Code skill that makes more like it.",
+    "from": "description",
+    "at": "2026-12-17T00:12:43.356Z"
+  },
+  "crateosai/warehouse-twin": {
+    "key": "f01808e5005e",
+    "zh": "用于构建仓库数字孪生、重放运营数据和以 3D 形式模拟仓库流程的开源框架。",
+    "en": "Open-source framework for building warehouse digital twins, replaying operational data and simulating warehouse processes in 3D.",
+    "from": "description",
+    "at": "2026-12-17T00:12:45.750Z"
+  },
+  "vanwayplus/open_solved_jepa": {
+    "key": "942ba601d1f9",
+    "zh": "打开“已解决的 JEPA”",
+    "en": "Open 'Solved JEPA'",
+    "from": "description",
+    "at": "2026-12-17T00:12:48.239Z"
+  },
+  "Intelfy-Co/virality-skills": {
+    "key": "a2c226937781",
+    "zh": "基于 Intelfy 的免费游戏数据 API 构建的代理技能，可制作人们愿意点击的游戏。首先是：来自您所在利基市场热门游戏的 Roblox 缩略图和图标。",
+    "en": "Agent skills for making games people click on, built on Intelfy's free game data API. First up: Roblox thumbnails and icons from what the top games in your niche do.",
+    "from": "description",
+    "at": "2026-12-17T00:12:50.885Z"
+  },
+  "zheznanohana/nekodrop": {
+    "key": "ffba9ea31ab2",
+    "zh": "在 Windows 上使用笔记本电脑内置的 Wi-Fi 网卡（Intel、Realtek RTL8852CE、MediaTek MT7902）进行 AirDrop — 无需加密狗、无需虚拟机、无需 Mac",
+    "en": "AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek MT7902) — no dongle, no VM, no Mac",
+    "from": "native",
+    "at": "2026-12-17T00:12:53.520Z"
+  },
+  "openai/mcpfs": {
+    "key": "cb7608760fd7",
+    "zh": "MCP 文件系统工具",
+    "en": "MCP Filesystem Tools",
+    "from": "description",
+    "at": "2026-12-17T00:12:55.701Z"
+  },
+  "flutter/flutter": {
+    "key": "eb946f214c16",
+    "zh": "Flutter让您轻松快速地为移动设备及其他平台构建精美的应用程序",
+    "en": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
+    "from": "description",
+    "at": "2026-12-17T00:12:57.956Z"
   }
 }
