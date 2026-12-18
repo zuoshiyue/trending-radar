@@ -2420,5 +2420,19 @@
     "en": "Stock valuation — DCF & intrinsic value calculator: per-share value and margin of safety from free cash flow, growth and discount rate.",
     "from": "description",
     "at": "2026-12-18T14:54:53.828Z"
+  },
+  "ftooling/fcode": {
+    "key": "a139ad04f329",
+    "zh": "原生 Rust 编码代理工具 — CLI、Ratatui TUI、Tauri v2 Desktop、MCP、ACP 和内置 /swarm",
+    "en": "Native Rust coding-agent harness — CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm",
+    "from": "description",
+    "at": "2026-12-18T16:09:11.367Z"
+  },
+  "kesnsandi/Uncensored-AI-Image-Video-Generator": {
+    "key": "529cf18ae0b9",
+    "zh": "适合成人（18 岁以上）的未经审查的 AI 图像和视频生成器。设计一个逼真或动漫角色，然后在聊天中获取他们的照片和短片。没有 GPU，无需设置。免费开始：https://dchai.in/g/github.com/sn",
+    "en": "Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them right in the chat. No GPU, no setup. Start free: https://dchai.in/g/github.com/sn",
+    "from": "description",
+    "at": "2026-12-18T16:09:13.208Z"
   }
 }
