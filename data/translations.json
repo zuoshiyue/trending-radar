@@ -2385,5 +2385,40 @@
     "en": "Checks whether AI provider API keys are still valid. Windows, portable.",
     "from": "description",
     "at": "2026-12-18T14:39:39.033Z"
+  },
+  "binkljinokef/robo-advisor": {
+    "key": "765bcb4cbfc3",
+    "zh": "智能投顾——开源的资产配置与再平衡命令行界面：从风险调查到ETF配置，再到精确的再平衡指令。无需API密钥。",
+    "en": "Robo advisor — open-source allocation & rebalancing CLI: risk survey to ETF allocation to exact rebalance orders. No API key.",
+    "from": "description",
+    "at": "2026-12-18T14:54:43.350Z"
+  },
+  "hawerjamon/ai-stock-picker": {
+    "key": "a0def5a4b8e7",
+    "zh": "人工智能选股工具——将CLI：价值、质量、动量、增长和情绪得分作为因素，纳入一份附带理由的美国股票排名候选名单。",
+    "en": "AI stock picker — factor scoring CLI: value, quality, momentum, growth and sentiment scores into a ranked US stock shortlist with a why.",
+    "from": "description",
+    "at": "2026-12-18T14:54:46.090Z"
+  },
+  "vunokfertoas/dividend-calculator": {
+    "key": "b86f9a82cb66",
+    "zh": "股息计算器 — 在纯Python CLI中进行DRIP复利、股息增长和预扣税预测。",
+    "en": "Dividend calculator — DRIP compounding, dividend growth and withholding tax projections in a pure Python CLI.",
+    "from": "description",
+    "at": "2026-12-18T14:54:48.751Z"
+  },
+  "casoukmilert/swing-trading": {
+    "key": "b24502538f90",
+    "zh": "波段交易 — 突破与回调扫描器：使用RSI(14)和SMA20将每日OHLCV行情数据分类为突破、回调或动量。",
+    "en": "Swing trading — breakout & pullback scanner: classify daily OHLCV tickers as breakout, pullback or momentum with RSI(14) and SMA20.",
+    "from": "description",
+    "at": "2026-12-18T14:54:51.284Z"
+  },
+  "biomklfasery/stock-valuation": {
+    "key": "702ca4359837",
+    "zh": "股票估值 — DCF 和内在价值计算器：基于自由现金流、增长率和贴现率计算的每股价值和安全边际。",
+    "en": "Stock valuation — DCF & intrinsic value calculator: per-share value and margin of safety from free cash flow, growth and discount rate.",
+    "from": "description",
+    "at": "2026-12-18T14:54:53.828Z"
   }
 }
