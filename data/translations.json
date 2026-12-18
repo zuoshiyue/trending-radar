@@ -2483,5 +2483,26 @@
     "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
     "from": "description",
     "at": "2026-12-18T19:28:10.754Z"
+  },
+  "Rajesh-006/mindomo-desktop-setup": {
+    "key": "1c66d065fd1e",
+    "zh": "离线编辑思维导图，并将其导出为PDF、DOCX和PNG格式。",
+    "en": "Edit mind maps offline and export them to PDF, DOCX, and PNG.",
+    "from": "description",
+    "at": "2026-12-18T23:13:05.800Z"
+  },
+  "luluyss1/starfield-nsfw-mod": {
+    "key": "40555a9a3fca",
+    "zh": "Starfield NSFW 模组通过切换功能将选定 NPC 的身体模型替换为成人模型",
+    "en": "Starfield Nsfw Mod swaps adult body models for selected NPCs with a toggle",
+    "from": "description",
+    "at": "2026-12-18T23:13:08.555Z"
+  },
+  "vkmuhammedfahad-code/the-witcher-3-wild-hunt-nsfw-mod": {
+    "key": "ce6a1bb7a543",
+    "zh": "在《巫师3》中，为每个角色切换可选的裸露图层，并将着装外观分开。",
+    "en": "Toggle optional nudity layers per character and keep clothed looks separate in The Witcher 3.",
+    "from": "description",
+    "at": "2026-12-18T23:13:11.263Z"
   }
 }
