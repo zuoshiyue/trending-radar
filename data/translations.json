@@ -2196,5 +2196,12 @@
     "en": "Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM).",
     "from": "description",
     "at": "2026-12-18T00:06:15.453Z"
+  },
+  "PopostAI/popost": {
+    "key": "ad55d1c8e741",
+    "zh": "使用 AI 代理重制爆款视频和图片帖子。将来自 TikTok、Instagram 和 YouTube 等 10 多个平台的链接转换为可编辑的项目。提供 200 多个模板，支持 Codex 和 Claude Code 等 20 多个代理。可免费在本地运行。",
+    "en": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
+    "from": "description",
+    "at": "2026-12-18T00:20:25.240Z"
   }
 }
