@@ -2224,5 +2224,12 @@
     "en": "Rob Run Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Nieskończona kasa, Speed Hack. Zewnętrzny. Niewykrywalny. Działa 17 December 2026.",
     "from": "description",
     "at": "2026-12-18T01:50:42.149Z"
+  },
+  "UltimateJob/dsh-xixi-bot": {
+    "key": "832a7b4f1aae",
+    "zh": "DeepSeek Harness 的个人助理，具备子代理、记忆、计划任务和 SSH 云桌面。",
+    "en": "A personal assistant for DeepSeek Harness with subagents, memory, scheduled tasks and an SSH cloud desktop.",
+    "from": "native",
+    "at": "2026-12-18T02:05:42.073Z"
   }
 }
