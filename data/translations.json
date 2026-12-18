@@ -2273,5 +2273,12 @@
     "en": "A emulator that runs the samsung stock firmware of a phone without rom modifications.",
     "from": "description",
     "at": "2026-12-18T04:05:59.548Z"
+  },
+  "MindPrawnIgnite/Lossless-Scaling-Desktop": {
+    "key": "caa855178e83",
+    "zh": "无损缩放是一款多功能应用程序，可在不损失质量的情况下调整图像和视频的大小，支持多种格式和算法，同时确保跨平台的任何分辨率的清晰度",
+    "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+    "from": "description",
+    "at": "2026-12-18T05:53:43.070Z"
   }
 }
