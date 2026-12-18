@@ -2455,5 +2455,12 @@
     "en": "AI girlfriend photo & video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and short videos. Realistic or anime, uncensored for 18+. Start free: https://dchai.in/g/github.com/sn",
     "from": "description",
     "at": "2026-12-18T17:27:46.208Z"
+  },
+  "DeepCybo-PhysAI/360-JEPA": {
+    "key": "bbb53b692af6",
+    "zh": "360°-JEPA：您只需要潜在预测 | 全景表征学习和 360RepBench",
+    "en": "360°-JEPA: Latent Prediction Is All You Need | Panoramic representation learning and 360RepBench",
+    "from": "description",
+    "at": "2026-12-18T18:28:04.640Z"
   }
 }
