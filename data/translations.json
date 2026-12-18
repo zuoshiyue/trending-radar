@@ -2371,5 +2371,19 @@
     "en": "Rob Run Cheat 2026 — Silent Aim, Skin Changer, Triggerbot, Radar, Wallhack. External. Updated build. Working 18 December 2026.",
     "from": "description",
     "at": "2026-12-18T13:54:28.422Z"
+  },
+  "LossIess-Scaling-Update-Utility/.github": {
+    "key": "5697dc3bb1cd",
+    "zh": "Lossless Scaling 是一款多功能 Windows 应用程序，旨在提升游戏和其他程序的外观和性能。",
+    "en": "Lossless Scaling is a versatile Windows application built to enhance the way games and other programs look and perform.",
+    "from": "description",
+    "at": "2026-12-18T14:39:36.210Z"
+  },
+  "jaredfreellm/ai-key-checker": {
+    "key": "493b15980b36",
+    "zh": "检查 AI 提供商的 API 密钥是否仍然有效。Windows，便携式。",
+    "en": "Checks whether AI provider API keys are still valid. Windows, portable.",
+    "from": "description",
+    "at": "2026-12-18T14:39:39.033Z"
   }
 }
