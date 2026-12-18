@@ -2252,5 +2252,26 @@
     "en": "Jiwa: a hands-free voice assistant for Windows and Mac. Say \"Hey Jiwa\" in Hindi, English or Hinglish, and it sees your screen and does the task.",
     "from": "description",
     "at": "2026-12-18T03:35:59.435Z"
+  },
+  "erlansandi76/AI-Futa-Manhwa-Generator": {
+    "key": "6307046fa6e9",
+    "zh": "无审查AI双性与漫画角色生成器：动漫或网络漫画风格的变性和双性成人角色，提供聊天、图片和短视频。仅限18岁以上。快来试试：https://dchai.in/g/github.com/tn",
+    "en": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn",
+    "from": "description",
+    "at": "2026-12-18T04:05:53.310Z"
+  },
+  "bigai-nlco/Doppio": {
+    "key": "c1008c689cd6",
+    "zh": "全双工开源的 SkyDive.Doppio 在说话的同时也会聆听，并采取行动。",
+    "en": "A full-duplex open-sourced SkyDive. Doppio listens while it speaks, and taking actions.",
+    "from": "description",
+    "at": "2026-12-18T04:05:56.250Z"
+  },
+  "reveny/Samsung-Phone-Emulator": {
+    "key": "5cf5e9eba4bc",
+    "zh": "一款模拟器，可在不修改ROM的情况下运行手机的三星原厂固件。",
+    "en": "A emulator that runs the samsung stock firmware of a phone without rom modifications.",
+    "from": "description",
+    "at": "2026-12-18T04:05:59.548Z"
   }
 }
