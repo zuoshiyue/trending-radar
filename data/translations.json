@@ -2357,5 +2357,12 @@
     "en": "Path of Building 2 Community Welcome to Path of Building 2, an offline build planner for Path of Exile 2! Download Head over to the Releases page to download the install wizard or portable zip. Features Comprehensive offence + defence calculations: Calculate your skill DPS, damage over time,",
     "from": "readme",
     "at": "2026-12-18T10:54:02.183Z"
+  },
+  "shark2385/DiskShelf": {
+    "key": "a872c5c3e6be",
+    "zh": "一款适用于 Windows 的现代化开源磁盘分析器、智能文件管理器和安全磁盘清理工具。",
+    "en": "A modern, open-source disk analyzer, smart file organizer, and safe disk cleanup tool for Windows.",
+    "from": "description",
+    "at": "2026-12-18T12:09:11.545Z"
   }
 }
