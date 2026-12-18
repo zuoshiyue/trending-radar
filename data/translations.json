@@ -2504,5 +2504,47 @@
     "en": "Toggle optional nudity layers per character and keep clothed looks separate in The Witcher 3.",
     "from": "description",
     "at": "2026-12-18T23:13:11.263Z"
+  },
+  "Whaaaazzuupppp/aion-2-lenoron-radar-hack": {
+    "key": "54290d7cbf89",
+    "zh": "绘制附近的玩家、怪物、节点和隐藏立方体，并覆盖距离和高度。",
+    "en": "Plot nearby players, monsters, nodes, and Hidden Cubes with distance and elevation overlays.",
+    "from": "description",
+    "at": "2026-12-18T23:28:07.426Z"
+  },
+  "seobyraoslo/crusader-kings-iii-nsfw-mod": {
+    "key": "3a9a4497f790",
+    "zh": "在十字军之王 III 中切换可选的裸体，以显示赤身裸体的成年统治者和廷臣。",
+    "en": "Toggle optional nudity in Crusader Kings III to reveal adult rulers and courtiers unclothed.",
+    "from": "description",
+    "at": "2026-12-18T23:28:07.592Z"
+  },
+  "erpvyapariworks-stack/eve-online-noren-helper": {
+    "key": "000c34007006",
+    "zh": "观看本地和联盟情报，通过警报在实时星图上标记敌方。",
+    "en": "Watch Local and alliance intel, flagging hostiles on a live star map with alarms.",
+    "from": "description",
+    "at": "2026-12-18T23:28:08.472Z"
+  },
+  "abboumlikdj21-blip/eve-online-venolen-radar": {
+    "key": "31932fc4ad36",
+    "zh": "在实时星图上绘制情报报告和路线风险叠加图",
+    "en": "Plot intel reports and route risk overlays on a live star map",
+    "from": "description",
+    "at": "2026-12-18T23:28:08.637Z"
+  },
+  "ouertanimohamednebras-max/divinity-original-sin-2-nsfw-mod": {
+    "key": "149d7f562132",
+    "zh": "在神界原罪2中切换成人角色和NPC裸体",
+    "en": "Toggle adult character and NPC nudity in Divinity Original Sin 2",
+    "from": "description",
+    "at": "2026-12-18T23:28:08.825Z"
+  },
+  "trevor100xzyn2/my-hero-ultra-rumble-menu": {
+    "key": "6d900cc03640",
+    "zh": "我的英雄超级隆隆菜单可透过墙壁勾勒出敌人的轮廓并显示生命值。",
+    "en": "My Hero Ultra Rumble Menu outlines enemies through walls and reveals health.",
+    "from": "description",
+    "at": "2026-12-18T23:28:08.989Z"
   }
 }
