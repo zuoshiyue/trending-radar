@@ -2462,5 +2462,19 @@
     "en": "360°-JEPA: Latent Prediction Is All You Need | Panoramic representation learning and 360RepBench",
     "from": "description",
     "at": "2026-12-18T18:28:04.640Z"
+  },
+  "Lossless-ScaIing-New-Update/.github": {
+    "key": "e291d417957a",
+    "zh": "Lossless Scaling是一款适用于Windows的图形增强实用程序，有助于提升PC游戏的视觉质量和流畅度。",
+    "en": "Lossless Scaling is a graphics enhancement utility for Windows that helps improve the visual quality and smoothness of PC games.",
+    "from": "description",
+    "at": "2026-12-18T18:58:06.237Z"
+  },
+  "HoneyWhiteCloud/DirtyWrap-Android": {
+    "key": "cbd340e1f1bd",
+    "zh": "Android 上的 DirtyWrap（CVE-2026-145930）",
+    "en": "DirtyWrap (CVE-2026-145930) on Android",
+    "from": "description",
+    "at": "2026-12-18T18:58:08.848Z"
   }
 }
