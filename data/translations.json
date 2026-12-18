@@ -2546,5 +2546,12 @@
     "en": "My Hero Ultra Rumble Menu outlines enemies through walls and reveals health.",
     "from": "description",
     "at": "2026-12-18T23:28:08.989Z"
+  },
+  "Sidhumax/dark-souls-nsfw-mod": {
+    "key": "b9d4582ec6e4",
+    "zh": "在《黑暗之魂》中将成人 NPC 和玩家服装切换为可选的裸露皮肤模型。",
+    "en": "Toggle adult NPC and player outfits to optional bare-skin models in Dark Souls.",
+    "from": "description",
+    "at": "2026-12-18T23:38:30.514Z"
   }
 }
