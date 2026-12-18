@@ -2553,5 +2553,19 @@
     "en": "Toggle adult NPC and player outfits to optional bare-skin models in Dark Souls.",
     "from": "description",
     "at": "2026-12-18T23:38:30.514Z"
+  },
+  "Minecraft-Jenny-Mods/.github": {
+    "key": "bab7dd6c4e53",
+    "zh": "Minecraft Jenny Mod 是粉丝制作的修改版，通过自定义角色、同伴互动、动画和其他游戏元素来扩展 Minecraft 体验。",
+    "en": "Minecraft Jenny Mod is a fan-made modification that expands the Minecraft experience with custom characters, companion interactions, animations, and additional gameplay elements.",
+    "from": "description",
+    "at": "2026-12-18T23:53:30.533Z"
+  },
+  "Free-Fire-Aimbot-Modmenu/.github": {
+    "key": "890adf008aa0",
+    "zh": "Free Fire Aim Bot + Radar 是一个第三方工具概念，与 Garena Free Fire 中的目标辅助和额外的敌人意识相关。",
+    "en": "Free Fire Aim Bot + Radar is a third-party tool concept associated with aim assistance and additional enemy awareness in Garena Free Fire.",
+    "from": "description",
+    "at": "2026-12-18T23:53:30.688Z"
   }
 }
