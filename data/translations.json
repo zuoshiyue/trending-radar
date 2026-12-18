@@ -2063,5 +2063,138 @@
     "en": "Boris FX is a professional creative software developer known for its tools for video editing, visual effects, motion graphics, compositing, and audio production.",
     "from": "description",
     "at": "2026-12-17T23:50:24.284Z"
+  },
+  "Lossless-Scaling-New-Release/.github": {
+    "key": "d3deeca59e94",
+    "zh": "Lossless Scaling 是一款功能强大的 Windows 工具，为游戏和桌面应用程序引入了额外的图形增强选项。",
+    "en": "Lossless Scaling is a powerful Windows utility that introduces additional graphics enhancement options for games and desktop applications.",
+    "from": "description",
+    "at": "2026-12-18T00:05:28.494Z"
+  },
+  "nanomena/miai-riichi-viewer": {
+    "key": "b10e0ecf4233",
+    "zh": "Miai 日麻观战器",
+    "en": "Miai Riichi Mahjong Viewer",
+    "from": "description",
+    "at": "2026-12-18T00:05:31.001Z"
+  },
+  "jd-opensource/AnyDive": {
+    "key": "b71640330991",
+    "zh": "Joy Future Academy 打造的统一“万用智能体”（AUA）框架，可实现对电脑、手机和机器人的实时、可中断语音控制。",
+    "en": "A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots.",
+    "from": "description",
+    "at": "2026-12-18T00:05:33.792Z"
+  },
+  "kevintngo/handcraft": {
+    "key": "68cd091fea5a",
+    "zh": "64 个双手动画，60 fps。在浏览器中预览和导出，或使用 Blender、glTF 和 Unreal Engine 5.9 库。",
+    "en": "64 hand animations for both hands at 60 fps. Preview and export in the browser, or use the Blender, glTF and Unreal Engine 5.9 libraries.",
+    "from": "description",
+    "at": "2026-12-18T00:05:36.973Z"
+  },
+  "MuhammadShahzeb123/Unlimited-Astra": {
+    "key": "8bb72634950a",
+    "zh": "Workspace Bridge MCP 服务器：一个项目文件夹的远程文件访问",
+    "en": "Workspace Bridge MCP server: remote file access for one project folder",
+    "from": "description",
+    "at": "2026-12-18T00:05:39.287Z"
+  },
+  "jonathanmuller/NoModem": {
+    "key": "f29874e715bb",
+    "zh": "5 美元的 ESP32-S3 上的 LTE：无调制解调器芯片，无 SIM 卡。Wi-Fi 无线电成为一款搭载 SoftSIM、真实 IP、UDP 和 TCP 套接字的软件定义 LTE 手机。包括一个仅接收的蜂窝扫描器。",
+    "en": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+    "from": "description",
+    "at": "2026-12-18T00:05:41.924Z"
+  },
+  "vbc-official/vn-tmdt-compliance": {
+    "key": "70f3fc5ca0c4",
+    "zh": "越南电子商务合规性 - 根据《2025年电子商务法》、第248/2026/NĐ-CP号法令及第30/2020/NĐ-CP号法令，对越南电子商务网站进行法律规范化的工具包与人工智能技能",
+    "en": "VN TMĐT Compliance - Bộ công cụ & AI Skill chuẩn hóa pháp lý website Thương mại điện tử Việt Nam theo Luật TMĐT 2025, Nghị định 248/2026/NĐ-CP & Nghị định 30/2020/NĐ-CP",
+    "from": "description",
+    "at": "2026-12-18T00:05:44.565Z"
+  },
+  "51bodila/101-percent-of-astra-6.3": {
+    "key": "fe8853b0dcfd",
+    "zh": "解锁101%的GPT-6.3 Astra，按照OpenAI工程师的建议进行设置。完整的AGENTS.md，一次安装",
+    "en": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
+    "from": "description",
+    "at": "2026-12-18T00:05:46.786Z"
+  },
+  "cryptopeanutbutter/slowverb": {
+    "key": "f238454965e0",
+    "zh": "减速、混响并录制任何浏览器标签页。100% 本地。",
+    "en": "Slow, reverb and record any browser tab. 100% local.",
+    "from": "description",
+    "at": "2026-12-18T00:05:49.145Z"
+  },
+  "ZeeMaicee/project-blueprint": {
+    "key": "1c07d9680b10",
+    "zh": "项目蓝图 — 适用于 OpenCode、Claude Code、Codex、Cursor 和 Copilot 的可移植 Agent 技能 (SKILL.md)。在编写代码之前，生成 14 份项目文档、AGENTS.md、21 份文档的 Vibe 编码包、分阶段计划和安全门。",
+    "en": "Project Blueprint — portable Agent Skill (SKILL.md) for OpenCode, Claude Code, Codex, Cursor & Copilot. Generates 14 project docs, AGENTS.md, a 21-doc vibe coding pack, phased plan, and security gates before code is written.",
+    "from": "description",
+    "at": "2026-12-18T00:05:51.572Z"
+  },
+  "andykog/pi-binder": {
+    "key": "804eb78bd975",
+    "zh": "Pi 扩展，使用 TUI 查看器，将座席工作的工程记录（计划、调查结果、检查、决策）按会话保存在一个活页夹中。",
+    "en": "Pi extension that keeps the engineering story of agent work (plan, findings, checks, decisions) in one binder per session, with a TUI viewer.",
+    "from": "description",
+    "at": "2026-12-18T00:05:53.923Z"
+  },
+  "ardov/map-it": {
+    "key": "ce8b87a5594d",
+    "zh": "在家中通过网络摄像头、投影仪和编码代理进行投影映射的起点。",
+    "en": "A starting point for projection mapping at home with a webcam, a projector and a coding agent.",
+    "from": "description",
+    "at": "2026-12-18T00:05:56.233Z"
+  },
+  "wrong-nebula/glide": {
+    "key": "ef63fdbfd1cd",
+    "zh": "快速、本地优先的原生 Swift 6 macOS 语音和桌面代理，搭载 Raycast、FluidAudio ANE STT 和 Tailscale iPhone 镜像",
+    "en": "Fast, local-first native Swift 6 macOS voice & desktop agent with Raycast, FluidAudio ANE STT, and Tailscale iPhone mirror",
+    "from": "description",
+    "at": "2026-12-18T00:05:58.955Z"
+  },
+  "nfzerox/macOSOniPad": {
+    "key": "e559863a2a3e",
+    "zh": "在 iPad Pro (A12Z) 上运行的 macOS Golden Gate 27 早期开发者预览版。目前可引导至 macOS 桌面，并支持 Metal 加速和多点触控。系统启动和额外驱动程序的实现工作正在进行中。",
+    "en": "Early developer preview of macOS Golden Gate 27 on iPad Pro (A12Z). Currently boots to macOS desktop with Metal acceleration and multi-touch. Bringup and additional driver implementation are ongoing.",
+    "from": "description",
+    "at": "2026-12-18T00:06:01.374Z"
+  },
+  "ChampionPond/rrvaley-robrun": {
+    "key": "aa027874c228",
+    "zh": "ROB RUN 免费作弊：瞄准辅助、透视、穿墙、无后坐力、雷达透视、直播防封。无需激活码，无需付费。Windows 10/11。免费下载：rrvaley.lol",
+    "en": "Free cheat for ROB RUN — Aimbot, ESP, Wallhack, No Recoil, Radar Hack, Stream Proof. No key, no payment. Windows 10/11. Download free at rrvaley.lol",
+    "from": "description",
+    "at": "2026-12-18T00:06:03.940Z"
+  },
+  "Oltux-Agents/oltux": {
+    "key": "e49d38275e4b",
+    "zh": "Robinhood Chain上的AI知识代理：以USDG支付每次回答的费用，每次运行都会打印一张包含作者份额的收据。",
+    "en": "AI knowledge agents on Robinhood Chain: pay per answer in USDG, every run prints a receipt with the author's share.",
+    "from": "description",
+    "at": "2026-12-18T00:06:06.300Z"
+  },
+  "flowith-ai/awesome-gpt-6.3-astra": {
+    "key": "271e784ef0b0",
+    "zh": "人们使用 GPT-6.3 Astra 在 X 上创作的 2,908 件作品，包括封面、MP4 视频以及创作过程，另有 46 个资源。随着新作品的出现，内容将不断更新。代理可以使用随附的技能进行搜索。",
+    "en": "2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how they were made, plus 46 resources. Updated as new works appear. Agents can search it with the included skill.",
+    "from": "description",
+    "at": "2026-12-18T00:06:10.529Z"
+  },
+  "clipy-recorder/clipy": {
+    "key": "1cef9ae38cd1",
+    "zh": "开源、原生 AI 屏幕录制工具。录制您的屏幕和语音；Claude Code、Codex 和 Cursor 等 AI 代理可获取转录文本、关键时刻和屏幕截图。",
+    "en": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
+    "from": "description",
+    "at": "2026-12-18T00:06:12.986Z"
+  },
+  "iamajmeena/neonclipping": {
+    "key": "b24e8640519a",
+    "zh": "粘贴链接，约 2 分钟即可获得带字幕的 9:16 视频片段。免费、本地、开源的剪辑引擎（优先处理音频、YouTube 字幕、本地 LLM）。",
+    "en": "Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM).",
+    "from": "description",
+    "at": "2026-12-18T00:06:15.453Z"
   }
 }
