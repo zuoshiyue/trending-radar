@@ -2231,5 +2231,12 @@
     "en": "A personal assistant for DeepSeek Harness with subagents, memory, scheduled tasks and an SSH cloud desktop.",
     "from": "native",
     "at": "2026-12-18T02:05:42.073Z"
+  },
+  "arkanapatrick/AI-Waifu-Generator": {
+    "key": "10fd22462a34",
+    "zh": "AI老婆生成器：创造一个会聊天、记得你并会发照片的动漫女友（或老公）。这不是流媒体网站或API，无需代码。18+。免费开始：https://dchai.in/g/github.com/ss",
+    "en": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
+    "from": "description",
+    "at": "2026-12-18T02:20:48.746Z"
   }
 }
