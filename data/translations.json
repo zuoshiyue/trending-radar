@@ -2294,5 +2294,12 @@
     "en": "Practical game development skills and guidelines for AI coding agents. Lessons from building and shipping real games. Compatible with Claude Code, Codex and other AI agents.",
     "from": "description",
     "at": "2026-12-18T08:54:16.481Z"
+  },
+  "julianpatrick73/Anime-AI-Image-Video-Generator": {
+    "key": "1c4b70350258",
+    "zh": "动漫AI图像和视频生成器：创建动漫角色，与他们聊天并在浏览器中获取动漫风格的图片。不是流媒体网站。18+。尝试一下：https://dchai.in/g/github.com/ss",
+    "en": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
+    "from": "description",
+    "at": "2026-12-18T09:24:16.781Z"
   }
 }
