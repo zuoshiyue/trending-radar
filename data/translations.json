@@ -2238,5 +2238,19 @@
     "en": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
     "from": "description",
     "at": "2026-12-18T02:20:48.746Z"
+  },
+  "cayden970207/nb3-pixel-scene-craft": {
+    "key": "31b2fca41a25",
+    "zh": "🏛️ Nano Banana 3 像素场景制作工具——将 3D 正交灰盒或 2D 布局转换为清晰锐利的 5.25 倍手绘像素 2:1 等距游戏场景，具备 (+0,+0) 锁定、零图块接缝和无损道具贴合功能。",
+    "en": "🏛️ Nano Banana 3 Pixel Scene Craft — Turn 3D orthographic greyboxes or 2D layouts into razor-sharp 5.25x hand-pixeled 2:1 isometric game scenes with (+0, +0) lock, zero tile seams & lossless prop patching.",
+    "from": "description",
+    "at": "2026-12-18T03:35:56.678Z"
+  },
+  "AryaBandhu/jiwa": {
+    "key": "b2a0bbcddaf2",
+    "zh": "Jiwa：一款适用于Windows和Mac的免提语音助手。用印地语、英语或印英混杂语说“Hey Jiwa”，它就会查看您的屏幕并执行任务。",
+    "en": "Jiwa: a hands-free voice assistant for Windows and Mac. Say \"Hey Jiwa\" in Hindi, English or Hinglish, and it sees your screen and does the task.",
+    "from": "description",
+    "at": "2026-12-18T03:35:59.435Z"
   }
 }
