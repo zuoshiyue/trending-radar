@@ -2203,5 +2203,12 @@
     "en": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
     "from": "description",
     "at": "2026-12-18T00:20:25.240Z"
+  },
+  "liliMozi/pathfinder": {
+    "key": "9968399d457c",
+    "zh": "将日常问题引向该领域从业者的实际思考方式——10个杜威分类，64个单屏领域指南。",
+    "en": "Routes everyday questions into how a practitioner in that field actually thinks — 10 Dewey classes, 64 one-screen field guides.",
+    "from": "description",
+    "at": "2026-12-18T00:35:28.069Z"
   }
 }
