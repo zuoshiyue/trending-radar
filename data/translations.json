@@ -2287,5 +2287,12 @@
     "en": "☕ Pixel Barista — Curated compilation of independent studio-grade pixel-art game AI Agent skills, shaders & indie tools (Characters · Isometric Scenes · 2.5D Water & Layers).",
     "from": "description",
     "at": "2026-12-18T07:54:03.912Z"
+  },
+  "ndragun92/gamedev-craft": {
+    "key": "b0c551622502",
+    "zh": "AI 编码代理的实用游戏开发技能和指南。构建和发布真实游戏的经验教训。与 Claude Code、Codex 和其他 AI 代理兼容。",
+    "en": "Practical game development skills and guidelines for AI coding agents. Lessons from building and shipping real games. Compatible with Claude Code, Codex and other AI agents.",
+    "from": "description",
+    "at": "2026-12-18T08:54:16.481Z"
   }
 }
