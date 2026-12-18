@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T22:12:35.256Z",
+  "generatedAt": "2026-12-18T22:13:54.841Z",
   "source": "https://github.com/trending",
   "windows": {
     "daily": [
@@ -182,7 +182,7 @@
         "description": "from vibe coding to agentic engineering - practice makes claude perfect",
         "language": "HTML",
         "languageColor": "#e34c26",
-        "stars": 73475,
+        "stars": 73473,
         "forks": 7139,
         "periodStars": 1179,
         "topics": [
@@ -456,7 +456,7 @@
         "description": "Autonomous Hacking Agent for Red Team",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 19943,
+        "stars": 19944,
         "forks": 3345,
         "periodStars": 8324,
         "topics": [
@@ -521,7 +521,7 @@
         "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "stars": 42487,
+        "stars": 42489,
         "forks": 2795,
         "periodStars": 6461,
         "topics": [
@@ -641,7 +641,7 @@
         "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
         "language": "Rust",
         "languageColor": "#dea584",
-        "stars": 26034,
+        "stars": 26036,
         "forks": 885,
         "periodStars": 11560,
         "topics": [
@@ -712,7 +712,7 @@
         "description": "from vibe coding to agentic engineering - practice makes claude perfect",
         "language": "HTML",
         "languageColor": "#e34c26",
-        "stars": 73475,
+        "stars": 73473,
         "forks": 7139,
         "periodStars": 1179,
         "topics": [
@@ -793,7 +793,7 @@
         "homepage": "https://magnitude.dev",
         "defaultBranch": "main",
         "avatarUrl": "https://avatars.githubusercontent.com/u/199500616?v=4",
-        "openIssues": 121,
+        "openIssues": 110,
         "watchers": 102,
         "pushedAt": "2026-12-18T22:04:24Z",
         "createdAt": "2026-06-12T09:06:26Z",
@@ -875,7 +875,7 @@
         "avatarUrl": "https://avatars.githubusercontent.com/u/134168893?v=4",
         "openIssues": 57654,
         "watchers": 1038,
-        "pushedAt": "2026-12-18T22:10:59Z",
+        "pushedAt": "2026-12-18T22:13:13Z",
         "createdAt": "2025-07-22T22:22:28Z",
         "htmlUrl": "https://github.com/NousResearch/hermes-agent",
         "readme": "<p align=\"center\">\n  <img src=\"assets/banner.png\" alt=\"Hermes Agent\" width=\"100%\">\n</p>\n\n# Hermes Agent ☤\n<p align=\"center\">\n  <a href=\"https://hermes-agent.nousresearch.com/\">Hermes Agent</a> | <a href=\"https://hermes-agent.nousresearch.com/\">Hermes Desktop</a>\n</p>\n<p align=\"center\">\n  <a href=\"https://hermes-agent.nousresearch.com/docs/\"><img src=\"https://img.shields.io/badge/Docs-hermes--agent.nousresearch.com-FFD700?style=for-the-badge\" alt=\"Documentation\"></a>\n  <a href=\"https://discord.gg/NousResearch\"><img src=\"https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white\" alt=\"Discord\"></a>\n  <a href=\"https://github.com/NousResearch/hermes-agent/blob/main/LICENSE\"><img src=\"https://img.shields.io/badge/License-MIT-green?style=for-the-badge\" alt=\"License: MIT\"></a>\n  <a href=\"https://nousresearch.com\"><img src=\"https://img.shields.io/badge/Built%20by-Nous%20Research-blueviolet?style=for-the-badge\" alt=\"Built by Nous Research\"></a>\n  <a href=\"README.zh-CN.md\"><img src=\"https://img.shields.io/badge/Lang-中文-red?style=for-the-badge\" alt=\"中文\"></a>\n  <a href=\"README.ur-pk.md\"><img src=\"https://img.shields.io/badge/Lang-اردو-green?style=for-the-badge\" alt=\"اردو\"></a>\n  <a href=\"README.es.md\"><img src=\"https://img.shields.io/badge/Lang-Español-orange?style=for-the-badge\" alt=\"Español\"></a>\n</p>\n\n**The self-improving AI agent built by [Nous Research](https://nousresearch.com).** It's the only agent with a built-in learning loop — it creates skills from experience, improves them during use, nudges itself to persist knowledge, searches its own past conversations, and builds a deepening model of who you are across sessions. Run it on a $5 VPS, a GPU cluster, or serverless infrastructure that costs nearly nothing when idle. It's not tied to your laptop — talk to it from Telegram while it works on a cloud VM.\n\nUse any model you want — [Nous Portal](https://portal.nousresearch.com), OpenRouter, OpenAI, your own endpoint, and [many others](https://hermes-agent.nousresearch.com/docs/integrations/providers). Switch with `hermes model` — no code changes, no lock-in.\n\n<table>\n<tr><td><b>A real terminal interface</b></td><td>Full TUI with multiline editing, slash-command autocomplete, conversation history, interrupt-and-redirect, and streaming tool output.</td></tr>\n<tr><td><b>Lives where you do</b></td><td>Telegram, Discord, Slack, WhatsApp, Signal, and CLI — all from a single gateway process. Voice memo transcription, cross-platform conversation continuity.</td></tr>\n<tr><td><b>A closed learning loop</b></td><td>Agent-curated memory with periodic nudges. Autonomous skill creation after complex tasks. Skills self-improve during use. FTS5 session search with LLM summarization for cross-session recall. <a href=\"https://github.com/plastic-labs/honcho\">Honcho</a> dialectic user modeling. Compatible with the <a href=\"https://agentskills.io\">agentskills.io</a> open standard.</td></tr>",
@@ -983,7 +983,7 @@
         "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 194351,
+        "stars": 194352,
         "forks": 12563,
         "periodStars": 19640,
         "topics": [
@@ -1012,7 +1012,7 @@
         "homepage": "https://orca.dev",
         "defaultBranch": "main",
         "avatarUrl": "https://avatars.githubusercontent.com/u/127256420?v=4",
-        "openIssues": 14415,
+        "openIssues": 14416,
         "watchers": 216,
         "pushedAt": "2026-12-18T22:12:18Z",
         "createdAt": "2026-03-17T03:28:57Z",
@@ -1033,7 +1033,7 @@
         "language": "Go",
         "languageColor": "#00ADD8",
         "stars": 46103,
-        "forks": 16581,
+        "forks": 16582,
         "periodStars": 39703,
         "topics": [
           "ai",
@@ -1148,7 +1148,7 @@
         "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 85638,
+        "stars": 85639,
         "forks": 7750,
         "periodStars": 17109,
         "topics": [
@@ -1247,8 +1247,8 @@
         "description": "The best way to control Claude Code, Codex and more from any computer or phone",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 104855,
-        "forks": 17577,
+        "stars": 104856,
+        "forks": 17576,
         "periodStars": 40810,
         "topics": [
           "agent-orchestration",
@@ -1342,7 +1342,7 @@
         "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 194351,
+        "stars": 194352,
         "forks": 12563,
         "periodStars": 19640,
         "topics": [
@@ -1371,7 +1371,7 @@
         "homepage": "https://orca.dev",
         "defaultBranch": "main",
         "avatarUrl": "https://avatars.githubusercontent.com/u/127256420?v=4",
-        "openIssues": 14415,
+        "openIssues": 14416,
         "watchers": 216,
         "pushedAt": "2026-12-18T22:12:18Z",
         "createdAt": "2026-03-17T03:28:57Z",
@@ -1390,7 +1390,7 @@
         "language": "",
         "languageColor": "",
         "stars": 142448,
-        "forks": 15375,
+        "forks": 15376,
         "periodStars": 14427,
         "topics": [
           "awesome-list",
@@ -1425,7 +1425,7 @@
         "description": "Public repository for Agent Skills",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 209457,
+        "stars": 209458,
         "forks": 24519,
         "periodStars": 13113,
         "topics": [
@@ -1517,7 +1517,7 @@
         "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "stars": 42487,
+        "stars": 42489,
         "forks": 2795,
         "periodStars": 6461,
         "topics": [
@@ -1564,7 +1564,7 @@
         "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
         "language": "HTML",
         "languageColor": "#e34c26",
-        "stars": 10882,
+        "stars": 10883,
         "forks": 1217,
         "periodStars": 3161,
         "topics": [],
@@ -3437,5 +3437,5 @@
       "from": "description"
     }
   },
-  "translatedAt": "2026-12-18T22:12:53.725Z"
+  "translatedAt": "2026-12-18T22:14:13.939Z"
 }
