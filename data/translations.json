@@ -300,13 +300,6 @@
     "from": "description",
     "at": "2026-12-15T05:17:47.356Z"
   },
-  "octopus7/rustlab": {
-    "key": "45f3ce4bf399",
-    "zh": "基于 Rust 的驱动 AI 杂项研究",
-    "en": "러스트기반 구동 AI 잡다한 연구",
-    "from": "description",
-    "at": "2026-12-15T04:55:47.385Z"
-  },
   "vibegameengine/mesh-2-hair": {
     "key": "132775149fe3",
     "zh": "网格到头发",
@@ -2798,5 +2791,12 @@
     "en": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
     "from": "description",
     "at": "2026-12-19T19:35:46.057Z"
+  },
+  "marcin-titkin/dynamic-engram-engine": {
+    "key": "2ba7b2890b98",
+    "zh": "离线 MoE + Engram C++ 推理引擎在 6–10 W 边缘 CPU（英特尔 N100）上运行 350 亿–570 亿参数模型，零交换。",
+    "en": "Offline MoE + Engram C++ inference engine running 35B–57B models on 6–10 W edge CPUs (Intel N100) with zero swap.",
+    "from": "description",
+    "at": "2026-12-19T19:50:54.437Z"
   }
 }
