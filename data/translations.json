@@ -300,27 +300,6 @@
     "from": "description",
     "at": "2026-12-15T05:17:47.356Z"
   },
-  "ardov/lumos-ar": {
-    "key": "5eed9f1ffcda",
-    "zh": "在 Meta Quest 3 上用手在灯具之间移动灯光。使用 OpenXR、C++ 和 Java 构建。包括模拟灯光和智能家居系统的提供商接口。",
-    "en": "Move light between lamps with your hands on Meta Quest 3. Built with OpenXR, C++ and Java. Includes simulated lights and a provider interface for smart home systems.",
-    "from": "description",
-    "at": "2026-12-15T04:55:15.876Z"
-  },
-  "RitOnchain/awesome-free-fable": {
-    "key": "b4f4c5a853a2",
-    "zh": "运行一款免费的本地编码 AI，它从 Fable 5 的编码痕迹中提炼而来：llama.cpp、VS Code 和 OpenCode 的分步设置。无需 API 密钥。",
-    "en": "Run a free, local coding AI distilled from Fable 5's coding traces: step-by-step setup for llama.cpp, VS Code and OpenCode. No API key.",
-    "from": "description",
-    "at": "2026-12-15T04:55:18.439Z"
-  },
-  "BraDeep-AI/AI-HotStuff": {
-    "key": "2fb8c2f6f884",
-    "zh": "您的首选AI生成器，用于生成热门照片、逼真视频和不受限制的创意。数百万希望获得真正有真实感内容的用户都在使用。领取您的免费积分，立即试用 - https://tinyurl.com/ai-gen-videos-photos",
-    "en": "Your go-to AI generator for hot photos, realistic videos, and unrestricted creativity. Used by millions who want content that actually feels real. Claim your free credits and try it now - https://tinyurl.com/ai-gen-videos-photos",
-    "from": "description",
-    "at": "2026-12-15T04:55:21.337Z"
-  },
   "current/matter": {
     "key": "fd92bf9485d9",
     "zh": "从任何电脑或手机控制 Claude Code、Codex 等的最佳方式",
@@ -2798,5 +2777,26 @@
     "en": "Best And Realistic AI Image And Video Generators of 2026. No Signup, free lists. https://huggingface.co/nsfw-ai-generator. https://huggingface.co/undres-ai-apps",
     "from": "description",
     "at": "2026-12-19T12:57:09.533Z"
+  },
+  "heartchameleonneedle/Lossless-Scaling-2026": {
+    "key": "caa855178e83",
+    "zh": "Lossless Scaling 是一款多功能应用程序，可无损地调整图像和视频大小，支持多种格式和算法，同时确保在所有平台上以任何分辨率呈现清晰画质。",
+    "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+    "from": "description",
+    "at": "2026-12-19T14:57:36.370Z"
+  },
+  "khanhduytran0/3uFPSync": {
+    "key": "cde05d27f444",
+    "zh": "用于将 3uTools 的 FairPlay 凭据安装到设备的独立脚本，允许对已下架的应用程序进行永久签名",
+    "en": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+    "from": "description",
+    "at": "2026-12-19T14:57:39.347Z"
+  },
+  "Shaan-Chinnappa/free-nsfw-ai-generators-unlimited-uncensored-video-image-tools": {
+    "key": "26c5d2713e82",
+    "zh": "根据提示生成未经过滤的成人静态图像和视频片段；为选定帧添加动画效果。",
+    "en": "Generate uncensored adult stills and clips from prompts; animate a selected frame.",
+    "from": "description",
+    "at": "2026-12-19T14:57:42.173Z"
   }
 }
