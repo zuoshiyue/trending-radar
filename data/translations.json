@@ -300,13 +300,6 @@
     "from": "description",
     "at": "2026-12-15T05:17:47.356Z"
   },
-  "joranemla/hotd0g-files": {
-    "key": "da722beec5a1",
-    "zh": "适用于 iOS 15-27 的 hotd0g 文件浏览器。",
-    "en": "A hotd0g file browser for iOS 15-27.",
-    "from": "description",
-    "at": "2026-12-15T04:54:58.087Z"
-  },
   "soflomart/proof-of-humanity": {
     "key": "df5e7274af09",
     "zh": "Web4 - 互联网的专属人类层。提供身份证明、内容过程证明、抵御人工智能爬虫的代理防护，以及2022年以前人类网络的密封档案。",
@@ -2798,5 +2791,12 @@
     "en": "\"Vibe-Trading: Your Personal Trading Agent\"",
     "from": "description",
     "at": "2026-12-19T10:41:44.016Z"
+  },
+  "DanteboIz420/immersive-section-skill": {
+    "key": "282e108509e6",
+    "zh": "Claude 和 ChatGPT 的免费技能：将一张参考图像和一个凌乱的想法变成 3D、滚动驱动的网站部分。由 Oversight Supply 提供。",
+    "en": "Free skill for Claude and ChatGPT: turn one reference image and a messy idea into a 3D, scroll-driven website section. By Oversight Supply.",
+    "from": "description",
+    "at": "2026-12-19T12:27:16.840Z"
   }
 }
