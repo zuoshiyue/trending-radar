@@ -300,13 +300,6 @@
     "from": "description",
     "at": "2026-12-15T05:17:47.356Z"
   },
-  "philschmidd/veyra-wallet": {
-    "key": "ef92c1b1b54a",
-    "zh": "Veyra — 一款加密货币钱包原型，采用后量子ML-DSA-65签名、AES-256加密和以隐私为中心的架构。",
-    "en": "Veyra — A cryptocurrency wallet prototype featuring post-quantum ML-DSA-65 signatures, AES-256 encryption, and a privacy-focused architecture.",
-    "from": "description",
-    "at": "2026-12-15T04:54:46.229Z"
-  },
   "joranemla/hotd0g-files": {
     "key": "da722beec5a1",
     "zh": "适用于 iOS 15-27 的 hotd0g 文件浏览器。",
@@ -2749,5 +2742,61 @@
     "en": "CUDA extensions for llama.cpp that cache MoE experts in VRAM and overlap PCIe transfers with inference.",
     "from": "description",
     "at": "2026-12-19T07:44:57.055Z"
+  },
+  "google/GNM": {
+    "key": "4f6299020de0",
+    "zh": "参数化人体模型和感知堆栈的开放生态系统，从 GNM Head 开始。",
+    "en": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+    "from": "description",
+    "at": "2026-12-19T10:41:35.217Z"
+  },
+  "sickn33/agentic-awesome-skills": {
+    "key": "5f6083521c38",
+    "zh": "3,823+ 可重复使用的 AI 代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 添加了本地目录发现、代理拥有的选择和计划预览。CLI、MCP 和插件。",
+    "en": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "from": "description",
+    "at": "2026-12-19T10:41:36.808Z"
+  },
+  "HiveForensics-AI/knolo-core": {
+    "key": "154a0bf78f32",
+    "zh": "开放框架人工智能代理用于相互共享知识。将知识打包到可移植的、可验证的知识图像中，通过摘要固定它，通过 MCP 将其本地安装，并证明使用了什么。本地优先，确定性，不需要矢量数据库。",
+    "en": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+    "from": "description",
+    "at": "2026-12-19T10:41:38.377Z"
+  },
+  "antirez/ds4": {
+    "key": "4795604cc08e",
+    "zh": "适用于 Metal、CUDA 和 ROCm 的 DeepSeek 4 Flash 和 PRO 本地推理引擎",
+    "en": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+    "from": "description",
+    "at": "2026-12-19T10:41:40.408Z"
+  },
+  "0x4m4/hexstrike-ai": {
+    "key": "1d5485c9c951",
+    "zh": "HexStrike AI MCP Agents 是一款先进的 MCP 服务器，可让 AI 代理（Claude、GPT、Copilot 等）自主运行 150 多个网络安全工具，用于自动渗透测试、漏洞发现、错误赏金自动化和安全研究。将 LLM 与现实世界的攻击性安全功能无缝连接起来。",
+    "en": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+    "from": "description",
+    "at": "2026-12-19T10:41:41.500Z"
+  },
+  "seemoo-lab/openhaystack": {
+    "key": "58979abb27a0",
+    "zh": "立即构建您自己的“AirTags”🏷！通过 Apple 庞大的“查找我的”网络跟踪个人蓝牙设备的框架。",
+    "en": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+    "from": "description",
+    "at": "2026-12-19T10:41:42.590Z"
+  },
+  "immich-app/immich": {
+    "key": "0db011c2cfaa",
+    "zh": "高性能自托管照片和视频管理解决方案。",
+    "en": "High performance self-hosted photo and video management solution.",
+    "from": "description",
+    "at": "2026-12-19T10:41:42.878Z"
+  },
+  "HKUDS/Vibe-Trading": {
+    "key": "b68c16100d01",
+    "zh": "“Vibe-Trading：您的私人交易代理”",
+    "en": "\"Vibe-Trading: Your Personal Trading Agent\"",
+    "from": "description",
+    "at": "2026-12-19T10:41:44.016Z"
   }
 }
