@@ -2735,5 +2735,12 @@
     "en": "OpenTape — Free trading APIs for spot prices, order books, funding rates and on-chain data. Explore 42 public endpoints in your browser or terminal.",
     "from": "description",
     "at": "2026-12-19T04:09:18.544Z"
+  },
+  "JoasASantos/artex-arsenal-kit": {
+    "key": "59d24018c5f4",
+    "zh": "ARTEX完整升级套件：技能、自定义工具、MCP预设、加固规则、隐身配置文件以及适用于Windows、macOS和Linux的跨平台安装程序。",
+    "en": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.",
+    "from": "description",
+    "at": "2026-12-19T06:29:36.027Z"
   }
 }
