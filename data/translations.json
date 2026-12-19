@@ -300,13 +300,6 @@
     "from": "description",
     "at": "2026-12-15T05:17:47.356Z"
   },
-  "oil-oil/xhs-check": {
-    "key": "8a9e086480e0",
-    "zh": "小红书 (XHS) 发布前审核技巧",
-    "en": "Xiaohongshu (XHS) pre-publish audit skill",
-    "from": "native",
-    "at": "2026-12-15T04:55:54.300Z"
-  },
   "directed-games/charbaby": {
     "key": "8fe570c956f0",
     "zh": "用于 Three.js/WebGPU,Blender,and Unreal.MIT 的本地无头图像转 3D 逼真角色创建引擎。",
@@ -2798,5 +2791,12 @@
     "en": "Take a shit as you should.",
     "from": "description",
     "at": "2026-12-19T21:21:02.405Z"
+  },
+  "QazSmartVision-AI/ALPR-SDK-Android-iOS": {
+    "key": "241678fcf6eb",
+    "zh": "车辆识别SDK、适用于Android、iOS、Flutter、React-Native、.NET-MAUI、Ionic-Cordova的牌照识别（ALPR/ANPR）SDK",
+    "en": "Vehicle Recognition SDK, License Plate Recognition(ALPR/ANPR) SDK for Android, iOS, Flutter, React-Native, .NET-MAUI, Ionic-Cordova",
+    "from": "description",
+    "at": "2026-12-19T23:28:51.263Z"
   }
 }
