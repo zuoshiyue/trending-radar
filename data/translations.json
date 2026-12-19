@@ -300,20 +300,6 @@
     "from": "description",
     "at": "2026-12-15T05:17:47.356Z"
   },
-  "soflomart/proof-of-humanity": {
-    "key": "df5e7274af09",
-    "zh": "Web4 - 互联网的专属人类层。提供身份证明、内容过程证明、抵御人工智能爬虫的代理防护，以及2022年以前人类网络的密封档案。",
-    "en": "Web4 - the human-only layer of the internet. Proof of personhood, Proof-of-Process for content, an Agent Shield against AI crawlers, and a sealed archive of the pre-2022 human web.",
-    "from": "description",
-    "at": "2026-12-15T04:55:10.901Z"
-  },
-  "ds-kimi/keytremor": {
-    "key": "9438c50c7ff1",
-    "zh": "您的MacBook可以感知您的输入：通过内置的运动传感器（加速度计+陀螺仪）读取击键。一款浏览器游戏，包含全面评估和防御功能。",
-    "en": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
-    "from": "description",
-    "at": "2026-12-15T04:55:13.440Z"
-  },
   "ardov/lumos-ar": {
     "key": "5eed9f1ffcda",
     "zh": "在 Meta Quest 3 上用手在灯具之间移动灯光。使用 OpenXR、C++ 和 Java 构建。包括模拟灯光和智能家居系统的提供商接口。",
@@ -2798,5 +2784,19 @@
     "en": "Free skill for Claude and ChatGPT: turn one reference image and a messy idea into a 3D, scroll-driven website section. By Oversight Supply.",
     "from": "description",
     "at": "2026-12-19T12:27:16.840Z"
+  },
+  "Bndrwe/bob": {
+    "key": "a2bde6258e9c",
+    "zh": "一款用于 AI 代理的 3D 建模、照明和路径跟踪引擎，位于一个 1.03 MB 文件中。比 Blender 快 220 倍。",
+    "en": "A 3D modeling, lighting and path-tracing engine for AI agents, in one 1.03 MB file. Up to 220x faster than Blender.",
+    "from": "description",
+    "at": "2026-12-19T12:57:08.708Z"
+  },
+  "andrianapoplavskaya923-arch/ai-video-training": {
+    "key": "951bca6754f8",
+    "zh": "2026 年最佳、最真实的 AI 图像和视频生成器。无需注册，免费列表。https://huggingface.co/nsfw-ai-generator。https://huggingface.co/undres-ai-apps",
+    "en": "Best And Realistic AI Image And Video Generators of 2026. No Signup, free lists. https://huggingface.co/nsfw-ai-generator. https://huggingface.co/undres-ai-apps",
+    "from": "description",
+    "at": "2026-12-19T12:57:09.533Z"
   }
 }
