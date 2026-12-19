@@ -2742,5 +2742,12 @@
     "en": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.",
     "from": "description",
     "at": "2026-12-19T06:29:36.027Z"
+  },
+  "V3sr/chonk.cpp": {
+    "key": "52a0f95bab9b",
+    "zh": "llama.cpp 的 CUDA 扩展将 MoE 专家缓存在 VRAM 中，并将 PCIe 传输与推理重叠。",
+    "en": "CUDA extensions for llama.cpp that cache MoE experts in VRAM and overlap PCIe transfers with inference.",
+    "from": "description",
+    "at": "2026-12-19T07:44:57.055Z"
   }
 }
