@@ -300,13 +300,6 @@
     "from": "description",
     "at": "2026-12-15T05:17:47.356Z"
   },
-  "fishaudio/fish-realtime": {
-    "key": "8c31de1c4f63",
-    "zh": "SOTA 开源 S2S",
-    "en": "SOTA Open Source S2S",
-    "from": "description",
-    "at": "2026-12-15T04:55:51.866Z"
-  },
   "oil-oil/xhs-check": {
     "key": "8a9e086480e0",
     "zh": "小红书 (XHS) 发布前审核技巧",
@@ -2798,5 +2791,12 @@
     "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
     "from": "description",
     "at": "2026-12-19T21:05:55.161Z"
+  },
+  "rafaelvieiradelima/poseidons-kiss": {
+    "key": "80c176e97465",
+    "zh": "该拉就拉。",
+    "en": "Take a shit as you should.",
+    "from": "description",
+    "at": "2026-12-19T21:21:02.405Z"
   }
 }
