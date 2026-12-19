@@ -300,13 +300,6 @@
     "from": "description",
     "at": "2026-12-15T05:17:47.356Z"
   },
-  "Linus-Ma/CryptoPerpML": {
-    "key": "59c51e7273c5",
-    "zh": "用于加密货币永续期货的深度学习CTA系统。使用PyTorch进行定量研究和系统性交易，包括向前步进验证、事件驱动型回测、投资组合风险控制和自主云模拟交易。包含离线重放功能。",
-    "en": "Deep learning CTA system for cryptocurrency perpetual futures. Quantitative research and systematic trading with PyTorch, walk-forward validation, event-driven backtesting, portfolio risk controls and autonomous cloud paper trading. Includes an offline replay.",
-    "from": "description",
-    "at": "2026-12-15T04:55:39.821Z"
-  },
   "A7s-AI/a7s-builder": {
     "key": "49803ad2279d",
     "zh": "面向生产级产品的意愿驱动型编码——适用于Cloudflare Workers、D1、R2、支付和a7S增长的代理原生全栈构建器。（MIT）",
@@ -2798,5 +2791,12 @@
     "en": "Dog bark translator: on-device bark detection on a Raspberry Pi harness + OpenAI GPT-6.3 Astra (audio + image) → intent → human phrase. Fleet dashboard included.",
     "from": "description",
     "at": "2026-12-19T17:12:14.895Z"
+  },
+  "the-shop/mitnc": {
+    "key": "39fec7a384b9",
+    "zh": "MIT + 无 CLAUDE 许可证 (MITNC-1.0)：适用于除 Anthropic,PBC 以外所有人的 MIT 式宽松条款",
+    "en": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+    "from": "description",
+    "at": "2026-12-19T17:42:27.368Z"
   }
 }
