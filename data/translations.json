@@ -300,20 +300,6 @@
     "from": "description",
     "at": "2026-12-15T05:17:47.356Z"
   },
-  "sumjainceo/bitcode": {
-    "key": "9ab7fe6a9bf5",
-    "zh": "使用比特币密钥加密的 Solana 代币。比特币签名的发行、ElGamal-on-secp256k1 余额、BTC 报价的交易对和比特币锚定的记录。Rust 内核、Anchor 程序、TypeScript SDK。",
-    "en": "Solana tokens encrypted to Bitcoin keys. Bitcoin-signed issuance, ElGamal-on-secp256k1 balances, BTC-quoted pairs and Bitcoin-anchored records. Rust core, Anchor program, TypeScript SDK.",
-    "from": "description",
-    "at": "2026-12-15T04:55:29.620Z"
-  },
-  "viante-ai/faceswap": {
-    "key": "aaee1bc2f103",
-    "zh": "换脸，会议中换脸，实时换脸，会议中换脸工具，换脸，使用视频参考工具换脸，AI 网络摄像头，网络摄像头换脸",
-    "en": "face swap, face swap on meeting, real time face swap, face changer on meeting, face change, face swap with video referencing tool, ai webcam, webcam face swap",
-    "from": "description",
-    "at": "2026-12-15T04:55:33.082Z"
-  },
   "DrHazemAli/well-architected": {
     "key": "3fec0cb2b533",
     "zh": "Well-Architected是一个完整的架构框架，适用于任务关键型软件：原则、参考、决策记录、SLI和错误预算、确定性检查、工具、防护机制以及一个CLI，涵盖了设计、验证和运营，应对区域性故障、数据损坏、过载和身份泄露等问题。",
@@ -2798,5 +2784,19 @@
     "en": "An agent-ready 3D workshop: brief a scene, study light and physics, render in Three.js, Blender or Unreal Engine.",
     "from": "description",
     "at": "2026-12-19T16:27:12.706Z"
+  },
+  "Zicore/swash": {
+    "key": "ac2be278aa86",
+    "zh": "Swash：浏览器中的实时海洋、冲浪和沙子模拟（三.js，WebGPU）",
+    "en": "Swash: a real-time ocean, surf and sand simulation in the browser (three.js, WebGPU)",
+    "from": "description",
+    "at": "2026-12-19T16:42:11.808Z"
+  },
+  "saadkamal/opensky": {
+    "key": "c2976050aec1",
+    "zh": "适用于 macOS、Windows 和 Linux 的 OpenAI Skydive 的最佳开源替代方案。使用 ChatGPT 或 Gemini Live 通过语音或文本控制您的桌面，或使用 Ollama 和 Whisper 离线运行。",
+    "en": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+    "from": "description",
+    "at": "2026-12-19T16:42:13.325Z"
   }
 }
