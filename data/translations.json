@@ -300,13 +300,6 @@
     "from": "description",
     "at": "2026-12-15T05:17:47.356Z"
   },
-  "saadkamal/opensky": {
-    "key": "fd2eb0394c0c",
-    "zh": "一款面向 macOS、Windows 和 Linux 的实验性开源替代品，可替代 OpenAI Skydive。通过语音或文本控制您的桌面。我使用 Codex 中的 GPT-6.3 Astra 构建了 Opensky。",
-    "en": "An experimental open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text. I built Opensky with GPT-6.3 Astra in Codex.",
-    "from": "description",
-    "at": "2026-12-15T04:55:26.983Z"
-  },
   "sumjainceo/bitcode": {
     "key": "9ab7fe6a9bf5",
     "zh": "使用比特币密钥加密的 Solana 代币。比特币签名的发行、ElGamal-on-secp256k1 余额、BTC 报价的交易对和比特币锚定的记录。Rust 内核、Anchor 程序、TypeScript SDK。",
@@ -2798,5 +2791,12 @@
     "en": "Star Citizen StreamDeck Plugin",
     "from": "description",
     "at": "2026-12-19T15:42:36.585Z"
+  },
+  "0xCodez/astra-3d-studio": {
+    "key": "02ec8eac1905",
+    "zh": "代理就绪的 3D 研讨会：简要介绍场景、研究光线和物理、在 Three.js、Blender 或 Unreal Engine 中进行渲染。",
+    "en": "An agent-ready 3D workshop: brief a scene, study light and physics, render in Three.js, Blender or Unreal Engine.",
+    "from": "description",
+    "at": "2026-12-19T16:27:12.706Z"
   }
 }
