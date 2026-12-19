@@ -300,13 +300,6 @@
     "from": "description",
     "at": "2026-12-15T05:17:47.356Z"
   },
-  "A7s-AI/a7s-builder": {
-    "key": "49803ad2279d",
-    "zh": "面向生产级产品的意愿驱动型编码——适用于Cloudflare Workers、D1、R2、支付和a7S增长的代理原生全栈构建器。（MIT）",
-    "en": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & a7S growth. (MIT)",
-    "from": "description",
-    "at": "2026-12-15T04:55:43.421Z"
-  },
   "octopus7/rustlab": {
     "key": "45f3ce4bf399",
     "zh": "基于 Rust 的驱动 AI 杂项研究",
@@ -2798,5 +2791,12 @@
     "en": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
     "from": "description",
     "at": "2026-12-19T17:42:27.368Z"
+  },
+  "emberian/swarmholler": {
+    "key": "87cb1d1381cc",
+    "zh": "离线搜索 Anna’s Archive 以及其他书籍和论文目录。通过 BitTorrent 获取单个文件，或通过 DOI 查找开放获取的 PDF。",
+    "en": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
+    "from": "description",
+    "at": "2026-12-19T19:35:46.057Z"
   }
 }
