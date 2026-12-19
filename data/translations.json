@@ -300,13 +300,6 @@
     "from": "description",
     "at": "2026-12-15T05:17:47.356Z"
   },
-  "DrHazemAli/well-architected": {
-    "key": "3fec0cb2b533",
-    "zh": "Well-Architected是一个完整的架构框架，适用于任务关键型软件：原则、参考、决策记录、SLI和错误预算、确定性检查、工具、防护机制以及一个CLI，涵盖了设计、验证和运营，应对区域性故障、数据损坏、过载和身份泄露等问题。",
-    "en": "Well Architected is a complete architectural framework for mission-critical software: principles, references, decision records, SLIs and error budgets, deterministic checks, tools, guardrails and a CLI that cover design, verification and operation through regional failure, data corruption, overload and compromised identity.",
-    "from": "description",
-    "at": "2026-12-15T04:55:35.917Z"
-  },
   "Linus-Ma/CryptoPerpML": {
     "key": "59c51e7273c5",
     "zh": "用于加密货币永续期货的深度学习CTA系统。使用PyTorch进行定量研究和系统性交易，包括向前步进验证、事件驱动型回测、投资组合风险控制和自主云模拟交易。包含离线重放功能。",
@@ -2798,5 +2791,12 @@
     "en": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
     "from": "description",
     "at": "2026-12-19T16:42:13.325Z"
+  },
+  "GudevPatrik/BarkLM": {
+    "key": "8523523309cb",
+    "zh": "狗吠翻译器：Raspberry Pi 线束上的设备上吠声检测 + OpenAI GPT-6.3 Astra（音频 + 图像）→ 意图 → 人类短语。包括车队仪表板。",
+    "en": "Dog bark translator: on-device bark detection on a Raspberry Pi harness + OpenAI GPT-6.3 Astra (audio + image) → intent → human phrase. Fleet dashboard included.",
+    "from": "description",
+    "at": "2026-12-19T17:12:14.895Z"
   }
 }
