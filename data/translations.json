@@ -2721,5 +2721,12 @@
     "en": "Toggle adult content in GTA VI — swapped models show in normal play.",
     "from": "description",
     "at": "2026-12-19T01:08:43.393Z"
+  },
+  "ashu001-001/ai-video-generator": {
+    "key": "756bdb1149bd",
+    "zh": "AI 视频生成器可将提示和静态图像转换为短片，供您审核。",
+    "en": "Ai Video Generator turns prompts and stills into short clips for review.",
+    "from": "description",
+    "at": "2026-12-19T02:54:03.464Z"
   }
 }
