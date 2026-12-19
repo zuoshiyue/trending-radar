@@ -2567,5 +2567,131 @@
     "en": "Free Fire Aim Bot + Radar is a third-party tool concept associated with aim assistance and additional enemy awareness in Garena Free Fire.",
     "from": "description",
     "at": "2026-12-18T23:53:30.688Z"
+  },
+  "ismaco324/elden-ring-nsfw-mod": {
+    "key": "781cb30b098d",
+    "zh": "为成人 NPC 和您的《Elden Ring》角色启用可选的裸体模型",
+    "en": "Enable optional nude models for adult NPCs and your Elden Ring character",
+    "from": "description",
+    "at": "2026-12-19T00:08:40.622Z"
+  },
+  "chandim2k04/fallout-76-helper-aio": {
+    "key": "868f8c2172fd",
+    "zh": "Fallout 76 Helper Aio 勾勒出生物的轮廓并穿过墙壁进行掠夺，锁定目标。",
+    "en": "Fallout 76 Helper Aio outlines creatures and loot through walls, locks aim.",
+    "from": "description",
+    "at": "2026-12-19T00:08:41.356Z"
+  },
+  "iruomachukwuzeph/arc-raiders-external-extraction-radar-loot-cesalor": {
+    "key": "75f48c22ec2f",
+    "zh": "通过距离和生命值提取雷达覆盖发现战利品容器和附近的袭击者",
+    "en": "Spot loot containers and nearby raiders through a distance-and-health extraction radar overlay",
+    "from": "description",
+    "at": "2026-12-19T00:08:41.664Z"
+  },
+  "sumitchandrayaan-code/enshrouded-server-ubuntu-setup": {
+    "key": "8b327fe31ee8",
+    "zh": "通过 SteamCMD 在 Ubuntu 上部署 Enshrouded 服务器 - 将其注册为服务。",
+    "en": "Deploy an Enshrouded server on Ubuntu via SteamCMD — register it as a service.",
+    "from": "description",
+    "at": "2026-12-19T00:08:41.809Z"
+  },
+  "ryan374/sbox-cheat-menu": {
+    "key": "0787f0ff00ec",
+    "zh": "使用 Sbox 作弊菜单生成道具、测试物理陷阱以及 noclip 穿墙。",
+    "en": "Spawn props, test physics traps, and noclip through walls using Sbox Cheat Menu.",
+    "from": "description",
+    "at": "2026-12-19T00:08:42.265Z"
+  },
+  "NawazHamza/arma4-radar": {
+    "key": "f9e513bc1acb",
+    "zh": "使用方位、屏幕外箭头和距离环标记 Arma Reforger 周围的敌人和车辆。",
+    "en": "Mark enemies and vehicles around Arma Reforger with bearings, off-screen arrows, and distance rings.",
+    "from": "description",
+    "at": "2026-12-19T00:08:42.651Z"
+  },
+  "nagasri167/lol-auto-tool": {
+    "key": "def55c4707df",
+    "zh": "哈哈自动工具会锁定你的英雄并自动接受队列弹出。",
+    "en": "Lol Auto Tool locks your champion and accepts queue pops automatically.",
+    "from": "description",
+    "at": "2026-12-19T00:08:43.781Z"
+  },
+  "verjelnn7-arch/rust-cheat-menu": {
+    "key": "2e098a094db5",
+    "zh": "Rust Cheat Menu 扫描地图，通过墙壁标记威胁，并稳定喷雾。",
+    "en": "Rust Cheat Menu scans map, marks threats through walls, and steadies sprays.",
+    "from": "description",
+    "at": "2026-12-19T00:08:47.227Z"
+  },
+  "izzymeker23/batman-arkham-knight-nsfw-mod": {
+    "key": "fb619e6f6209",
+    "zh": "交换成人 NPC 模型并选择服装来控制阿卡姆骑士的外观。",
+    "en": "Swap adult NPC models and choose costumes to control Arkham Knight appearances.",
+    "from": "description",
+    "at": "2026-12-19T00:08:47.372Z"
+  },
+  "kapologa-ux/nier-automata-nsfw-mod": {
+    "key": "eadf855b3895",
+    "zh": "在游戏中切换成人角色和 NPC 的标准服装和裸体外观。",
+    "en": "Toggle adult characters and NPCs between standard outfits and nude appearances in-game.",
+    "from": "description",
+    "at": "2026-12-19T00:08:47.521Z"
+  },
+  "msnanjalah-code/fc-27-mod-manager": {
+    "key": "889fdb16742f",
+    "zh": "将 .fifamod 和 .fbmod 包拖到 FC 27 Mod Manager 中；发现冲突。",
+    "en": "Drag .fifamod and .fbmod packages into FC 27 Mod Manager; spot conflicts.",
+    "from": "description",
+    "at": "2026-12-19T00:08:47.826Z"
+  },
+  "yb819952-prog/pathfinder-wrath-of-the-righteous-nsfw-mod": {
+    "key": "e17a00ed2ab9",
+    "zh": "在《正义之怒》中重建同伴的外观并切换仅限成人的裸体。",
+    "en": "Rebuild companion looks and toggle adult-only nudity in Wrath of the Righteous.",
+    "from": "description",
+    "at": "2026-12-19T00:08:47.972Z"
+  },
+  "shubhamchandel0987/dragon-s-dogma-2-nsfw-mod": {
+    "key": "ea595539a7ac",
+    "zh": "切换《龙之信条2》NPC按ID、队伍或性别显示；恢复原来的服装。",
+    "en": "Toggle Dragon's Dogma 2 NPC states by ID, party, or gender; restore original outfits.",
+    "from": "description",
+    "at": "2026-12-19T00:08:48.404Z"
+  },
+  "trygghelseklinikk/xcom-2-nsfw-mod": {
+    "key": "f3a0931ef847",
+    "zh": "交换成人 XCOM 2 模型，切换每个士兵或平民的可选裸体。",
+    "en": "Swap adult XCOM 2 models, toggling optional nudity per soldier or civilian.",
+    "from": "description",
+    "at": "2026-12-19T00:08:49.274Z"
+  },
+  "arysyo/black-desert-online-nsfw-mod": {
+    "key": "849db0362b88",
+    "zh": "黑色沙漠 Online Nsfw Mod 切换角色和 NPC 的成熟成人外观。",
+    "en": "Black Desert Online Nsfw Mod toggles mature adult appearances for characters and NPCs.",
+    "from": "description",
+    "at": "2026-12-19T00:08:49.752Z"
+  },
+  "Shan413/the-last-of-us-part-ii-remastered-nsfw-mod": {
+    "key": "5cb241cf5e9e",
+    "zh": "切换成人裸体——角色在游戏过程中将服装换成裸体模特。",
+    "en": "Toggle adult nudity—characters swap outfits for nude models during play.",
+    "from": "description",
+    "at": "2026-12-19T00:08:50.089Z"
+  },
+  "yushu-ing/MacOverseas": {
+    "key": "461b9426cfa6",
+    "zh": "原生macOS Apple智能与生态解锁启动板（Liquid Glass）",
+    "en": "Native macOS Apple Intelligence & ecosystem unlock launchpad（Liquid Glass",
+    "from": "native",
+    "at": "2026-12-19T00:08:51.259Z"
+  },
+  "IA-pour-adultes/ai-best-video-tool": {
+    "key": "37571f5ce532",
+    "zh": "创建热门 AI 照片和视频，不受所有烦人的限制。结果真实，生成速度快，每天已有数百万人使用它。立即尝试并获取免费积分 - https://tinyurl.com/ai-hot-git",
+    "en": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git",
+    "from": "description",
+    "at": "2026-12-19T00:08:52.290Z"
   }
 }
