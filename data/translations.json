@@ -300,13 +300,6 @@
     "from": "description",
     "at": "2026-12-15T05:17:47.356Z"
   },
-  "vibegameengine/mesh-2-hair": {
-    "key": "132775149fe3",
-    "zh": "网格到头发",
-    "en": "Mesh to hair",
-    "from": "description",
-    "at": "2026-12-15T04:55:49.628Z"
-  },
   "fishaudio/fish-realtime": {
     "key": "8c31de1c4f63",
     "zh": "SOTA 开源 S2S",
@@ -2798,5 +2791,12 @@
     "en": "Offline MoE + Engram C++ inference engine running 35B–57B models on 6–10 W edge CPUs (Intel N100) with zero swap.",
     "from": "description",
     "at": "2026-12-19T19:50:54.437Z"
+  },
+  "Dreamulworship/Lossless-Scaling-2026": {
+    "key": "caa855178e83",
+    "zh": "无损缩放是一款多功能应用程序，可在不损失质量的情况下调整图像和视频的大小，支持多种格式和算法，同时确保跨平台的任何分辨率的清晰度",
+    "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+    "from": "description",
+    "at": "2026-12-19T21:05:55.161Z"
   }
 }
