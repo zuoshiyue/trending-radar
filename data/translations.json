@@ -300,13 +300,6 @@
     "from": "description",
     "at": "2026-12-15T05:17:47.356Z"
   },
-  "current/matter": {
-    "key": "fd92bf9485d9",
-    "zh": "从任何电脑或手机控制 Claude Code、Codex 等的最佳方式",
-    "en": "The best way to control Claude Code, Codex and more from any computer or phone",
-    "from": "description",
-    "at": "2026-12-15T04:55:24.417Z"
-  },
   "saadkamal/opensky": {
     "key": "fd2eb0394c0c",
     "zh": "一款面向 macOS、Windows 和 Linux 的实验性开源替代品，可替代 OpenAI Skydive。通过语音或文本控制您的桌面。我使用 Codex 中的 GPT-6.3 Astra 构建了 Opensky。",
@@ -2798,5 +2791,12 @@
     "en": "Generate uncensored adult stills and clips from prompts; animate a selected frame.",
     "from": "description",
     "at": "2026-12-19T14:57:42.173Z"
+  },
+  "cig-oss/sc-stardeck-plugin": {
+    "key": "bcff62fb9b88",
+    "zh": "《星际公民》StreamDeck插件",
+    "en": "Star Citizen StreamDeck Plugin",
+    "from": "description",
+    "at": "2026-12-19T15:42:36.585Z"
   }
 }
