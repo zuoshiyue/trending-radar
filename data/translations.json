@@ -300,13 +300,6 @@
     "from": "description",
     "at": "2026-12-15T05:17:47.356Z"
   },
-  "nexu-io/opengame": {
-    "key": "63fa7e5b30dd",
-    "zh": "超级游戏代理——使用 AI 发布您的第一款 10 万美元的游戏。Unity 和 Unreal 拥有 20 多个编码代理（Claude Code、Codex、DeepSeek）和 100 多款爆款游戏可供混音。将 3D 游戏和迷你游戏发布到 TapTap、微信、抖音、Telegram 和 itch.io，并将可玩广告发布到 9 个网络（AppLovin、Meta、TikTok 等）。",
-    "en": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
-    "from": "description",
-    "at": "2026-12-15T05:02:45.076Z"
-  },
   "AFK-surf/xnulinux": {
     "key": "107a726f81e6",
     "zh": "XNU 作为 Linux 中的可加载内核模块（适用于 arm64 Linux 的 macOS 兼容层）",
@@ -2798,5 +2791,12 @@
     "en": "Game-Anything: Play Games. Learn Anything",
     "from": "description",
     "at": "2026-12-20T10:45:55.667Z"
+  },
+  "DeadInternetStudios/100x-engineer-skill": {
+    "key": "4572939e49c9",
+    "zh": "100x 是一款由前 Cursor 工程师开发的技能，可将提示转换为经过正式验证、可投入生产的代码",
+    "en": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+    "from": "description",
+    "at": "2026-12-20T11:01:00.363Z"
   }
 }
