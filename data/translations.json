@@ -300,13 +300,6 @@
     "from": "description",
     "at": "2026-12-15T05:17:47.356Z"
   },
-  "AFK-surf/xnulinux": {
-    "key": "107a726f81e6",
-    "zh": "XNU 作为 Linux 中的可加载内核模块（适用于 arm64 Linux 的 macOS 兼容层）",
-    "en": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
-    "from": "description",
-    "at": "2026-12-15T05:02:47.437Z"
-  },
   "INK-Q/agy-fast": {
     "key": "5bfc3220019d",
     "zh": "适用于 Google Antigravity 的非侵入式 MCP 加速器插件（CLI/桌面/IDE）：在不影响原生 UI 或差异的情况下，减少 LLM 轮次（-34%）、令牌配额（-31%）和上传流量（-40%）。",
@@ -2798,5 +2791,12 @@
     "en": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
     "from": "description",
     "at": "2026-12-20T11:01:00.363Z"
+  },
+  "nexu-io/opengame": {
+    "key": "6c910d222400",
+    "zh": "超级游戏代理——使用 AI 发布您的首款 10 万美元游戏。Unity 和 Unreal 提供 20 多个编码代理（Claude Code、Codex、DeepSeek），以及 100 多款爆款游戏供您混音。将 3D 游戏和迷你游戏发布到 TapTap、微信、抖音、Telegram 和 itch.io，并将可玩广告发布到 9 个网络（AppLovin、Meta、TikTok 等）。",
+    "en": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+    "from": "description",
+    "at": "2026-12-20T11:30:59.298Z"
   }
 }
