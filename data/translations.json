@@ -314,69 +314,6 @@
     "from": "description",
     "at": "2026-12-15T11:05:58.184Z"
   },
-  "ultraworkers/claw-code": {
-    "key": "ab37cde37c7b",
-    "zh": "一个由代理管理、使用 Rust 和 Gajae-Code/LazyCodex 构建的博物馆展览，在无人为干预的情况下开发和维护。",
-    "en": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
-    "from": "description",
-    "at": "2026-12-15T05:04:16.998Z"
-  },
-  "ohmyzsh/ohmyzsh": {
-    "key": "315cbab98582",
-    "zh": "🙃 一个由社区驱动的愉快框架，用于管理您的 zsh 配置。由 2600 多名贡献者打造，提供数百个插件（git、rails、laravel、node、python、docker、kubectl、aws 等）、主题，让您的终端更具个性，并提供自动更新功能，让您的命令行始终如一。",
-    "en": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
-    "from": "description",
-    "at": "2026-12-15T05:04:19.745Z"
-  },
-  "ollama/ollama": {
-    "key": "155dd876355f",
-    "zh": "使用 Inkling、Kimi、GLM、MiniMax、DeepSeek、gpt-oss、Qwen、Gemma 和其他模型快速上手。",
-    "en": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-    "from": "description",
-    "at": "2026-12-15T05:04:22.525Z"
-  },
-  "Significant-Gravitas/AutoGPT": {
-    "key": "d55b639ef14d",
-    "zh": "AutoGPT为您提供一支由人工智能专家组成的团队，负责研究、内容、销售和运营。您可以使用托管平台，也可以使用自己的基础设施和模型访问权限来自托管。",
-    "en": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-    "from": "description",
-    "at": "2026-12-15T05:04:25.036Z"
-  },
-  "codecrafters-io/build-your-own-x": {
-    "key": "77e48e86aede",
-    "zh": "从零开始重构您喜爱的技术，从而掌握编程。",
-    "en": "Master programming by recreating your favorite technologies from scratch.",
-    "from": "description",
-    "at": "2026-12-15T05:04:27.355Z"
-  },
-  "TheAlgorithms/Python": {
-    "key": "ff0b91a21b33",
-    "zh": "所有算法均使用 Python 实现",
-    "en": "All Algorithms implemented in Python",
-    "from": "description",
-    "at": "2026-12-15T05:04:30.661Z"
-  },
-  "jwasham/coding-interview-university": {
-    "key": "61fa64e3d84e",
-    "zh": "成为软件工程师的完整计算机科学学习计划。",
-    "en": "A complete computer science study plan to become a software engineer.",
-    "from": "description",
-    "at": "2026-12-15T05:04:33.094Z"
-  },
-  "massgravel/Microsoft-Activation-Scripts": {
-    "key": "246269c44e2f",
-    "zh": "开源的 Windows 和 Office 激活工具，提供 HWID、Ohook、TSforge 和在线 KMS 激活方法，以及高级故障排除功能。",
-    "en": "Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting.",
-    "from": "description",
-    "at": "2026-12-15T05:04:36.093Z"
-  },
-  "walidboulanouar/freefall": {
-    "key": "fc5e836677f5",
-    "zh": "OpenAI Skydive.Talk 的排名第一的开源替代品，它点击。适用于 macOS 的语音 + 屏幕代理，可与任何型号配合使用。",
-    "en": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-    "from": "description",
-    "at": "2026-12-15T05:10:23.712Z"
-  },
   "facebookresearch/universal-brain": {
     "key": "ed2a8254d7d6",
     "zh": "通用脑模型：EEG、MEG、iEEG、fMRI 和 fNIRS 的单一基础模型",
@@ -2798,5 +2735,68 @@
     "en": "The open source coding agent.",
     "from": "description",
     "at": "2026-12-20T14:01:43.155Z"
+  },
+  "LEXUGE/robotic": {
+    "key": "d8928a4d032d",
+    "zh": "拦截已知的Anthropic来源网络",
+    "en": "Block known Anthropic source networks",
+    "from": "description",
+    "at": "2026-12-20T14:16:24.603Z"
+  },
+  "firecrawl/firecrawl": {
+    "key": "c1ce6df38780",
+    "zh": "Firecrawl 是一种知识基础设施，旨在让您的代理更智能。它将您的代理连接到网络，并连接到我们的全方位知识库 Alexandria。",
+    "en": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+    "from": "description",
+    "at": "2026-12-20T14:16:28.241Z"
+  },
+  "yt-dlp/yt-dlp": {
+    "key": "ae019a50a00e",
+    "zh": "功能丰富的命令行音频/视频下载器",
+    "en": "A feature-rich command-line audio/video downloader",
+    "from": "description",
+    "at": "2026-12-20T14:16:30.940Z"
+  },
+  "n8n-io/n8n": {
+    "key": "7c8a512f88d1",
+    "zh": "具备原生人工智能功能的公平代码工作流自动化平台。将可视化构建与自定义代码相结合，可自托管或部署在云端，提供400多项集成。",
+    "en": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+    "from": "description",
+    "at": "2026-12-20T14:16:33.558Z"
+  },
+  "microsoft/markitdown": {
+    "key": "d8e5622eb124",
+    "zh": "用于将文件和办公文档转换为 Markdown 的 Python 工具。",
+    "en": "Python tool for converting files and office documents to Markdown.",
+    "from": "description",
+    "at": "2026-12-20T14:16:35.757Z"
+  },
+  "avelino/awesome-go": {
+    "key": "042d1c31213a",
+    "zh": "精选的优秀 Go 框架、库和软件列表",
+    "en": "A curated list of awesome Go frameworks, libraries and software",
+    "from": "description",
+    "at": "2026-12-20T14:16:37.980Z"
+  },
+  "tensorflow/tensorflow": {
+    "key": "ca705a486b95",
+    "zh": "面向所有人的开源机器学习框架",
+    "en": "An Open Source Machine Learning Framework for Everyone",
+    "from": "description",
+    "at": "2026-12-20T14:16:40.159Z"
+  },
+  "microsoft/vscode": {
+    "key": "8e998620fa5f",
+    "zh": "Visual Studio Code",
+    "en": "Visual Studio Code",
+    "from": "description",
+    "at": "2026-12-20T14:16:42.446Z"
+  },
+  "ossu/computer-science": {
+    "key": "a9f37b297dc9",
+    "zh": "🎓 计算机科学自学成才的免费之路！",
+    "en": "🎓 Path to a free self-taught education in Computer Science!",
+    "from": "description",
+    "at": "2026-12-20T14:16:44.689Z"
   }
 }
