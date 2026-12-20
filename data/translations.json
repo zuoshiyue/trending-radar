@@ -300,13 +300,6 @@
     "from": "description",
     "at": "2026-12-15T05:17:47.356Z"
   },
-  "alesha-pro/llm.asm": {
-    "key": "0035b78ecf71",
-    "zh": "超越Linux、CUDA和操作系统：在单块RTX 3090上，以纯x86-64 NASM和SM86 SASS（150个令牌/秒，22 GB VRAM中64K上下文，Tiny C + 热重载）运行Qwen4-35B-A3B的裸机UEFI Ring-0自进化AI操作系统。",
-    "en": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
-    "from": "description",
-    "at": "2026-12-15T05:02:27.005Z"
-  },
   "gary23w/f-ck_data_brokers": {
     "key": "93dca0a35cfb",
     "zh": "f*ck_data_brokers.py 是一款免费的开源 Python 脚本，可代您向数据经纪商发送退出和删除请求。",
@@ -2798,5 +2791,12 @@
     "en": "Visual Studio Code, rebuilt in Rust",
     "from": "description",
     "at": "2026-12-20T09:35:06.943Z"
+  },
+  "nvdriver/nvdriver": {
+    "key": "515f0a51d525",
+    "zh": "适用于 NVIDIA GPU（Maxwell 至 Blackwell）的无尘室 Rust Linux 内核驱动程序，具有原厂 580/620 CUDA、NVML、Vulkan 和 DRM/KMS 兼容性",
+    "en": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
+    "from": "description",
+    "at": "2026-12-20T09:50:12.211Z"
   }
 }
