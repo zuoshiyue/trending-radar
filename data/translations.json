@@ -300,20 +300,6 @@
     "from": "description",
     "at": "2026-12-15T05:17:47.356Z"
   },
-  "baidu/Unlimited-SVG": {
-    "key": "b2231046d87c",
-    "zh": "无限的 SVG 作品：描摹开启——将视觉世界投射到 SVG-Anything 中",
-    "en": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
-    "from": "description",
-    "at": "2026-12-15T05:03:00.416Z"
-  },
-  "Lemxy/WinRust": {
-    "key": "7bae7d228606",
-    "zh": "用 Rust 编写的 Windows 外壳替换程序：任务栏、文件管理器、NTFS 搜索、任务管理器、磁盘清理工具。一个安装程序 .exe。",
-    "en": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
-    "from": "description",
-    "at": "2026-12-15T05:03:02.806Z"
-  },
   "xikhar/papercraft": {
     "key": "0acdc65b1563",
     "zh": "以手工制作的立体纸艺风格打造游戏、互动场景、网页和动画的代理技能",
@@ -2798,5 +2784,19 @@
     "en": "VreauEstimare pentru firme: an open-source MCP server that lets an AI assistant find a Romanian business's page on VreauEstimare.ro and claim it, or sign up a new business, for a person at that business.",
     "from": "description",
     "at": "2026-12-20T12:31:17.834Z"
+  },
+  "LewisOrton/tailremote": {
+    "key": "b94a3621d8a9",
+    "zh": "最快的远程桌面。0.5 MB 原生主机（macOS · Windows · Omarchy），超低延迟，流畅如丝，通过 Tailscale 和局域网连接。",
+    "en": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+    "from": "description",
+    "at": "2026-12-20T12:41:36.261Z"
+  },
+  "Reukix/Reloc": {
+    "key": "5cc55151a6e6",
+    "zh": "iOS 配件级位置模拟器 (iAP2/MFi-v3/NMEA)",
+    "en": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+    "from": "description",
+    "at": "2026-12-20T12:41:38.810Z"
   }
 }
