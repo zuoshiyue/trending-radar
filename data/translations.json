@@ -300,20 +300,6 @@
     "from": "description",
     "at": "2026-12-15T05:17:47.356Z"
   },
-  "erkamyaman/rust-anything": {
-    "key": "3c1254aec907",
-    "zh": "使用 Rust 逐一重写您的应用程序，每一步都与原版进行比对。支持 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin、PowerShell 和 Swift。",
-    "en": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
-    "from": "description",
-    "at": "2026-12-15T05:02:11.102Z"
-  },
-  "microsoft/FreeHand": {
-    "key": "b0c402c04ff4",
-    "zh": "这一惨痛教训适用于代理线束：预设工作流程有助于较弱的模型，但会拖累前沿模型。Freehand 只保留一个 Bash 工具、一个约 200 字的提示、一个由模型自行管理的环境以及一个用于衡量环境、成本和时间的指标，其余的都交给模型处理。",
-    "en": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
-    "from": "description",
-    "at": "2026-12-15T05:02:14.039Z"
-  },
   "skuza-oss/vodka": {
     "key": "4ae690006392",
     "zh": "VODKA — 由 skuza 开发的高性能 Windows D3D12 Xbox Series 兼容层和桌面启动器。社区：https://fluxer.gg/KWtkSeP9",
@@ -2798,5 +2784,19 @@
     "en": "Independent NX2 emulator built from scratch for PS5. NOT a fork of Lichii or any Yuzu-derived project.",
     "from": "description",
     "at": "2026-12-20T08:04:57.884Z"
+  },
+  "Sudhendra/pretrain-index": {
+    "key": "12bbf2f1489e",
+    "zh": "以Markdown为先、针对代理优化的索引，以及基础模型预训练技术的精简图表，还有24个前沿实验室硬件集群（331个规格、1,347个边缘、30个方案、REST API、Scalar文档和MCP）。",
+    "en": "Markdown-first, agent-optimized index & lite-graph of foundation model pre-training techniques & 24 frontier lab hardware fleets (331 specs, 1,347 edges, 30 recipes, REST API, Scalar docs & MCP).",
+    "from": "description",
+    "at": "2026-12-20T08:19:58.481Z"
+  },
+  "wrong-nebula/sculta": {
+    "key": "1cbc10b6b8b3",
+    "zh": "一款 1.2 MB 的纯 Rust 3D 建模引擎，适用于 AI 代理，是无界面 Blender 的独立替代方案：B-rep 建模、CLI 和 MCP 服务器",
+    "en": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+    "from": "description",
+    "at": "2026-12-20T08:20:02.128Z"
   }
 }
