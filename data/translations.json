@@ -300,13 +300,6 @@
     "from": "description",
     "at": "2026-12-15T05:17:47.356Z"
   },
-  "DeadInternetStudios/100x-engineer-skill": {
-    "key": "7cbf520def0f",
-    "zh": "100x 是一款由前 Cursor 工程师开发的技能，可将提示转换为经过正式验证、可投入生产的代码",
-    "en": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-    "from": "description",
-    "at": "2026-12-15T05:02:42.228Z"
-  },
   "nexu-io/opengame": {
     "key": "63fa7e5b30dd",
     "zh": "超级游戏代理——使用 AI 发布您的第一款 10 万美元的游戏。Unity 和 Unreal 拥有 20 多个编码代理（Claude Code、Codex、DeepSeek）和 100 多款爆款游戏可供混音。将 3D 游戏和迷你游戏发布到 TapTap、微信、抖音、Telegram 和 itch.io，并将可玩广告发布到 9 个网络（AppLovin、Meta、TikTok 等）。",
@@ -2798,5 +2791,12 @@
     "en": "Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. macOS 27 support is experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
     "from": "description",
     "at": "2026-12-20T10:34:52.521Z"
+  },
+  "HKUDS/Game-Anything": {
+    "key": "7c15ecfe92b5",
+    "zh": "Game-Anything：玩游戏。学知识。",
+    "en": "Game-Anything: Play Games. Learn Anything",
+    "from": "description",
+    "at": "2026-12-20T10:45:55.667Z"
   }
 }
