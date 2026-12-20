@@ -1,11 +1,4 @@
 {
-  "magnitudedev/magnitude": {
-    "key": "a03a83dd906c",
-    "zh": "开源推理引擎，可将模型分布在 GPU、RAM 和 SSD 上，以便它们在日常 Mac 和 PC 上运行。适用于 Apple Silicon、NVIDIA、AMD、Intel 或仅 CPU。",
-    "en": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-    "from": "description",
-    "at": "2026-12-15T05:17:23.000Z"
-  },
   "RinDig/icm-architect": {
     "key": "532a40f46237",
     "zh": "代理技能：将任何流程、想法或问题设计到 ICM 工作区（文件夹结构作为代理架构），或将现有文件夹重组为一个",
@@ -2798,5 +2791,12 @@
     "en": "A Rust-native, self-hosted communication infrastructure platform with unified SDKs, messaging APIs, automation, AI integration, and enterprise-grade extensibility.",
     "from": "description",
     "at": "2026-12-20T17:31:16.766Z"
+  },
+  "GTA-VI-Port-DownIoad/.github": {
+    "key": "95765eb83f29",
+    "zh": "《侠盗猎车手VI》将玩家带到充满活力的莱昂尼达州，这里有标志性的罪恶都市，以及一个充满动态环境、犯罪活动和令人难忘角色的广阔开放世界。",
+    "en": "Grand Theft Auto VI takes players to the vibrant state of Leonida, featuring the iconic Vice City and a vast open world filled with dynamic environments, criminal activities, and memorable characters.",
+    "from": "description",
+    "at": "2026-12-20T18:01:24.509Z"
   }
 }
