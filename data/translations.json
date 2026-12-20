@@ -300,20 +300,6 @@
     "from": "description",
     "at": "2026-12-15T05:17:47.356Z"
   },
-  "krisgfx9/Wireless-Device-Battery-Monitor": {
-    "key": "0d9c961dd35d",
-    "zh": "在 Windows 10/11 任务栏上显示无线鼠标、耳机（含麦克风）、键盘和控制器的电量。轻量级托盘应用程序，无需供应商软件。支持罗技、雷蛇、赛睿、海盗船、HyperX、Glorious、PS4/PS5 DualSense、Xbox 和蓝牙设备。",
-    "en": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
-    "from": "description",
-    "at": "2026-12-15T05:02:35.012Z"
-  },
-  "mxhm11cr/WSM": {
-    "key": "c720ad386760",
-    "zh": "在 Windows 上以独立窗口运行 Mac 应用，并支持 Xcode、iOS 模拟器和桌面集成。macOS 27 支持处于实验阶段。请仅从官方仓库下载：https://github.com/mxhm11cr/WSM/releases",
-    "en": "Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. macOS 27 support is experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
-    "from": "description",
-    "at": "2026-12-15T05:02:37.490Z"
-  },
   "HKUDS/Game-Anything": {
     "key": "0133c80e5d9b",
     "zh": "Game-Anything：玩游戏。学知识。",
@@ -2798,5 +2784,19 @@
     "en": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
     "from": "description",
     "at": "2026-12-20T10:05:14.898Z"
+  },
+  "gary23w/f-ck_data_brokers": {
+    "key": "cb3bbc1f5266",
+    "zh": "f*ck_data_brokers.py 是一款免费的开源 Python 脚本，可代您向数据经纪商发送退出和删除请求。",
+    "en": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+    "from": "description",
+    "at": "2026-12-20T10:19:47.999Z"
+  },
+  "EL4CTEO/fast-anything": {
+    "key": "6f9c9976b00f",
+    "zh": "找出速度慢的地方，在私有副本中测试修复方案，并通过差异和内存成本来证明节省的时间。提供命令行界面 (CLI)、MCP 服务器和用于编码代理的插件。",
+    "en": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
+    "from": "description",
+    "at": "2026-12-20T10:19:51.238Z"
   }
 }
