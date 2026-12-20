@@ -1,18 +1,4 @@
 {
-  "qbittorrent/qBittorrent": {
-    "key": "0ae2877c6903",
-    "zh": "qBittorrent BitTorrent 客户端",
-    "en": "qBittorrent BitTorrent client",
-    "from": "description",
-    "at": "2026-12-15T05:17:20.542Z"
-  },
-  "openai/openai-cookbook": {
-    "key": "ffe580a58b7e",
-    "zh": "使用 OpenAI API 的示例和指南",
-    "en": "Examples and guides for using the OpenAI API",
-    "from": "description",
-    "at": "2026-12-15T05:17:20.865Z"
-  },
   "Genymobile/scrcpy": {
     "key": "4cb1ab0751c7",
     "zh": "显示和控制您的 Android 设备",
@@ -2798,5 +2784,19 @@
     "en": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
     "from": "description",
     "at": "2026-12-20T14:46:24.356Z"
+  },
+  "NousResearch/hermes-agent": {
+    "key": "c26b1a7cdd92",
+    "zh": "与您共同成长的代理商",
+    "en": "The agent that grows with you",
+    "from": "description",
+    "at": "2026-12-20T15:01:19.954Z"
+  },
+  "GTA-VI-Port-Reverse/.github": {
+    "key": "ca011d6485ea",
+    "zh": "《侠盗猎车手6》是一款由 Rockstar Games 开发的宏大开放世界动作冒险游戏。",
+    "en": "Grand Theft Auto VI is an ambitious open-world action-adventure game developed by Rockstar Games.",
+    "from": "description",
+    "at": "2026-12-20T15:01:35.605Z"
   }
 }
