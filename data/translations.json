@@ -300,48 +300,6 @@
     "from": "description",
     "at": "2026-12-15T05:17:47.356Z"
   },
-  "51bodila/awesome-chatgpt-trading": {
-    "key": "8f1ef67569f6",
-    "zh": "一个代码库中的两条路径：从零开始学习量化交易，或立即与由AI交易代理（Vibe-Trading、TradingAgents、OpenAI Agents SDK）和GPT-6.3 Astra（作为大脑）组成的团队一起交易。回测、多空委员会、模拟交易和Alpaca上的实盘交易。可与ChatGPT和Codex配合使用。",
-    "en": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
-    "from": "description",
-    "at": "2026-12-15T05:01:42.569Z"
-  },
-  "ShintoKosei/Opusetta": {
-    "key": "812f5da28912",
-    "zh": "适用于 Android 的 LSPosed (API 102) 设备区域和环境防护模块",
-    "en": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
-    "from": "description",
-    "at": "2026-12-15T05:01:46.653Z"
-  },
-  "huami1314/Facet": {
-    "key": "9426ed79c867",
-    "zh": "iOS 钱包卡片正面、状态栏和系统自定义实用工具（iOS 16.0–27.3 RC）",
-    "en": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
-    "from": "description",
-    "at": "2026-12-15T05:01:48.942Z"
-  },
-  "Jaksenc/icon-design": {
-    "key": "0913e6f78d08",
-    "zh": "Claude Code、Codex 和 Cursor 的一个图标技能。匹配您应用的图标，或从头开始绘制清晰的自定义图标集。",
-    "en": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.",
-    "from": "description",
-    "at": "2026-12-15T05:01:51.394Z"
-  },
-  "bunnymarcus/nano-banana-3-api": {
-    "key": "5abc04398305",
-    "zh": "🍌👉 Nano Banana 3 API — 用于 Gemini Nano Banana 3、Nano Banana Pro 和 Nano Banana 2.1 的 Python、Node.js 和 cURL 客户端。透明 PNG、图层、SVG、8K。",
-    "en": "🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K.",
-    "from": "description",
-    "at": "2026-12-15T05:01:53.947Z"
-  },
-  "hejingzhouai/geminidock": {
-    "key": "da9993d355f5",
-    "zh": "通过 MCP 和 CLI 将 macOS Gemini.app 转换为零弹窗后台子代理",
-    "en": "Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
-    "from": "native",
-    "at": "2026-12-15T05:01:56.304Z"
-  },
   "weightspacelabs/theta": {
     "key": "369a41a4b438",
     "zh": "Theta - 神经网络的基础模型",
@@ -2798,5 +2756,47 @@
     "en": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
     "from": "description",
     "at": "2026-12-20T00:15:10.395Z"
+  },
+  "Path-of-Exile-NeverSink-Mod/.github": {
+    "key": "7fdb00082d1a",
+    "zh": "Path of Exile 2 的 NeverSink 战利品过滤器是一个全面的物品过滤系统，旨在使战利品拾取更加井然有序、高效。",
+    "en": "NeverSink Loot Filter for Path of Exile 2 is a comprehensive item-filtering system designed to make looting more organized and efficient.",
+    "from": "description",
+    "at": "2026-12-20T00:44:04.160Z"
+  },
+  "Lost-Ark-LOA-Logs/.github": {
+    "key": "3af7b7e150eb",
+    "zh": "LOA Logs 是一款专为《命运方舟》设计的战斗监测和表现分析工具。",
+    "en": "LOA Logs is a combat monitoring and performance analysis tool designed for Lost Ark.",
+    "from": "description",
+    "at": "2026-12-20T00:44:06.883Z"
+  },
+  "tiann/iDroid": {
+    "key": "706b79e7ce2c",
+    "zh": "打开一个应用。您正在使用 iOS 系统。",
+    "en": "Open an app. You're in iOS.",
+    "from": "description",
+    "at": "2026-12-20T00:44:10.629Z"
+  },
+  "51bodila/all-uncensored-ai": {
+    "key": "47f785b85921",
+    "zh": "您自己的无审查人工智能，在您的电脑或手机上运行。一条命令即可检查您的设备，选择排名最高的模型，并在Ollama中安装和调优。免费、离线、私密。",
+    "en": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+    "from": "description",
+    "at": "2026-12-20T00:44:13.015Z"
+  },
+  "ACE-Music/ACE-Music-V1-Flash": {
+    "key": "e2fb9f94d235",
+    "zh": "ACE Music V1 Flash：在您自己的电脑上将文本转换为完整歌曲，流式传输速度快于播放速度。一个循环的2B语言模型、一个DiT和一个适用于MLX、PyTorch/vLLM和C++的音频解码器。",
+    "en": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+    "from": "description",
+    "at": "2026-12-20T00:44:15.455Z"
+  },
+  "RitOnchain/awesome-claude-trading": {
+    "key": "e5036326cf24",
+    "zh": "精选的优秀Claude交易资源列表。",
+    "en": "Curated list of awesome Claude trading resources.",
+    "from": "description",
+    "at": "2026-12-20T00:44:17.779Z"
   }
 }
