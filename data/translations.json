@@ -300,20 +300,6 @@
     "from": "description",
     "at": "2026-12-15T05:17:47.356Z"
   },
-  "INK-Q/agy-fast": {
-    "key": "5bfc3220019d",
-    "zh": "适用于 Google Antigravity 的非侵入式 MCP 加速器插件（CLI/桌面/IDE）：在不影响原生 UI 或差异的情况下，减少 LLM 轮次（-34%）、令牌配额（-31%）和上传流量（-40%）。",
-    "en": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
-    "from": "description",
-    "at": "2026-12-15T05:02:50.299Z"
-  },
-  "RMvdesi/obsidian-prism": {
-    "key": "28205f7ec98f",
-    "zh": "光学用户界面、阻尼弹簧编排、512K浅水小瓶、像素吉祥物和反重力的双模式思维套件（GPL-3.0）",
-    "en": "Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots & dual-mode thought suite for Antigravity (GPL-3.0)",
-    "from": "description",
-    "at": "2026-12-15T05:02:52.791Z"
-  },
   "LewisOrton/tailremote": {
     "key": "171999a18f62",
     "zh": "最快的远程桌面。0.5 MB 原生主机（macOS · Windows · Omarchy），超低延迟，流畅如丝，通过 Tailscale 和局域网连接。",
@@ -2798,5 +2784,19 @@
     "en": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
     "from": "description",
     "at": "2026-12-20T11:30:59.298Z"
+  },
+  "samiahraf/bdbo-statement-drill": {
+    "key": "834d241c59fe",
+    "zh": "BdBO 实际形式的练习：一个题干配四个判断题，5/3/1/0 评分，无倒扣分。章节练习和限时模拟考试，面向中学生。",
+    "en": "BdBO practice in the real format: a stem with four True/False statements, 5/3/1/0 scoring, no negative marking. Chapter drill and timed mock for Secondary students.",
+    "from": "description",
+    "at": "2026-12-20T11:46:08.058Z"
+  },
+  "AFK-surf/xnulinux": {
+    "key": "50b7b051c9ed",
+    "zh": "XNU 作为 Linux 内的可加载内核模块（arm64 Linux 的 macOS 个性）",
+    "en": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
+    "from": "description",
+    "at": "2026-12-20T11:46:09.495Z"
   }
 }
