@@ -307,62 +307,6 @@
     "from": "description",
     "at": "2026-12-15T11:05:53.100Z"
   },
-  "awesome-selfhosted/awesome-selfhosted": {
-    "key": "3487cdf14ba2",
-    "zh": "可托管在您自己的服务器上的自由软件网络服务和Web应用程序列表",
-    "en": "A list of Free Software network services and web applications which can be hosted on your own servers",
-    "from": "description",
-    "at": "2026-12-15T05:03:30.083Z"
-  },
-  "vinta/awesome-python": {
-    "key": "51972b0fa846",
-    "zh": "这份权威清单回答了“我想在Python中做X，我应该使用哪种工具？”的问题。",
-    "en": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
-    "from": "description",
-    "at": "2026-12-15T05:03:32.420Z"
-  },
-  "affaan-m/ECC": {
-    "key": "ac439f9c8bf6",
-    "zh": "代理程序性能优化系统。针对 Claude Code、Codex、Opencode、Cursor 等的技能、直觉、记忆、安全性和“研究先行”开发。",
-    "en": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-    "from": "description",
-    "at": "2026-12-15T05:03:34.895Z"
-  },
-  "deepseek-ai/deepseek-harness": {
-    "key": "6a77d0aea5ad",
-    "zh": "DeepSeek Harness：一切皆插件。",
-    "en": "DeepSeek Harness: Everything is a Plugin.",
-    "from": "description",
-    "at": "2026-12-15T05:03:37.953Z"
-  },
-  "practical-tutorials/project-based-learning": {
-    "key": "5cbcc24c526c",
-    "zh": "精选的项目式教程列表",
-    "en": "Curated list of project-based tutorials",
-    "from": "description",
-    "at": "2026-12-15T05:03:40.925Z"
-  },
-  "torvalds/linux": {
-    "key": "698fb3333da8",
-    "zh": "Linux 内核源代码树",
-    "en": "Linux kernel source tree",
-    "from": "description",
-    "at": "2026-12-15T05:03:43.437Z"
-  },
-  "react/react": {
-    "key": "fc73c043262e",
-    "zh": "用于 Web 和原生用户界面的库。",
-    "en": "The library for web and native user interfaces.",
-    "from": "description",
-    "at": "2026-12-15T05:03:45.803Z"
-  },
-  "anomalyco/opencode": {
-    "key": "afcd9384a60e",
-    "zh": "开源编码代理。",
-    "en": "The open source coding agent.",
-    "from": "description",
-    "at": "2026-12-15T05:03:48.103Z"
-  },
   "firecrawl/firecrawl": {
     "key": "78be487a730c",
     "zh": "Firecrawl 是一种知识基础设施，旨在让您的代理更智能。它将您的代理连接到网络，并连接到我们的全方位知识库 Alexandria。",
@@ -2798,5 +2742,61 @@
     "en": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
     "from": "description",
     "at": "2026-12-20T13:31:39.337Z"
+  },
+  "bizbox-asia/box-adb": {
+    "key": "91b04f04ef50",
+    "zh": "使用 Rust 重写的 ADB：速度提升高达 483 倍。热会话、结构化 UI 树、直接 UTF-8 输入、快速截屏、文件传输、logcat、Wi-Fi 配对以及 30 个用于 AI 代理的 MCP 工具。可与您现有的 ADB 服务器配合使用。",
+    "en": "ADB rewritten in Rust: up to 483× faster. Warm sessions, structured UI tree, direct UTF-8 input, fast screenshots, file transfer, logcat, Wi-Fi pairing, and 30 MCP tools for AI agents. Works with your existing ADB server.",
+    "from": "description",
+    "at": "2026-12-20T13:51:16.086Z"
+  },
+  "google/anneal": {
+    "key": "cebef061feae",
+    "zh": "使用 Lean 4 对 Rust 程序进行形式化验证",
+    "en": "Formal verification for Rust programs in Lean 4",
+    "from": "description",
+    "at": "2026-12-20T13:51:19.698Z"
+  },
+  "public-apis/public-apis": {
+    "key": "3dc1b747a73c",
+    "zh": "免费API的汇总列表",
+    "en": "A collective list of free APIs",
+    "from": "description",
+    "at": "2026-12-20T13:51:22.407Z"
+  },
+  "morluto/rea": {
+    "key": "11fe23a36d3f",
+    "zh": "对任何事物进行逆向工程，重新构想一切。对从应用程序行为到原生二进制文件的任何事物进行逆向工程。Discord：https://discord.gg/reatools",
+    "en": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
+    "from": "description",
+    "at": "2026-12-20T13:51:24.756Z"
+  },
+  "freeCodeCamp/freeCodeCamp": {
+    "key": "501300117adb",
+    "zh": "freeCodeCamp.org 的开源代码库和课程。免费学习数学、编程和计算机科学。",
+    "en": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
+    "from": "description",
+    "at": "2026-12-20T13:51:27.019Z"
+  },
+  "EbookFoundation/free-programming-books": {
+    "key": "57e49207ce48",
+    "zh": ":books:免费提供的编程书籍",
+    "en": ":books: Freely available programming books",
+    "from": "description",
+    "at": "2026-12-20T13:51:29.211Z"
+  },
+  "openclaw/openclaw": {
+    "key": "c4ee1465327a",
+    "zh": "真正能办成事的AI。任何操作系统。任何平台。Lobster的方式。🦞",
+    "en": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+    "from": "description",
+    "at": "2026-12-20T13:51:31.533Z"
+  },
+  "nilbuild/developer-roadmap": {
+    "key": "dfdca60b66db",
+    "zh": "互动式路线图、指南和其他教育内容，帮助开发者在职业生涯中成长。",
+    "en": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
+    "from": "description",
+    "at": "2026-12-20T13:51:33.924Z"
   }
 }
