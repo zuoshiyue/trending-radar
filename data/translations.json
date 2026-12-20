@@ -300,13 +300,6 @@
     "from": "description",
     "at": "2026-12-15T05:17:47.356Z"
   },
-  "nvdriver/nvdriver": {
-    "key": "2c67250a7b1c",
-    "zh": "适用于 NVIDIA GPU（Maxwell 至 Blackwell）的无尘室 Rust Linux 内核驱动程序，具有原厂 580/620 CUDA、NVML、Vulkan 和 DRM/KMS 兼容性",
-    "en": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
-    "from": "description",
-    "at": "2026-12-15T05:02:23.532Z"
-  },
   "alesha-pro/llm.asm": {
     "key": "0035b78ecf71",
     "zh": "超越Linux、CUDA和操作系统：在单块RTX 3090上，以纯x86-64 NASM和SM86 SASS（150个令牌/秒，22 GB VRAM中64K上下文，Tiny C + 热重载）运行Qwen4-35B-A3B的裸机UEFI Ring-0自进化AI操作系统。",
@@ -2798,5 +2791,12 @@
     "en": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
     "from": "description",
     "at": "2026-12-20T09:20:08.091Z"
+  },
+  "rokartur/rscode": {
+    "key": "d03204993261",
+    "zh": "使用 Rust 重建的 Visual Studio Code",
+    "en": "Visual Studio Code, rebuilt in Rust",
+    "from": "description",
+    "at": "2026-12-20T09:35:06.943Z"
   }
 }
