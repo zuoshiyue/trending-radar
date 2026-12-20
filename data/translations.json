@@ -1,53 +1,4 @@
 {
-  "heygen-com/hyperframes": {
-    "key": "f0b59728f25f",
-    "zh": "开源 AI 视频编辑器：编辑您自己的素材，或者使用 Claude Code、Codex 或免费的 Studio 应用程序创建和重制任何视频。编写 HTML、渲染 MP4。由 HeyGen 提供。",
-    "en": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-    "from": "description",
-    "at": "2026-12-15T05:17:11.554Z"
-  },
-  "mksglu/context-mode": {
-    "key": "f7fb265f8717",
-    "zh": "免费的本地插件，可将工具输出保留在编码代理的上下文窗口之外。沙箱和 SQLite FTS5 搜索，上下文中的字节数减少 99%。可与 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 和另外 4 个代理一起使用。零遥测。",
-    "en": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-    "from": "description",
-    "at": "2026-12-15T05:17:13.170Z"
-  },
-  "abhinavxd/libredesk": {
-    "key": "f76da7e1000d",
-    "zh": "单个二进制文件中的开源、自托管客户支持台。Intercom、Zendesk、Chatwoot 的轻量级替代品。",
-    "en": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
-    "from": "description",
-    "at": "2026-12-15T05:17:13.806Z"
-  },
-  "horizon-rust/horizon": {
-    "key": "bbb11aaf08e2",
-    "zh": "Minecraft 26.3 用 Rust 重写。",
-    "en": "Minecraft 26.3 rewritten in Rust.",
-    "from": "description",
-    "at": "2026-12-15T05:17:15.063Z"
-  },
-  "openai/skills": {
-    "key": "3acf97ba4df3",
-    "zh": "法典技能目录",
-    "en": "Skills Catalog for Codex",
-    "from": "description",
-    "at": "2026-12-15T05:17:15.374Z"
-  },
-  "Alishahryar1/free-claude-code": {
-    "key": "b89da9aae0cf",
-    "zh": "从您的终端、应用程序、IDE 或手机免费使用 Claude Code、Codex、Antigravity、VSCode、Pi 和 OpenCode（以及 6 个其他线束）（1.3B+ 免费代币），现在从具有本机浏览器会话（多线束 + 多模型）的浏览器（如 OpenClaw）（支持语音 + ToS 友好）",
-    "en": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-    "from": "description",
-    "at": "2026-12-15T05:17:16.911Z"
-  },
-  "twobirdsfly/Hentai-Park": {
-    "key": "f44ab349eb90",
-    "zh": "跨平台成人内容客户端，图片、视频、asmr、小说、游戏资源；统一搜索、排名、阅读、播放、订阅、离线下载和隐私控制",
-    "en": "Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-    "from": "native",
-    "at": "2026-12-15T05:17:18.393Z"
-  },
   "AlexsJones/llmfit": {
     "key": "3da2ffd2402e",
     "zh": "数百个模型和提供商。一个命令即可查找您的硬件上运行的内容。",
@@ -313,13 +264,6 @@
     "en": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
     "from": "description",
     "at": "2026-12-15T11:05:58.184Z"
-  },
-  "facebookresearch/universal-brain": {
-    "key": "ed2a8254d7d6",
-    "zh": "通用脑模型：EEG、MEG、iEEG、fMRI 和 fNIRS 的单一基础模型",
-    "en": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
-    "from": "description",
-    "at": "2026-12-15T05:10:24.457Z"
   },
   "sandlake30/jetbrains-aqua-2024-3": {
     "key": "eb8d33c3fa92",
@@ -2798,5 +2742,61 @@
     "en": "🎓 Path to a free self-taught education in Computer Science!",
     "from": "description",
     "at": "2026-12-20T14:16:44.689Z"
+  },
+  "walidboulanouar/freefall": {
+    "key": "7cafa5cb1b8d",
+    "zh": "OpenAI Skydive 的首选开源替代方案。Talk,it clicks。适用于 macOS 的语音 + 屏幕代理，可与任何模型配合使用。",
+    "en": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+    "from": "description",
+    "at": "2026-12-20T14:31:24.279Z"
+  },
+  "ultraworkers/claw-code": {
+    "key": "2cea13937bfb",
+    "zh": "一个由代理管理、使用 Rust 和 Gajae-Code/LazyCodex 构建的博物馆展览，在无人为干预的情况下开发和维护。",
+    "en": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
+    "from": "description",
+    "at": "2026-12-20T14:31:28.672Z"
+  },
+  "ohmyzsh/ohmyzsh": {
+    "key": "e6bdfae460c5",
+    "zh": "🙃 一个令人愉悦的、由社区驱动的框架，用于管理您的 zsh 配置。由 2600 多名贡献者打造，拥有数百个插件（git、rails、laravel、node、python、docker、kubectl、aws 等）、让您的终端焕然一新的主题，以及让您的命令行始终如一的自动更新功能。",
+    "en": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
+    "from": "description",
+    "at": "2026-12-20T14:31:31.831Z"
+  },
+  "ollama/ollama": {
+    "key": "d365883ffe6c",
+    "zh": "使用 Inkling、Kimi、GLM、MiniMax、DeepSeek、gpt-oss、Qwen、Gemma 和其他模型快速上手。",
+    "en": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+    "from": "description",
+    "at": "2026-12-20T14:31:34.066Z"
+  },
+  "TheAlgorithms/Python": {
+    "key": "fa7e6ca742bc",
+    "zh": "所有算法均使用 Python 实现",
+    "en": "All Algorithms implemented in Python",
+    "from": "description",
+    "at": "2026-12-20T14:31:36.258Z"
+  },
+  "codecrafters-io/build-your-own-x": {
+    "key": "f291e7252742",
+    "zh": "从零开始重构您最喜爱的技术，从而掌握编程。",
+    "en": "Master programming by recreating your favorite technologies from scratch.",
+    "from": "description",
+    "at": "2026-12-20T14:31:38.683Z"
+  },
+  "jwasham/coding-interview-university": {
+    "key": "b59a50d197ae",
+    "zh": "成为软件工程师的完整计算机科学学习计划。",
+    "en": "A complete computer science study plan to become a software engineer.",
+    "from": "description",
+    "at": "2026-12-20T14:31:40.936Z"
+  },
+  "massgravel/Microsoft-Activation-Scripts": {
+    "key": "6e0246d8579f",
+    "zh": "开源的 Windows 和 Office 激活工具，提供 HWID、Ohook、TSforge 和在线 KMS 激活方法，以及高级故障排除功能。",
+    "en": "Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting.",
+    "from": "description",
+    "at": "2026-12-20T14:31:43.300Z"
   }
 }
