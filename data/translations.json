@@ -300,13 +300,6 @@
     "from": "description",
     "at": "2026-12-15T05:17:47.356Z"
   },
-  "skuza-oss/vodka": {
-    "key": "4ae690006392",
-    "zh": "VODKA — 由 skuza 开发的高性能 Windows D3D12 Xbox Series 兼容层和桌面启动器。社区：https://fluxer.gg/KWtkSeP9",
-    "en": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-    "from": "description",
-    "at": "2026-12-15T05:02:16.407Z"
-  },
   "4lwayz/portwatch-vi": {
     "key": "2dc0ab704757",
     "zh": "《GTA VI》能在PC上运行了吗？社区重新编译和模拟工作的实时跟踪器，每日更新。",
@@ -2798,5 +2791,12 @@
     "en": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
     "from": "description",
     "at": "2026-12-20T08:20:02.128Z"
+  },
+  "ycwdjb599-hub/ThreadFit": {
+    "key": "8182a1d2790f",
+    "zh": "C++和WebAssembly中的交互式布料模拟。在浏览器中尝试自由裁剪、多层布料、风力和惯性。",
+    "en": "Interactive cloth simulation in C++ and WebAssembly. Try freehand cutting, multilayer clothing, wind and inertia in your browser.",
+    "from": "description",
+    "at": "2026-12-20T08:50:00.340Z"
   }
 }
