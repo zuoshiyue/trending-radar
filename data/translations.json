@@ -1,11 +1,4 @@
 {
-  "BitterSecurity/Decepticon": {
-    "key": "67acb3c9faed",
-    "zh": "红队自主黑客代理",
-    "en": "Autonomous Hacking Agent for Red Team",
-    "from": "description",
-    "at": "2026-12-15T05:17:24.480Z"
-  },
   "jesdga95/basalt": {
     "key": "6b2f93be8107",
     "zh": "针对 NVIDIA Blackwell 优化的本地推理引擎",
@@ -2798,5 +2791,12 @@
     "en": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
     "from": "description",
     "at": "2026-12-20T18:16:14.411Z"
+  },
+  "hitxueliang/cancel-without-pain": {
+    "key": "7a06cca4b6a4",
+    "zh": "提供50多项美国/英国/澳大利亚服务的直接订阅取消网址、隐藏的降级流程和账单支持脚本（无暗黑模式迷宫）。",
+    "en": "Direct subscription cancellation URLs, hidden downgrade flows & billing support scripts across 50+ US/UK/AU services (no dark-pattern mazes).",
+    "from": "description",
+    "at": "2026-12-20T19:16:33.823Z"
   }
 }
