@@ -300,13 +300,6 @@
     "from": "description",
     "at": "2026-12-15T05:17:47.356Z"
   },
-  "rokartur/rscode": {
-    "key": "9271b7080c54",
-    "zh": "使用 Rust 重建的 Visual Studio Code",
-    "en": "Visual Studio Code, rebuilt in Rust",
-    "from": "description",
-    "at": "2026-12-15T05:02:20.945Z"
-  },
   "nvdriver/nvdriver": {
     "key": "2c67250a7b1c",
     "zh": "适用于 NVIDIA GPU（Maxwell 至 Blackwell）的无尘室 Rust Linux 内核驱动程序，具有原厂 580/620 CUDA、NVML、Vulkan 和 DRM/KMS 兼容性",
@@ -2798,5 +2791,12 @@
     "en": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
     "from": "description",
     "at": "2026-12-20T09:05:06.358Z"
+  },
+  "4lwayz/portwatch-vi": {
+    "key": "1882d52ebbf9",
+    "zh": "《GTA VI》能在PC上运行了吗？社区重新编译和模拟工作的实时跟踪器，每日更新。",
+    "en": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+    "from": "description",
+    "at": "2026-12-20T09:20:08.091Z"
   }
 }
