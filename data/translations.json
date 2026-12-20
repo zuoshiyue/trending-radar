@@ -300,167 +300,6 @@
     "from": "description",
     "at": "2026-12-15T05:17:47.356Z"
   },
-  "gokayfem/first-song": {
-    "key": "8c0954c2aade",
-    "zh": "第一首歌 · 使用WebGL 2和GLSL实时渲染的30秒水下影片",
-    "en": "First Song · A 30-second underwater film rendered in real time with WebGL 2 and GLSL",
-    "from": "description",
-    "at": "2026-12-15T04:55:59.122Z"
-  },
-  "seagitbyte1990/steinberg-spectralayers-pro-11": {
-    "key": "0406a20da030",
-    "zh": "Steinberg Spectralayers Pro 11 是一款适用于 Windows 的音频编辑和频谱修复工具。它支持 AI 辅助分离、频谱编辑和基于图层的修复。",
-    "en": "Steinberg Spectralayers Pro 11 is an audio editing and spectral repair tool for Windows. Supports AI-assisted unmixing, spectral editing and layer-based restoration.",
-    "from": "description",
-    "at": "2026-12-15T04:56:01.851Z"
-  },
-  "Paulghosh5583/impact-soundworks-koto-nation": {
-    "key": "2d8639964d88",
-    "zh": "Koto Nation；适用于Windows桌面的日本筝采样库；13弦和17弦筝的演奏技巧、颤音和滑音技巧，以及低音筝。电影和游戏作曲家。",
-    "en": "Koto Nation; Japanese koto sample library for the Windows desktop; 13-string and 17-string koto articulations, tremolo and glissando techniques, plus bass koto. Film and game composers.",
-    "from": "description",
-    "at": "2026-12-15T04:56:04.501Z"
-  },
-  "mamoore07/orchestral-tools-time-micro": {
-    "key": "319d53fa8ddc",
-    "zh": "Orchestral Tools Time Micro是该公司为电影和游戏作曲家打造的微奏法音色库，在Teldex录音棚录制，并通过Windows上的SINE播放器加载。",
-    "en": "Orchestral Tools Time Micro is the company's micro-articulation collection for film and game composers, captured on the Teldex Scoring Stage and loaded through the SINE player on Windows.",
-    "from": "description",
-    "at": "2026-12-15T04:56:07.024Z"
-  },
-  "naledibansal544/blackmagic-davinci-resolve-studio-19": {
-    "key": "28f057fc2910",
-    "zh": "使用 Blackmagic DaVinci Resolve Studio 19 的 Windows 版本，在一个时间线上编辑色彩、HDR 分级和 Fairlight 音频后期处理。",
-    "en": "Edits color, HDR grading and Fairlight audio post in one timeline using the Windows build of Blackmagic DaVinci Resolve Studio 19.",
-    "from": "description",
-    "at": "2026-12-15T04:56:09.426Z"
-  },
-  "MinhKowalski/harrison-mixbus-32c-10": {
-    "key": "42d66665a887",
-    "zh": "Harrison Mixbus 32C 10将Harrison的模拟调音台建模引入了适用于Windows的数字音频工作站，并配备了源自原调音台设计的Mixbus总线混音和每声道32C均衡器。",
-    "en": "Harrison Mixbus 32C 10 brings Harrison's analog console modeling to a digital audio workstation for Windows, with mixbus summing and per-channel 32C EQ derived from the original console design.",
-    "from": "description",
-    "at": "2026-12-15T04:56:12.705Z"
-  },
-  "tiwariphilip52/sidefx-houdini-education": {
-    "key": "fe1c32b8088e",
-    "zh": "SideFX Houdini Education 为学生和教师提供该公司的程序化 3D 动画和 VFX 工具集，其中包含基于节点的建模和模拟工作流程，适用于 Windows 系统。",
-    "en": "SideFX Houdini Education packages the company's procedural 3D animation and VFX toolset for students and instructors, with node-based modeling and simulation workflows available on Windows.",
-    "from": "description",
-    "at": "2026-12-15T04:56:15.289Z"
-  },
-  "tiann/iDroid": {
-    "key": "917c266b1194",
-    "zh": "打开一个应用。您正在使用 iOS 系统。",
-    "en": "Open an app. You're in iOS.",
-    "from": "description",
-    "at": "2026-12-15T04:56:17.614Z"
-  },
-  "51bodila/all-uncensored-ai": {
-    "key": "59e03a77559d",
-    "zh": "您自己的无审查人工智能，安装在您的电脑或手机上。一条命令即可检查您的设备，选择排名最高的模型，并在Ollama中安装和调优。免费、离线、私密。",
-    "en": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-    "from": "description",
-    "at": "2026-12-15T04:56:20.163Z"
-  },
-  "RitOnchain/awesome-claude-trading": {
-    "key": "c96b60520231",
-    "zh": "精选的优秀Claude交易资源列表。",
-    "en": "Curated list of awesome Claude trading resources.",
-    "from": "description",
-    "at": "2026-12-15T04:56:22.483Z"
-  },
-  "51bodila/quant-trading-math": {
-    "key": "2b79b3af8d3e",
-    "zh": "量化交易机器人背后的数学原理：10个级别、50个公式、148个经过测试的Python函数，适用于任何交易系统。包含面试问题。",
-    "en": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-    "from": "description",
-    "at": "2026-12-15T04:56:26.042Z"
-  },
-  "anshpay/simbox": {
-    "key": "c2c9eb9d394b",
-    "zh": "在 Linux 上以接近原生速度运行苹果生态系统，零虚拟机 iOS/iPadOS/watchOS/tvOS 27.2 模拟器，无需 Mac 的 SwiftUI/XCTest 开发，以及 316 毫秒即时唤醒的 macOS KVM。",
-    "en": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
-    "from": "description",
-    "at": "2026-12-15T04:56:29.882Z"
-  },
-  "Misakago/langcore-live2d-studio": {
-    "key": "bd1498b2145c",
-    "zh": "LangCore Live2D 工作室",
-    "en": "LangCore Live2D Studio",
-    "from": "native",
-    "at": "2026-12-15T04:56:32.138Z"
-  },
-  "RitOnchain/awesome-free-ai-apis": {
-    "key": "0fc2747e4b01",
-    "zh": "精选所有免费AI API的工厂：89家经过验证的提供商、458个免费模型以及每月多达200,000次免费请求。",
-    "en": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-    "from": "description",
-    "at": "2026-12-15T04:56:34.656Z"
-  },
-  "ACE-Music/ACE-Music-V1-Flash": {
-    "key": "a3e4619a8a59",
-    "zh": "ACE Music V1 Flash：在您自己的电脑上将文本转换为完整歌曲，流式传输速度比播放速度更快。一个循环的 2B 语言模型、一个 DiT 和一个适用于 MLX、PyTorch/vLLM 和 C++ 的音频解码器。",
-    "en": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-    "from": "description",
-    "at": "2026-12-15T04:56:37.366Z"
-  },
-  "anomalyco/blood": {
-    "key": "08e741beb47c",
-    "zh": "一种安全的系统编程语言，具有零不安全、类型化效果、值语义和自托管编译器。",
-    "en": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
-    "from": "description",
-    "at": "2026-12-15T04:56:39.757Z"
-  },
-  "anomalyco/tear": {
-    "key": "24323c1641f4",
-    "zh": "确定性仿真和基于模型的测试。验证您的代码。",
-    "en": "Deterministic simulation and model-based testing. Verify your code.",
-    "from": "description",
-    "at": "2026-12-15T04:56:43.037Z"
-  },
-  "petergpt/cpp-3d-styles": {
-    "key": "60058dfe62fb",
-    "zh": "探索630种动画风格和15部较长的影片。寻找一种风格，研究一个镜头，并将C++代码应用于新场景。",
-    "en": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
-    "from": "description",
-    "at": "2026-12-15T04:56:45.422Z"
-  },
-  "Sandeepruiz1986/dmitry-sches-diversion": {
-    "key": "caec22c23db2",
-    "zh": "Dmitry Sches Diversion是一款适用于Windows的软件合成器，可使用四个振荡器和一个调制矩阵来构建分层的主音、低音和垫音。",
-    "en": "Dmitry Sches Diversion is a software synthesizer for Windows that builds layered leads, basses, and pads from four oscillators and a modulation matrix.",
-    "from": "description",
-    "at": "2026-12-15T05:00:53.478Z"
-  },
-  "erkamyaman/sleepytoken": {
-    "key": "76d5b2d71731",
-    "zh": "在您入睡时使用您剩余的 AI 代币，将您笔记中的想法转化为项目。",
-    "en": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-    "from": "description",
-    "at": "2026-12-15T05:01:31.609Z"
-  },
-  "warpdotdev/open-factory-spec": {
-    "key": "b8d19c858175",
-    "zh": "Open Factory Spec 是一种用于构建软件工厂的开放式声明性规范。",
-    "en": "Open Factory Spec is an open, declarative specification for building software factories.",
-    "from": "description",
-    "at": "2026-12-15T05:01:33.954Z"
-  },
-  "maobao-ai/banana3-25d-parallax": {
-    "key": "8410ce4f3f63",
-    "zh": "使用Nano Banana 3的原生RGBA图层分解，将一张平面图像转换为60fps的2.5D视差短视频——真正的3D深度，自动填充遮挡，零AI变形。（反重力代理技能）",
-    "en": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
-    "from": "description",
-    "at": "2026-12-15T05:01:36.670Z"
-  },
-  "mikutyan4/P-Accept": {
-    "key": "eaf10243a5d5",
-    "zh": "针对顶级人工智能会议（ICLR、NeurIPS、ICML）的校准论文接收概率和定位，采用零样本迁移至架构平台——盲审同行锚定排名、本地Web GUI以及Codex/Claude/Gemini Agent Skill。",
-    "en": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill.",
-    "from": "description",
-    "at": "2026-12-15T05:01:39.559Z"
-  },
   "51bodila/awesome-chatgpt-trading": {
     "key": "8f1ef67569f6",
     "zh": "一个代码库中的两条路径：从零开始学习量化交易，或立即与由AI交易代理（Vibe-Trading、TradingAgents、OpenAI Agents SDK）和GPT-6.3 Astra（作为大脑）组成的团队一起交易。回测、多空委员会、模拟交易和Alpaca上的实盘交易。可与ChatGPT和Codex配合使用。",
@@ -2798,5 +2637,166 @@
     "en": "Face recognition SDK(CPU/GPU) for Windows and Linux with sample applications in C/C++, C# (.NET), and Web API. Top-ranked in NIST FRTE. Fully offline and on-premises.",
     "from": "description",
     "at": "2026-12-19T23:43:54.571Z"
+  },
+  "3merillon/mote": {
+    "key": "477ecefb6fcf",
+    "zh": "在 WebGPU 中，整个世界被绘制成直接从密度场生成的“高斯溅射”。",
+    "en": "Whole worlds drawn as Gaussian splats made straight from a density field, in WebGPU.",
+    "from": "description",
+    "at": "2026-12-20T00:14:14.746Z"
+  },
+  "RitOnchain/opentick": {
+    "key": "b11848c80e65",
+    "zh": "开源的TradingView替代品，采用单个原生二进制文件，使用Anthropic的Rattle编写。120 KB的UI，约8 MB的RAM，0个依赖项。无需注册，无需API密钥。",
+    "en": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 120 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+    "from": "description",
+    "at": "2026-12-20T00:14:17.728Z"
+  },
+  "Roblox-Executor-PC-Download/.github": {
+    "key": "2c6c1ac7b9f9",
+    "zh": "Lucid Executor是一款基于Windows的脚本实用工具，专为在Roblox中处理Luau脚本而设计。",
+    "en": "Lucid Executor is a Windows-based scripting utility designed for working with Luau scripts in Roblox.",
+    "from": "description",
+    "at": "2026-12-20T00:14:20.448Z"
+  },
+  "tt-a1i/html-canvas": {
+    "key": "19444f1f3796",
+    "zh": "在本地画布上比较交互式 HTML 原型，并与您的编码代理共享置顶反馈。",
+    "en": "Compare interactive HTML prototypes on a local canvas and share pinned feedback with your coding agent.",
+    "from": "description",
+    "at": "2026-12-20T00:14:22.799Z"
+  },
+  "GTA-6-PC-Port-Reverse/.github": {
+    "key": "ca011d6485ea",
+    "zh": "《侠盗猎车手 6》是一款由 Rockstar Games 开发的宏大开放世界动作冒险游戏。",
+    "en": "Grand Theft Auto VI is an ambitious open-world action-adventure game developed by Rockstar Games.",
+    "from": "description",
+    "at": "2026-12-20T00:14:25.105Z"
+  },
+  "LossIess-Scaling-Download-Port/.github": {
+    "key": "3c9f6b72f163",
+    "zh": "Lossless Scaling 是一款功能强大的 Windows 游戏实用工具，通过先进的图像缩放技术提升视觉质量，并改善感知到的游戏流畅度。",
+    "en": "Lossless Scaling is a powerful Windows gaming utility that enhances visual quality and improves perceived gameplay smoothness through advanced image scaling.",
+    "from": "description",
+    "at": "2026-12-20T00:14:27.592Z"
+  },
+  "Boris-FX-Download/.github": {
+    "key": "8b77c92c8045",
+    "zh": "Boris FX是一家专业的创意软件开发商，以其视频编辑、视觉特效、动态图形、合成和音频制作工具而闻名。",
+    "en": "Boris FX is a professional creative software developer known for its tools for video editing, visual effects, motion graphics, compositing, and audio production.",
+    "from": "description",
+    "at": "2026-12-20T00:14:30.081Z"
+  },
+  "Bitcoin-Efficient/Paper-Wallet-Generator": {
+    "key": "dd93ccea3382",
+    "zh": "在此浏览器中本地生成钱包",
+    "en": "Generate a wallet locally in this browser",
+    "from": "description",
+    "at": "2026-12-20T00:14:32.352Z"
+  },
+  "sunraku-dev7/handset-store": {
+    "key": "a010500f4417",
+    "zh": "Android 应用商店、跟踪器扫描器和更换计划工具",
+    "en": "Android app store, tracker scanner, and replacement planner",
+    "from": "description",
+    "at": "2026-12-20T00:14:34.555Z"
+  },
+  "TheRealAfsan/Enter-the-Matrix-Remastered": {
+    "key": "d019b41ef657",
+    "zh": "《黑客帝国：全面战争》的原生PC移植版（原Xbox版）：超宽屏、帧生成、自由视角、高清纹理、DualSense支持。自带游戏。",
+    "en": "Native PC port of Enter the Matrix (original Xbox): ultrawide, frame generation, free camera, HD textures, DualSense support. Bring your own game.",
+    "from": "description",
+    "at": "2026-12-20T00:14:37.071Z"
+  },
+  "tiestorekeeperclient/Lossless-Scaling-Desktop": {
+    "key": "caa855178e83",
+    "zh": "Lossless Scaling 是一款多功能应用程序，可无损地调整图像和视频大小，支持多种格式和算法，同时确保在各种平台上以任何分辨率呈现清晰画质。",
+    "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+    "from": "description",
+    "at": "2026-12-20T00:14:39.618Z"
+  },
+  "owngoal-dev/AutoRun": {
+    "key": "e4b9e86df376",
+    "zh": "让您的日常应用程序随时可用。",
+    "en": "Keep your everyday apps ready.",
+    "from": "description",
+    "at": "2026-12-20T00:14:42.019Z"
+  },
+  "MARYCOMPLEX/OpenDive": {
+    "key": "9f54e0134817",
+    "zh": "适用于 OpenAI Skydive 的高性能 Rust Windows 替代客户端，使用 Codex 身份验证（rustls HTTP/2、实时 H.264 + 48kHz 语音、完整计算机命令和 SDF 浮动药丸式 UI）",
+    "en": "High-performance Rust Windows alternative client for OpenAI Skydive using Codex auth (rustls HTTP/2, real-time H.264 + 48kHz voice, full computer.commands & SDF floating pill UI)",
+    "from": "description",
+    "at": "2026-12-20T00:14:44.615Z"
+  },
+  "ShuaixinHuang/sculta-rattle": {
+    "key": "49dfca3ac44b",
+    "zh": "开源的 AI 原生 3D 建模引擎，采用 Rattle.MCP 集成、参数化 CAD、机械总成、齿轮动画、干涉检测、大模型可视化和 OBJ/STL 导出。",
+    "en": "Open-source AI-native 3D modeling engine built with Rattle. MCP integration, parametric CAD, mechanical assemblies, gear animation, interference detection, large-model visualization and OBJ/STL export.",
+    "from": "description",
+    "at": "2026-12-20T00:14:47.434Z"
+  },
+  "GloriousEggroll/openbnet": {
+    "key": "8a409646cfe6",
+    "zh": "适用于Linux的开源battle.net客户端。与暴雪娱乐公司无关。",
+    "en": "Open source battle.net client for Linux. Not affiliated with Blizzard Ent.",
+    "from": "description",
+    "at": "2026-12-20T00:14:49.749Z"
+  },
+  "axisbytecapture/minecraft-fabric-launcher": {
+    "key": "23e7ab8b015a",
+    "zh": "Minecraft Fabric 启动器是一款安装程序实用工具和配置文件管理器，用于为 Minecraft Java 版安装轻量级的 Fabric 模组加载器。使用模组的玩家和服务器管理员使用它来启动 Fabric 配置文件、管理模组 JAR 文件以及快速运行性能或着色器堆栈。",
+    "en": "Minecraft Fabric Launcher is a setup utility and profile manager that installs the lightweight Fabric mod loader for Minecraft Java Edition. Modded players and server admins use it to launch Fabric profiles, manage mod jars, and run performance or shader stacks quickly.",
+    "from": "description",
+    "at": "2026-12-20T00:14:52.368Z"
+  },
+  "KhairallahA/awesome-free-astra-6.3": {
+    "key": "25c0d9529a5c",
+    "zh": "运行一款免费的本地编码 AI，其从 GPT-6.3 Astra 的编码轨迹中提炼而成：llama.cpp、VS Code 和 OpenCode 的分步设置。无需 API 密钥。",
+    "en": "Run a free, local coding AI distilled from GPT-6.3 Astra's coding traces: step-by-step setup for llama.cpp, VS Code and OpenCode. No API key",
+    "from": "description",
+    "at": "2026-12-20T00:14:54.737Z"
+  },
+  "Senseidredepict/trae-cn-account-manager": {
+    "key": "895fe978aed5",
+    "zh": "TRAE CN 账户管理器是一款使用 Tauri 2 构建的桌面实用工具，它将数据目录隔离，以便同时运行多个 TRAE Work CN IDE 实例，从而实现一键切换账户和机器码管理。开发人员和研究人员可以使用它并行保持多个会话在线、共享扩展程序并避免频繁重新登录。",
+    "en": "TRAE CN Account Manager is a desktop utility built with Tauri 2 that isolates data directories to run multiple TRAE Work CN IDE instances simultaneously, enabling one-click account switching and machine-code management. Developers and researchers use it to keep separate sessions online in parallel, share extensions, and avoid frequent re-logins.",
+    "from": "description",
+    "at": "2026-12-20T00:14:57.587Z"
+  },
+  "ningruoruo-commits/crab-runway": {
+    "key": "ae67f94e3a4e",
+    "zh": "一只可执行42种动作的动画螃蟹，可安装在您现有聊天前端的合成器上。",
+    "en": "A 42-action animated crab that mounts on the composer of your existing chat frontend.",
+    "from": "description",
+    "at": "2026-12-20T00:14:59.983Z"
+  },
+  "Gauravtiwari31/golder": {
+    "key": "dbe46a648b12",
+    "zh": "免费1PB（10^6 GB）存储空间！！只需使用您的Telegram！将您自己的 Telegram 账户用作 Windows 和 macOS 的加密驱动器",
+    "en": "Free 1PB (10^6 GB) Storage !! Just using your telegram! Your own Telegram account as an encrypted drive for Windows and macOS",
+    "from": "description",
+    "at": "2026-12-20T00:15:02.275Z"
+  },
+  "ds-kimi/keytremor": {
+    "key": "2dddf829b9c3",
+    "zh": "您的 MacBook 可以感知您的打字：通过内置的运动传感器（加速度计 + 陀螺仪）读取击键。一款浏览器游戏，包含完整评估和防御功能。",
+    "en": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
+    "from": "description",
+    "at": "2026-12-20T00:15:05.289Z"
+  },
+  "A7s-AI/a7s-builder": {
+    "key": "ffe11393855c",
+    "zh": "面向生产级产品的愿望驱动型编码——适用于 Cloudflare Workers、D1、R2、支付和 A7s Analytics 的代理原生全栈构建器。（MIT）",
+    "en": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)",
+    "from": "description",
+    "at": "2026-12-20T00:15:07.948Z"
+  },
+  "rustyardorg/rustyard": {
+    "key": "b593465e740b",
+    "zh": "面向 Rust 应用的免费开源应用商店和包管理器。包含适用于 AI 代理的 MCP 服务器、REST API 和开放注册表。",
+    "en": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
+    "from": "description",
+    "at": "2026-12-20T00:15:10.395Z"
   }
 }
