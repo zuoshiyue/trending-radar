@@ -1,11 +1,4 @@
 {
-  "Genymobile/scrcpy": {
-    "key": "4cb1ab0751c7",
-    "zh": "显示和控制您的 Android 设备",
-    "en": "Display and control your Android device",
-    "from": "description",
-    "at": "2026-12-15T05:17:21.162Z"
-  },
   "magnitudedev/magnitude": {
     "key": "a03a83dd906c",
     "zh": "开源推理引擎，可将模型分布在 GPU、RAM 和 SSD 上，以便它们在日常 Mac 和 PC 上运行。适用于 Apple Silicon、NVIDIA、AMD、Intel 或仅 CPU。",
@@ -2798,5 +2791,12 @@
     "en": "Grand Theft Auto VI is an ambitious open-world action-adventure game developed by Rockstar Games.",
     "from": "description",
     "at": "2026-12-20T15:01:35.605Z"
+  },
+  "IbraDecode/unwhats": {
+    "key": "270a66138c6f",
+    "zh": "一个基于Rust的自托管通信基础设施平台，具备统一的SDK、消息传送API、自动化、AI集成和企业级可扩展性。",
+    "en": "A Rust-native, self-hosted communication infrastructure platform with unified SDKs, messaging APIs, automation, AI integration, and enterprise-grade extensibility.",
+    "from": "description",
+    "at": "2026-12-20T17:31:16.766Z"
   }
 }
