@@ -300,20 +300,6 @@
     "from": "description",
     "at": "2026-12-15T05:17:47.356Z"
   },
-  "wrong-nebula/sculta": {
-    "key": "4adad22dc152",
-    "zh": "一款 1.2 MB 的纯 Rust 3D 建模引擎，适用于 AI 代理，是无界面 Blender 的独立替代方案：B-rep 建模、CLI 和 MCP 服务器",
-    "en": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-    "from": "description",
-    "at": "2026-12-15T05:02:06.357Z"
-  },
-  "larpcity/larp": {
-    "key": "5ecf3781778a",
-    "zh": "LarpCity主存储库。",
-    "en": "LarpCity main repository.",
-    "from": "description",
-    "at": "2026-12-15T05:02:08.582Z"
-  },
   "erkamyaman/rust-anything": {
     "key": "3c1254aec907",
     "zh": "使用 Rust 逐一重写您的应用程序，每一步都与原版进行比对。支持 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin、PowerShell 和 Swift。",
@@ -2798,5 +2784,19 @@
     "en": "Persistent mode plugin for Oh My Pi (OMP): multi-round execution with parallel read-only specialists, independent review, interruptible waits, and budget controls.",
     "from": "description",
     "at": "2026-12-20T07:04:45.992Z"
+  },
+  "outsidejaguarhope/Claude-Code-73-agents": {
+    "key": "cc1fd50cb3c7",
+    "zh": "73 个专业的 Claude Code 代理，其工作方式就像一个完整的开发团队——产品经理、架构师、前端/后端、QA、DevOps——并进行交叉评审，以便一个代理能够纠正另一个代理的错误。免费，适用于网站、应用程序、API 和机器人。",
+    "en": "73 specialized Claude Code agents that work like a full dev team — PM, architects, frontend/backend, QA, DevOps — with cross-review so one agent fixes another's mistakes. Free, for websites, apps, APIs and bots",
+    "from": "description",
+    "at": "2026-12-20T08:04:55.238Z"
+  },
+  "mihawk-99/PS5_Mariachii": {
+    "key": "8e9a86fd7596",
+    "zh": "为PS5从头开始打造的独立NX2模拟器。并非Lichii或任何Yuzu衍生项目的分支。",
+    "en": "Independent NX2 emulator built from scratch for PS5. NOT a fork of Lichii or any Yuzu-derived project.",
+    "from": "description",
+    "at": "2026-12-20T08:04:57.884Z"
   }
 }
