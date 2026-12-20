@@ -307,68 +307,12 @@
     "from": "description",
     "at": "2026-12-15T11:05:53.100Z"
   },
-  "firecrawl/firecrawl": {
-    "key": "78be487a730c",
-    "zh": "Firecrawl 是一种知识基础设施，旨在让您的代理更智能。它将您的代理连接到网络，并连接到我们的全方位知识库 Alexandria。",
-    "en": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-    "from": "description",
-    "at": "2026-12-15T05:03:50.550Z"
-  },
-  "yt-dlp/yt-dlp": {
-    "key": "a9812cc8cb21",
-    "zh": "功能丰富的命令行音频/视频下载器",
-    "en": "A feature-rich command-line audio/video downloader",
-    "from": "description",
-    "at": "2026-12-15T05:03:53.125Z"
-  },
-  "n8n-io/n8n": {
-    "key": "5930308b3e42",
-    "zh": "具备原生人工智能功能的公平代码工作流自动化平台。将可视化构建与自定义代码相结合，可自托管或云托管，提供 400 多种集成。",
-    "en": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-    "from": "description",
-    "at": "2026-12-15T05:03:56.322Z"
-  },
-  "ossu/computer-science": {
-    "key": "9e9c2b5a0bf7",
-    "zh": "🎓 计算机科学自学成才的免费之路！",
-    "en": "🎓 Path to a free self-taught education in Computer Science!",
-    "from": "description",
-    "at": "2026-12-15T05:03:59.197Z"
-  },
   "DietrichGebert/ponytail": {
     "key": "bfe92bdbc2b5",
     "zh": "让你的人工智能代理像房间里最懒的高级开发人员一样思考。最好的代码是你从未编写过的代码。",
     "en": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
     "from": "description",
     "at": "2026-12-15T11:05:58.184Z"
-  },
-  "microsoft/markitdown": {
-    "key": "c4b38bf05417",
-    "zh": "用于将文件和办公文档转换为 Markdown 的 Python 工具。",
-    "en": "Python tool for converting files and office documents to Markdown.",
-    "from": "description",
-    "at": "2026-12-15T05:04:04.131Z"
-  },
-  "tensorflow/tensorflow": {
-    "key": "5a8acd8c436b",
-    "zh": "面向所有人的开源机器学习框架",
-    "en": "An Open Source Machine Learning Framework for Everyone",
-    "from": "description",
-    "at": "2026-12-15T05:04:07.005Z"
-  },
-  "avelino/awesome-go": {
-    "key": "e0d7093e6166",
-    "zh": "精选的优秀 Go 框架、库和软件列表",
-    "en": "A curated list of awesome Go frameworks, libraries and software",
-    "from": "description",
-    "at": "2026-12-15T05:04:11.133Z"
-  },
-  "microsoft/vscode": {
-    "key": "423f1f3d80c4",
-    "zh": "Visual Studio Code",
-    "en": "Visual Studio Code",
-    "from": "description",
-    "at": "2026-12-15T05:04:13.981Z"
   },
   "ultraworkers/claw-code": {
     "key": "ab37cde37c7b",
@@ -2798,5 +2742,61 @@
     "en": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
     "from": "description",
     "at": "2026-12-20T13:51:33.924Z"
+  },
+  "awesome-selfhosted/awesome-selfhosted": {
+    "key": "470cdafe29dc",
+    "zh": "可托管在您自己的服务器上的自由软件网络服务和Web应用程序列表",
+    "en": "A list of Free Software network services and web applications which can be hosted on your own servers",
+    "from": "description",
+    "at": "2026-12-20T14:01:26.346Z"
+  },
+  "vinta/awesome-python": {
+    "key": "f1e429cec358",
+    "zh": "这份权威清单将回答“我想在Python中做X，我应该使用哪种工具？”的问题。",
+    "en": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
+    "from": "description",
+    "at": "2026-12-20T14:01:28.961Z"
+  },
+  "affaan-m/ECC": {
+    "key": "6954833f64d0",
+    "zh": "代理程序性能优化系统。针对 Claude Code、Codex、Opencode、Cursor 等的技能、直觉、记忆、安全性和“研究先行”开发。",
+    "en": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+    "from": "description",
+    "at": "2026-12-20T14:01:31.758Z"
+  },
+  "deepseek-ai/deepseek-harness": {
+    "key": "64d8e34caf29",
+    "zh": "DeepSeek Harness：一切皆插件。",
+    "en": "DeepSeek Harness: Everything is a Plugin.",
+    "from": "description",
+    "at": "2026-12-20T14:01:34.082Z"
+  },
+  "practical-tutorials/project-based-learning": {
+    "key": "251ef8c33ebf",
+    "zh": "精选的项目式教程列表",
+    "en": "Curated list of project-based tutorials",
+    "from": "description",
+    "at": "2026-12-20T14:01:36.384Z"
+  },
+  "torvalds/linux": {
+    "key": "7a3b0e67f627",
+    "zh": "Linux 内核源代码树",
+    "en": "Linux kernel source tree",
+    "from": "description",
+    "at": "2026-12-20T14:01:38.595Z"
+  },
+  "react/react": {
+    "key": "334e931590d9",
+    "zh": "用于 Web 和原生用户界面的库。",
+    "en": "The library for web and native user interfaces.",
+    "from": "description",
+    "at": "2026-12-20T14:01:40.948Z"
+  },
+  "anomalyco/opencode": {
+    "key": "a7c63a3ac309",
+    "zh": "开源编码代理。",
+    "en": "The open source coding agent.",
+    "from": "description",
+    "at": "2026-12-20T14:01:43.155Z"
   }
 }
