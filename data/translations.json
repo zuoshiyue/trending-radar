@@ -300,13 +300,6 @@
     "from": "description",
     "at": "2026-12-15T05:17:47.356Z"
   },
-  "O2eg/prompt-and-agent-engineering": {
-    "key": "db0f54cf86ee",
-    "zh": "这是一份关于提示工程和智能体软件开发的实用指南，内容涵盖从撰写和评估提示到使用规范、项目说明和代码评审来指导编码智能体的方方面面。",
-    "en": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
-    "from": "description",
-    "at": "2026-12-15T05:02:03.929Z"
-  },
   "wrong-nebula/sculta": {
     "key": "4adad22dc152",
     "zh": "一款 1.2 MB 的纯 Rust 3D 建模引擎，适用于 AI 代理，是无界面 Blender 的独立替代方案：B-rep 建模、CLI 和 MCP 服务器",
@@ -2798,5 +2791,12 @@
     "en": "AArch64 type 1 hypervisor with stage 2 isolation and capability gated VMs",
     "from": "description",
     "at": "2026-12-20T06:49:45.856Z"
+  },
+  "MiaAI-Lab/omp-persistent-mode": {
+    "key": "4806fac3aa65",
+    "zh": "适用于 Oh My Pi (OMP) 的持久模式插件：多轮执行，配备并行只读专家、独立审核、可中断等待和预算控制。",
+    "en": "Persistent mode plugin for Oh My Pi (OMP): multi-round execution with parallel read-only specialists, independent review, interruptible waits, and budget controls.",
+    "from": "description",
+    "at": "2026-12-20T07:04:45.992Z"
   }
 }
