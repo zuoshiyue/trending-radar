@@ -1,18 +1,4 @@
 {
-  "jesdga95/basalt": {
-    "key": "6b2f93be8107",
-    "zh": "针对 NVIDIA Blackwell 优化的本地推理引擎",
-    "en": "Local inference engine optimized for NVIDIA Blackwell",
-    "from": "description",
-    "at": "2026-12-15T05:17:25.895Z"
-  },
-  "koala73/worldmonitor": {
-    "key": "fe9324e726d1",
-    "zh": "开源实时全球情报仪表板、REST API 和 MCP 服务器 — 实时地缘政治、冲突、运输瓶颈、市场和国家风险。",
-    "en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-    "from": "description",
-    "at": "2026-12-15T05:17:27.527Z"
-  },
   "stablyai/orca": {
     "key": "0c627aabcd3a",
     "zh": "Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远程运行时使用。",
@@ -2798,5 +2784,19 @@
     "en": "Direct subscription cancellation URLs, hidden downgrade flows & billing support scripts across 50+ US/UK/AU services (no dark-pattern mazes).",
     "from": "description",
     "at": "2026-12-20T19:16:33.823Z"
+  },
+  "BitterSecurity/Decepticon": {
+    "key": "67acb3c9faed",
+    "zh": "用于红队的自主黑客代理",
+    "en": "Autonomous Hacking Agent for Red Team",
+    "from": "description",
+    "at": "2026-12-20T19:32:06.582Z"
+  },
+  "ChipBeeRegister/Lossless-Scaling-2026": {
+    "key": "caa855178e83",
+    "zh": "Lossless Scaling是一款多功能应用程序，可无损地调整图像和视频大小，支持多种格式和算法，同时确保在所有平台上以任何分辨率保持清晰度。",
+    "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+    "from": "description",
+    "at": "2026-12-20T19:32:23.835Z"
   }
 }
