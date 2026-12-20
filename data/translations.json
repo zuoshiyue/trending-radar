@@ -300,20 +300,6 @@
     "from": "description",
     "at": "2026-12-15T05:17:47.356Z"
   },
-  "gary23w/f-ck_data_brokers": {
-    "key": "93dca0a35cfb",
-    "zh": "f*ck_data_brokers.py 是一款免费的开源 Python 脚本，可代您向数据经纪商发送退出和删除请求。",
-    "en": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-    "from": "description",
-    "at": "2026-12-15T05:02:29.450Z"
-  },
-  "EL4CTEO/fast-anything": {
-    "key": "c59b349f1520",
-    "zh": "解决5%的缓慢问题。向它发出感觉缓慢的命令：它会分析运行情况，在私有副本中尝试更改，并证明节省的时间，同时提供差异和内存成本。CLI、MCP服务器和用于编码代理的插件。",
-    "en": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
-    "from": "description",
-    "at": "2026-12-15T05:02:32.255Z"
-  },
   "krisgfx9/Wireless-Device-Battery-Monitor": {
     "key": "0d9c961dd35d",
     "zh": "在 Windows 10/11 任务栏上显示无线鼠标、耳机（含麦克风）、键盘和控制器的电量。轻量级托盘应用程序，无需供应商软件。支持罗技、雷蛇、赛睿、海盗船、HyperX、Glorious、PS4/PS5 DualSense、Xbox 和蓝牙设备。",
@@ -2798,5 +2784,19 @@
     "en": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
     "from": "description",
     "at": "2026-12-20T09:50:12.211Z"
+  },
+  "noclipepe/poseidons-kiss": {
+    "key": "2de6cd2d6ad1",
+    "zh": "马桶形状是否可以防止溅水？一项针对54种马桶造型的探索性二维流体模拟，共进行了888次模拟。",
+    "en": "Can toilet bowl geometry prevent splashback? An exploratory 2D fluid simulation across 54 bowl designs and 888 simulation runs.",
+    "from": "description",
+    "at": "2026-12-20T10:05:11.276Z"
+  },
+  "alesha-pro/llm.asm": {
+    "key": "2cb59ebbbbb7",
+    "zh": "超越Linux、CUDA和操作系统：裸机UEFI Ring-0自进化AI操作系统，在单块RTX 3090上运行Qwen4-35B-A3B，采用纯x86-64 NASM和SM86 SASS（150个token/秒，22 GB VRAM中64K上下文，Tiny C +热重载）。",
+    "en": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+    "from": "description",
+    "at": "2026-12-20T10:05:14.898Z"
   }
 }
