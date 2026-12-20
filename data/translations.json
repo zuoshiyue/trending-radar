@@ -1,11 +1,4 @@
 {
-  "RinDig/icm-architect": {
-    "key": "532a40f46237",
-    "zh": "代理技能：将任何流程、想法或问题设计到 ICM 工作区（文件夹结构作为代理架构），或将现有文件夹重组为一个",
-    "en": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-    "from": "description",
-    "at": "2026-12-15T05:17:24.180Z"
-  },
   "BitterSecurity/Decepticon": {
     "key": "67acb3c9faed",
     "zh": "红队自主黑客代理",
@@ -2798,5 +2791,12 @@
     "en": "Grand Theft Auto VI takes players to the vibrant state of Leonida, featuring the iconic Vice City and a vast open world filled with dynamic environments, criminal activities, and memorable characters.",
     "from": "description",
     "at": "2026-12-20T18:01:24.509Z"
+  },
+  "magnitudedev/magnitude": {
+    "key": "a03a83dd906c",
+    "zh": "开源推理引擎，可将模型分布到您的 GPU、RAM 和 SSD 上，以便在日常使用的 Mac 和 PC 上运行。适用于 Apple Silicon、NVIDIA、AMD、Intel 或仅使用 CPU。",
+    "en": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+    "from": "description",
+    "at": "2026-12-20T18:16:14.411Z"
   }
 }
