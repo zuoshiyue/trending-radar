@@ -300,13 +300,6 @@
     "from": "description",
     "at": "2026-12-15T05:17:47.356Z"
   },
-  "weightspacelabs/theta": {
-    "key": "369a41a4b438",
-    "zh": "Theta - 神经网络的基础模型",
-    "en": "Theta - a foundation model of neural networks",
-    "from": "description",
-    "at": "2026-12-15T05:01:58.558Z"
-  },
   "seek0999v2/Polaris": {
     "key": "367077873ef4",
     "zh": "适用于Windows的免费《堡垒之夜》伴侣应用：今日商城、所有宝箱和NPC的地图、精灵、无限几率和补丁更新，均从游戏文件中读取。无需登录。",
@@ -2798,5 +2791,12 @@
     "en": "Curated list of awesome Claude trading resources.",
     "from": "description",
     "at": "2026-12-20T00:44:17.779Z"
+  },
+  "sfumato-ai/git-outta-here-claude": {
+    "key": "8cfba38df34b",
+    "zh": "一种 GitHub Action，用于阻止在拉取请求、提交和添加的代码中明确提及 Claude 和 Anthropic。",
+    "en": "A GitHub Action that blocks explicit Claude and Anthropic attribution in pull requests, commits and added code.",
+    "from": "description",
+    "at": "2026-12-20T04:29:03.391Z"
   }
 }
