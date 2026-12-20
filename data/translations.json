@@ -1,11 +1,4 @@
 {
-  "stablyai/orca": {
-    "key": "0c627aabcd3a",
-    "zh": "Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远程运行时使用。",
-    "en": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-    "from": "description",
-    "at": "2026-12-15T05:17:28.201Z"
-  },
   "Niko1221/Strata": {
     "key": "d538cc31fc6e",
     "zh": "任何消费类硬件上的大人工智能模型：适用于 Windows / Linux / Mac 的一键安装。Strata 推理引擎支持所有 Intel、AMD、Nvidia 和 Apple 硬件。",
@@ -2798,5 +2791,12 @@
     "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
     "from": "description",
     "at": "2026-12-20T19:32:23.835Z"
+  },
+  "sai2fast/zword": {
+    "key": "f499d8d9cb73",
+    "zh": "专为 AI 代理构建的逆向工程引擎。在几秒钟内反编译整个二进制文件；每个答案都以原始字节为依据。",
+    "en": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+    "from": "description",
+    "at": "2026-12-20T21:47:40.734Z"
   }
 }
