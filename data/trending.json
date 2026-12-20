@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T15:27:49.779Z",
+  "generatedAt": "2026-12-20T15:31:30.381Z",
   "source": "https://github.com/trending",
   "windows": {
     "daily": [
@@ -11,8 +11,8 @@
         "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 3721,
-        "forks": 347,
+        "stars": 3723,
+        "forks": 349,
         "periodStars": 1241,
         "topics": [
           "3dmm",
@@ -42,7 +42,7 @@
         "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "stars": 649,
+        "stars": 651,
         "forks": 299,
         "periodStars": 326,
         "topics": [
@@ -86,7 +86,7 @@
         "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 6280,
+        "stars": 6287,
         "forks": 414,
         "periodStars": 1368,
         "topics": [
@@ -119,7 +119,7 @@
         "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 23194,
+        "stars": 23195,
         "forks": 2057,
         "periodStars": 94,
         "topics": [
@@ -152,7 +152,7 @@
         "language": "Rust",
         "languageColor": "#dea584",
         "stars": 22906,
-        "forks": 2710,
+        "forks": 2709,
         "periodStars": 180,
         "topics": [
           "ai",
@@ -190,7 +190,7 @@
         "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
         "language": "C",
         "languageColor": "#555555",
-        "stars": 24976,
+        "stars": 24977,
         "forks": 2455,
         "periodStars": 202,
         "topics": [],
@@ -216,8 +216,8 @@
         "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 52535,
-        "forks": 7628,
+        "stars": 52539,
+        "forks": 7629,
         "periodStars": 613,
         "topics": [
           "agent-skills",
@@ -263,7 +263,7 @@
         "description": "",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 30647,
+        "stars": 30650,
         "forks": 3061,
         "periodStars": 357,
         "topics": [],
@@ -322,7 +322,7 @@
         "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
         "language": "Rust",
         "languageColor": "#dea584",
-        "stars": 11434,
+        "stars": 11439,
         "forks": 918,
         "periodStars": 532,
         "topics": [
@@ -362,7 +362,7 @@
         "description": "High performance self-hosted photo and video management solution.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 122702,
+        "stars": 122704,
         "forks": 7973,
         "periodStars": 684,
         "topics": [
@@ -405,8 +405,8 @@
         "description": "The #1 Open Source Pentest Harness",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 2524,
-        "forks": 486,
+        "stars": 2529,
+        "forks": 489,
         "periodStars": 512,
         "topics": [
           "agents",
@@ -440,7 +440,7 @@
         "description": "Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.",
         "language": "Assembly",
         "languageColor": "#6E4C13",
-        "stars": 866,
+        "stars": 868,
         "forks": 174,
         "periodStars": 42,
         "topics": [
@@ -471,7 +471,7 @@
         "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 130936,
+        "stars": 130946,
         "forks": 14772,
         "periodStars": 656,
         "topics": [
@@ -584,7 +584,7 @@
         "description": "from vibe coding to agentic engineering - practice makes claude perfect",
         "language": "HTML",
         "languageColor": "#e34c26",
-        "stars": 74283,
+        "stars": 74284,
         "forks": 7200,
         "periodStars": 4166,
         "topics": [
@@ -631,7 +631,7 @@
         "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 20709,
+        "stars": 20710,
         "forks": 2102,
         "periodStars": 11441,
         "topics": [],
@@ -657,7 +657,7 @@
         "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
         "language": "Rust",
         "languageColor": "#dea584",
-        "stars": 28698,
+        "stars": 28704,
         "forks": 956,
         "periodStars": 11610,
         "topics": [
@@ -691,7 +691,7 @@
         "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 6280,
+        "stars": 6287,
         "forks": 414,
         "periodStars": 1368,
         "topics": [
@@ -724,7 +724,7 @@
         "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "stars": 43099,
+        "stars": 43100,
         "forks": 2840,
         "periodStars": 5515,
         "topics": [
@@ -816,7 +816,7 @@
         "description": "Skills for the Gemini API, SDK and model/agent interactions",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 7385,
+        "stars": 7386,
         "forks": 734,
         "periodStars": 1508,
         "topics": [
@@ -846,7 +846,7 @@
         "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
         "language": "Rust",
         "languageColor": "#dea584",
-        "stars": 23205,
+        "stars": 23208,
         "forks": 1951,
         "periodStars": 4755,
         "topics": [],
@@ -872,7 +872,7 @@
         "description": "The agent that grows with you",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 274764,
+        "stars": 274765,
         "forks": 62786,
         "periodStars": 3944,
         "topics": [
@@ -912,7 +912,7 @@
         "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 26241,
+        "stars": 26243,
         "forks": 2452,
         "periodStars": 2531,
         "topics": [
@@ -959,7 +959,7 @@
         "description": "Kronos: A Foundation Model for the Language of Financial Markets",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 50364,
+        "stars": 50365,
         "forks": 8267,
         "periodStars": 1443,
         "topics": [],
@@ -985,7 +985,7 @@
         "description": "Skills for Real Engineers. Straight from my .agents directory.",
         "language": "Shell",
         "languageColor": "#89e051",
-        "stars": 353599,
+        "stars": 353603,
         "forks": 29969,
         "periodStars": 7742,
         "topics": [],
@@ -1011,8 +1011,8 @@
         "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 198287,
-        "forks": 12827,
+        "stars": 198296,
+        "forks": 12830,
         "periodStars": 19157,
         "topics": [
           "ade",
@@ -1040,7 +1040,7 @@
         "homepage": "https://orca.dev",
         "defaultBranch": "main",
         "avatarUrl": "https://avatars.githubusercontent.com/u/127256420?v=4",
-        "openIssues": 14992,
+        "openIssues": 14995,
         "watchers": 221,
         "pushedAt": "2026-12-20T15:25:50Z",
         "createdAt": "2026-03-17T03:28:57Z",
@@ -1060,8 +1060,8 @@
         "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
         "language": "Go",
         "languageColor": "#00ADD8",
-        "stars": 47365,
-        "forks": 17073,
+        "stars": 47368,
+        "forks": 17074,
         "periodStars": 36442,
         "topics": [
           "ai",
@@ -1176,7 +1176,7 @@
         "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 86071,
+        "stars": 86075,
         "forks": 7807,
         "periodStars": 15712,
         "topics": [
@@ -1223,8 +1223,8 @@
         "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 198287,
-        "forks": 12827,
+        "stars": 198296,
+        "forks": 12830,
         "periodStars": 19157,
         "topics": [
           "ade",
@@ -1252,7 +1252,7 @@
         "homepage": "https://orca.dev",
         "defaultBranch": "main",
         "avatarUrl": "https://avatars.githubusercontent.com/u/127256420?v=4",
-        "openIssues": 14992,
+        "openIssues": 14995,
         "watchers": 221,
         "pushedAt": "2026-12-20T15:25:50Z",
         "createdAt": "2026-03-17T03:28:57Z",
@@ -1270,8 +1270,8 @@
         "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 48480,
-        "forks": 10650,
+        "stars": 48485,
+        "forks": 10651,
         "periodStars": 6031,
         "topics": [
           "abliteration",
@@ -1304,7 +1304,7 @@
         "description": "The best way to control Claude Code, Codex and more from any computer or phone",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 106311,
+        "stars": 106313,
         "forks": 17765,
         "periodStars": 40427,
         "topics": [
@@ -1321,7 +1321,7 @@
         "homepage": "https://t3.codes",
         "defaultBranch": "main",
         "avatarUrl": "https://avatars.githubusercontent.com/u/89191727?v=4",
-        "openIssues": 5449,
+        "openIssues": 5451,
         "watchers": 156,
         "pushedAt": "2026-12-20T15:26:49Z",
         "createdAt": "2026-02-08T23:46:22Z",
@@ -1365,8 +1365,8 @@
         "description": "Cursor plugin specification and official plugins",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 26587,
-        "forks": 3043,
+        "stars": 26590,
+        "forks": 3044,
         "periodStars": 9069,
         "topics": [],
         "license": "",
@@ -1417,7 +1417,7 @@
         "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
         "language": "",
         "languageColor": "",
-        "stars": 143139,
+        "stars": 143143,
         "forks": 15417,
         "periodStars": 14999,
         "topics": [
@@ -1453,7 +1453,7 @@
         "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "stars": 43099,
+        "stars": 43100,
         "forks": 2840,
         "periodStars": 5515,
         "topics": [
@@ -1528,7 +1528,7 @@
         "description": "An agentic skills framework & software development methodology that works.",
         "language": "Shell",
         "languageColor": "#89e051",
-        "stars": 341167,
+        "stars": 341169,
         "forks": 30354,
         "periodStars": 21910,
         "topics": [
@@ -1563,7 +1563,7 @@
         "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
         "language": "HTML",
         "languageColor": "#e34c26",
-        "stars": 11529,
+        "stars": 11530,
         "forks": 1285,
         "periodStars": 3233,
         "topics": [],
@@ -1618,7 +1618,7 @@
         "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 18044,
+        "stars": 18049,
         "forks": 1374,
         "periodStars": 9770,
         "topics": [
@@ -3661,5 +3661,5 @@
       "from": "description"
     }
   },
-  "translatedAt": "2026-12-20T15:28:08.769Z"
+  "translatedAt": "2026-12-20T15:31:49.105Z"
 }
