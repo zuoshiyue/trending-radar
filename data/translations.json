@@ -300,13 +300,6 @@
     "from": "description",
     "at": "2026-12-15T05:17:47.356Z"
   },
-  "seek0999v2/Polaris": {
-    "key": "367077873ef4",
-    "zh": "适用于Windows的免费《堡垒之夜》伴侣应用：今日商城、所有宝箱和NPC的地图、精灵、无限几率和补丁更新，均从游戏文件中读取。无需登录。",
-    "en": "Free Fortnite companion app for Windows: today's item shop, a map of every chest and NPC, sprites, Infinite odds and patch changes read from the game files. No sign-in needed.",
-    "from": "description",
-    "at": "2026-12-15T05:02:01.279Z"
-  },
   "O2eg/prompt-and-agent-engineering": {
     "key": "db0f54cf86ee",
     "zh": "这是一份关于提示工程和智能体软件开发的实用指南，内容涵盖从撰写和评估提示到使用规范、项目说明和代码评审来指导编码智能体的方方面面。",
@@ -2798,5 +2791,12 @@
     "en": "A GitHub Action that blocks explicit Claude and Anthropic attribution in pull requests, commits and added code.",
     "from": "description",
     "at": "2026-12-20T04:29:03.391Z"
+  },
+  "eluyyy/pklite": {
+    "key": "da30503f2864",
+    "zh": "具有第 2 级隔离和功能门控虚拟机的 AArch64 1 型虚拟机管理程序",
+    "en": "AArch64 type 1 hypervisor with stage 2 isolation and capability gated VMs",
+    "from": "description",
+    "at": "2026-12-20T06:49:45.856Z"
   }
 }
