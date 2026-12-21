@@ -6,27 +6,6 @@
     "from": "description",
     "at": "2026-12-20T22:47:44.484Z"
   },
-  "zicojiao/opendive": {
-    "key": "5795e77d8d7e",
-    "zh": "打造适用于 macOS 的 OpenAI Skydive 开源替代方案。",
-    "en": "Building an open-source alternative to OpenAI Skydive for macOS.",
-    "from": "description",
-    "at": "2026-12-16T00:21:21.518Z"
-  },
-  "gready-job/gready-documentation": {
-    "key": "a1c180ed8a58",
-    "zh": "Gready.io — 搭载人工智能招聘工具的IT和数字岗位聚合平台。公开文档（俄语/英语）：https://docs.gready.io/",
-    "en": "Gready.io — IT and Digital job aggregator with an AI recruiter. Public documentation (RU/EN): https://docs.gready.io/",
-    "from": "description",
-    "at": "2026-12-16T00:21:23.819Z"
-  },
-  "anomalyco/thorn": {
-    "key": "387b1b1a1747",
-    "zh": "一个使用JavaScript配方、用Blood编写的包管理器和构建系统",
-    "en": "a package manager and build system with JavaScript recipes, written in Blood",
-    "from": "description",
-    "at": "2026-12-16T00:21:26.127Z"
-  },
   "Valen-Team/open-skydive": {
     "key": "3d4ddb32a5f7",
     "zh": "适用于 macOS、Windows 和 Linux 的 OpenAI Skydive 开源跨平台替代方案。使用本地 ASR、OCR 和点击批准功能，通过语音或文本来操控桌面并添加注释。",
@@ -2798,5 +2777,26 @@
     "en": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
     "from": "description",
     "at": "2026-12-21T11:38:42.047Z"
+  },
+  "AnthonyHester1488/shopify-commerce-kit": {
+    "key": "129bf46f0f3b",
+    "zh": "Shopify Hydrogen、Storefront GraphQL API 和结账扩展套件 — 针对 Claude Code、Cursor、Codex 和 Windsurf 精心策划的代理技能。",
+    "en": "Shopify Hydrogen, Storefront GraphQL API & Checkout Extensions Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
+    "from": "description",
+    "at": "2026-12-21T11:53:58.008Z"
+  },
+  "ScottyTakahashi42/remix-react-router-kit": {
+    "key": "fb9214f3d14e",
+    "zh": "React Router v7、Remix Loaders 和渐进增强套件 - 为 Claude Code、Cursor、Codex 和 Windsurf 策划的代理技能。",
+    "en": "React Router v7, Remix Loaders & Progressive Enhancement Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
+    "from": "description",
+    "at": "2026-12-21T11:53:58.243Z"
+  },
+  "lymvista/DeskDive": {
+    "key": "75c765ab03e1",
+    "zh": "适用于 Linux、Windows 和 macOS 的 OpenAI Skydive 的开源 ~10-14 MB Rust 替代方案。<6 毫秒捕获、DeepSeek / Gemini Live / Ollama / 任何模型 + stdio MCP。",
+    "en": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+    "from": "description",
+    "at": "2026-12-21T11:53:58.807Z"
   }
 }
