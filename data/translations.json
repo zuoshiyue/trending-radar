@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "deonmenezes/hinge-skillAll": {
-    "key": "316f6da836af",
-    "zh": "适用于 Claude Code 和 Codex 的 Hinge 写作技能。以您自己的语气撰写个性化评论和回复。",
-    "en": "A Hinge writing skill for Claude Code and Codex. Draft personalized comments and replies in your own voice.",
-    "from": "description",
-    "at": "2026-12-17T00:12:04.842Z"
-  },
   "DanielOu1208/stardive": {
     "key": "672bfa88465a",
     "zh": "语音驱动的代理，实时操作iPhone，在手机上运行。",
@@ -2798,5 +2791,12 @@
     "en": "Production Agent Skills for Tailwind & Github Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
     "from": "description",
     "at": "2026-12-21T15:51:59.974Z"
+  },
+  "TiElixir/blender-anything": {
+    "key": "41eb5a9b3d3c",
+    "zh": "用手机拍摄一个地方，然后在Blender中以实际尺寸还原。这是一项先测量再标记猜测结果的代理技能。",
+    "en": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+    "from": "description",
+    "at": "2026-12-21T15:54:22.486Z"
   }
 }
