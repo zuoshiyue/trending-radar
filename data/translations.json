@@ -1,129 +1,10 @@
 {
-  "PurpleDoubleD/locally-uncensored": {
-    "key": "3b545ee86c0f",
-    "zh": "适用于桌面的一体化本地 AI 工作室：聊天、图像和视频生成以及编码代理在一个免费的开源应用程序中。Windows 和 Linux。无需 Docker，无需终端，无需云。",
-    "en": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
-    "from": "description",
-    "at": "2026-12-15T05:17:31.034Z"
-  },
-  "thesysdev/openui": {
-    "key": "9325d7fc6354",
-    "zh": "生成式 UI 的开放标准",
-    "en": "The Open Standard for Generative UI",
-    "from": "description",
-    "at": "2026-12-15T05:17:31.339Z"
-  },
-  "unslothai/unsloth": {
-    "key": "5b63bbf62085",
-    "zh": "本地 UI 可快速运行和训练 LLM 和扩散模型。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。",
-    "en": "Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-    "from": "description",
-    "at": "2026-12-15T05:17:32.002Z"
-  },
-  "andrewyng/openworker": {
-    "key": "672d64126466",
-    "zh": "OpenWorker 用于日常工作的桌面应用程序。OpenWorker 代理利用 SDK 为您的 AI 创意提供支持。openworker.com · 桌面应用程序 · OpenWorker 利用 SDK · 问题 使用 OpenWorker 桌面应用程序来研究、编写、审查代码，并跨您已使用的工具执行任务。或者构建您自己的工具",
-    "en": "OpenWorker A Desktop App for everyday work. OpenWorker agent harness SDK to power your AI ideas. openworker.com · Desktop App · OpenWorker harness SDK · Issues Use the OpenWorker Desktop App to research, write, review code, and carry out tasks across the tools you already use. Or build your own",
-    "from": "readme",
-    "at": "2026-12-15T05:17:32.977Z"
-  },
-  "hindsightai/hindsight": {
-    "key": "fe6c6652c8ee",
-    "zh": "事后诸葛亮：学习的智能体记忆",
-    "en": "Hindsight: Agent Memory That Learns",
-    "from": "description",
-    "at": "2026-12-15T05:17:34.018Z"
-  },
-  "forcedotcom/sf-skills": {
-    "key": "654fa69987b7",
-    "zh": "Salesforce 精选的用于构建应用程序的座席技能集合。针对 Agentforce Vibes 进行了优化，与所有 AI 工具兼容。",
-    "en": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
-    "from": "description",
-    "at": "2026-12-15T05:17:34.848Z"
-  },
-  "tt-a1i/archify": {
-    "key": "2ca482eb53a6",
-    "zh": "将任何想法、计划或代码库转化为交互式图表或一页答案：10 种图表类型、架构诊断、故事视频和 PR 演练。克劳德代码、Codex、光标等的代理技能。",
-    "en": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-    "from": "description",
-    "at": "2026-12-15T05:17:35.780Z"
-  },
-  "ethanplusai/sellbird": {
-    "key": "e43b24d9f676",
-    "zh": "Sellbird（以前称为 Harvey）：在 Claude 或 ChatGPT 计划上运行的开源外展平台。查找公司和决策者、验证电子邮件、撰写个人冷电子邮件、发送并处理回复。",
-    "en": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
-    "from": "description",
-    "at": "2026-12-15T05:17:37.163Z"
-  },
-  "xtool-org/xtool": {
-    "key": "e7812132f6bb",
-    "zh": "跨平台 Xcode 替换。在 Linux、Windows、macOS 上使用 SwiftPM 构建和部署 iOS 应用程序。",
-    "en": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
-    "from": "description",
-    "at": "2026-12-15T05:17:38.012Z"
-  },
-  "BaaRai/ARTEX": {
-    "key": "0017ac89299c",
-    "zh": "ARTEX：人工智能自主渗透测试系统。自托管、模型不可知、有证据支持的结果。Autumn-27/ARTEX、AGPL-3.0 的社区延续。",
-    "en": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-    "from": "description",
-    "at": "2026-12-15T05:17:38.681Z"
-  },
   "elementalsouls/Claude-BugHunter": {
     "key": "ce720c9dba9d",
     "zh": "用于漏洞挖掘和外部红队工作的 Claude Code 技能包——88 项技能、17 个斜杠命令、681 个披露报告模式（涵盖 24 个核心漏洞类别），外加企业身份 + 基础设施攻击矩阵。",
     "en": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
     "from": "description",
     "at": "2026-12-20T22:47:44.484Z"
-  },
-  "p-e-w/heretic": {
-    "key": "7b2607788a93",
-    "zh": "免训练语言模型修改：消除审查、抑制言论、减少阿谀奉承等",
-    "en": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-    "from": "description",
-    "at": "2026-12-15T05:17:40.849Z"
-  },
-  "google-labs-code/stitch-skills": {
-    "key": "9168d61fd1da",
-    "zh": "旨在与 Stitch MCP 服务器配合使用的代理技能库。每个技能都遵循代理技能开放标准，以与 Antigravity、Gemini CLI、Claude Code、Cursor 等编码代理兼容。",
-    "en": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-    "from": "description",
-    "at": "2026-12-15T05:17:41.410Z"
-  },
-  "mvanhorn/last30days-skill": {
-    "key": "bae7ea3255e1",
-    "zh": "排名第一的代理社交搜索引擎。人工智能代理技能，可研究 Reddit、X、YouTube、TikTok、HN、Polymarket 和 15 多个来源中的任何主题。",
-    "en": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-    "from": "description",
-    "at": "2026-12-15T05:17:41.800Z"
-  },
-  "EL4CTEO/blender-skills": {
-    "key": "887e015e9eee",
-    "zh": "专业 Blender 5.3 工作流程作为 Claude Code、Codex、Gemini CLI、Copilot 和 Cursor 的代理技能：建模、UV、PBR、烘焙、绑定、动画、导出和 QA。",
-    "en": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
-    "from": "description",
-    "at": "2026-12-15T05:17:42.401Z"
-  },
-  "HKUDS/CLI-Anything": {
-    "key": "037293bb9b20",
-    "zh": "“CLI-Anything：使所有软件代理原生”--CLI-Hub：https://clianything.cc/",
-    "en": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-    "from": "description",
-    "at": "2026-12-15T05:17:43.385Z"
-  },
-  "pingdotgg/t3code": {
-    "key": "76c1f8200bf7",
-    "zh": "从任何计算机或手机控制 Claude Code、Codex 等的最佳方式",
-    "en": "The best way to control Claude Code, Codex and more from any computer or phone",
-    "from": "description",
-    "at": "2026-12-15T05:17:44.214Z"
-  },
-  "kajisho5/ffmpeg-skill": {
-    "key": "9a844f1c4b06",
-    "zh": "用于编码代理的本地视频编辑器：41 个 FFmpeg 工具，具有机器可读合约和 MCP 服务器，适用于 Claude Code、Cursor 和 Codex。剪切、字幕、重构、响度、平台导出。无云，无 API 密钥。",
-    "en": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
-    "from": "description",
-    "at": "2026-12-15T05:17:44.742Z"
   },
   "cursor/plugins": {
     "key": "87cbe2567bbc",
@@ -2798,5 +2679,124 @@
     "en": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
     "from": "description",
     "at": "2026-12-20T22:02:37.225Z"
+  },
+  "DLSS-5-Swapper-Port-DownIoad/.github": {
+    "key": "9bed8dda475e",
+    "zh": "DLSS 5 Swapper 是一款 Windows 实用工具，旨在简化 NVIDIA DLSS 5 神经渲染在兼容的 PC 游戏和受支持的模拟器中的安装、配置和管理。",
+    "en": "DLSS 5 Swapper is a Windows utility designed to simplify the installation, configuration, and management of NVIDIA DLSS 5 Neural Rendering in compatible PC games and supported emulators.",
+    "from": "description",
+    "at": "2026-12-21T00:12:28.707Z"
+  },
+  "zhu-j-faceonlive/Chotu-TTS": {
+    "key": "467d18d93236",
+    "zh": "1 兆字节流式文本转语音 (TTS)。在单个 CPU 内核上以约 100 倍实时速度运行，离线，使用 Python 或通过 ONNX + WebAssembly 在浏览器中运行。专为 LLM 语音代理和边缘设备打造。",
+    "en": "One-megabyte streaming text-to-speech (TTS). Runs ~100x real time on a single CPU core, offline, in Python or in the browser via ONNX + WebAssembly. Built for LLM voice agents and edge devices.",
+    "from": "description",
+    "at": "2026-12-21T00:12:32.023Z"
+  },
+  "anywhens/CS2-External": {
+    "key": "d09664b930a9",
+    "zh": "CS2 外挂 2026 — 瞄准辅助、透视、连跳、自动转向、直播防护（OBS 和 Discord）、皮肤更换器。2026 年 12 月 20 日可用。",
+    "en": "CS2 Cheat 2026 — Aimbot, ESP, Bhop, Autostrafe, Stream Proof (OBS & Discord), Skin Changer. Working 20 December 2026.",
+    "from": "description",
+    "at": "2026-12-21T00:12:35.088Z"
+  },
+  "DenisSergeevitch/whales2human": {
+    "key": "2a1ff9ee3a76",
+    "zh": "关于抹香鲸交流的开放式人工智能研究。测试一个预测，质疑一项发现，或在拉取请求中提供新证据。",
+    "en": "Open AI research on sperm whale communication. Test a prediction, challenge a finding, or bring new evidence in a pull request.",
+    "from": "description",
+    "at": "2026-12-21T00:12:37.587Z"
+  },
+  "zhu-j-faceonlive/diffusers.js": {
+    "key": "17de55b7ffd4",
+    "zh": "Diffusers.js：使用WebGPU在浏览器中生成AI图像、视频和音乐。集成指南、可运行示例和实时演示。非官方社区分支。",
+    "en": "Diffusers.js: AI image, video and music generation in the browser with WebGPU. Integration guides, runnable examples and a live demo. Unofficial community fork.",
+    "from": "description",
+    "at": "2026-12-21T00:12:40.075Z"
+  },
+  "forrestchang/beanmic": {
+    "key": "ab1e50693bfe",
+    "zh": "通过 BlackHole 2ch 将 Anker soundcore Work（D3200/飞书 AI 录音豆）用作实时 48 kHz macOS 外置麦克风",
+    "en": "Use Anker soundcore Work (D3200 / Feishu AI Recording Bean) as a real-time 48 kHz macOS external microphone via BlackHole 2ch",
+    "from": "description",
+    "at": "2026-12-21T00:12:42.710Z"
+  },
+  "gokayfem/caldera": {
+    "key": "d03560f6de47",
+    "zh": "一间浴室，24种材质。GLSL源代码、PBR贴图、Blender工作室和一个独立的材质查看器。",
+    "en": "One bathhouse, 24 materials. GLSL source, PBR maps, a Blender studio and a self-contained material viewer.",
+    "from": "description",
+    "at": "2026-12-21T00:12:45.010Z"
+  },
+  "aronhy/clothlab-3d": {
+    "key": "b178ee50642e",
+    "zh": "实时交互式 3D 布料与紧固件松开物理沙盒（Three.js + XPBD）",
+    "en": "Real-time interactive 3D cloth & fastener-untying physics sandbox (Three.js + XPBD)",
+    "from": "description",
+    "at": "2026-12-21T00:12:47.308Z"
+  },
+  "empero-org/intelligence-archive": {
+    "key": "48696f509f69",
+    "zh": "与机器学习/人工智能研究和培训相关的所有内容的档案。",
+    "en": "An archive of everything related to ML/AI research and training.",
+    "from": "description",
+    "at": "2026-12-21T00:12:49.555Z"
+  },
+  "zhu-j-faceonlive/Vidu-S3": {
+    "key": "e83643929267",
+    "zh": "Vidu S3 Avatar：将一张照片和一段语音片段转变为唇形同步的说话视频。集成指南（Python、JavaScript、REST、MCP）、可运行的示例和实时演示。非官方社区分支。",
+    "en": "Vidu S3 Avatar: turn one photo and a voice clip into a lip-synced talking video. Integration guides (Python, JavaScript, REST, MCP), runnable examples and a live demo. Unofficial community fork.",
+    "from": "description",
+    "at": "2026-12-21T00:12:52.042Z"
+  },
+  "JesseDev454/tradingview-desktop-builds-2026": {
+    "key": "b6210043982b",
+    "zh": "经过社区测试的桌面版构建，用于TradingView图表。提供学习资源、设置指南以及适用于Windows和macOS的稳定配置。",
+    "en": "ommunity-tested desktop builds for TradingView charting. Educational resources, setup guides, and stable configurations for Windows and macOS",
+    "from": "description",
+    "at": "2026-12-21T00:12:54.452Z"
+  },
+  "Hajimi0721owo/HachiMic": {
+    "key": "c2cd7a47d81a",
+    "zh": "HachiMic",
+    "en": "HachiMic",
+    "from": "native",
+    "at": "2026-12-21T00:12:56.797Z"
+  },
+  "cjurlavgia273/DiscordFix": {
+    "key": "f755072c9bfc",
+    "zh": "DiscordFix 12.1.22 — 适用于 Windows 的 Discord 和语音聊天修复程序，无需 VPN（zapret、goodbyedpi、绕过封锁、DPI 绕过）。下载 DiscordFix：语音、视频、屏幕共享。",
+    "en": "DiscordFix 12.1.22 — фикс Discord и голосовых чатов для Windows без VPN (zapret, goodbyedpi, обход блокировок, DPI bypass). Скачать DiscordFix: голос, видео, демо экрана.",
+    "from": "description",
+    "at": "2026-12-21T00:12:59.227Z"
+  },
+  "lizlegomn712/DiscordFix": {
+    "key": "f755072c9bfc",
+    "zh": "DiscordFix 12.1.22 — 适用于 Windows 的 Discord 和语音聊天修复程序，无需 VPN（zapret、goodbyedpi、绕过封锁、DPI 绕过）。下载 DiscordFix：语音、视频、屏幕共享。",
+    "en": "DiscordFix 12.1.22 — фикс Discord и голосовых чатов для Windows без VPN (zapret, goodbyedpi, обход блокировок, DPI bypass). Скачать DiscordFix: голос, видео, демо экрана.",
+    "from": "description",
+    "at": "2026-12-21T00:13:01.684Z"
+  },
+  "gfolihitaamse/DiscordFix": {
+    "key": "f755072c9bfc",
+    "zh": "DiscordFix 12.1.22 — 适用于 Windows 的 Discord 和语音聊天修复程序，无需 VPN（zapret、goodbyedpi、绕过封锁、DPI 绕过）。下载 DiscordFix：语音、视频、屏幕共享。",
+    "en": "DiscordFix 12.1.22 — фикс Discord и голосовых чатов для Windows без VPN (zapret, goodbyedpi, обход блокировок, DPI bypass). Скачать DiscordFix: голос, видео, демо экрана.",
+    "from": "description",
+    "at": "2026-12-21T00:13:04.386Z"
+  },
+  "Significant-Gravitas/AutoGPT": {
+    "key": "c9d8a9af2d37",
+    "zh": "AutoGPT为您提供一支由人工智能专家组成的团队，负责研究、内容、销售和运营。您可以使用托管平台，也可以使用自己的基础设施和模型访问权限进行自托管。",
+    "en": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+    "from": "description",
+    "at": "2026-12-21T00:13:07.603Z"
+  },
+  "f/prompts.chat": {
+    "key": "66627d334a2f",
+    "zh": "原名 Awesome ChatGPT Prompts。分享、发现和收集来自社区的提示词。免费且开源——为您的组织自托管，并享有完全的隐私。",
+    "en": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+    "from": "description",
+    "at": "2026-12-21T00:13:10.045Z"
   }
 }
