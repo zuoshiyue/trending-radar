@@ -20,34 +20,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "DanielOu1208/stardive": {
-    "key": "672bfa88465a",
-    "zh": "语音驱动的代理，实时操作iPhone，在手机上运行。",
-    "en": "Voice-driven agent that operates an iPhone in real time, running on the phone.",
-    "from": "description",
-    "at": "2026-12-17T00:12:07.333Z"
-  },
-  "witnesstodark/broken-sky": {
-    "key": "e585eb9ae83b",
-    "zh": "《World of Oldcraft：The Broken Sky》。一款基于虚幻引擎5.9、由AI代理构建的在线MMO游戏。您可以游玩、拆解、在此基础上进行构建。",
-    "en": "World of Oldcraft: The Broken Sky. An online MMO in Unreal Engine 5.9, built with AI agents. Play it, take it apart, build on it.",
-    "from": "description",
-    "at": "2026-12-17T00:12:10.011Z"
-  },
-  "wesbos/freshbos": {
-    "key": "c51fe80c1444",
-    "zh": "面向Freshbooks用户的自托管发票和会计软件",
-    "en": "Self-hosted invoicing and accounting software for Freshbooks refugees",
-    "from": "description",
-    "at": "2026-12-17T00:12:12.200Z"
-  },
-  "TeamBitChord/BitChord-PC": {
-    "key": "892a3816daca",
-    "zh": "适用于电脑的 BitChord - 一款现代化的 YouTube 音乐客户端，其简洁美观的设计灵感源自 Apple Music",
-    "en": "BitChord for PC - A modern YouTube music client with clean aesthetics inspired from Apple Music",
-    "from": "description",
-    "at": "2026-12-17T00:12:14.703Z"
-  },
   "TKasperczyk/jarvis-arc": {
     "key": "3a3accefac5e",
     "zh": "ESP32-S3 语音和 USB Windows 越权固件 + OpenAI Skydive 协议研究和 WebRTC 工具",
@@ -2798,5 +2770,33 @@
     "en": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
     "from": "description",
     "at": "2026-12-21T15:54:22.486Z"
+  },
+  "lemomo-ai/lemo-opuscar": {
+    "key": "bb1235f44170",
+    "zh": "一个为 Claude Code:99 编写的电影风格工具箱，随时可用，也属于您自己。每种风格都包含一个风格提示和一个完全由 Claude Opus 5.5 用代码制作的演示电影，不使用视频模型。由 Lemomo 制作。",
+    "en": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo.",
+    "from": "native",
+    "at": "2026-12-21T18:09:03.942Z"
+  },
+  "rabbitmq2912/video-scene-detection-youtube-shorts-crop-kit": {
+    "key": "f7a5313d090b",
+    "zh": "用于视频场景检测的生产代理技能和Youtube Shorts裁剪代理技能套件（Claude Code、Cursor、Codex、Windsurf）。",
+    "en": "Production Agent Skills for Video Scene Detection & Youtube Shorts Crop Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+    "from": "description",
+    "at": "2026-12-21T18:09:15.788Z"
+  },
+  "kidd256/django-rest-vim-kit": {
+    "key": "47b5f49c71d6",
+    "zh": "Django Rest 生产代理技能和 Vim 代理技能套件（Claude Code、Cursor、Codex、Windsurf）。",
+    "en": "Production Agent Skills for Django Rest & Vim Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+    "from": "description",
+    "at": "2026-12-21T18:09:18.500Z"
+  },
+  "replicachisel/copilot-cloudflare-kit": {
+    "key": "983b3d5a19ff",
+    "zh": "适用于 Copilot 和 Cloudflare Agent 的生产代理技能技能工具包（Claude Code、Cursor、Codex、Windsurf）。",
+    "en": "Production Agent Skills for Copilot & Cloudflare Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+    "from": "description",
+    "at": "2026-12-21T18:09:20.826Z"
   }
 }
