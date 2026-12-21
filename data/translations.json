@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "azakhary/humanoit": {
-    "key": "0980b7d3a10a",
-    "zh": "开源 3D 角色编辑器，用于身体和面部雕刻、基于发丝的头发修饰、服装设计和动画。",
-    "en": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-    "from": "description",
-    "at": "2026-12-16T16:26:42.713Z"
-  },
   "feralsharkprovide/Lossless-Scaling-Desktop": {
     "key": "caa855178e83",
     "zh": "Lossless Scaling 是一款多功能应用程序，可无损地调整图像和视频大小，支持多种格式和算法，同时确保在各种平台上以任何分辨率呈现清晰画质。",
@@ -2798,5 +2791,12 @@
     "en": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
     "from": "description",
     "at": "2026-12-21T14:24:12.931Z"
+  },
+  "coil692/llamaindex-vitest-testing-kit": {
+    "key": "62820eaaddb6",
+    "zh": "Llamaindex 和 Vitest 测试代理技能套件（Claude Code、Cursor、Codex、Windsurf）的生产代理技能。",
+    "en": "Production Agent Skills for Llamaindex & Vitest Testing Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+    "from": "description",
+    "at": "2026-12-21T15:09:18.005Z"
   }
 }
