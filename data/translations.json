@@ -20,20 +20,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "TKasperczyk/jarvis-arc": {
-    "key": "3a3accefac5e",
-    "zh": "ESP32-S3 语音和 USB Windows 越权固件 + OpenAI Skydive 协议研究和 WebRTC 工具",
-    "en": "ESP32-S3 voice & USB Windows overtake firmware + OpenAI Skydive protocol research and WebRTC tooling",
-    "from": "description",
-    "at": "2026-12-17T00:12:17.105Z"
-  },
-  "MiG-NJU/MiniSkydive": {
-    "key": "144ee913930a",
-    "zh": "MiniSkydive：对 OpenAI 的 Skydive 进行的开源探索",
-    "en": "MiniSkydive: An Open-Source Exploration of OpenAI's Skydive",
-    "from": "description",
-    "at": "2026-12-17T00:12:19.437Z"
-  },
   "saudid0s/1404hen": {
     "key": "5a0c73d008e2",
     "zh": "适用于 PS4 固件 14.04 的一键式 HEN",
@@ -2798,5 +2784,19 @@
     "en": "Production Agent Skills for Copilot & Cloudflare Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
     "from": "description",
     "at": "2026-12-21T18:09:20.826Z"
+  },
+  "samiahraf/proxy-server": {
+    "key": "2f94d3ba2dca",
+    "zh": "免费的代理收集器、健康检查器和 API 服务器。抓取 500 多个公共来源，通过真实的 HTTP 检查验证代理，通过 REST API 和仪表板提供实时结果。实时演示：https://samiahrafnirob.com/proxy-server/",
+    "en": "Free proxy collector, health-checker and API server. Scrapes 500+ public sources, verifies proxies with real HTTP checks, serves live results through a REST API and dashboard. Live demo: https://samiahrafnirob.com/proxy-server/",
+    "from": "description",
+    "at": "2026-12-21T18:24:15.714Z"
+  },
+  "deegolol/echo": {
+    "key": "f44201fe9eef",
+    "zh": "与您的Windows电脑对话，它就会为您工作。语音助手搭载专属本地视觉模型Echo Vision 1。",
+    "en": "Talk to your Windows PC and it does the work. Voice agent with its own local vision model, Echo Vision 1.",
+    "from": "description",
+    "at": "2026-12-21T18:24:18.940Z"
   }
 }
