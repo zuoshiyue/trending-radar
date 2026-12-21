@@ -6,61 +6,12 @@
     "from": "description",
     "at": "2026-12-20T22:47:44.484Z"
   },
-  "LambdaHumanoid/Awesome-skydive-robotics": {
-    "key": "a90af0326695",
-    "zh": "🪂 Skydive 可以控制机器人吗？探索计算机在具体人工智能中的使用的开放实验、演示和基准测试集。",
-    "en": "🪂 Can Skydive control robots? An open collection of experiments, demos, and benchmarks exploring computer use for embodied AI.",
-    "from": "description",
-    "at": "2026-12-16T07:59:46.588Z"
-  },
-  "DLSS5-Developer/DLSS-5-Manager": {
-    "key": "c5fb5d36bc34",
-    "zh": "一体式 NVIDIA DLSS 5 DLL 管理器、预设切换器和帧生成工具包，适用于 Windows PC 游戏。",
-    "en": "All-in-one NVIDIA DLSS 5 DLL manager, preset switcher, and Frame Generation toolkit for Windows PC gaming.",
-    "from": "description",
-    "at": "2026-12-16T10:14:42.144Z"
-  },
-  "castor639/airglide": {
-    "key": "1d1ddec7f8b7",
-    "zh": "开源跳伞",
-    "en": "Open Source Skydive",
-    "from": "description",
-    "at": "2026-12-16T10:59:46.070Z"
-  },
-  "shanraisshan/claude-code-best-practice": {
-    "key": "113bf07ec38b",
-    "zh": "从氛围编码到代理工程 - 实践使克劳德变得完美",
-    "en": "from vibe coding to agentic engineering - practice makes claude perfect",
-    "from": "description",
-    "at": "2026-12-16T11:14:27.539Z"
-  },
   "Zaneris/passenger": {
     "key": "4dfe3516ccfb",
     "zh": "适用于 Windows、macOS 和 Linux 上的 C# 和 .NET 的免费开源 IDE：逐步调试、热重载、CPU 和内存分析器、数据库工具、实时 XAML 预览、Godot 游戏、Aspire 和容器以及 AI 编码代理可以使用的工具。",
     "en": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
     "from": "description",
     "at": "2026-12-17T15:38:32.480Z"
-  },
-  "jamwithai/production-agentic-rag-course": {
-    "key": "98935b4de963",
-    "zh": "AI 项目之母第一阶段 RAG Systems：arXiv Paper Curator 以学习者为中心的生产之旅 RAG Systems 学习通过实践实施从头开始构建现代 AI 系统 掌握最受欢迎的 AI 工程技能：RAG（检索增强生成）📖 关于",
-    "en": "The Mother of AI Project Phase 1 RAG Systems: arXiv Paper Curator A Learner-Focused Journey into Production RAG Systems Learn to build modern AI systems from the ground up through hands-on implementation Master the most in-demand AI engineering skills: RAG (Retrieval-Augmented Generation) 📖 About",
-    "from": "readme",
-    "at": "2026-12-16T11:14:29.399Z"
-  },
-  "vllm-project/vllm-ascend": {
-    "key": "0e9018f85489",
-    "zh": "社区维护的华为 Ascend 上的 vLLM 硬件插件",
-    "en": "Community maintained hardware plugin for vLLM on Huawei Ascend",
-    "from": "description",
-    "at": "2026-12-16T11:14:29.992Z"
-  },
-  "aquasecurity/trivy": {
-    "key": "aab73fac4f43",
-    "zh": "查找容器、Kubernetes、代码存储库、云等中的漏洞、错误配置、秘密、SBOM",
-    "en": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-    "from": "description",
-    "at": "2026-12-16T11:14:30.393Z"
   },
   "gofiber/fiber": {
     "key": "cfdb2a025855",
@@ -2798,5 +2749,54 @@
     "en": "Production Agent Skills for Nextjs & Slack Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
     "from": "description",
     "at": "2026-12-21T12:39:22.041Z"
+  },
+  "henryk149/langchain-ai-sdk-kit": {
+    "key": "4fd81d35f418",
+    "zh": "适用于 Vercel AI SDK v4、LangChain、LangGraph、RAG 管道、混合向量搜索和本地 LLM 编排的 AI 工程代理技能。",
+    "en": "AI engineering Agent Skills for Vercel AI SDK v4, LangChain, LangGraph, RAG pipelines, hybrid vector search, and local LLM orchestration.",
+    "from": "description",
+    "at": "2026-12-21T12:53:52.841Z"
+  },
+  "dwayne3677/fastapi-async-kit": {
+    "key": "8c663a5048f8",
+    "zh": "FastAPI、Pydantic v2、SQLAlchemy 2.0 和 AsyncIO 套件——为 Claude Code、Cursor、Codex 和 Windsurf 精选的代理技能。",
+    "en": "FastAPI, Pydantic v2, SQLAlchemy 2.0 & AsyncIO Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
+    "from": "description",
+    "at": "2026-12-21T12:53:55.547Z"
+  },
+  "Astrid896/seo-scraping-kit": {
+    "key": "5eb8d2bd2713",
+    "zh": "搜索优化、浏览器自动化和增长工程代理技能，用于技术 SEO、结构化数据、网页抓取和云沙盒。",
+    "en": "Search optimization, browser automation, and growth engineering Agent Skills for Technical SEO, structured data, web scraping, and cloud sandboxes.",
+    "from": "description",
+    "at": "2026-12-21T12:53:58.202Z"
+  },
+  "iclayton74114/python-uv-ruff-kit": {
+    "key": "cfa6200cbe4b",
+    "zh": "现代Python工具（uv、Ruff、Pytest、Mypy）套件——为Claude Code、Cursor、Codex和Windsurf精心挑选的Agent技能。",
+    "en": "Modern Python Tooling (uv, Ruff, Pytest, Mypy) Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
+    "from": "description",
+    "at": "2026-12-21T12:54:00.630Z"
+  },
+  "flagstone87/cursor-rules-workflows-kit": {
+    "key": "03dfa4ddbb26",
+    "zh": "Cursor IDE 规则、多文件重构和 Agent 工作流套件——为 Claude Code、Cursor、Codex 和 Windsurf 精选的 Agent 技能。",
+    "en": "Cursor IDE Rules, Multi-File Refactoring & Agent Workflows Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
+    "from": "description",
+    "at": "2026-12-21T12:54:03.018Z"
+  },
+  "ElbertKidd/cpp-cmake-systems-kit": {
+    "key": "45c48df24c42",
+    "zh": "现代C++23、CMake预设和低延迟系统套件——为Claude Code、Cursor、Codex和Windsurf精心打造的Agent技能。",
+    "en": "Modern C++23, CMake Presets & Low-Latency Systems Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
+    "from": "description",
+    "at": "2026-12-21T12:54:05.439Z"
+  },
+  "vendored883/unity-csharp-kit": {
+    "key": "eb615a6b57e7",
+    "zh": "Unity 6 C# 架构、Shader Graph 和 DOTS 性能套件 — 为 Claude Code、Cursor、Codex 和 Windsurf 精选的 Agent 技能。",
+    "en": "Unity 6 C# Architecture, Shader Graph & DOTS Performance Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
+    "from": "description",
+    "at": "2026-12-21T12:54:07.869Z"
   }
 }
