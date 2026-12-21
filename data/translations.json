@@ -6,13 +6,6 @@
     "from": "description",
     "at": "2026-12-20T22:47:44.484Z"
   },
-  "Valen-Team/open-skydive": {
-    "key": "3d4ddb32a5f7",
-    "zh": "适用于 macOS、Windows 和 Linux 的 OpenAI Skydive 开源跨平台替代方案。使用本地 ASR、OCR 和点击批准功能，通过语音或文本来操控桌面并添加注释。",
-    "en": "Open-source, cross-platform alternative to OpenAI Skydive for macOS, Windows and Linux. Steer and annotate your desktop by voice or text with local ASR, OCR and click approval.",
-    "from": "description",
-    "at": "2026-12-16T00:21:28.576Z"
-  },
   "IIIIOvOIIII/LynxVOIP": {
     "key": "e93678592c59",
     "zh": "Lynx VOIP 系统",
@@ -2798,5 +2791,12 @@
     "en": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
     "from": "description",
     "at": "2026-12-21T11:53:58.807Z"
+  },
+  "samuraicockatooslat/Lossless-Scaling-Desktop": {
+    "key": "caa855178e83",
+    "zh": "Lossless Scaling 是一款多功能应用程序，可无损地调整图像和视频大小，支持多种格式和算法，同时确保在各种平台上以任何分辨率保持清晰度。",
+    "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+    "from": "description",
+    "at": "2026-12-21T12:23:43.729Z"
   }
 }
