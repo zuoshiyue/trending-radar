@@ -20,34 +20,6 @@
     "from": "description",
     "at": "2026-12-15T11:05:58.184Z"
   },
-  "Intelfy-Co/rbx-headless": {
-    "key": "e0f2776c9e09",
-    "zh": "在不打开Studio的情况下运行Roblox Luau测试。并行工作线程、模拟客户端、DataStore故障注入和本地MCP服务器，均使用Rust编写。",
-    "en": "Run Roblox Luau tests without opening Studio. Parallel workers, simulated clients, DataStore fault injection and a local MCP server, built in Rust.",
-    "from": "description",
-    "at": "2026-12-15T07:35:28.502Z"
-  },
-  "perryirina/klevgrand-squaad": {
-    "key": "c9d63c037f6c",
-    "zh": "Klevgrand Squaad将这家瑞典插件制造商的多抽头延迟和调制引擎带到Windows平台，提供与速度同步的抽头和每个抽头的滤波功能，以实现dub风格的回声效果。",
-    "en": "Klevgrand Squaad brings the Swedish plugin maker's multi-tap delay and modulation engine to Windows, with tempo-synced taps and per-tap filtering for dub-style echoes.",
-    "from": "description",
-    "at": "2026-12-15T07:35:31.626Z"
-  },
-  "cayden970207/nb3-pixel-character-craft": {
-    "key": "865280337968",
-    "zh": "开源Nano Banana 3 Agent Skill，用于制作真像素2D游戏角色精灵：12个工作室风格的入门模板 + 100% CC0 2骨骼IK 8向等距和4向俯视视角模型 + 无损网格提取器和自动镜像图集组装器。",
-    "en": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
-    "from": "description",
-    "at": "2026-12-15T07:35:34.850Z"
-  },
-  "jessmec53535/Flash-btc-usdt-sender-software-and-free-demo-guide": {
-    "key": "734c09bf3071",
-    "zh": "Flash Crypto软件生成器和模拟加密货币交易。支持多个钱包；在区块链上验证explorers.Guide/testing：WhatsApp：https://wa.me/4368054000719 Telegram：https://t.me/Cryptonic5252",
-    "en": "Flash Crypto Software Generator and simulated crypto transactions. Support Multiple Wallet; verify on blockchain explorers. Guide/testing: WhatsApp: https://wa.me/4368054000719 Telegram: https://t.me/Cryptonic5252",
-    "from": "description",
-    "at": "2026-12-15T07:50:29.057Z"
-  },
   "icodehq/opensky": {
     "key": "72b09967f3d9",
     "zh": "OpenAI Skydive 的开源替代方案：本地优先、跨平台计算机使用运行时（早期开发）。",
@@ -2798,5 +2770,33 @@
     "en": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
     "from": "description",
     "at": "2026-12-21T00:27:37.460Z"
+  },
+  "cursor/plugins": {
+    "key": "87cbe2567bbc",
+    "zh": "Cursor 插件规范和官方插件",
+    "en": "Cursor plugin specification and official plugins",
+    "from": "description",
+    "at": "2026-12-21T00:42:26.419Z"
+  },
+  "anthropics/skills": {
+    "key": "55b993d22419",
+    "zh": "客服代表技能的公共存储库",
+    "en": "Public repository for Agent Skills",
+    "from": "description",
+    "at": "2026-12-21T00:42:29.663Z"
+  },
+  "obra/superpowers": {
+    "key": "aa98c139b597",
+    "zh": "一个行之有效的代理技能框架和软件开发方法。",
+    "en": "An agentic skills framework & software development methodology that works.",
+    "from": "description",
+    "at": "2026-12-21T00:42:32.554Z"
+  },
+  "LadybirdBrowser/ladybird": {
+    "key": "88fe2d5dee69",
+    "zh": "真正独立的网络浏览器",
+    "en": "Truly independent web browser",
+    "from": "description",
+    "at": "2026-12-21T00:42:35.067Z"
   }
 }
