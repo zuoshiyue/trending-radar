@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "kaicianflone/LoomNano": {
-    "key": "6ca4c2713931",
-    "zh": "三个从小规模训练而成的小型Transformer，用于数字任务和英文字符预测。包括一个离线浏览器演示。",
-    "en": "Three small transformers trained from scratch for digit tasks and English character prediction. Includes an offline browser demo.",
-    "from": "description",
-    "at": "2026-12-17T00:12:24.158Z"
-  },
   "phannho1232/bct-compliance": {
     "key": "6c2051f1f9e9",
     "zh": "Skill AI 根据第 248/2026 号法令对越南电子商务网站进行标准化：根据 online.gov.vn 门户网站的规定，设置 8 个政策页面、法人页脚、导出档案 PDF、验证真实网站",
@@ -2798,5 +2791,12 @@
     "en": "Native OpenWrt 25.12+ LuCI app (APKv3 / nftables) to replace localdevVPN on iOS for SideStore & Locus",
     "from": "description",
     "at": "2026-12-21T18:39:24.372Z"
+  },
+  "sixm-qbcore/sixm-qbcore": {
+    "key": "0c9df0a31df1",
+    "zh": "GTA VI 角色扮演 (RP) — SixM • LeonidaMP 是一个独立的 FiveM 风格的多人游戏平台。加入 RP 服务器，托管您自己的城市，并构建自定义脚本。",
+    "en": "GTA VI Roleplay (RP) — SixM • LeonidaMP is an independent FiveM-style multiplayer platform. Join RP servers, host your own city, and build custom scripts.",
+    "from": "description",
+    "at": "2026-12-21T20:02:35.353Z"
   }
 }
