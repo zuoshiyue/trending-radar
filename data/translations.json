@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "feralsharkprovide/Lossless-Scaling-Desktop": {
-    "key": "caa855178e83",
-    "zh": "Lossless Scaling 是一款多功能应用程序，可无损地调整图像和视频大小，支持多种格式和算法，同时确保在各种平台上以任何分辨率呈现清晰画质。",
-    "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
-    "from": "description",
-    "at": "2026-12-16T17:26:52.786Z"
-  },
   "TiElixir/blender-anything": {
     "key": "41eb5a9b3d3c",
     "zh": "在手机上拍摄一个地方，然后将其以实际大小返回到 Blender 中。这是一种代理技能，首先测量并标记其猜测。",
@@ -2798,5 +2791,12 @@
     "en": "Production Agent Skills for Llamaindex & Vitest Testing Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
     "from": "description",
     "at": "2026-12-21T15:09:18.005Z"
+  },
+  "azakhary/humanoit": {
+    "key": "0980b7d3a10a",
+    "zh": "用于身体和面部雕刻、基于发束的头发造型、服装设计和动画的开源3D角色编辑器。",
+    "en": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+    "from": "description",
+    "at": "2026-12-21T15:24:18.999Z"
   }
 }
