@@ -20,20 +20,6 @@
     "from": "description",
     "at": "2026-12-15T11:05:58.184Z"
   },
-  "shyamplus7185/videocopilot-heat-distortion": {
-    "key": "4148c4f305a0",
-    "zh": "Videocopilot 热变形；适用于 Windows 桌面的热雾和变形插件；湍流折射、基于深度的衰减、动画噪声模式。动态图形和 VFX 艺术家。",
-    "en": "Videocopilot Heat Distortion; heat haze and distortion plugin for the Windows desktop; turbulent refraction, depth-based falloff, animated noise patterns. Motion graphics and VFX artists.",
-    "from": "description",
-    "at": "2026-12-15T09:35:45.021Z"
-  },
-  "nasserbailey/antares-sybil": {
-    "key": "a917c31defa3",
-    "zh": "Antares Sybil 是一个音频插件，可以实时分析声音录音，并根据目标音阶显示音调精度，以进行调音工作。",
-    "en": "Antares Sybil is an audio plugin that analyzes vocal recordings in real time and displays pitch accuracy against a target scale for tuning work.",
-    "from": "description",
-    "at": "2026-12-15T09:35:45.265Z"
-  },
   "BioVista-ai/faceswap": {
     "key": "534055b88001",
     "zh": "换脸，会议换脸，一键换脸，实时换脸，网络摄像头换脸，换脸ai，换脸deepfake，会议换脸，换脸，视频参考工具换脸，ai网络摄像头，网络摄像头换脸",
@@ -2798,5 +2784,19 @@
     "en": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
     "from": "description",
     "at": "2026-12-21T03:43:00.835Z"
+  },
+  "miolini/iron5g": {
+    "key": "cc6494763e2f",
+    "zh": "Iron5G — Rust 5G NR UE、gNodeB 和核心模拟，支持 no_std + alloc",
+    "en": "Iron5G — Rust 5G NR UE, gNodeB and core simulation with no_std + alloc support",
+    "from": "description",
+    "at": "2026-12-21T03:58:00.233Z"
+  },
+  "RitOnchain/terminal-zero": {
+    "key": "c8ff900cbee8",
+    "zh": "一款免费的开源彭博终端替代品，使用 Anthropic 的 Rattle 编写。30 条命令、46 个免费数据源、190 多个国家/地区、一个 200 KB 的页面，自托管时 RAM 占用不到 2 MB。无需注册，无需 API 密钥。",
+    "en": "Free, open-source Bloomberg Terminal alternative written in Anthropic's Rattle. 30 commands, 46 free data sources, 190+ countries, one 200 KB page, self-hosts in under 2 MB of RAM. No signup, no API keys.",
+    "from": "description",
+    "at": "2026-12-21T03:58:03.169Z"
   }
 }
