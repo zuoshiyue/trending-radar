@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "saudid0s/1404hen": {
-    "key": "5a0c73d008e2",
-    "zh": "适用于 PS4 固件 14.04 的一键式 HEN",
-    "en": "One-button HEN for PS4 firmware 14.04",
-    "from": "description",
-    "at": "2026-12-17T00:12:21.651Z"
-  },
   "kaicianflone/LoomNano": {
     "key": "6ca4c2713931",
     "zh": "三个从小规模训练而成的小型Transformer，用于数字任务和英文字符预测。包括一个离线浏览器演示。",
@@ -2798,5 +2791,12 @@
     "en": "Talk to your Windows PC and it does the work. Voice agent with its own local vision model, Echo Vision 1.",
     "from": "description",
     "at": "2026-12-21T18:24:18.940Z"
+  },
+  "taney/luci-app-sidestore-loopback": {
+    "key": "db8eae55aa9d",
+    "zh": "原生 OpenWrt 25.12+ LuCI 应用（APKv3/nftables），用于在 iOS 上替换 SideStore 和 Locus 的 localdevVPN",
+    "en": "Native OpenWrt 25.12+ LuCI app (APKv3 / nftables) to replace localdevVPN on iOS for SideStore & Locus",
+    "from": "description",
+    "at": "2026-12-21T18:39:24.372Z"
   }
 }
