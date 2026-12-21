@@ -6,26 +6,12 @@
     "from": "description",
     "at": "2026-12-20T22:47:44.484Z"
   },
-  "mattpocock/skills": {
-    "key": "1e3161ec0161",
-    "zh": "真正工程师的技能。直接来自我的 .agents 目录。",
-    "en": "Skills for Real Engineers. Straight from my .agents directory.",
-    "from": "description",
-    "at": "2026-12-15T11:05:53.100Z"
-  },
   "DietrichGebert/ponytail": {
     "key": "bfe92bdbc2b5",
     "zh": "让你的人工智能代理像房间里最懒的高级开发人员一样思考。最好的代码是你从未编写过的代码。",
     "en": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
     "from": "description",
     "at": "2026-12-15T11:05:58.184Z"
-  },
-  "danieldaeschle/rusty-teams": {
-    "key": "f3b9e6d88dac",
-    "zh": "快速、原生的 Microsoft Teams 聊天客户端。",
-    "en": "A fast, native Microsoft Teams chat client.",
-    "from": "description",
-    "at": "2026-12-15T11:05:53.634Z"
   },
   "openai/plugins": {
     "key": "0c52a3a12e65",
@@ -553,11 +539,11 @@
     "at": "2026-12-16T11:14:38.128Z"
   },
   "MengTo/Skills": {
-    "key": "416cc489db5e",
-    "zh": "使用 Codex、Claude、Cursor 和其他 AI 编码代理的设计师和构建者的代理技能",
-    "en": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
+    "key": "eb1766c470c7",
+    "zh": "面向使用Codex、Claude、Cursor和其他AI编码代理的设计师和开发人员的代理技能。在DesignCode，我教授使用AI工具构建应用程序和游戏的课程。",
+    "en": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
     "from": "description",
-    "at": "2026-12-16T11:14:40.963Z"
+    "at": "2026-12-21T09:38:53.038Z"
   },
   "huizhi-ai/AI-IAM": {
     "key": "72125ec1a473",
@@ -2798,5 +2784,19 @@
     "en": "Rust 5G NR phone (UE) for the ESP32-S3, an iteration on NoModem",
     "from": "description",
     "at": "2026-12-21T09:23:56.329Z"
+  },
+  "shiyu-coder/Kronos": {
+    "key": "08bb4813f10e",
+    "zh": "Kronos：金融市场语言的基础模型",
+    "en": "Kronos: A Foundation Model for the Language of Financial Markets",
+    "from": "description",
+    "at": "2026-12-21T09:38:46.746Z"
+  },
+  "qybaihe/skyphone": {
+    "key": "002e897734d9",
+    "zh": "与您的 Android 手机交谈：一个二进制 Rust CLI，可通过 WebRTC 将您的手机屏幕流式传输到 ChatGPT 的 Skydive 实时计算机使用引擎，并实时执行语音或文本命令。",
+    "en": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+    "from": "description",
+    "at": "2026-12-21T09:39:04.081Z"
   }
 }
