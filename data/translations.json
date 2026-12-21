@@ -6,153 +6,6 @@
     "from": "description",
     "at": "2026-12-20T22:47:44.484Z"
   },
-  "AstroRust1010/GTA-6-KytyPS5-GTA6-GTAVI": {
-    "key": "ae57914fda22",
-    "zh": "GTA 6 GTA 6 GTA6 GTA6 GTA6 GTAVI GTAVI GTAVI GTAVI GTA VI GTA VI GTA VI GTA VI GTA 6 GTA6 GTA VI GTA 6 GTA6 GTA VI PC版移植 KYTY PS5",
-    "en": "GTA 6 GTA 6 GTA6 GTA6 GTA6 GTAVI GTAVI GTAVI GTAVI GTA VI GTA VI GTA VI GTA VI GTA 6 GTA6 GTA VI GTA 6 GTA6 GTA VI PC PORT KYTY PS5",
-    "from": "description",
-    "at": "2026-12-15T15:21:07.674Z"
-  },
-  "Mooncoolcache/chaos-vray-6-for-maya": {
-    "key": "11ff45581a48",
-    "zh": "Chaos Vray 6 For Maya；适用于Win32的离线CPU和GPU渲染器；V-Ray帧缓冲区、自适应采样、光照缓存。3D艺术家和建筑可视化工作室。",
-    "en": "Chaos Vray 6 For Maya; offline CPU and GPU renderer for Win32; V-Ray frame buffer, adaptive sampling, light caching. 3D artists and archviz studios.",
-    "from": "description",
-    "at": "2026-12-15T15:51:09.480Z"
-  },
-  "owens-denise/audio-imperia-nucleus": {
-    "key": "0999e34553e0",
-    "zh": "Audio Imperia Nucleus 将该公司的管弦乐采样库打包提供给电影和游戏作曲家使用，内置琶音器和合奏音色分层功能，可安装在 Windows 上。",
-    "en": "Audio Imperia Nucleus packages the company's orchestral sample library for film and game composers, with a built-in arpeggiator and ensemble patch layering, installed on Windows.",
-    "from": "description",
-    "at": "2026-12-15T16:07:24.582Z"
-  },
-  "Thompsonjessica1995/cinesamples-cinewinds": {
-    "key": "58d36b06f427",
-    "zh": "对于电影和游戏作曲家来说，Cinesamples Cinewinds是一个木管乐器采样音色库，通过Native Instruments Kontakt在Windows上演奏各种演奏技巧。",
-    "en": "For film and game composers, Cinesamples Cinewinds is the sampled woodwind library that plays articulations through Native Instruments Kontakt on Windows.",
-    "from": "description",
-    "at": "2026-12-15T16:07:27.609Z"
-  },
-  "ruthbhatia/navicat-for-postgresql-17": {
-    "key": "e9d5cc9f6afd",
-    "zh": "使用 Windows 桌面应用程序 Navicat For Postgresql 17 中的查询构建、数据建模和迁移工具管理 PostgreSQL 数据库。",
-    "en": "Manages PostgreSQL databases with query building, data modeling and migration tools in the Windows desktop app Navicat For Postgresql 17.",
-    "from": "description",
-    "at": "2026-12-15T16:21:16.680Z"
-  },
-  "parkeromkar1/tal-togu-vocoder": {
-    "key": "40f6152f536f",
-    "zh": "Tal Togu Vocoder是一款Windows音频插件，可实时将机器人声码器效果应用于人声轨道。",
-    "en": "Tal Togu Vocoder is a Windows audio plugin that applies robotic vocoder effects to vocal tracks in real time.",
-    "from": "description",
-    "at": "2026-12-15T16:36:26.567Z"
-  },
-  "owlsandopen1989/native-instruments-passive-eq": {
-    "key": "8b2c9ffe905f",
-    "zh": "Native Instruments Passive EQ是一款以老式电子管硬件为原型的无源均衡器插件。它在Windows上提供四段均衡器、双声道操作和灵活的频率选择。",
-    "en": "Native Instruments Passive EQ is a passive equalizer plugin modeled on vintage tube hardware. Covers four-band EQ sections, dual-channel operation and flexible frequency selection on Windows.",
-    "from": "description",
-    "at": "2026-12-15T16:51:22.322Z"
-  },
-  "Owl-rock2006/unfiltered-audio-lion": {
-    "key": "659ae9ddfc8f",
-    "zh": "Unfiltered Audio Lion；适用于 Windows 桌面的模块化合成器插件；双振荡器引擎、拖放式调制矩阵、内置效果。面向声音设计师和制作人。",
-    "en": "Unfiltered Audio Lion; modular synthesis plugin for the Windows desktop; dual oscillator engine, drag-and-drop modulation matrix, built-in effects. Sound designers and producers.",
-    "from": "description",
-    "at": "2026-12-15T17:06:37.438Z"
-  },
-  "smallquietdata/analog-obsession-pre-f00": {
-    "key": "bd3025ff3bb7",
-    "zh": "Analog Obsession Pre F00 是来自独立开发人员的前置放大器仿真插件，以经典控制台输入阶段为模型，可在 Windows 设置上用于跟踪和混音任务。",
-    "en": "Analog Obsession Pre F00 is a preamp emulation plugin from the independent developer, modeled on classic console input stages and usable on Windows setups for tracking and mixing duties.",
-    "from": "description",
-    "at": "2026-12-15T17:51:28.260Z"
-  },
-  "geohot0199/JEPA": {
-    "key": "e83493ec99ac",
-    "zh": "这就是您所需要的。",
-    "en": "Here is it what you need.",
-    "from": "description",
-    "at": "2026-12-15T18:21:35.533Z"
-  },
-  "future-agi/omega": {
-    "key": "dfba8548e86d",
-    "zh": "用于长期运行、自我改进的自主 AI 代理和代理团队的下一代开源框架 (Apache-2.0)",
-    "en": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
-    "from": "description",
-    "at": "2026-12-15T18:21:36.677Z"
-  },
-  "icodehq/icode-dive": {
-    "key": "72b09967f3d9",
-    "zh": "OpenAI Skydive 的开源替代方案：本地优先、跨平台计算机使用运行时（早期开发）。",
-    "en": "Open-source alternative to OpenAI Skydive: local-first, cross-platform computer-use runtime (early development).",
-    "from": "description",
-    "at": "2026-12-15T18:50:50.326Z"
-  },
-  "slowloudsnow20/pixologic-zbrush-2025": {
-    "key": "6c6fd4af3756",
-    "zh": "ZBrush 2025 是一款数字雕刻和绘画软件，3D 艺术家使用它在 Windows 上用虚拟黏土构建精细的模型。",
-    "en": "ZBrush 2025 is digital sculpting and painting software used by 3D artists to build detailed models with virtual clay on Windows.",
-    "from": "description",
-    "at": "2026-12-15T19:05:52.184Z"
-  },
-  "t3amch/ptc-windchill-13": {
-    "key": "f0f8b3adf6d1",
-    "zh": "Ptc Windchill 13 是一款产品生命周期管理软件，可让工程团队在整个 Windows 企业中管理 CAD 文档和变更工作流程。",
-    "en": "Ptc Windchill 13 is product lifecycle management software that lets engineering teams manage CAD documents and change workflows across a Windows enterprise.",
-    "from": "description",
-    "at": "2026-12-15T19:05:55.010Z"
-  },
-  "Ssokol0v04/rob-papen-rp-amod": {
-    "key": "fed4e6b8699e",
-    "zh": "Rob Papen的Rp Amod是一款来自荷兰声音设计师的振幅调制合成器插件，用于在Windows配置中实现有节奏的脉动音色和动感十足的垫音。",
-    "en": "Rob Papen's Rp Amod is an amplitude modulation synth plugin from the Dutch sound designer, used for rhythmic pulsing textures and motion-heavy pads on Windows setups.",
-    "from": "description",
-    "at": "2026-12-15T19:20:54.986Z"
-  },
-  "DensitySummoner/Lossless-Scaling-2026": {
-    "key": "caa855178e83",
-    "zh": "Lossless Scaling 是一款多功能应用程序，可无损地调整图像和视频大小，支持多种格式和算法，同时确保在各种平台上以任何分辨率呈现清晰画质。",
-    "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
-    "from": "description",
-    "at": "2026-12-15T19:50:58.954Z"
-  },
-  "merge-online/sql-prompt-11": {
-    "key": "16d6f7bdc9e9",
-    "zh": "Red Gate 的 Sql Prompt 11 为 Windows 开发人员提供了 T-SQL 代码补全和格式化工具，并新增了一个建议引擎，该引擎可根据上下文对候选代码进行排名，还提供了一个用于重新格式化现有脚本的选项。",
-    "en": "Red Gate's Sql Prompt 11 brings its T-SQL code completion and formatting tools to Windows developers, adding a suggestion engine that ranks candidates by context and a reformatting option for existing scripts.",
-    "from": "description",
-    "at": "2026-12-15T19:51:02.142Z"
-  },
-  "santiagorastogi2008/audiothing-vinyl-strip": {
-    "key": "49bafcc32b66",
-    "zh": "Audiothing Vinyl Strip为Windows上的制作人提供了该公司的唱片和磁带模拟插件，具有可调节的哇音和颤动、爆裂声和饱和度阶段。",
-    "en": "Audiothing Vinyl Strip gives producers the company's record and tape emulation plugin on Windows, with adjustable wow and flutter, crackle, and saturation stages.",
-    "from": "description",
-    "at": "2026-12-15T20:36:12.598Z"
-  },
-  "os6/nocamera": {
-    "key": "a21fbbe19677",
-    "zh": "在摄像头关闭的情况下，将任何物品靠近MacBook屏幕，即可读取其颜色",
-    "en": "read the color of anything you hold to your macbook's screen, with the camera off",
-    "from": "description",
-    "at": "2026-12-15T21:21:21.835Z"
-  },
-  "Get455by/crypto-trading-bots": {
-    "key": "1b51af21dadd",
-    "zh": "☁️ 适用于Bybit、币安和OKX的云端加密货币交易机器人。使用可定制的策略、实时分析和透明的交易统计数据，全天候自动化现货和期货交易。",
-    "en": "☁️ Cloud-based crypto trading bots for Bybit, Binance & OKX. Automate spot and futures trading 24/7 with customizable strategies, real-time analytics and transparent trading statistics.",
-    "from": "description",
-    "at": "2026-12-15T23:06:36.058Z"
-  },
-  "rfgplk/fibmalloc": {
-    "key": "ef44a681d4e6",
-    "zh": "一种超低延迟的Fibonacci Forest内存分配器",
-    "en": "an ultra low-latency, Fibonacci Forest memory allocator",
-    "from": "description",
-    "at": "2026-12-16T00:20:54.026Z"
-  },
   "CharlieDreemur/Anyone3D": {
     "key": "31cc81e631f1",
     "zh": "Blender 中可编辑的 3D 头像。用于表情表、面部贴合、形状关键帧和建模嘴部几何体的代理技能。",
@@ -2798,5 +2651,152 @@
     "en": "Next.js App Router, Server Components & Edge Middleware Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
     "from": "description",
     "at": "2026-12-21T10:09:35.494Z"
+  },
+  "NVIDIA/garak": {
+    "key": "4ddd5d9fa833",
+    "zh": "LLM 漏洞扫描器",
+    "en": "the LLM vulnerability scanner",
+    "from": "description",
+    "at": "2026-12-21T10:23:47.427Z"
+  },
+  "scenario-labs/skills": {
+    "key": "7ea323258661",
+    "zh": "从任何 AI 代理获取可投入生产的图像、视频、音频和 3D 内容：通过 Scenario MCP，具备选择合适模型、在支出前确定价格以及保持角色和品牌一致性的技能，外加熟练掌握 Blender、Maya、ZBrush、Unreal 和 Unity 的专家团队。",
+    "en": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+    "from": "description",
+    "at": "2026-12-21T10:23:50.686Z"
+  },
+  "HuskerMinion/techo5": {
+    "key": "17a72e4a37a4",
+    "zh": "适用于 Echo Show 5（第 1 代和第 2 代）的开源固件：使用 Alpine Linux 取代 Android，不含 Alexa。一款本地 Home Assistant 语音卫星设备，配备自有触摸屏、设备唤醒词、SSH 和 A/B 无线更新。",
+    "en": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+    "from": "description",
+    "at": "2026-12-21T10:23:54.128Z"
+  },
+  "deepseek-ai/3FS": {
+    "key": "15307a60e228",
+    "zh": "一款高性能分布式文件系统，旨在应对人工智能训练和推理工作负载的挑战。",
+    "en": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+    "from": "description",
+    "at": "2026-12-21T10:23:56.822Z"
+  },
+  "horizon-rust/horizon": {
+    "key": "bbb11aaf08e2",
+    "zh": "用 Rust 重写的 Minecraft 26.3。",
+    "en": "Minecraft 26.3 rewritten in Rust.",
+    "from": "description",
+    "at": "2026-12-21T10:24:02.225Z"
+  },
+  "VoltAgent/awesome-design-md": {
+    "key": "0e252c41a135",
+    "zh": "由热门品牌设计系统分析的 DESIGN.md 文件集合。将一个文件拖入您的项目，让编码代理生成匹配的 UI。",
+    "en": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+    "from": "description",
+    "at": "2026-12-21T10:24:06.302Z"
+  },
+  "cedar4520/sentry-error-monitoring-kit": {
+    "key": "40befd8c9ce7",
+    "zh": "Sentry 错误跟踪、源代码映射和事件分流工具包——为 Claude Code、Cursor、Codex 和 Windsurf 精选的 Agent 技能。",
+    "en": "Sentry Error Tracking, Source Maps & Incident Triage Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
+    "from": "description",
+    "at": "2026-12-21T10:24:18.560Z"
+  },
+  "sotamullins7189/github-turborepo-kit": {
+    "key": "e1f5fe6cdaf9",
+    "zh": "适用于 GitHub Actions CI/CD、Turborepo 远程缓存、Nx monorepo、OpenAPI 规范和技术文档的开发者工作流 Agent 技能。",
+    "en": "Developer workflow Agent Skills for GitHub Actions CI/CD, Turborepo remote caching, Nx monorepos, OpenAPI specs, and technical documentation.",
+    "from": "description",
+    "at": "2026-12-21T10:24:20.954Z"
+  },
+  "artifactprairie/r3f-drei-kit": {
+    "key": "88681dff2d52",
+    "zh": "React Three Fiber (R3F)、Drei Helpers 和 Physics Kit — 为 Claude Code、Cursor、Codex 和 Windsurf 精选的 Agent 技能。",
+    "en": "React Three Fiber (R3F), Drei Helpers & Physics Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
+    "from": "description",
+    "at": "2026-12-21T10:24:23.334Z"
+  },
+  "falconer1340/vector-search-rag-kit": {
+    "key": "0d03c15d563c",
+    "zh": "混合向量搜索、重新排序、pgvector 和 Qdrant 套件——为 Claude Code、Cursor、Codex 和 Windsurf 精选的代理技能。",
+    "en": "Hybrid Vector Search, Reranking, pgvector & Qdrant Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
+    "from": "description",
+    "at": "2026-12-21T10:24:25.734Z"
+  },
+  "sidecarthrift9294/flutter-riverpod-kit": {
+    "key": "6db266f273d9",
+    "zh": "Flutter 3.27、Dart 3和Riverpod状态管理工具包——为Claude Code、Cursor、Codex和Windsurf精心打造的Agent技能。",
+    "en": "Flutter 3.27, Dart 3 & Riverpod State Management Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
+    "from": "description",
+    "at": "2026-12-21T10:24:27.961Z"
+  },
+  "clickhouse981/shadcn-radix-kit": {
+    "key": "d3602f253752",
+    "zh": "shadcn/ui、Radix Primitives 和无障碍组件套件 — 为 Claude Code、Cursor、Codex 和 Windsurf 精选的 Agent 技能。",
+    "en": "shadcn/ui, Radix Primitives & Accessible Components Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
+    "from": "description",
+    "at": "2026-12-21T10:24:30.284Z"
+  },
+  "callback22/solana-anchor-rust-kit": {
+    "key": "90f687af915b",
+    "zh": "Solana程序、Anchor框架和SPL代币工具包——为Claude Code、Cursor、Codex和Windsurf精心策划的Agent技能。",
+    "en": "Solana Programs, Anchor Framework & SPL Token Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
+    "from": "description",
+    "at": "2026-12-21T10:24:32.601Z"
+  },
+  "bRobbins485/domain-driven-architecture-kit": {
+    "key": "1009e8a6b142",
+    "zh": "领域驱动设计（DDD）、整洁架构和模块化整体式架构工具包——为Claude Code、Cursor、Codex和Windsurf精心打造的Agent技能。",
+    "en": "Domain-Driven Design (DDD), Clean Architecture & Modular Monoliths Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
+    "from": "description",
+    "at": "2026-12-21T10:24:34.995Z"
+  },
+  "timeseriesreplica880/golang-concurrency-kit": {
+    "key": "2ad31f2fe1c3",
+    "zh": "Go 并发模式、gRPC 和高吞吐量服务套件——为 Claude Code、Cursor、Codex 和 Windsurf 精选的 Agent 技能。",
+    "en": "Go Concurrency Patterns, gRPC & High-Throughput Services Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
+    "from": "description",
+    "at": "2026-12-21T10:24:37.347Z"
+  },
+  "dixongarrett680/viem-wagmi-web3-kit": {
+    "key": "fb8012854ea4",
+    "zh": "Viem、Wagmi v2、账户抽象和EVM dApp工具包——为Claude Code、Cursor、Codex和Windsurf精心策划的Agent技能。",
+    "en": "Viem, Wagmi v2, Account Abstraction & EVM dApp Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
+    "from": "description",
+    "at": "2026-12-21T10:24:39.832Z"
+  },
+  "container15/design-tokens-accessibility-kit": {
+    "key": "424402723569",
+    "zh": "WCAG 2.2 无障碍、键盘导航和设计系统工具包——为 Claude Code、Cursor、Codex 和 Windsurf 精选的代理技能。",
+    "en": "WCAG 2.2 Accessibility, Keyboard Navigation & Design Systems Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
+    "from": "description",
+    "at": "2026-12-21T10:24:42.309Z"
+  },
+  "fHudson68/astro-svelte-kit": {
+    "key": "ceff2624fbb1",
+    "zh": "适用于 Astro 5 内容层、Svelte 5 Runes、SvelteKit、Vue 3 Composition API、Nuxt 4 和 Angular Signals 的现代 Web 框架 Agent 技能。",
+    "en": "Modern web framework Agent Skills for Astro 5 Content Layer, Svelte 5 Runes, SvelteKit, Vue 3 Composition API, Nuxt 4, and Angular Signals.",
+    "from": "description",
+    "at": "2026-12-21T10:24:44.725Z"
+  },
+  "canyon82/gsap-framer-motion-kit": {
+    "key": "95e54975a628",
+    "zh": "GSAP ScrollTrigger、Framer Motion Layout 和 Web Animation Kit——为 Claude Code、Cursor、Codex 和 Windsurf 精选的 Agent 技能。",
+    "en": "GSAP ScrollTrigger, Framer Motion Layout & Web Animation Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
+    "from": "description",
+    "at": "2026-12-21T10:24:47.004Z"
+  },
+  "cobaltendpoint/codex-openai-agents-kit": {
+    "key": "55c8ace41cdd",
+    "zh": "OpenAI Codex CLI、Agents SDK 和结构化输出工具包——为 Claude Code、Cursor、Codex 和 Windsurf 精选的 Agent 技能。",
+    "en": "OpenAI Codex CLI, Agents SDK & Structured Outputs Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
+    "from": "description",
+    "at": "2026-12-21T10:24:49.462Z"
+  },
+  "DietrichGebert/ponytail": {
+    "key": "bfe92bdbc2b5",
+    "zh": "让您的 AI 代理像房间里最懒的高级开发人员一样思考。最好的代码是您从未写过的代码。",
+    "en": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+    "from": "description",
+    "at": "2026-12-21T10:24:52.266Z"
   }
 }
