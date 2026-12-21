@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "AlphaPilotHQ/apilot": {
-    "key": "7b5d8b69d494",
-    "zh": "AlphaPilot背后的策略、回测和因子引擎",
-    "en": "The strategy, backtest and factor engine behind AlphaPilot",
-    "from": "description",
-    "at": "2026-12-17T00:12:31.455Z"
-  },
   "apekshik/anywater": {
     "key": "a85867167ec1",
     "zh": "任何水体——在 Three.js、Blender 和虚幻引擎中进行海洋渲染、浮力相机和同步波浪研究。",
@@ -2798,5 +2791,12 @@
     "en": "Lossless Scaling is a Windows graphics utility created to improve image quality and motion smoothness in PC games.",
     "from": "description",
     "at": "2026-12-21T21:02:44.008Z"
+  },
+  "Minecraft-Jenny-Mod-Download/.github": {
+    "key": "bab7dd6c4e53",
+    "zh": "Minecraft Jenny Mod 是粉丝制作的修改版，通过自定义角色、同伴互动、动画和其他游戏元素来扩展 Minecraft 体验。",
+    "en": "Minecraft Jenny Mod is a fan-made modification that expands the Minecraft experience with custom characters, companion interactions, animations, and additional gameplay elements.",
+    "from": "description",
+    "at": "2026-12-21T21:32:52.852Z"
   }
 }
