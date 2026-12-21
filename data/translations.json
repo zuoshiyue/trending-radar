@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-15T11:05:58.184Z"
   },
-  "EschatiaLabs/localdive": {
-    "key": "519082d6b323",
-    "zh": "OpenAI Skydive 的开源替代品：适用于 Mac、Windows 和 Linux 的音频计算机，全部在您的机器上。与您的计算机对话。决策模型选择每个动作，Deixis 指向并单击，Moonshine 聆听，VoxCPM 或其他本地语音回复，语言模型在您需要时回答。使用所有四个部分或仅使用答题器。",
-    "en": "The open source alternative to OpenAI Skydive: audio computer use for Mac, Windows and Linux, all on your machine. Talk to your computer. A decision model picks each action, Deixis points and clicks, Moonshine listens, VoxCPM or another local voice talks back, and a language model answers when you want one. Use all four parts or only the clicker.",
-    "from": "description",
-    "at": "2026-12-15T10:36:00.120Z"
-  },
   "shiyu-coder/Kronos": {
     "key": "08bb4813f10e",
     "zh": "Kronos：金融市场语言的基础模型",
@@ -2798,5 +2791,12 @@
     "en": "Experimental zero-browser programmatic video engine in Rattle: 337 KB ELF, 150.65 fps pure engine (30.6x vs Remotion), 47.83 ms 1080p still, 9.25 MiB RAM, 502/502 AnTT proofs.",
     "from": "description",
     "at": "2026-12-21T07:53:36.542Z"
+  },
+  "SaveRift/ViceExchange": {
+    "key": "b5ae1a055af4",
+    "zh": "一款面向PS5和Xbox X|S的免费浏览器版《GTA VI》剧情存档编辑器。探索各种应用程序，打造自己的应用程序，并在本地游乐场中试用。",
+    "en": "A free, browser-based GTA VI story save editor for PS5 and Xbox X|S. Explore the apps, build your own and try them in the local playground.",
+    "from": "description",
+    "at": "2026-12-21T08:38:50.164Z"
   }
 }
