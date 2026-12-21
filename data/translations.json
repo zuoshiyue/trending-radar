@@ -6,27 +6,6 @@
     "from": "description",
     "at": "2026-12-20T22:47:44.484Z"
   },
-  "CharlieDreemur/Anyone3D": {
-    "key": "31cc81e631f1",
-    "zh": "Blender 中可编辑的 3D 头像。用于表情表、面部贴合、形状关键帧和建模嘴部几何体的代理技能。",
-    "en": "A portrait to an editable 3D head in Blender. An agent skill for expression sheets, face fitting, shape keys and modeled mouth geometry.",
-    "from": "description",
-    "at": "2026-12-16T00:20:56.931Z"
-  },
-  "0xSero/obliterate-model": {
-    "key": "c38fdc2dc343",
-    "zh": "适用于任何大语言模型（LLM）（BF16/FP8/MXFP4/NVFP4、MoE、超连接、CoT、推测性解码）的本地格式拒绝-定向消融（OBLITERATUS）代理技能，具备网格感知量化和HuggingFace看门狗发布功能。",
-    "en": "Agent skill for native-format refusal-direction ablation (OBLITERATUS) on any LLM (BF16/FP8/MXFP4/NVFP4, MoE, Hyper-Connections, CoT, speculative decoding) with Grid-Aware quantization and watchdog HuggingFace publishing.",
-    "from": "description",
-    "at": "2026-12-16T00:20:59.944Z"
-  },
-  "teee000/Roll-JEPA": {
-    "key": "ff1074e75aaf",
-    "zh": "Roll-JEPA 在 40 项联合训练的 LIBERO 任务中实现了 96.7% 的成功率，并且仅用 2 小时就在单块 RTX 5090 上训练出了一个 2000 万参数的策略。",
-    "en": "Roll-JEPA achieves 96.7% success across 40 jointly trained LIBERO tasks with a 20M-parameter policy trained in just 2 hours on a single RTX 5090.",
-    "from": "description",
-    "at": "2026-12-16T00:21:02.517Z"
-  },
   "UnternAI/ZAIC2026-LifeMate": {
     "key": "b4069c6b78e6",
     "zh": "2026年Zalo AI挑战赛 · LifeMate | Fusion-in-Thought，来自TrustedAI团队",
@@ -2798,5 +2777,26 @@
     "en": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
     "from": "description",
     "at": "2026-12-21T10:24:52.266Z"
+  },
+  "rockcyclefall/Lossless-Scaling-Desktop": {
+    "key": "caa855178e83",
+    "zh": "Lossless Scaling 是一款多功能应用程序，可无损地调整图像和视频大小，支持多种格式和算法，同时确保在各种平台上以任何分辨率呈现清晰画质。",
+    "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+    "from": "description",
+    "at": "2026-12-21T10:39:11.838Z"
+  },
+  "quail8286/postgres-rls-kit": {
+    "key": "bc2d37c41a9f",
+    "zh": "PostgreSQL 性能、行级安全和索引工具包——为 Claude Code、Cursor、Codex 和 Windsurf 精选的 Agent 技能。",
+    "en": "PostgreSQL Performance, Row-Level Security & Indexing Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
+    "from": "description",
+    "at": "2026-12-21T10:39:14.661Z"
+  },
+  "memoize783/nestjs-microservices-kit": {
+    "key": "fd1cefb7a95e",
+    "zh": "NestJS 企业架构、DI 和微服务套件 — 为 Claude Code、Cursor、Codex 和 Windsurf 精选的 Agent 技能。",
+    "en": "NestJS Enterprise Architecture, DI & Microservices Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
+    "from": "description",
+    "at": "2026-12-21T10:39:17.314Z"
   }
 }
