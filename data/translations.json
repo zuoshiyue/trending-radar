@@ -13,27 +13,6 @@
     "from": "description",
     "at": "2026-12-17T15:38:32.480Z"
   },
-  "gofiber/fiber": {
-    "key": "cfdb2a025855",
-    "zh": "⚡️ 用 Go 编写的受 Express 启发的 Web 框架",
-    "en": "⚡️ Express inspired web framework written in Go",
-    "from": "description",
-    "at": "2026-12-16T11:14:30.677Z"
-  },
-  "MiniMax-AI/minimax-code": {
-    "key": "45d41fc6189d",
-    "zh": "MiniMax 代码：在成本和注意力约束下提供情报",
-    "en": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-    "from": "description",
-    "at": "2026-12-16T11:14:32.086Z"
-  },
-  "ArnasDon/wacrm": {
-    "key": "30741350f171",
-    "zh": "适用于 WhatsApp 的自托管 CRM 模板 — 共享收件箱、联系人、销售渠道、广播和无代码自动化。分叉它、品牌化、托管它。",
-    "en": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
-    "from": "description",
-    "at": "2026-12-16T11:14:35.668Z"
-  },
   "Tencent/LoopForge": {
     "key": "ae05f5c73c08",
     "zh": "用于编码代理交付的自托管工作流程。使用脚本和人工审批门来编排 CodeBuddy、Codex 和 Claude 代码。包括用于编码助理的本地工作流程。",
@@ -2798,5 +2777,26 @@
     "en": "Unity 6 C# Architecture, Shader Graph & DOTS Performance Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
     "from": "description",
     "at": "2026-12-21T12:54:07.869Z"
+  },
+  "shanraisshan/claude-code-best-practice": {
+    "key": "113bf07ec38b",
+    "zh": "从氛围编码到代理工程——实践出真知",
+    "en": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "from": "description",
+    "at": "2026-12-21T13:08:40.399Z"
+  },
+  "cMclean5217/oauth-bun-kit": {
+    "key": "311c2b1069e1",
+    "zh": "适用于 Oauth 和 Bun Agent 的生产代理技能技能工具包（Claude Code、Cursor、Codex、Windsurf）。",
+    "en": "Production Agent Skills for Oauth & Bun Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+    "from": "description",
+    "at": "2026-12-21T13:08:57.439Z"
+  },
+  "EstebanHartman68/solana-security-kit": {
+    "key": "4fb780404f4d",
+    "zh": "Solana 生产代理技能和安全代理技能工具包（Claude Code、Cursor、Codex、Windsurf）。",
+    "en": "Production Agent Skills for Solana & Security Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+    "from": "description",
+    "at": "2026-12-21T13:09:00.302Z"
   }
 }
