@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-15T11:05:58.184Z"
   },
-  "openai/plugins": {
-    "key": "0c52a3a12e65",
-    "zh": "OpenAI 插件",
-    "en": "OpenAI Plugins",
-    "from": "description",
-    "at": "2026-12-15T11:05:53.923Z"
-  },
   "flectar/mail": {
     "key": "adc16bc9b479",
     "zh": "为提高速度而从头开始构建。Flectar Mail 提供本机性能、即时启动以及闲置时约 20 MB 的专用内存。",
@@ -2798,5 +2791,12 @@
     "en": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
     "from": "description",
     "at": "2026-12-21T09:39:04.081Z"
+  },
+  "mattpocock/skills": {
+    "key": "1e3161ec0161",
+    "zh": "适合真正工程师的技能。直接来自我的.agents目录。",
+    "en": "Skills for Real Engineers. Straight from my .agents directory.",
+    "from": "description",
+    "at": "2026-12-21T09:53:50.248Z"
   }
 }
