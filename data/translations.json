@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "phannho1232/bct-compliance": {
-    "key": "6c2051f1f9e9",
-    "zh": "Skill AI 根据第 248/2026 号法令对越南电子商务网站进行标准化：根据 online.gov.vn 门户网站的规定，设置 8 个政策页面、法人页脚、导出档案 PDF、验证真实网站",
-    "en": "Skill AI chuẩn hóa website TMĐT Việt Nam theo NĐ 248/2026: 8 trang chính sách theo cổng online.gov.vn, footer pháp nhân, xuất PDF hồ sơ, xác minh web thật",
-    "from": "description",
-    "at": "2026-12-17T00:12:26.739Z"
-  },
   "voyager-so/physika": {
     "key": "52c3d747ccf5",
     "zh": "用于 AI 代理的物理引擎。Blender 的刚体、断裂和破坏功能，速度比 Blender 烘焙快 15 倍，且更准确。",
@@ -2798,5 +2791,12 @@
     "en": "GTA VI Roleplay (RP) — SixM • LeonidaMP is an independent FiveM-style multiplayer platform. Join RP servers, host your own city, and build custom scripts.",
     "from": "description",
     "at": "2026-12-21T20:02:35.353Z"
+  },
+  "GTA-Vl-Port-DownIoad/.github": {
+    "key": "35192da7bb79",
+    "zh": "Grand Theft Auto VI 是一款雄心勃勃的开放世界冒险游戏，背景设定在虚构的列奥尼达州，以罪恶城及其周边地区为特色。",
+    "en": "Grand Theft Auto VI is an ambitious open-world adventure set in the fictional state of Leonida, featuring Vice City and its surrounding regions.",
+    "from": "description",
+    "at": "2026-12-21T20:47:45.013Z"
   }
 }
