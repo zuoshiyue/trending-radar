@@ -20,20 +20,6 @@
     "from": "description",
     "at": "2026-12-15T11:05:58.184Z"
   },
-  "icodehq/opensky": {
-    "key": "72b09967f3d9",
-    "zh": "OpenAI Skydive 的开源替代方案：本地优先、跨平台计算机使用运行时（早期开发）。",
-    "en": "Open-source alternative to OpenAI Skydive: local-first, cross-platform computer-use runtime (early development).",
-    "from": "description",
-    "at": "2026-12-15T08:20:33.464Z"
-  },
-  "MakarovFarai/toontrack-ezguitar": {
-    "key": "9723411af49b",
-    "zh": "Toontrack EzGuitar 是一款吉他放大器和效果器插件，可为制作人在 Windows 上的 DAW 中提供摇滚和金属曲目的现成音色。",
-    "en": "Toontrack EzGuitar is a guitar amp and effects plugin that gives producers ready-made tones for rock and metal tracks in a DAW on Windows.",
-    "from": "description",
-    "at": "2026-12-15T08:35:36.381Z"
-  },
   "pierridotite/mobile-agent-testers": {
     "key": "708f1e96d34d",
     "zh": "AI 测试人员像真实用户一样使用您的移动应用程序。20 个 Claude Code 代理在 20 部 iOS 和 Android 手机上同时在 GitHub Actions 上报告。他们报告了损坏的流程、翻译、布局和可访问性错误。",
@@ -2798,5 +2784,19 @@
     "en": "Truly independent web browser",
     "from": "description",
     "at": "2026-12-21T00:42:35.067Z"
+  },
+  "woody20100715-collab/agentHub": {
+    "key": "69c7a9d243dd",
+    "zh": "Windows · 协调本地 AI 客户端 · 로컬 AI 클라이언트 협업",
+    "en": "Windows · Coordinate local AI clients · 로컬 AI 클라이언트 협업",
+    "from": "native",
+    "at": "2026-12-21T02:57:54.589Z"
+  },
+  "darrylmacleod/ai-security-fundamentals": {
+    "key": "7c9ca33d7b08",
+    "zh": "一款用于保障、治理、风险管理和审计人工智能的独立离线学习和参考应用程序。",
+    "en": "A standalone, offline study and reference app for securing, governing, risk-managing and auditing AI.",
+    "from": "description",
+    "at": "2026-12-21T02:57:57.553Z"
   }
 }
