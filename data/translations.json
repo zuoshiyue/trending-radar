@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "apekshik/anywater": {
-    "key": "a85867167ec1",
-    "zh": "任何水体——在 Three.js、Blender 和虚幻引擎中进行海洋渲染、浮力相机和同步波浪研究。",
-    "en": "Any Water — ocean rendering, buoyant cameras and synchronized wave studies in Three.js, Blender and Unreal Engine.",
-    "from": "description",
-    "at": "2026-12-17T00:12:33.832Z"
-  },
   "howtomakeaname/dsh-skydive": {
     "key": "35710cba50e6",
     "zh": "DSH 插件，用于在 DeepSeek Harness 中更快地使用计算机。在授权窗口中执行流命令和批量操作。",
@@ -2798,5 +2791,12 @@
     "en": "Minecraft Jenny Mod is a fan-made modification that expands the Minecraft experience with custom characters, companion interactions, animations, and additional gameplay elements.",
     "from": "description",
     "at": "2026-12-21T21:32:52.852Z"
+  },
+  "ktiays/UiUi": {
+    "key": "ee31cb978881",
+    "zh": "UIKit 风格的跨平台 C++20 UI 框架，具备视图、控件、导航、手势、弹簧动画和玻璃材质，适用于 iOS、macOS、Android 和 Web",
+    "en": "UIKit-style cross-platform C++20 UI framework with views, controls, navigation, gestures, spring animations, and glass materials for iOS, macOS, Android, and Web",
+    "from": "description",
+    "at": "2026-12-21T22:48:03.824Z"
   }
 }
