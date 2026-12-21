@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-15T11:05:58.184Z"
   },
-  "pierridotite/mobile-agent-testers": {
-    "key": "708f1e96d34d",
-    "zh": "AI 测试人员像真实用户一样使用您的移动应用程序。20 个 Claude Code 代理在 20 部 iOS 和 Android 手机上同时在 GitHub Actions 上报告。他们报告了损坏的流程、翻译、布局和可访问性错误。",
-    "en": "AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions. They report broken flows, translation, layout and accessibility bugs.",
-    "from": "description",
-    "at": "2026-12-15T08:35:37.510Z"
-  },
   "morganting23/steinberg-nuendo-14": {
     "key": "6ec83575d19c",
     "zh": "Steinberg Nuendo 14 是一款用于 Windows 上的后期制作、音乐和游戏音频的数字音频工作站。包括 Atmos 渲染、对话编辑工具和游戏音频中间件集成。",
@@ -2798,5 +2791,12 @@
     "en": "A standalone, offline study and reference app for securing, governing, risk-managing and auditing AI.",
     "from": "description",
     "at": "2026-12-21T02:57:57.553Z"
+  },
+  "cicinauramaya/NemesIIS-Mitigation": {
+    "key": "7c7ea9282f73",
+    "zh": "用于保护 Microsoft IIS 和 ASP.NET 服务器免受 NemesIIS (CVE-2026-142748) RCE 漏洞影响的自动化缓解、加固和修复工具。",
+    "en": "Automated mitigation, hardening, and remediation tool to protect Microsoft IIS and ASP.NET servers against the NemesIIS (CVE-2026-142748) RCE vulnerability.",
+    "from": "description",
+    "at": "2026-12-21T03:27:58.027Z"
   }
 }
