@@ -20,20 +20,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "TiElixir/blender-anything": {
-    "key": "41eb5a9b3d3c",
-    "zh": "在手机上拍摄一个地方，然后将其以实际大小返回到 Blender 中。这是一种代理技能，首先测量并标记其猜测。",
-    "en": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
-    "from": "description",
-    "at": "2026-12-16T18:11:50.593Z"
-  },
-  "fablinoo/kelvaroq": {
-    "key": "f7e881f5d6a6",
-    "zh": "Kelvaroq 引擎和启动器源代码（0.3.1-test.46，GPL-3.0）",
-    "en": "Kelvaroq engine and launcher sources (0.3.1-test.46, GPL-3.0)",
-    "from": "description",
-    "at": "2026-12-16T22:41:52.997Z"
-  },
   "deonmenezes/hinge-skillAll": {
     "key": "316f6da836af",
     "zh": "适用于 Claude Code 和 Codex 的 Hinge 写作技能。以您自己的语气撰写个性化评论和回复。",
@@ -2798,5 +2784,19 @@
     "en": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
     "from": "description",
     "at": "2026-12-21T15:24:18.999Z"
+  },
+  "whstudio123/ChipCell": {
+    "key": "6325441e1057",
+    "zh": "基于 ESP32-S31 的单芯片 LTE 基站。一个微控制器对测试 SIM 卡进行身份验证，并通过 4G 向手机提供网页。已在屏蔽实验室中对 iPhone 16 和 vivo S17t 进行过测试。",
+    "en": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
+    "from": "description",
+    "at": "2026-12-21T15:51:57.066Z"
+  },
+  "alanholman230/tailwind-github-kit": {
+    "key": "48e2ef70f9a4",
+    "zh": "Tailwind 的生产代理技能和 Github 代理技能工具包（Claude Code、Cursor、Codex、Windsurf）。",
+    "en": "Production Agent Skills for Tailwind & Github Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+    "from": "description",
+    "at": "2026-12-21T15:51:59.974Z"
   }
 }
