@@ -6,111 +6,6 @@
     "from": "description",
     "at": "2026-12-20T22:47:44.484Z"
   },
-  "IIIIOvOIIII/LynxVOIP": {
-    "key": "e93678592c59",
-    "zh": "Lynx VOIP 系统",
-    "en": "Lynx VOIP systems",
-    "from": "description",
-    "at": "2026-12-16T00:21:30.816Z"
-  },
-  "0xm3trix/elden-native": {
-    "key": "d273f646ca5c",
-    "zh": "Elden Native是《艾尔登法环：褪色者版》（Nintendo Switch 2）的非官方Android移植版，基于Banana Native构建。具备设备端游戏准备、着色器预编译、捆绑的Turnip驱动程序以及Vulkan渲染优化等功能。需要您自行提供游戏文件。",
-    "en": "Elden Native is an unofficial Android port of Elden Ring Tarnished Edition for Nintendo Switch 2, built on Banana Native. Features on-device game preparation, shader precompilation, bundled Turnip drivers, and Vulkan rendering optimizations. Requires your own game files.",
-    "from": "description",
-    "at": "2026-12-16T00:21:33.501Z"
-  },
-  "pradeepxkapoor/above-the-forgotten-kingdom": {
-    "key": "300901ce561b",
-    "zh": "《遗忘王国之上》——一款适用于Windows 11的骑龙飞行游戏。从“版本”中下载便携式游戏，然后运行Play.cmd。",
-    "en": "Above the Forgotten Kingdom — a dragon flight game for Windows 11. Download the portable game from Releases and run Play.cmd.",
-    "from": "description",
-    "at": "2026-12-16T00:21:35.955Z"
-  },
-  "Sadsnake1/libri": {
-    "key": "b618acaca94b",
-    "zh": "适用于Android的图书和有声读物",
-    "en": "Books & Audiobooks for Android",
-    "from": "description",
-    "at": "2026-12-16T00:21:38.143Z"
-  },
-  "lovisdotio/cloud-lab": {
-    "key": "c338bf75da6d",
-    "zh": "WebGL 2 中的体积云。种子形成、动画气流和实时光照管线。",
-    "en": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
-    "from": "description",
-    "at": "2026-12-16T00:21:41.013Z"
-  },
-  "Exploit-Garbage/Plumb": {
-    "key": "ad0777f6a4b3",
-    "zh": "用于闭源、自托管软件的自主多智能体0-day漏洞研究系统——真实部署、实时RCE验证和完整推理跟踪。",
-    "en": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
-    "from": "description",
-    "at": "2026-12-16T00:21:43.488Z"
-  },
-  "xsser/agx": {
-    "key": "c96298da94d9",
-    "zh": "将您的 Antigravity 和 Gemini 配额增加 1 倍——将 Gemini Web Agent（4 Carbon Deep Think）桥接到 Antigravity 子代理、Tailscale HTTPS MCP、Vertex AI SDK 和 Terminal TUI。",
-    "en": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
-    "from": "description",
-    "at": "2026-12-16T00:21:45.895Z"
-  },
-  "FuelGunsmithReveal/Lossless-Scaling": {
-    "key": "caa855178e83",
-    "zh": "Lossless Scaling 是一款多功能应用程序，可无损地调整图像和视频的大小，支持多种格式和算法，同时确保在各种平台上以任何分辨率呈现清晰的画质。",
-    "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
-    "from": "description",
-    "at": "2026-12-16T00:50:57.782Z"
-  },
-  "zqkra/cloudglide": {
-    "key": "21495740c84d",
-    "zh": "基于 Swift 6 + Metal 的原生 macOS 语音优先、模型无关型桌面助手",
-    "en": "Native macOS voice-first, model-agnostic desktop assistant in Swift 6 + Metal",
-    "from": "description",
-    "at": "2026-12-16T01:51:07.871Z"
-  },
-  "kendrekaran/freefall": {
-    "key": "7cd950154518",
-    "zh": "通过语音或文本实现的开源实时 Mac 控制。兼容 Claude Code、DeepSeek、Kimi、OpenRouter、OpenAI、Gemini、Groq、MiniMax、Ollama 等。",
-    "en": "Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRouter, OpenAI, Gemini, Groq, MiniMax, Ollama and more.",
-    "from": "description",
-    "at": "2026-12-16T02:06:07.456Z"
-  },
-  "TianyuCodings/NanoSkydive": {
-    "key": "b5b2e9dc13d0",
-    "zh": "适用于 macOS 和 Linux 的 nano Skydive：两个现成的视觉模型和一个微型循环，可驱动您的桌面、网页或机械臂。约 900 行代码，无需应用，无需训练。",
-    "en": "A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive your desktop, a web page or a robot arm. ~900 lines, no app, no training.",
-    "from": "description",
-    "at": "2026-12-16T02:36:12.821Z"
-  },
-  "qiao/openpiano": {
-    "key": "7e650ed26e09",
-    "zh": "具备逼真渲染、自动指法和MCP控制的WebGL MIDI钢琴演奏器",
-    "en": "WebGL MIDI piano player with photorealistic render, automated fingering, and MCP control",
-    "from": "description",
-    "at": "2026-12-16T02:51:20.851Z"
-  },
-  "1314521gjy/engine-tuning-kit": {
-    "key": "41c695dad36c",
-    "zh": "????GPU ???????????：???????????4-bit KV ?????????????????",
-    "en": "???? GPU ???????????:???????????4-bit KV ?????????????????",
-    "from": "description",
-    "at": "2026-12-16T04:44:17.611Z"
-  },
-  "free-dam-man/cf-borrowed-exit": {
-    "key": "41f767eb0334",
-    "zh": "Muse技能：部署带有筛选着陆池的Cloudflare Pages网关——包括香港住宅案例",
-    "en": "Muse skill: deploy a Cloudflare Pages gateway with a screened landing pool — Hong Kong residential case included",
-    "from": "description",
-    "at": "2026-12-16T06:14:33.401Z"
-  },
-  "remyweinstein/bizlink": {
-    "key": "c9375dbafd38",
-    "zh": "适用于 macOS 的非官方 Skype for Business 服务器客户端（SIPE + SwiftUI）",
-    "en": "Unofficial Skype for Business Server client for macOS (SIPE + SwiftUI)",
-    "from": "description",
-    "at": "2026-12-16T07:44:32.515Z"
-  },
   "LambdaHumanoid/Awesome-skydive-robotics": {
     "key": "a90af0326695",
     "zh": "🪂 Skydive 可以控制机器人吗？探索计算机在具体人工智能中的使用的开放实验、演示和基准测试集。",
@@ -2798,5 +2693,110 @@
     "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
     "from": "description",
     "at": "2026-12-21T12:23:43.729Z"
+  },
+  "teresamelendez/kling-ai-video-luma-dream-machine-kit": {
+    "key": "9768c3de51dd",
+    "zh": "Kling Ai视频与Luma Dream Machine的制作代理技能工具包（Claude Code、Cursor、Codex、Windsurf）。",
+    "en": "Production Agent Skills for Kling Ai Video & Luma Dream Machine Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+    "from": "description",
+    "at": "2026-12-21T12:38:48.251Z"
+  },
+  "bashkubernetes/grafana-cline-kit": {
+    "key": "a65613443730",
+    "zh": "适用于 Grafana 的生产代理技能与 Cline 代理技能套件（Claude Code、Cursor、Codex、Windsurf）。",
+    "en": "Production Agent Skills for Grafana & Cline Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+    "from": "description",
+    "at": "2026-12-21T12:38:51.033Z"
+  },
+  "butteremacs14/blockchain-openai-api-kit": {
+    "key": "7a847ad65221",
+    "zh": "适用于区块链和Openai API代理技能工具包（Claude Code、Cursor、Codex、Windsurf）的生产代理技能。",
+    "en": "Production Agent Skills for Blockchain & Openai Api Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+    "from": "description",
+    "at": "2026-12-21T12:38:53.793Z"
+  },
+  "kettlerollback/pnpm-typescript-best-practices-kit": {
+    "key": "b4901e7d7f71",
+    "zh": "Pnpm 和 Typescript 最佳实践生产代理技能代理技能工具包（Claude Code、Cursor、Codex、Windsurf）。",
+    "en": "Production Agent Skills for Pnpm & Typescript Best Practices Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+    "from": "description",
+    "at": "2026-12-21T12:38:56.202Z"
+  },
+  "timeseriesbalancer7807/terminal-web-scraping-kit": {
+    "key": "0261f66325d1",
+    "zh": "终端与网页抓取代理技能工具包的生产代理技能（Claude Code、Cursor、Codex、Windsurf）。",
+    "en": "Production Agent Skills for Terminal & Web Scraping Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+    "from": "description",
+    "at": "2026-12-21T12:38:58.742Z"
+  },
+  "kestrelsnapshot/anthropic-mastra-kit": {
+    "key": "2a9236ebbf1d",
+    "zh": "适用于 Anthropic 和 Mastra Agent Skills Kit（Claude Code、Cursor、Codex、Windsurf）的生产代理技能。",
+    "en": "Production Agent Skills for Anthropic & Mastra Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+    "from": "description",
+    "at": "2026-12-21T12:39:01.217Z"
+  },
+  "nightjar38/powershell-golang-backend-kit": {
+    "key": "a20cc299bc5d",
+    "zh": "适用于 PowerShell 和 Golang 后端代理技能工具包的生产代理技能（Claude Code、Cursor、Codex、Windsurf）。",
+    "en": "Production Agent Skills for Powershell & Golang Backend Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+    "from": "description",
+    "at": "2026-12-21T12:39:03.564Z"
+  },
+  "rolandhorvath74/sora-video-prompts-video-edit-kit": {
+    "key": "47e41a5b7cd8",
+    "zh": "Sora 视频提示词的生产代理技能和视频编辑代理技能套件（Claude Code、Cursor、Codex、Windsurf）。",
+    "en": "Production Agent Skills for Sora Video Prompts & Video Edit Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+    "from": "description",
+    "at": "2026-12-21T12:39:05.885Z"
+  },
+  "hypervisor93/wan-2-1-video-gen-hunyuan-video-workflow-kit": {
+    "key": "c7c1c91290a8",
+    "zh": "适用于 Wan 2 1 Video Gen 和 Hunyuan Video 工作流代理的代理技能工具包（Claude Code、Cursor、Codex、Windsurf）。",
+    "en": "Production Agent Skills for Wan 2 1 Video Gen & Hunyuan Video Workflow Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+    "from": "description",
+    "at": "2026-12-21T12:39:08.239Z"
+  },
+  "donaldmoss/rails-crewai-kit": {
+    "key": "c50f3f3af2e5",
+    "zh": "适用于 Rails 和 CrewAI 的生产代理技能（Claude Code、Cursor、Codex、Windsurf）。",
+    "en": "Production Agent Skills for Rails & Crewai Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+    "from": "description",
+    "at": "2026-12-21T12:39:10.456Z"
+  },
+  "adaezenoble202/deforum-zoom-prompts-cinematic-camera-prompts-kit": {
+    "key": "f7df4c2af135",
+    "zh": "用于Deforum Zoom提示词和电影镜头提示词的生产代理技能代理技能工具包（Claude Code、Cursor、Codex、Windsurf）。",
+    "en": "Production Agent Skills for Deforum Zoom Prompts & Cinematic Camera Prompts Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+    "from": "description",
+    "at": "2026-12-21T12:39:12.747Z"
+  },
+  "robin79537/turborepo-react-native-kit": {
+    "key": "7a85a28f43b4",
+    "zh": "适用于 Turborepo 和 React Native 的生产代理技能代理技能工具包（Claude Code、Cursor、Codex、Windsurf）。",
+    "en": "Production Agent Skills for Turborepo & React Native Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+    "from": "description",
+    "at": "2026-12-21T12:39:15.142Z"
+  },
+  "Mario1462/sdxl-lora-training-controlnet-pose-video-kit": {
+    "key": "f52c165cb3fa",
+    "zh": "用于 Sdxl Lora 训练和 Controlnet 姿势视频的生产代理技能代理技能工具包（Claude Code、Cursor、Codex、Windsurf）。",
+    "en": "Production Agent Skills for Sdxl Lora Training & Controlnet Pose Video Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+    "from": "description",
+    "at": "2026-12-21T12:39:17.441Z"
+  },
+  "mockup932/stable-video-diffusion-animatediff-pipelines-kit": {
+    "key": "89ab3c374948",
+    "zh": "用于稳定视频扩散和Animatediff管道的生产代理技能代理技能工具包（Claude Code、Cursor、Codex、Windsurf）。",
+    "en": "Production Agent Skills for Stable Video Diffusion & Animatediff Pipelines Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+    "from": "description",
+    "at": "2026-12-21T12:39:19.722Z"
+  },
+  "kjefferson69/nextjs-slack-kit": {
+    "key": "42f58d924628",
+    "zh": "适用于 Next.js 和 Slack Agent Skills Kit 的生产代理技能（Claude Code、Cursor、Codex、Windsurf）。",
+    "en": "Production Agent Skills for Nextjs & Slack Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+    "from": "description",
+    "at": "2026-12-21T12:39:22.041Z"
   }
 }

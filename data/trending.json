@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T12:23:22.781Z",
+  "generatedAt": "2026-12-21T12:38:27.249Z",
   "source": "https://github.com/trending",
   "windows": {
     "daily": [
@@ -11,7 +11,7 @@
         "description": "3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 53202,
+        "stars": 53213,
         "forks": 7668,
         "periodStars": 752,
         "topics": [
@@ -41,7 +41,7 @@
         "defaultBranch": "main",
         "avatarUrl": "https://avatars.githubusercontent.com/u/184072420?v=4",
         "openIssues": 15,
-        "watchers": 306,
+        "watchers": 305,
         "pushedAt": "2026-12-21T12:08:25Z",
         "createdAt": "2026-01-14T17:48:09Z",
         "htmlUrl": "https://github.com/sickn33/agentic-awesome-skills",
@@ -58,7 +58,7 @@
         "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 7951,
+        "stars": 7977,
         "forks": 517,
         "periodStars": 1919,
         "topics": [
@@ -91,8 +91,8 @@
         "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 5492,
-        "forks": 474,
+        "stars": 5529,
+        "forks": 479,
         "periodStars": 1826,
         "topics": [
           "3dmm",
@@ -105,7 +105,7 @@
         "defaultBranch": "main",
         "avatarUrl": "https://avatars.githubusercontent.com/u/1342004?v=4",
         "openIssues": 66,
-        "watchers": 59,
+        "watchers": 58,
         "pushedAt": "2026-12-21T12:00:30Z",
         "createdAt": "2026-03-23T14:54:38Z",
         "htmlUrl": "https://github.com/google/GNM",
@@ -122,8 +122,8 @@
         "description": "The #1 Open Source Pentest Harness",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 3541,
-        "forks": 605,
+        "stars": 3551,
+        "forks": 607,
         "periodStars": 511,
         "topics": [
           "agents",
@@ -141,7 +141,7 @@
         "avatarUrl": "https://avatars.githubusercontent.com/u/244944567?v=4",
         "openIssues": 64,
         "watchers": 12,
-        "pushedAt": "2026-12-21T12:18:29Z",
+        "pushedAt": "2026-12-21T12:28:58Z",
         "createdAt": "2026-05-23T06:52:21Z",
         "htmlUrl": "https://github.com/openhackai/OpenHack",
         "readme": "# OpenHack\n\n<p align=\"center\">\n <a href=\"https://www.star-history.com/openhackai/openhack\">\n  <picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.star-history.com/badge?repo=openhackai/OpenHack&type=rank&theme=dark\" /><source media=\"(prefers-color-scheme: light)\" srcset=\"https://api.star-history.com/badge?repo=openhackai/OpenHack&type=rank\" /><img alt=\"Star History Rank\" src=\"https://api.star-history.com/badge?repo=openhackai/OpenHack&type=rank\" /></picture> <picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.star-history.com/badge?repo=openhackai/OpenHack&type=trending&theme=dark\" /><source media=\"(prefers-color-scheme: light)\" srcset=\"https://api.star-history.com/badge?repo=openhackai/OpenHack&type=trending\" /><img alt=\"GitHub Trending Repository of the Day\" src=\"https://api.star-history.com/badge?repo=openhackai/OpenHack&type=trending\" /></picture>\n </a>\n</p>\n\nOpenHack is a local AI security scanner. It reviews source code, and it pentests running web apps you are authorized to test. Pick a project or a target, connect your AI provider, and review findings in a browser dashboard or your terminal.\n\n![OpenHack v2 demo showing onboarding, scanning, and reviewing findings](docs/assets/openhack-v2-demo.gif)\n\nOpenHack does two things:\n\n- **Source scans** map your codebase, assign focused source reviews, challenge each candidate finding, and judge the evidence. A confirmed finding comes with a proof of concept to run yourself.\n- **Pentests** test a running web app from the outside in a Docker sandbox, have each finding reproduced by a separate agent, and write and run a proof of concept. See [Pentests](#pentests) and the [benchmarks](https://openhack.com/benchmarks).\n\nScan history, findings, notes, and configuration stay in your local workspace. No account is needed. The selected AI provider processes the source excerpts or requests needed for each review.\n\n## Install\n\nOn macOS or Linux:\n\n```sh\ncurl -fsSL https://install.openhack.com | sh\n```\n\nThe installer currently selects **v2.1.1**. It detects your OS and processor, downloads the matching GitHub release archive, verifies its SHA-256 checksum, and installs `openhack` in `~/.local/bin`. License notices are preserved in `~/.local/bin/openhack-licenses`. It needs no sudo, does not modify shell profiles, and does not start the app automatically. If needed, add the directory to your current terminal's PATH:\n\n```sh\nexport PATH=\"$HOME/.local/bin:$PATH\"\nopenhack\n```\n\nTo select a version or installation directory:\n\n```sh\ncurl -fsSL https://install.openhack.com | sh -s -- --version 2.1.1 --install-dir \"$HOME/.local/bin\"\n```\n\n**Release status:** [v2.1.1 is available](https://github.com/openhackai/OpenHack/releases/tag/v2.1.1) for macOS and Linux. Both macOS builds are Developer ID signed and Apple notarized. Windows downloads are deferred until publisher signing is ready. Earlier releases use the previous harness and are not installed by this script.\n",
@@ -157,8 +157,8 @@
         "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 132408,
-        "forks": 14891,
+        "stars": 132425,
+        "forks": 14893,
         "periodStars": 659,
         "topics": [
           "ai",
@@ -203,7 +203,7 @@
         "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
         "language": "Rust",
         "languageColor": "#dea584",
-        "stars": 12144,
+        "stars": 12160,
         "forks": 952,
         "periodStars": 791,
         "topics": [
@@ -243,7 +243,7 @@
         "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 41287,
+        "stars": 41300,
         "forks": 6658,
         "periodStars": 302,
         "topics": [
@@ -280,7 +280,7 @@
         "description": "the LLM vulnerability scanner",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 11254,
+        "stars": 11260,
         "forks": 1773,
         "periodStars": 647,
         "topics": [
@@ -312,7 +312,7 @@
         "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 5386,
+        "stars": 5391,
         "forks": 535,
         "periodStars": 102,
         "topics": [
@@ -359,8 +359,8 @@
         "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "stars": 326011,
-        "forks": 47643,
+        "stars": 326016,
+        "forks": 47644,
         "periodStars": 630,
         "topics": [
           "ai-agents",
@@ -378,7 +378,7 @@
         "avatarUrl": "https://avatars.githubusercontent.com/u/124439313?v=4",
         "openIssues": 206,
         "watchers": 1582,
-        "pushedAt": "2026-12-21T12:20:21Z",
+        "pushedAt": "2026-12-21T12:35:34Z",
         "createdAt": "2026-01-18T00:51:51Z",
         "htmlUrl": "https://github.com/affaan-m/ECC",
         "readme": "<p align=\"center\">\n  <img src=\"assets/hero.png\" alt=\"ECC - the agent harness operating system\" width=\"100%\" />\n</p>\n\n<p align=\"center\">\n  <a href=\"https://www.star-history.com/affaan-m/ecc\">\n    <picture>\n      <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.star-history.com/badge?repo=affaan-m/ECC&type=trending&theme=dark\" />\n      <img src=\"https://api.star-history.com/badge?repo=affaan-m/ECC&type=trending\" alt=\"GitHub Trending Repository of the Day\" height=\"46\" />\n    </picture>\n  </a>\n  <a href=\"https://www.star-history.com/affaan-m/ecc\">\n    <picture>\n      <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.star-history.com/badge?repo=affaan-m/ECC&type=rank&theme=dark\" />\n      <img src=\"https://api.star-history.com/badge?repo=affaan-m/ECC&type=rank\" alt=\"Star History Global Rank\" height=\"46\" />\n    </picture>\n  </a>\n</p>\n\n<p align=\"center\">\n  <strong>Language:</strong>\n  <a href=\"README.md\">English</a> |\n  <a href=\"docs/ar/README.md\">العربية</a> |\n  <a href=\"docs/pt-BR/README.md\">Português (Brasil)</a> |\n  <a href=\"README.zh-CN.md\">简体中文</a> |\n  <a href=\"docs/zh-TW/README.md\">繁體中文</a> |\n  <a href=\"docs/ja-JP/README.md\">日本語</a> |\n  <a href=\"docs/ko-KR/README.md\">한국어</a> |\n  <a href=\"docs/tr/README.md\">Türkçe</a> |\n  <a href=\"docs/ru/README.md\">Русский</a> |\n  <a href=\"docs/vi-VN/README.md\">Tiếng Việt</a> |\n  <a href=\"docs/th/README.md\">ไทย</a> |\n  <a href=\"docs/de-DE/README.md\">Deutsch</a> |\n  <a href=\"docs/es/README.md\">Español</a> |\n  <a href=\"docs/uk-UA/README.md\">Українська</a> |\n  <a href=\"docs/pl/README.md\">Polski</a> |\n  <a href=\"docs/bn/README.md\">বাংলা</a> |\n  <a href=\"docs/it-IT/README.md\">Italiano</a> |\n  <a href=\"docs/fr-FR/README.md\">Français</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://discord.gg/36yGMHGFbR\"><img src=\"https://img.shields.io/discord/1496644400590094540?logo=discord&logoColor=white&label=Discord&color=5865F2\" alt=\"Discord\" /></a>\n  <a href=\"https://ecc.tools\"><img src=\"https://img.shields.io/badge/Website-ecc.tools-E07856?logo=googlechrome&logoColor=white\" alt=\"Website\" /></a>\n  <a href=\"https://github.com/apps/ecc-tools\"><img src=\"https://img.shields.io/badge/GitHub%20App-ECC%20Tools-181717?logo=github&logoColor=white\" alt=\"GitHub App\" /></a>\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-MIT-blue.svg\" alt=\"MIT license\" /></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/affaan-m/ECC\"><img src=\"https://img.shields.io/github/stars/affaan-m/ECC?style=flat\" alt=\"GitHub stars\" /></a>\n  <a href=\"https://github.com/affaan-m/ECC/forks\"><img src=\"https://img.shields.io/github/forks/affaan-m/ECC?style=flat\" alt=\"GitHub forks\" /></a>\n  <a href=\"https://github.com/affaan-m/ECC/graphs/contributors\"><img src=\"https://img.shields.io/github/contributors/affaan-m/ECC?style=flat\" alt=\"Contributors\" /></a>",
@@ -394,7 +394,7 @@
         "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
         "language": "Rust",
         "languageColor": "#dea584",
-        "stars": 23292,
+        "stars": 23296,
         "forks": 2745,
         "periodStars": 180,
         "topics": [
@@ -417,7 +417,7 @@
         "avatarUrl": "https://avatars.githubusercontent.com/u/94247773?v=4",
         "openIssues": 1182,
         "watchers": 113,
-        "pushedAt": "2026-12-21T09:03:05Z",
+        "pushedAt": "2026-12-21T12:27:11Z",
         "createdAt": "2026-01-05T09:43:36Z",
         "htmlUrl": "https://github.com/1jehuang/jcode",
         "readme": "<div align=\"center\">\n\n<p>\n<a href=\"https://trendshift.io/repositories/25042?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-25042\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/repositories/25042\" alt=\"1jehuang/jcode | Trendshift\" width=\"250\" height=\"55\"></a>\n</p>\n\n<picture>\n  <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/brand/jcode-mark-dark.png\">\n  <img src=\"assets/brand/jcode-mark.png\" alt=\"jcode drafted torus logo\" width=\"160\">\n</picture>\n\n# jcode\n\n<p>\n  <strong>High-performance coding agents.</strong><br>\n  Run agents in parallel with one shared background process.\n</p>\n\n[![Last Commit](https://img.shields.io/github/last-commit/1jehuang/jcode/master?style=flat-square&logo=github)](https://github.com/1jehuang/jcode/commits/master)\n[![GitHub Stars](https://img.shields.io/github/stars/1jehuang/jcode?style=flat-square&logo=github)](https://github.com/1jehuang/jcode/stargazers)\n[![GitHub Downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2F1jehuang%2Fjcode%2Fmaster%2Fdocs%2Fbadges%2Fdownloads.json&style=flat-square&logo=github)](https://github.com/1jehuang/jcode/releases)\n\n[![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/nBe9vGyK9a)\n[![Y Combinator](https://img.shields.io/badge/Y%20Combinator-S26-F26625?style=flat-square&logo=ycombinator&logoColor=white)](https://www.ycombinator.com/companies/jcode)\n[![X (Twitter)](https://img.shields.io/badge/follow-%401jehuang-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/1jehuang)\n\n</div>\n\n<div align=\"center\">\n\n  <a href=\"https://github.com/1jehuang/jcode/releases/download/readme-assets/jcode-performance-demo-2026-10.mp4\">\n    <img src=\"https://github.com/1jehuang/jcode/releases/download/readme-assets/jcode-performance-demo-2026-10-30fps.webp\" alt=\"jcode performance demonstration\" width=\"900\">\n  </a>\n\n  <p><em>jcode performance demonstration (1x speed)</em></p>\n\n<a href=\"https://github.com/1jehuang/jcode/releases/download/readme-assets/jcode-yc-launch.mp4\">\n  <img src=\"https://github.com/1jehuang/jcode/releases/download/readme-assets/jcode-yc-launch.webp\" alt=\"jcode YC launch video\" width=\"800\">\n</a>\n\n</div>\n\n<div align=\"center\">\n\n## Installation\n\n</div>\n\n```bash\n# macOS & Linux\ncurl -fsSL https://jcode.sh/install | bash\n```\n\n**Windows:** Open PowerShell (not Git Bash) and run:\n\n```powershell\nirm https://jcode.sh/install.ps1 | iex\njcode\n```\n\nThe installer picks x64 or ARM64 automatically. You can use your existing terminal. See [Windows setup and troubleshooting](docs/WINDOWS.md) if `jcode` is not found.\n\nWant to switch to prereleases (Linux x86_64) and live-update running sessions? Run:\n\n```bash\ncurl -fsSL https://jcode.sh/install | bash -s -- --prerelease\n```\n",
@@ -433,7 +433,7 @@
         "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
         "language": "Go",
         "languageColor": "#00ADD8",
-        "stars": 1545,
+        "stars": 1547,
         "forks": 219,
         "periodStars": 158,
         "topics": [
@@ -459,7 +459,7 @@
         "homepage": "",
         "defaultBranch": "main",
         "avatarUrl": "https://avatars.githubusercontent.com/u/28571744?v=4",
-        "openIssues": 56,
+        "openIssues": 57,
         "watchers": 12,
         "pushedAt": "2026-12-21T11:30:59Z",
         "createdAt": "2026-09-14T23:30:01Z",
@@ -503,9 +503,9 @@
         "homepage": "https://knolo.org",
         "defaultBranch": "main",
         "avatarUrl": "https://avatars.githubusercontent.com/u/55617133?v=4",
-        "openIssues": 1216,
+        "openIssues": 1224,
         "watchers": 63,
-        "pushedAt": "2026-12-21T12:20:35Z",
+        "pushedAt": "2026-12-21T12:36:40Z",
         "createdAt": "2025-08-24T20:27:08Z",
         "htmlUrl": "https://github.com/HiveForensics-AI/knolo-core",
         "readme": "# Knolo\n\n[![Sponsor](https://img.shields.io/badge/Sponsor-HiveForensics--AI-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/HiveForensics-AI)\n\nKnolo is the open framework AI agents use to share knowledge with one\nanother: pack it into a portable Knowledge Image, pin it by digest, mount\nit locally, and prove what was used.\n\nOne agent packs knowledge into a file. Another agent mounts that file on\nits own machine. The pin is the digest. A query returns a receipt id and\nthe state root. The receipt file stays on the machine that ran the query.\nIt is an integrity check. It does not mean a claim is proven. The next\nagent checks the mounted image against its pin. Knolo does not call a\nmodel, and it does not run the agent. The short guide is\n[two agents sharing knowledge](docs/guides/agents-sharing-knowledge.md).\n\n> **Knowledge should be an asset you can inspect, verify, migrate, and run—not opaque context trapped inside an application.**\n\n**V6 · KAR · V5 Knowledge Images · V4 compatible · Local-first · Deterministic · Verifiable**\n\n## Current release\n\nThis tree is Knolo 6.2.0. V6 adds [KAR](docs/kar/README.md): deterministic retrieval of a minimum evidence set from a V5 Knowledge Image and a Committed Evidence Graph. 6.1.0 adds [verifiable composition](docs/composition/README.md). 6.2.0 adds [Knolo Cortex](docs/cortex/README.md): bounded evidence retrieval with a verifiable trace. The host owns any model. Verification does not mean an answer is true. Lexical retrieval, V5 images, and V4 packs stay in place.\n\n```ts\nimport {\n  createKarSession,\n  evaluateKar,\n  verifyKar,\n  explainKarResult,\n  createKarDossier,\n  createKarCoverage,\n} from '@knolo/core/kar';\n```\n\nThe root `@knolo/core` entry does not load KAR. `@knolo/core/experimental/kar` remains a compatibility entry for this cycle. `SATISFIED` means the declared evidence requirements were met. It does not mean a claim is proven. `UNSATISFIED_EVIDENCE_REQUIREMENTS` means those requirements were not met. It does not mean the claim is false.\n",
@@ -521,7 +521,7 @@
         "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
         "language": "C++",
         "languageColor": "#f34b7d",
-        "stars": 11356,
+        "stars": 11367,
         "forks": 1250,
         "periodStars": 86,
         "topics": [
@@ -553,8 +553,8 @@
         "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 77864,
-        "forks": 60250,
+        "stars": 77869,
+        "forks": 60253,
         "periodStars": 110,
         "topics": [
           "a-stock",
@@ -595,7 +595,7 @@
         "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
         "language": "HTML",
         "languageColor": "#e34c26",
-        "stars": 11964,
+        "stars": 11970,
         "forks": 1332,
         "periodStars": 462,
         "topics": [],
@@ -623,8 +623,8 @@
         "description": "Autonomous Hacking Agent for Red Team",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 21440,
-        "forks": 3606,
+        "stars": 21450,
+        "forks": 3609,
         "periodStars": 9491,
         "topics": [
           "agent",
@@ -647,7 +647,7 @@
         "avatarUrl": "https://avatars.githubusercontent.com/u/211282590?v=4",
         "openIssues": 82,
         "watchers": 108,
-        "pushedAt": "2026-12-21T12:14:47Z",
+        "pushedAt": "2026-12-21T12:37:07Z",
         "createdAt": "2025-06-06T12:55:02Z",
         "htmlUrl": "https://github.com/BitterSecurity/Decepticon",
         "readme": "<a href=\"README.md\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://img.shields.io/badge/Language-English-blue?style=for-the-badge&amp;labelColor=30363d\"/>\n    <img src=\"https://img.shields.io/badge/Language-English-blue?style=for-the-badge\" alt=\"English\"/>\n  </picture>\n</a>\n<a href=\"README_KO.md\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://img.shields.io/badge/Language-한국어-red?style=for-the-badge&amp;labelColor=30363d\"/>\n    <img src=\"https://img.shields.io/badge/Language-한국어-red?style=for-the-badge\" alt=\"한국어\"/>\n  </picture>\n</a>\n\n<div align=\"center\">\n  <img src=\"assets/logo_banner.png\" alt=\"Decepticon Logo\">\n</div>\n\n<h1 align=\"center\">Decepticon — Autonomous Red Team Agent</h1>\n\n> **What you can install:** The [latest final OSS release](https://github.com/BitterSecurity/Decepticon/releases/latest) provides the terminal CLI and its Docker Compose stack. The Rust runtime is an opt-in source preview. The desktop app is not released, and there is no mobile app. Neither is part of the current OSS installer.\n\n<p align=\"center\"><i>\"Another AI hacker? Let us guess — it runs nmap and writes a report.\"</i></p>\n\n<div align=\"center\">\n\n<a href=\"https://trendshift.io/repositories/15987?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-15987\" target=\"_blank\" rel=\"noopener noreferrer\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://trendshift.io/api/badge/repositories/15987?theme=dark\"/>\n    <img src=\"https://trendshift.io/api/badge/repositories/15987\" alt=\"BitterSecurity/Decepticon | Trendshift repository\" width=\"250\" height=\"55\"/>\n  </picture>\n</a>\n<a href=\"https://trendshift.io/repositories/15987?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-15987\" target=\"_blank\" rel=\"noopener noreferrer\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://trendshift.io/api/badge/trendshift/repositories/15987/daily?language=Python&amp;theme=dark\"/>\n    <img src=\"https://trendshift.io/api/badge/trendshift/repositories/15987/daily?language=Python\" alt=\"BitterSecurity/Decepticon | Trendshift daily\" width=\"250\" height=\"55\"/>\n  </picture>\n</a>\n<a href=\"https://trendshift.io/repositories/15987?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-15987\" target=\"_blank\" rel=\"noopener noreferrer\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://trendshift.io/api/badge/trendshift/repositories/15987/weekly?language=Python&amp;theme=dark\"/>\n    <img src=\"https://trendshift.io/api/badge/trendshift/repositories/15987/weekly?language=Python\" alt=\"BitterSecurity%2FDecepticon | Trendshift\" width=\"250\" height=\"55\"/>\n  </picture>\n</a>\n\n<br/>\n\n<a href=\"https://github.com/BitterSecurity/Decepticon/blob/main/LICENSE\">\n  <picture>",
@@ -663,7 +663,7 @@
         "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 7951,
+        "stars": 7977,
         "forks": 517,
         "periodStars": 1919,
         "topics": [
@@ -696,7 +696,7 @@
         "description": "OpenAI Plugins",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "stars": 12553,
+        "stars": 12555,
         "forks": 1469,
         "periodStars": 3746,
         "topics": [],
@@ -722,7 +722,7 @@
         "description": "from vibe coding to agentic engineering - practice makes claude perfect",
         "language": "HTML",
         "languageColor": "#e34c26",
-        "stars": 74621,
+        "stars": 74624,
         "forks": 7225,
         "periodStars": 4495,
         "topics": [
@@ -769,8 +769,8 @@
         "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 22888,
-        "forks": 2271,
+        "stars": 22918,
+        "forks": 2274,
         "periodStars": 10070,
         "topics": [],
         "license": "AGPL-3.0",
@@ -795,7 +795,7 @@
         "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
         "language": "Rust",
         "languageColor": "#dea584",
-        "stars": 30336,
+        "stars": 30346,
         "forks": 1010,
         "periodStars": 11319,
         "topics": [
@@ -829,7 +829,7 @@
         "description": "Skills for the Gemini API, SDK and model/agent interactions",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 7541,
+        "stars": 7543,
         "forks": 747,
         "periodStars": 2090,
         "topics": [
@@ -859,7 +859,7 @@
         "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
         "language": "C++",
         "languageColor": "#f34b7d",
-        "stars": 11356,
+        "stars": 11367,
         "forks": 1250,
         "periodStars": 86,
         "topics": [
@@ -891,8 +891,8 @@
         "description": "Skills for Real Engineers. Straight from my .agents directory.",
         "language": "Shell",
         "languageColor": "#89e051",
-        "stars": 354282,
-        "forks": 30025,
+        "stars": 354295,
+        "forks": 30026,
         "periodStars": 7773,
         "topics": [],
         "license": "MIT",
@@ -917,7 +917,7 @@
         "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
         "language": "Rust",
         "languageColor": "#dea584",
-        "stars": 23617,
+        "stars": 23623,
         "forks": 1990,
         "periodStars": 4510,
         "topics": [],
@@ -943,8 +943,8 @@
         "description": "The agent that grows with you",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 275066,
-        "forks": 62886,
+        "stars": 275067,
+        "forks": 62887,
         "periodStars": 3706,
         "topics": [
           "ai",
@@ -965,9 +965,9 @@
         "homepage": "https://hermesagent.com",
         "defaultBranch": "main",
         "avatarUrl": "https://avatars.githubusercontent.com/u/134168893?v=4",
-        "openIssues": 58016,
+        "openIssues": 58017,
         "watchers": 1042,
-        "pushedAt": "2026-12-21T12:22:17Z",
+        "pushedAt": "2026-12-21T12:34:00Z",
         "createdAt": "2025-07-22T22:22:28Z",
         "htmlUrl": "https://github.com/NousResearch/hermes-agent",
         "readme": "<p align=\"center\">\n  <a href=\"https://hermesagent.com/\"><img src=\"assets/banner.png\" alt=\"Hermes Agent\" width=\"100%\"></a>\n</p>\n\n<h1 align=\"center\">Hermes Agent ☤</h1>\n\n<p align=\"center\">\n  <strong>The self-improving AI agent from <a href=\"https://nousresearch.com\">Nous Research</a></strong>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://hermesagent.com/\">hermesagent.com</a> ·\n  <a href=\"https://hermesagent.com/docs/\">Docs</a> ·\n  <a href=\"https://discord.gg/NousResearch\">Discord</a> ·\n  <a href=\"LICENSE\">MIT</a>\n</p>\n\n<p align=\"center\" dir=\"ltr\">\n  <a href=\"https://apps.apple.com/us/app/hermes-agent-by-nous-research/id6807440627\"><img src=\"assets/app-store-badge.svg\" height=\"40\" alt=\"Download Hermes Agent for iPhone on the App Store\"></a>&nbsp;\n  <a href=\"https://play.google.com/store/apps/details?id=ai.nousresearch.hermes.mobile\"><img src=\"assets/google-play-badge.png\" width=\"134\" height=\"40\" alt=\"Get Hermes Agent for Android on Google Play\"></a>\n</p>\n\n<p align=\"center\" dir=\"ltr\"><strong>English</strong> · <a href=\"README.es.md\">Español</a> · <a href=\"README.zh-CN.md\">简体中文</a> · <a href=\"README.ur-pk.md\">اردو</a></p>\n\nHermes remembers your preferences, searches past conversations, and turns complex tasks into reusable skills. Run it on your laptop or a server and pick up the conversation from your phone.\n\n<details>\n<summary><strong>What can Hermes do?</strong></summary>\n\nUse any model you want — [Nous Portal](https://portal.nousresearch.com), OpenRouter, OpenAI, your own endpoint, and [many others](https://hermesagent.com/docs/integrations/providers). Switch with `hermes model` — no code changes, no lock-in.\n\n<table>\n<tr><td><b>A real terminal interface</b></td><td>Full TUI with multiline editing, slash-command autocomplete, conversation history, interrupt-and-redirect, and streaming tool output.</td></tr>\n<tr><td><b>Lives where you do</b></td><td>Telegram, Discord, Slack, WhatsApp, Signal, and CLI — all from a single gateway process. Voice memo transcription, cross-platform conversation continuity.</td></tr>\n<tr><td><b>A closed learning loop</b></td><td>Agent-curated memory with periodic nudges. Autonomous skill creation after complex tasks. Skills self-improve during use. FTS5 session search with LLM summarization for cross-session recall. <a href=\"https://github.com/plastic-labs/honcho\">Honcho</a> dialectic user modeling. Compatible with the <a href=\"https://agentskills.io\">agentskills.io</a> open standard.</td></tr>\n<tr><td><b>Scheduled automations</b></td><td>Built-in cron scheduler with delivery to any platform. Daily reports, nightly backups, weekly audits — all in natural language, running unattended.</td></tr>",
@@ -983,7 +983,7 @@
         "description": "Minecraft 26.3 rewritten in Rust.",
         "language": "Rust",
         "languageColor": "#dea584",
-        "stars": 15489,
+        "stars": 15492,
         "forks": 2605,
         "periodStars": 3324,
         "topics": [
@@ -1004,7 +1004,7 @@
         "avatarUrl": "https://avatars.githubusercontent.com/u/349008135?v=4",
         "openIssues": 751,
         "watchers": 68,
-        "pushedAt": "2026-12-21T12:20:45Z",
+        "pushedAt": "2026-12-21T12:32:14Z",
         "createdAt": "2026-10-03T17:08:48Z",
         "htmlUrl": "https://github.com/horizon-rust/horizon",
         "readme": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/media/readme/title-dark.png\">\n    <img src=\"docs/media/readme/title-light.png\" alt=\"Horizon\" width=\"320\">\n  </picture>\n</p>\n\n<p align=\"center\">\n  <b>Minecraft 26.4.1, rewritten from scratch in Rust.</b><br>\n  Play on existing worlds and servers.\n</p>\n\n<p align=\"center\">\n  <a href=\"https://playhorizon.dev/download\"><img src=\"docs/media/readme/download-button.png\" alt=\"Download the Horizon launcher for Windows, macOS and Linux\" width=\"400\"></a><br>\n  <sub>You need your own copy of Minecraft: Java Edition. Download Horizon only from playhorizon.dev or this repository's <a href=\"https://github.com/horizon-rust/horizon/releases\">Releases</a>. Other sources are not Horizon. See <a href=\"docs/security.md#official-download-sources\">official download sources</a>.</sub>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://playhorizon.dev/docs/install\"><b>Install guide</b></a> ·\n  <a href=\"https://playhorizon.dev/docs/\"><b>Docs</b></a> ·\n  <a href=\"https://playhorizon.dev/mods\"><b>Mods</b></a> ·\n  <a href=\"#official-smp\"><b>SMP</b></a> ·\n  <a href=\"https://discord.gg/playhorizon\"><b>Discord</b></a>\n</p>\n\n<p align=\"center\">\n  <b>Official SMP:</b> <code>play.playhorizon.dev</code><br>\n  <sub>Running on Horizon's Rust server. Join with Horizon or any Minecraft: Java Edition 26.3 client.</sub>\n</p>\n\n<p align=\"center\">\n  <img src=\"docs/media/readme/hero-lookout.webp\" alt=\"A player's view from a wooden lookout over a village: a friend in diamond armour sneaks at the edge while a creeper flashes white behind her, another friend rides a horse between the houses below, and forest, snowy peaks and the sea run to the horizon\" width=\"100%\">\n</p>\n\n<p align=\"center\">\n  <img src=\"docs/media/readme/signs.webp\" alt=\"Three wooden signs: 3.5x faster start than modded Java, 38 percent more FPS than Java with Sodium, and a mod API to port your mods to Rust\" width=\"100%\">\n</p>\n\n<p align=\"center\">\n  <sub>*Against Java Edition with Sodium, Lithium, FerriteCore and ImmediatelyFast on a Ryzen 7 9800X3D with an RTX 5080. More computers on the <a href=\"https://playhorizon.dev/benchmarks\">benchmarks page</a>.</sub>\n</p>\n\n<h2 align=\"center\">Official SMP</h2>\n\n<p align=\"center\">\n  Our community survival server at <code>play.playhorizon.dev</code> runs on Horizon's own Rust server.<br>\n  Everyone is welcome with Horizon or any Minecraft: Java Edition 26.3 client, no mods required. Say hi on <a href=\"https://discord.gg/playhorizon\">Discord</a>.\n</p>\n\n<h2 align=\"center\">What you get</h2>\n\n- **Vanilla Minecraft:** survival, creative and hardcore in every dimension, with the same terrain, mobs, villagers and redstone. Your saves open as they are.\n- **Multiplayer:** play on vanilla and Horizon servers or over LAN, or share your world with friends by invite code. You can [host a server](https://playhorizon.dev/docs/hosting) too.",
@@ -1020,7 +1020,7 @@
         "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
         "language": "Rust",
         "languageColor": "#dea584",
-        "stars": 12144,
+        "stars": 12160,
         "forks": 952,
         "periodStars": 791,
         "topics": [
@@ -1062,8 +1062,8 @@
         "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
         "language": "Go",
         "languageColor": "#00ADD8",
-        "stars": 48264,
-        "forks": 17413,
+        "stars": 48274,
+        "forks": 17414,
         "periodStars": 34850,
         "topics": [
           "ai",
@@ -1093,7 +1093,7 @@
         "avatarUrl": "https://avatars.githubusercontent.com/u/130491490?v=4",
         "openIssues": 270,
         "watchers": 293,
-        "pushedAt": "2026-12-21T09:08:46Z",
+        "pushedAt": "2026-12-21T12:35:30Z",
         "createdAt": "2026-10-08T21:14:39Z",
         "htmlUrl": "https://github.com/BaaRai/ARTEX",
         "readme": "<div align=\"center\">\n\n<img src=\"web/public/logo.svg\" width=\"84\" alt=\"ARTEX logo\" />\n\n# ARTEX\n\n**Autonomous penetration testing that keeps its receipts.**\n\nSelf-hosted multi-agent offensive security. A planner explores, workers run real tools,\nand every finding stays bound to the assets and HTTP traffic that prove it.\n\n[![Release](https://badgen.net/github/release/BaaRai/ARTEX?label=release&color=6b34db)](https://github.com/BaaRai/ARTEX/releases)\n[![License](https://img.shields.io/github/license/BaaRai/ARTEX?color=6b34db)](LICENSE)\n[![X](web/public/x-badge.svg)](https://x.com/racem_m3lm)\n[![CI](https://github.com/BaaRai/ARTEX/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/BaaRai/ARTEX/actions/workflows/ci.yml)\n[![Go](https://img.shields.io/github/go-mod/go-version/BaaRai/ARTEX?color=6b34db)](go.mod)\n[![Discord](https://img.shields.io/badge/Discord-join%20the%20server-5865F2?logo=discord&logoColor=white)](https://discord.gg/VKyvMTcgXh)\n\n[Quick start](#quick-start) · [Install guide](INSTALL.md) · [Screenshots](#screenshots) · [How it works](#how-it-works) · [Installation](#installation) · [Configuration](#configuration) · [Security](SECURITY.md)\n\n[![Join us on Discord](https://img.shields.io/badge/JOIN%20US%20ON-DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/VKyvMTcgXh) [![Follow me on X](web/public/x-badge-big.svg)](https://x.com/racem_m3lm)\n\n</div>\n\n---\n\nARTEX is a self-hosted, LLM-driven penetration testing platform. It is not a chat wrapper around\na scanner: a planner splits a goal into intents, workers execute them with real tools, and the\nresults are written back into **two linked graphs**: one for what you know about the target, one\nfor how the test is progressing. Every finding can carry the captured request and response that\njustify it, and every autonomous action passes through scope rules, approval gates and budgets.\n\n- **It explores, it doesn't chat.** Goal decomposition, intent dispatch, worker execution and\n  write-back form a closed loop that keeps advancing until the goal is proven.\n- **Two graphs, one audit trail.** The shared asset graph says *what exists*; the per-task\n  exploration graph says *what was tried, what it produced, and why*. Anchors link the two.\n- **Findings with evidence.** A recording MITM proxy and a browser extension capture real traffic;\n  findings, evidence quotes and retests are tied to the exact request/response.\n- **Autonomy with brakes.** Human-in-the-loop approvals, argv-prefix rules, scope/deny gates,\n  token and turn budgets, a target noise governor, and prompt-injection framing on tool output.\n- **Self-hosted and model-agnostic.** One Go binary with the Next.js UI embedded, PostgreSQL,\n  your own Anthropic/OpenAI-compatible endpoint, or a local Ollama.\n\n---\n\n> **Installing ARTEX for the first time?** [INSTALL.md](INSTALL.md) has the three-command Docker",
@@ -1109,7 +1109,7 @@
         "description": "OpenAI Plugins",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "stars": 12553,
+        "stars": 12555,
         "forks": 1469,
         "periodStars": 3746,
         "topics": [],
@@ -1135,7 +1135,7 @@
         "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 40073,
+        "stars": 40074,
         "forks": 3676,
         "periodStars": 26947,
         "topics": [
@@ -1178,8 +1178,8 @@
         "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 49202,
-        "forks": 10968,
+        "stars": 49212,
+        "forks": 10974,
         "periodStars": 6220,
         "topics": [
           "abliteration",
@@ -1212,7 +1212,7 @@
         "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 86349,
+        "stars": 86350,
         "forks": 7832,
         "periodStars": 15273,
         "topics": [
@@ -1259,7 +1259,7 @@
         "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 201034,
+        "stars": 201064,
         "forks": 13035,
         "periodStars": 68391,
         "topics": [
@@ -1288,9 +1288,9 @@
         "homepage": "https://orca.dev",
         "defaultBranch": "main",
         "avatarUrl": "https://avatars.githubusercontent.com/u/127256420?v=4",
-        "openIssues": 15305,
+        "openIssues": 15320,
         "watchers": 223,
-        "pushedAt": "2026-12-21T12:21:36Z",
+        "pushedAt": "2026-12-21T12:36:56Z",
         "createdAt": "2026-03-17T03:28:57Z",
         "htmlUrl": "https://github.com/stablyai/orca",
         "readme": "<h1 align=\"center\">\n  <a href=\"https://orca.dev\"><img src=\"resources/build/icon.png\" alt=\"Orca\" width=\"64\" valign=\"middle\" /></a> Orca\n</h1>\n\n<p align=\"center\">\n  <a href=\"https://github.com/stablyai/orca\"><img src=\"https://img.shields.io/github/stars/stablyai/orca?style=flat&amp;label=%E2%98%85&amp;color=08C\" alt=\"GitHub stars\" /></a>\n  <a href=\"https://github.com/stablyai/orca/releases\"><img src=\"docs/assets/readme-downloads.svg\" alt=\"Total downloads across all releases\" /></a>\n  <img src=\"https://img.shields.io/badge/license-MIT-08C?style=flat\" alt=\"License: MIT\" />\n  <a href=\"https://discord.gg/fzjDKHxv8Q\"><img src=\"https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=white\" alt=\"Join the Orca Discord\" /></a>\n  <a href=\"https://x.com/orca_build\"><img src=\"https://img.shields.io/badge/X-000000?logo=x&logoColor=white\" alt=\"Follow Orca on X\" /></a>\n  <img src=\"https://img.shields.io/badge/macOS%20%7C%20Windows%20%7C%20Linux-4493F8?style=flat-square\" alt=\"Supported platforms: macOS, Windows, and Linux\" />\n</p>\n\n<p align=\"center\">\n  <sub><a href=\"docs/readme/README.zh-CN.md\">中文</a> · <a href=\"docs/readme/README.ja.md\">日本語</a> · <a href=\"docs/readme/README.ko.md\">한국어</a> · <a href=\"docs/readme/README.es.md\">Español</a> · <a href=\"docs/readme/README.fr.md\">Français</a> · <a href=\"docs/readme/README.pt.md\">Português</a> · <a href=\"docs/readme/README.tr.md\">Türkçe</a> · <a href=\"docs/readme/README.ru.md\">Русский</a> · <a href=\"docs/readme/README.uk.md\">Українська</a></sub>\n</p>\n\n<h2 align=\"center\">Bots inside your agent IDE.</h2>\n\n<p align=\"center\">\n  Open source. Bring your own everything: your Claude Code or Codex, your local or remote machines, your tools. Ask from Slack or your phone. When it needs you, it's one tab away.\n</p>\n\n<h3 align=\"center\"><a href=\"https://orca.dev/download\"><ins>Download Orca</ins></a> &nbsp;·&nbsp; <a href=\"https://orca.dev/bots\"><ins>Explore bots →</ins></a></h3>\n\n<p align=\"center\">\n  <img src=\"docs/assets/readme-hero.jpg\" alt=\"Orca desktop app with bots, an agent chat, a diff and its changed files, and the Orca mobile app in front showing the same fix in a bot chat\" width=\"960\" />\n</p>\n\n## Features\n\n<table>\n<tr>\n<td width=\"50%\" valign=\"middle\">\n\n### Orca Bots\n\nAsk a bot in Slack, Linear, or GitHub to fix a bug, and come back to a tested pull request. It runs on your own Claude Code or Codex. Open its work in Orca to review it or step in.\n\n[Overview](https://orca.dev/bots) · [Security](https://orca.dev/docs/bots/security) · [Docs →](https://orca.dev/docs/bots)\n\n</td>\n<td width=\"50%\">\n  <a href=\"https://orca.dev/bots\"><picture><source srcset=\"docs/assets/readme-features/bots.webp\" type=\"image/webp\"><img src=\"docs/assets/readme-features/bots.poster.jpg\" alt=\"A bot in Orca that fixed a checkout bug with two workers, linked the pull request, and is waiting on a question under Needs you\" width=\"100%\" /></picture></a>\n</td>\n</tr>\n<tr>\n<td width=\"50%\" valign=\"middle\">\n\n### Chat or Terminal\n",
@@ -1306,7 +1306,7 @@
         "description": "The best way to control Claude Code, Codex and more from any computer or phone",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 107168,
+        "stars": 107180,
         "forks": 17875,
         "periodStars": 40056,
         "topics": [
@@ -1323,9 +1323,9 @@
         "homepage": "https://t3.codes",
         "defaultBranch": "main",
         "avatarUrl": "https://avatars.githubusercontent.com/u/89191727?v=4",
-        "openIssues": 5514,
+        "openIssues": 5513,
         "watchers": 155,
-        "pushedAt": "2026-12-21T12:23:07Z",
+        "pushedAt": "2026-12-21T12:35:04Z",
         "createdAt": "2026-02-08T23:46:22Z",
         "htmlUrl": "https://github.com/pingdotgg/t3code",
         "readme": "<p align=\"center\">\n  <a href=\"https://t3.codes\">\n    <img src=\"./assets/prod/t3-black-web-icon-192x192.png\" width=\"80\" height=\"80\" alt=\"T3 Code logo\" />\n  </a>\n</p>\n\n<h1 align=\"center\">T3 Code</h1>\n\n<p align=\"center\">The open-source control plane for coding agents.</p>\n\n<p align=\"center\">\n  <a href=\"https://t3.codes/download\"><strong>Download</strong></a> ·\n  <a href=\"https://apps.apple.com/us/app/t3-code-remote-claude-more/id6787819824\">iOS</a> ·\n  <a href=\"https://play.google.com/store/apps/details?id=com.t3tools.t3code\">Android</a> ·\n  <a href=\"https://app.t3.codes\">Web</a> ·\n  <a href=\"./docs/README.md\">Docs</a> ·\n  <a href=\"https://discord.gg/jn4EGJjrvv\">Discord</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://t3.codes\">\n    <img src=\"./.github/readme/hero.webp\" width=\"100%\" alt=\"T3 Code on desktop with a finished Claude thread, next to the phone app asking to approve a command from Codex\" />\n  </a>\n</p>\n\nT3 Code runs the coding agents on your machine and gives them one fast interface. Start a thread at your desk, then approve the next step from your phone.\n\nIt works with Claude Code, Codex, OpenCode, Grok Build, Antigravity, Kiro, Pi, Muse Code, fx, and any [ACP](./docs/user/providers-acp.md) agent. If an agent is set up on your computer, T3 Code can control it.\n\n## What you get\n\n- **Your subscriptions.** T3 Code does not resell tokens. It drives the agents you are already signed in to.\n- **Every agent in one place.** Change models in the middle of a thread. Let Claude hand a task to Codex.\n- **Desktop, web, and phone.** One server, and every client shows the same threads. There are apps for iOS and Android.\n- **Remote ready.** Run agents on any machine. Connect over your local network, Tailscale, or [T3 Connect](./docs/user/remote-access.md).\n- **Git built in.** Each thread can work in its own worktree. Review the diff, then commit, push, and open a pull request with one button.\n- **Fast.** Performance is a feature here. We measure it, and we treat a dropped frame as a bug.\n- **Open.** Source code is MIT licensed. If you don't like something, fork it under your own branding (see [Trademarks and forks](#trademarks-and-forks)).\n\n## Install\n\n### Desktop app\n\n[Download T3 Code](https://t3.codes/download) for macOS, Windows, or Linux. You can also use a package manager:\n\n| Platform       | Command                                                              |\n| -------------- | -------------------------------------------------------------------- |\n| macOS          | `brew install --cask t3-code`                                        |\n| Windows        | `winget install T3Tools.T3Code` or `scoop install extras/t3code`     |\n| Arch Linux     | `yay -S t3code-bin`                                                  |\n| Nix            | `nix profile add github:NixOS/nixpkgs/nixos-unstable#t3code`         |\n| Debian, Ubuntu | `.deb` from [Releases](https://github.com/pingdotgg/t3code/releases) |\n",
@@ -1341,8 +1341,8 @@
         "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
         "language": "",
         "languageColor": "",
-        "stars": 143564,
-        "forks": 15454,
+        "stars": 143569,
+        "forks": 15457,
         "periodStars": 15222,
         "topics": [
           "awesome-list",
@@ -1377,7 +1377,7 @@
         "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 75104,
+        "stars": 75106,
         "forks": 6890,
         "periodStars": 14224,
         "topics": [],
@@ -1403,7 +1403,7 @@
         "description": "Cursor plugin specification and official plugins",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 26816,
+        "stars": 26817,
         "forks": 3074,
         "periodStars": 8997,
         "topics": [],
@@ -1429,7 +1429,7 @@
         "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 18612,
+        "stars": 18615,
         "forks": 1810,
         "periodStars": 7815,
         "topics": [],
@@ -1455,7 +1455,7 @@
         "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "stars": 43529,
+        "stars": 43534,
         "forks": 2870,
         "periodStars": 8968,
         "topics": [
@@ -1502,8 +1502,8 @@
         "description": "Public repository for Agent Skills",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 210413,
-        "forks": 24630,
+        "stars": 210417,
+        "forks": 24631,
         "periodStars": 12753,
         "topics": [
           "agent-skills"
@@ -1530,7 +1530,7 @@
         "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
         "language": "HTML",
         "languageColor": "#e34c26",
-        "stars": 11964,
+        "stars": 11970,
         "forks": 1332,
         "periodStars": 462,
         "topics": [],
@@ -1556,7 +1556,7 @@
         "description": "An agentic skills framework & software development methodology that works.",
         "language": "Shell",
         "languageColor": "#89e051",
-        "stars": 341579,
+        "stars": 341583,
         "forks": 30391,
         "periodStars": 21489,
         "topics": [
@@ -1591,7 +1591,7 @@
         "description": "Truly independent web browser",
         "language": "Rust",
         "languageColor": "#dea584",
-        "stars": 72540,
+        "stars": 72541,
         "forks": 3498,
         "periodStars": 5531,
         "topics": [
@@ -1603,8 +1603,8 @@
         "defaultBranch": "master",
         "avatarUrl": "https://avatars.githubusercontent.com/u/134672918?v=4",
         "openIssues": 902,
-        "watchers": 309,
-        "pushedAt": "2026-12-21T12:17:39Z",
+        "watchers": 308,
+        "pushedAt": "2026-12-21T12:35:00Z",
         "createdAt": "2024-05-30T09:18:10Z",
         "htmlUrl": "https://github.com/LadybirdBrowser/ladybird",
         "readme": "# Ladybird\n\n[Ladybird](https://ladybird.org) is a truly independent web browser, using a novel engine based on web standards.\n\n> [!IMPORTANT]\n> Ladybird is alpha software, so some websites won’t work, and it will crash sometimes.\n> When that happens, tell us! You can report a broken site from inside the browser.\n> After a crash, you can read the crash report and decide whether to send it.\n> Our [privacy policy](https://ladybird.org/privacy/) has the details.\n\n## Features\n\nWe aim to build a complete, usable browser for the modern web.\n\nLadybird uses a [multi-process architecture](Documentation/ProcessArchitecture.md) with a main UI process,\nWebContent renderer processes, and helper processes for tasks such as networking, image decoding, compositing and media.\n\nDocuments from different sites run in separate renderer processes, each sandboxed from the rest of the system.\nImage decoding and network connections are done out of process, separately for each site, to be more robust against\nmalicious content.\n\nAt the moment, many core library support components are inherited from SerenityOS:\n\n- LibWeb: Web rendering engine\n- LibJS: JavaScript engine\n- LibWasm: WebAssembly implementation\n- LibCrypto/LibTLS: Cryptography primitives and Transport Layer Security\n- LibHTTP: HTTP/1.1 client\n- LibGfx: 2D Graphics Library, Image Decoding and Rendering\n- LibUnicode: Unicode and locale support\n- LibMedia: Audio and video playback\n- LibCore: Event loop, OS abstraction layer\n- LibIPC: Inter-process communication\n\n## How do I run this?\n\nDownload the alpha release for Linux or macOS from [ladybird.org](https://ladybird.org/download/).\n\nTo build it yourself, see the [build instructions](Documentation/BuildInstructionsLadybird.md).\n\nLadybird runs on Linux, macOS, Windows (with WSL2), and many other \\*Nixes.\n\n## How do I read the documentation?\n\nCode-related documentation can be found in the [documentation](Documentation/) folder.\n\n## Get in touch and participate!\n\nJoin [our Discord server](https://discord.gg/nvfjVJ4Svh) to participate in issue and development discussions.\n\nPlease read [Getting involved with Ladybird](Documentation/GettingStartedContributing.md) if you're new to Ladybird and want to help.\n\nBefore opening an issue, please see the [issue policy](CONTRIBUTING.md#issue-policy) and the [detailed issue-reporting guidelines](ISSUES.md).\n\nThe project participation guidelines can be found in [`CONTRIBUTING.md`](CONTRIBUTING.md).\n\n## License\n\nLadybird is licensed under a 2-clause BSD license.",
@@ -1662,6 +1662,81 @@
     ]
   },
   "translations": {
+    "kjefferson69/nextjs-slack-kit": {
+      "zh": "适用于 Next.js 和 Slack Agent Skills Kit 的生产代理技能（Claude Code、Cursor、Codex、Windsurf）。",
+      "en": "Production Agent Skills for Nextjs & Slack Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+      "from": "description"
+    },
+    "mockup932/stable-video-diffusion-animatediff-pipelines-kit": {
+      "zh": "用于稳定视频扩散和Animatediff管道的生产代理技能代理技能工具包（Claude Code、Cursor、Codex、Windsurf）。",
+      "en": "Production Agent Skills for Stable Video Diffusion & Animatediff Pipelines Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+      "from": "description"
+    },
+    "Mario1462/sdxl-lora-training-controlnet-pose-video-kit": {
+      "zh": "用于 Sdxl Lora 训练和 Controlnet 姿势视频的生产代理技能代理技能工具包（Claude Code、Cursor、Codex、Windsurf）。",
+      "en": "Production Agent Skills for Sdxl Lora Training & Controlnet Pose Video Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+      "from": "description"
+    },
+    "robin79537/turborepo-react-native-kit": {
+      "zh": "适用于 Turborepo 和 React Native 的生产代理技能代理技能工具包（Claude Code、Cursor、Codex、Windsurf）。",
+      "en": "Production Agent Skills for Turborepo & React Native Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+      "from": "description"
+    },
+    "adaezenoble202/deforum-zoom-prompts-cinematic-camera-prompts-kit": {
+      "zh": "用于Deforum Zoom提示词和电影镜头提示词的生产代理技能代理技能工具包（Claude Code、Cursor、Codex、Windsurf）。",
+      "en": "Production Agent Skills for Deforum Zoom Prompts & Cinematic Camera Prompts Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+      "from": "description"
+    },
+    "donaldmoss/rails-crewai-kit": {
+      "zh": "适用于 Rails 和 CrewAI 的生产代理技能（Claude Code、Cursor、Codex、Windsurf）。",
+      "en": "Production Agent Skills for Rails & Crewai Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+      "from": "description"
+    },
+    "hypervisor93/wan-2-1-video-gen-hunyuan-video-workflow-kit": {
+      "zh": "适用于 Wan 2 1 Video Gen 和 Hunyuan Video 工作流代理的代理技能工具包（Claude Code、Cursor、Codex、Windsurf）。",
+      "en": "Production Agent Skills for Wan 2 1 Video Gen & Hunyuan Video Workflow Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+      "from": "description"
+    },
+    "rolandhorvath74/sora-video-prompts-video-edit-kit": {
+      "zh": "Sora 视频提示词的生产代理技能和视频编辑代理技能套件（Claude Code、Cursor、Codex、Windsurf）。",
+      "en": "Production Agent Skills for Sora Video Prompts & Video Edit Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+      "from": "description"
+    },
+    "nightjar38/powershell-golang-backend-kit": {
+      "zh": "适用于 PowerShell 和 Golang 后端代理技能工具包的生产代理技能（Claude Code、Cursor、Codex、Windsurf）。",
+      "en": "Production Agent Skills for Powershell & Golang Backend Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+      "from": "description"
+    },
+    "kestrelsnapshot/anthropic-mastra-kit": {
+      "zh": "适用于 Anthropic 和 Mastra Agent Skills Kit（Claude Code、Cursor、Codex、Windsurf）的生产代理技能。",
+      "en": "Production Agent Skills for Anthropic & Mastra Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+      "from": "description"
+    },
+    "timeseriesbalancer7807/terminal-web-scraping-kit": {
+      "zh": "终端与网页抓取代理技能工具包的生产代理技能（Claude Code、Cursor、Codex、Windsurf）。",
+      "en": "Production Agent Skills for Terminal & Web Scraping Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+      "from": "description"
+    },
+    "kettlerollback/pnpm-typescript-best-practices-kit": {
+      "zh": "Pnpm 和 Typescript 最佳实践生产代理技能代理技能工具包（Claude Code、Cursor、Codex、Windsurf）。",
+      "en": "Production Agent Skills for Pnpm & Typescript Best Practices Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+      "from": "description"
+    },
+    "butteremacs14/blockchain-openai-api-kit": {
+      "zh": "适用于区块链和Openai API代理技能工具包（Claude Code、Cursor、Codex、Windsurf）的生产代理技能。",
+      "en": "Production Agent Skills for Blockchain & Openai Api Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+      "from": "description"
+    },
+    "bashkubernetes/grafana-cline-kit": {
+      "zh": "适用于 Grafana 的生产代理技能与 Cline 代理技能套件（Claude Code、Cursor、Codex、Windsurf）。",
+      "en": "Production Agent Skills for Grafana & Cline Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+      "from": "description"
+    },
+    "teresamelendez/kling-ai-video-luma-dream-machine-kit": {
+      "zh": "Kling Ai视频与Luma Dream Machine的制作代理技能工具包（Claude Code、Cursor、Codex、Windsurf）。",
+      "en": "Production Agent Skills for Kling Ai Video & Luma Dream Machine Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+      "from": "description"
+    },
     "samuraicockatooslat/Lossless-Scaling-Desktop": {
       "zh": "Lossless Scaling 是一款多功能应用程序，可无损地调整图像和视频大小，支持多种格式和算法，同时确保在各种平台上以任何分辨率保持清晰度。",
       "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
@@ -3586,82 +3661,7 @@
       "zh": "🪂 Skydive 可以控制机器人吗？探索计算机在具体人工智能中的使用的开放实验、演示和基准测试集。",
       "en": "🪂 Can Skydive control robots? An open collection of experiments, demos, and benchmarks exploring computer use for embodied AI.",
       "from": "description"
-    },
-    "remyweinstein/bizlink": {
-      "zh": "适用于 macOS 的非官方 Skype for Business 服务器客户端（SIPE + SwiftUI）",
-      "en": "Unofficial Skype for Business Server client for macOS (SIPE + SwiftUI)",
-      "from": "description"
-    },
-    "free-dam-man/cf-borrowed-exit": {
-      "zh": "Muse技能：部署带有筛选着陆池的Cloudflare Pages网关——包括香港住宅案例",
-      "en": "Muse skill: deploy a Cloudflare Pages gateway with a screened landing pool — Hong Kong residential case included",
-      "from": "description"
-    },
-    "1314521gjy/engine-tuning-kit": {
-      "zh": "????GPU ???????????：???????????4-bit KV ?????????????????",
-      "en": "???? GPU ???????????:???????????4-bit KV ?????????????????",
-      "from": "description"
-    },
-    "qiao/openpiano": {
-      "zh": "具备逼真渲染、自动指法和MCP控制的WebGL MIDI钢琴演奏器",
-      "en": "WebGL MIDI piano player with photorealistic render, automated fingering, and MCP control",
-      "from": "description"
-    },
-    "TianyuCodings/NanoSkydive": {
-      "zh": "适用于 macOS 和 Linux 的 nano Skydive：两个现成的视觉模型和一个微型循环，可驱动您的桌面、网页或机械臂。约 900 行代码，无需应用，无需训练。",
-      "en": "A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive your desktop, a web page or a robot arm. ~900 lines, no app, no training.",
-      "from": "description"
-    },
-    "kendrekaran/freefall": {
-      "zh": "通过语音或文本实现的开源实时 Mac 控制。兼容 Claude Code、DeepSeek、Kimi、OpenRouter、OpenAI、Gemini、Groq、MiniMax、Ollama 等。",
-      "en": "Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRouter, OpenAI, Gemini, Groq, MiniMax, Ollama and more.",
-      "from": "description"
-    },
-    "zqkra/cloudglide": {
-      "zh": "基于 Swift 6 + Metal 的原生 macOS 语音优先、模型无关型桌面助手",
-      "en": "Native macOS voice-first, model-agnostic desktop assistant in Swift 6 + Metal",
-      "from": "description"
-    },
-    "FuelGunsmithReveal/Lossless-Scaling": {
-      "zh": "Lossless Scaling 是一款多功能应用程序，可无损地调整图像和视频的大小，支持多种格式和算法，同时确保在各种平台上以任何分辨率呈现清晰的画质。",
-      "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
-      "from": "description"
-    },
-    "xsser/agx": {
-      "zh": "将您的 Antigravity 和 Gemini 配额增加 1 倍——将 Gemini Web Agent（4 Carbon Deep Think）桥接到 Antigravity 子代理、Tailscale HTTPS MCP、Vertex AI SDK 和 Terminal TUI。",
-      "en": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
-      "from": "description"
-    },
-    "Exploit-Garbage/Plumb": {
-      "zh": "用于闭源、自托管软件的自主多智能体0-day漏洞研究系统——真实部署、实时RCE验证和完整推理跟踪。",
-      "en": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
-      "from": "description"
-    },
-    "lovisdotio/cloud-lab": {
-      "zh": "WebGL 2 中的体积云。种子形成、动画气流和实时光照管线。",
-      "en": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
-      "from": "description"
-    },
-    "Sadsnake1/libri": {
-      "zh": "适用于Android的图书和有声读物",
-      "en": "Books & Audiobooks for Android",
-      "from": "description"
-    },
-    "pradeepxkapoor/above-the-forgotten-kingdom": {
-      "zh": "《遗忘王国之上》——一款适用于Windows 11的骑龙飞行游戏。从“版本”中下载便携式游戏，然后运行Play.cmd。",
-      "en": "Above the Forgotten Kingdom — a dragon flight game for Windows 11. Download the portable game from Releases and run Play.cmd.",
-      "from": "description"
-    },
-    "0xm3trix/elden-native": {
-      "zh": "Elden Native是《艾尔登法环：褪色者版》（Nintendo Switch 2）的非官方Android移植版，基于Banana Native构建。具备设备端游戏准备、着色器预编译、捆绑的Turnip驱动程序以及Vulkan渲染优化等功能。需要您自行提供游戏文件。",
-      "en": "Elden Native is an unofficial Android port of Elden Ring Tarnished Edition for Nintendo Switch 2, built on Banana Native. Features on-device game preparation, shader precompilation, bundled Turnip drivers, and Vulkan rendering optimizations. Requires your own game files.",
-      "from": "description"
-    },
-    "IIIIOvOIIII/LynxVOIP": {
-      "zh": "Lynx VOIP 系统",
-      "en": "Lynx VOIP systems",
-      "from": "description"
     }
   },
-  "translatedAt": "2026-12-21T12:23:44.581Z"
+  "translatedAt": "2026-12-21T12:39:22.769Z"
 }
