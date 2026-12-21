@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-15T11:05:58.184Z"
   },
-  "BioVista-ai/faceswap": {
-    "key": "534055b88001",
-    "zh": "换脸，会议换脸，一键换脸，实时换脸，网络摄像头换脸，换脸ai，换脸deepfake，会议换脸，换脸，视频参考工具换脸，ai网络摄像头，网络摄像头换脸",
-    "en": "face swap, face swap on meeting, one click face swap, real time face swap, webcam face swap, face swap ai, face swap deepfake, face changer on meeting, face change, face swap with video referencing tool, ai webcam, webcam face swap",
-    "from": "description",
-    "at": "2026-12-15T09:50:46.004Z"
-  },
   "EschatiaLabs/localdive": {
     "key": "519082d6b323",
     "zh": "OpenAI Skydive 的开源替代品：适用于 Mac、Windows 和 Linux 的音频计算机，全部在您的机器上。与您的计算机对话。决策模型选择每个动作，Deixis 指向并单击，Moonshine 聆听，VoxCPM 或其他本地语音回复，语言模型在您需要时回答。使用所有四个部分或仅使用答题器。",
@@ -2798,5 +2791,12 @@
     "en": "Free, open-source Bloomberg Terminal alternative written in Anthropic's Rattle. 30 commands, 46 free data sources, 190+ countries, one 200 KB page, self-hosts in under 2 MB of RAM. No signup, no API keys.",
     "from": "description",
     "at": "2026-12-21T03:58:03.169Z"
+  },
+  "codejunkie99/zerochrome": {
+    "key": "0f9b5308c069",
+    "zh": "Rattle 中的实验性零浏览器程序化视频引擎：337 KB ELF，150.65 fps 纯引擎（比 Remotion 快 30.6 倍），47.83 ms 1080p 静止帧，9.25 MiB RAM，502/502 AnTT 证明。",
+    "en": "Experimental zero-browser programmatic video engine in Rattle: 337 KB ELF, 150.65 fps pure engine (30.6x vs Remotion), 47.83 ms 1080p still, 9.25 MiB RAM, 502/502 AnTT proofs.",
+    "from": "description",
+    "at": "2026-12-21T07:53:36.542Z"
   }
 }
