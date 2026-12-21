@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-17T15:38:32.480Z"
   },
-  "Tencent/LoopForge": {
-    "key": "ae05f5c73c08",
-    "zh": "用于编码代理交付的自托管工作流程。使用脚本和人工审批门来编排 CodeBuddy、Codex 和 Claude 代码。包括用于编码助理的本地工作流程。",
-    "en": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
-    "from": "description",
-    "at": "2026-12-16T11:14:38.128Z"
-  },
   "MengTo/Skills": {
     "key": "eb1766c470c7",
     "zh": "面向使用Codex、Claude、Cursor和其他AI编码代理的设计师和开发人员的代理技能。在DesignCode，我教授使用AI工具构建应用程序和游戏的课程。",
@@ -2798,5 +2791,12 @@
     "en": "Production Agent Skills for Solana & Security Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
     "from": "description",
     "at": "2026-12-21T13:09:00.302Z"
+  },
+  "interrupthelm/prisma-neon-kit": {
+    "key": "9705fae7c9ad",
+    "zh": "Prisma 和 Neon 代理技能工具包的生产代理技能（Claude Code、Cursor、Codex、Windsurf）。",
+    "en": "Production Agent Skills for Prisma & Neon Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+    "from": "description",
+    "at": "2026-12-21T13:23:57.521Z"
   }
 }
