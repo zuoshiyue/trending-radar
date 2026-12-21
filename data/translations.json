@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "voyager-so/physika": {
-    "key": "52c3d747ccf5",
-    "zh": "用于 AI 代理的物理引擎。Blender 的刚体、断裂和破坏功能，速度比 Blender 烘焙快 15 倍，且更准确。",
-    "en": "Physics engine for AI agents. Rigid bodies, fracture and destruction for Blender, up to 15x faster and more correct than Blender bake",
-    "from": "description",
-    "at": "2026-12-17T00:12:29.228Z"
-  },
   "AlphaPilotHQ/apilot": {
     "key": "7b5d8b69d494",
     "zh": "AlphaPilot背后的策略、回测和因子引擎",
@@ -2798,5 +2791,12 @@
     "en": "Grand Theft Auto VI is an ambitious open-world adventure set in the fictional state of Leonida, featuring Vice City and its surrounding regions.",
     "from": "description",
     "at": "2026-12-21T20:47:45.013Z"
+  },
+  "LossIess-Scaling-Download-Update/.github": {
+    "key": "51e1935b5397",
+    "zh": "无损缩放是一款 Windows 图形实用程序，旨在提高 PC 游戏中的图像质量和运动流畅度。",
+    "en": "Lossless Scaling is a Windows graphics utility created to improve image quality and motion smoothness in PC games.",
+    "from": "description",
+    "at": "2026-12-21T21:02:44.008Z"
   }
 }
