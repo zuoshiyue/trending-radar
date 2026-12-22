@@ -13,20 +13,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "howtomakeaname/dsh-cua-turbo": {
-    "key": "35710cba50e6",
-    "zh": "DSH 插件可在 DeepSeek Harness.Stream 命令和授权窗口中的批处理操作中更快地使用计算机。",
-    "en": "DSH plugin for faster computer use in DeepSeek Harness. Stream commands and batch actions in an authorized window.",
-    "from": "description",
-    "at": "2026-12-17T17:08:18.050Z"
-  },
-  "Borix-FX-Download/.github": {
-    "key": "8b77c92c8045",
-    "zh": "Boris FX是一家专业的创意软件开发商，以其视频编辑、视觉特效、动态图形、合成和音频制作工具而闻名。",
-    "en": "Boris FX is a professional creative software developer known for its tools for video editing, visual effects, motion graphics, compositing, and audio production.",
-    "from": "description",
-    "at": "2026-12-17T23:50:24.284Z"
-  },
   "Lossless-Scaling-New-Release/.github": {
     "key": "d3deeca59e94",
     "zh": "Lossless Scaling 是一款功能强大的 Windows 工具，为游戏和桌面应用程序引入了额外的图形增强选项。",
@@ -2798,5 +2784,19 @@
     "en": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
     "from": "description",
     "at": "2026-12-22T01:03:41.348Z"
+  },
+  "Hogwart-Legacy-Hck/.github": {
+    "key": "96bda12224bc",
+    "zh": "《霍格沃茨遗产》是一款以魔法世界为背景的开放世界动作角色扮演游戏，让玩家探索霍格沃茨，学习强大的咒语，并揭开古老的魔法秘密。",
+    "en": "Hogwarts Legacy is an open-world action RPG set in the Wizarding World, allowing players to explore Hogwarts, learn powerful spells, and uncover ancient magical secrets.",
+    "from": "description",
+    "at": "2026-12-22T01:17:59.509Z"
+  },
+  "Sea-of-Thieves-Hck/.github": {
+    "key": "c051e31e7cc6",
+    "zh": "Medusa 是与《盗贼之海》相关的第三方作弊实用程序。它专为在标准体验之外寻找其他游戏相关工具和选项的玩家而设计。",
+    "en": "Medusa is a third-party cheat utility associated with Sea of Thieves. It is designed for players looking for additional game-related tools and options outside the standard experience.",
+    "from": "description",
+    "at": "2026-12-22T01:17:59.927Z"
   }
 }
