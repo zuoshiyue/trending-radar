@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "shark2385/DiskShelf": {
-    "key": "a872c5c3e6be",
-    "zh": "一款适用于 Windows 的现代化开源磁盘分析器、智能文件管理器和安全磁盘清理工具。",
-    "en": "A modern, open-source disk analyzer, smart file organizer, and safe disk cleanup tool for Windows.",
-    "from": "description",
-    "at": "2026-12-18T12:09:11.545Z"
-  },
   "AmberStylist/rob-run-cheat": {
     "key": "d3d401e072f1",
     "zh": "Rob Run Cheat 2026 — 无声瞄准、换肤器、Triggerbot、雷达、Wallhack.External。更新版本。工作于 2026 年 12 月 18 日。",
@@ -2798,5 +2791,12 @@
     "en": "A modern task manager for Windows, built with Rust and GPUI Kit.",
     "from": "native",
     "at": "2026-12-22T19:07:31.167Z"
+  },
+  "Blendkrefirewall/Lossless-Scaling-Desktop-40": {
+    "key": "caa855178e83",
+    "zh": "无损缩放是一款多功能应用程序，可在不损失质量的情况下调整图像和视频的大小，支持多种格式和算法，同时确保跨平台的任何分辨率的清晰度",
+    "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+    "from": "description",
+    "at": "2026-12-22T19:39:37.265Z"
   }
 }
