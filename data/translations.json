@@ -13,34 +13,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "erlansandi76/AI-Futa-Manhwa-Generator": {
-    "key": "6307046fa6e9",
-    "zh": "无审查AI双性与漫画角色生成器：动漫或网络漫画风格的变性和双性成人角色，提供聊天、图片和短视频。仅限18岁以上。快来试试：https://dchai.in/g/github.com/tn",
-    "en": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn",
-    "from": "description",
-    "at": "2026-12-18T04:05:53.310Z"
-  },
-  "bigai-nlco/Doppio": {
-    "key": "c1008c689cd6",
-    "zh": "全双工开源的 SkyDive.Doppio 在说话的同时也会聆听，并采取行动。",
-    "en": "A full-duplex open-sourced SkyDive. Doppio listens while it speaks, and taking actions.",
-    "from": "description",
-    "at": "2026-12-18T04:05:56.250Z"
-  },
-  "reveny/Samsung-Phone-Emulator": {
-    "key": "5cf5e9eba4bc",
-    "zh": "一款模拟器，可在不修改ROM的情况下运行手机的三星原厂固件。",
-    "en": "A emulator that runs the samsung stock firmware of a phone without rom modifications.",
-    "from": "description",
-    "at": "2026-12-18T04:05:59.548Z"
-  },
-  "MindPrawnIgnite/Lossless-Scaling-Desktop": {
-    "key": "caa855178e83",
-    "zh": "无损缩放是一款多功能应用程序，可在不损失质量的情况下调整图像和视频的大小，支持多种格式和算法，同时确保跨平台的任何分辨率的清晰度",
-    "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
-    "from": "description",
-    "at": "2026-12-18T05:53:43.070Z"
-  },
   "cayden970207/pixel-barista": {
     "key": "ad3a90358c60",
     "zh": "☕ Pixel Barista — 独立工作室级像素艺术游戏 AI 代理技能、着色器和独立工具的精选汇编（角色·等距场景·2.5D 水和图层）。",
@@ -2798,5 +2770,33 @@
     "en": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
     "from": "description",
     "at": "2026-12-22T10:20:50.554Z"
+  },
+  "RidgeRepairTram/Lossless-Scaling-2026": {
+    "key": "caa855178e83",
+    "zh": "无损缩放是一款多功能应用程序，可在不损失质量的情况下调整图像和视频的大小，支持多种格式和算法，同时确保跨平台的任何分辨率的清晰度",
+    "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+    "from": "description",
+    "at": "2026-12-22T10:35:55.183Z"
+  },
+  "arkanapatrick/AI-Waifu-Generator": {
+    "key": "10fd22462a34",
+    "zh": "AI waifu生成器：创建一个会聊天、记住你并发送图片的动漫女朋友（或丈夫）。不是流媒体网站或API，不需要代码。18+。免费开始：https://dchai.in/g/github.com/ss",
+    "en": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
+    "from": "description",
+    "at": "2026-12-22T10:35:56.890Z"
+  },
+  "soci-art/3uFPSync-iOS": {
+    "key": "21c19cfd357f",
+    "zh": "上游 3uFPSync 端口，支持本机加密 IPA + 3uTools c1f2 双通道安装、设备上无线配对和内置环回。",
+    "en": "Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-channel install, on-device wireless pairing and built-in loopback.",
+    "from": "native",
+    "at": "2026-12-22T10:35:57.502Z"
+  },
+  "clipy-recorder/clipy": {
+    "key": "1cef9ae38cd1",
+    "zh": "开源、AI原生屏幕录像机。录制您的屏幕和谈话；Claude Code、Codex 和 Cursor 等 AI 代理获取文字记录、关键时刻和屏幕截图。",
+    "en": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
+    "from": "description",
+    "at": "2026-12-22T10:35:58.608Z"
   }
 }
