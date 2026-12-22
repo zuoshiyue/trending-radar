@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "binkljinokef/robo-advisor": {
-    "key": "765bcb4cbfc3",
-    "zh": "智能投顾——开源的资产配置与再平衡命令行界面：从风险调查到ETF配置，再到精确的再平衡指令。无需API密钥。",
-    "en": "Robo advisor — open-source allocation & rebalancing CLI: risk survey to ETF allocation to exact rebalance orders. No API key.",
-    "from": "description",
-    "at": "2026-12-18T14:54:43.350Z"
-  },
   "hawerjamon/ai-stock-picker": {
     "key": "a0def5a4b8e7",
     "zh": "人工智能选股工具——将CLI：价值、质量、动量、增长和情绪得分作为因素，纳入一份附带理由的美国股票排名候选名单。",
@@ -2798,5 +2791,12 @@
     "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
     "from": "description",
     "at": "2026-12-22T21:04:37.395Z"
+  },
+  "JusticeGate/satoshi-portal": {
+    "key": "ab8b49e03b66",
+    "zh": "2009年1月3日的一个复古CRT终端聊天室——一个小型本地LLM扮演中本聪",
+    "en": "A retro CRT terminal chat room set on 3 Jan 2009 — a small local LLM playing Satoshi Nakamoto",
+    "from": "description",
+    "at": "2026-12-22T21:34:42.071Z"
   }
 }
