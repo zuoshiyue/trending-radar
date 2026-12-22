@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "julianpatrick73/Anime-AI-Image-Video-Generator": {
-    "key": "1c4b70350258",
-    "zh": "动漫AI图像和视频生成器：创建动漫角色，与他们聊天并在浏览器中获取动漫风格的图片。不是流媒体网站。18+。尝试一下：https://dchai.in/g/github.com/ss",
-    "en": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
-    "from": "description",
-    "at": "2026-12-18T09:24:16.781Z"
-  },
   "Leonxlnx/cinetic": {
     "key": "5a0241b44fc5",
     "zh": "由您的编码代理执导，从代码中衍生出电影级发布影片和动态设计。",
@@ -2798,5 +2791,12 @@
     "en": "Arcode desktop workspace - gate-free open-source release. No license key, no activation, no trial.",
     "from": "description",
     "at": "2026-12-22T12:52:22.197Z"
+  },
+  "TKY-27/gemini-web-bridge": {
+    "key": "99a1d6658d14",
+    "zh": "通过本地 OpenAI 兼容网关在 Pi、DeepSeek Harness 和 Hermes 中使用 Gemini Web。",
+    "en": "Use Gemini Web in Pi, DeepSeek Harness, and Hermes through a local OpenAI-compatible gateway.",
+    "from": "description",
+    "at": "2026-12-22T17:38:09.078Z"
   }
 }
