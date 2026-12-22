@@ -13,20 +13,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "cryptopeanutbutter/slowverb": {
-    "key": "f238454965e0",
-    "zh": "减速、混响并录制任何浏览器标签页。100% 本地。",
-    "en": "Slow, reverb and record any browser tab. 100% local.",
-    "from": "description",
-    "at": "2026-12-18T00:05:49.145Z"
-  },
-  "ZeeMaicee/project-blueprint": {
-    "key": "1c07d9680b10",
-    "zh": "项目蓝图 — 适用于 OpenCode、Claude Code、Codex、Cursor 和 Copilot 的可移植 Agent 技能 (SKILL.md)。在编写代码之前，生成 14 份项目文档、AGENTS.md、21 份文档的 Vibe 编码包、分阶段计划和安全门。",
-    "en": "Project Blueprint — portable Agent Skill (SKILL.md) for OpenCode, Claude Code, Codex, Cursor & Copilot. Generates 14 project docs, AGENTS.md, a 21-doc vibe coding pack, phased plan, and security gates before code is written.",
-    "from": "description",
-    "at": "2026-12-18T00:05:51.572Z"
-  },
   "andykog/pi-binder": {
     "key": "804eb78bd975",
     "zh": "Pi 扩展，使用 TUI 查看器，将座席工作的工程记录（计划、调查结果、检查、决策）按会话保存在一个活页夹中。",
@@ -2798,5 +2784,19 @@
     "en": "Lightweight Go HTTP media relay for txsp & ystjg (educational & protocol research only)",
     "from": "description",
     "at": "2026-12-22T05:20:36.757Z"
+  },
+  "Sujalx77/RustyRelay": {
+    "key": "47573ea43b00",
+    "zh": "从 Windows PC 到 Android 或任何浏览器的轻量级、洁净室、低延迟音频流 - 用 Rust 编写。",
+    "en": "Lightweight, clean-room, low-latency audio streaming from Windows PC to Android or any browser — written in Rust.",
+    "from": "description",
+    "at": "2026-12-22T05:35:37.727Z"
+  },
+  "51bodila/101-percent-of-astra-6.3": {
+    "key": "fe8853b0dcfd",
+    "zh": "解锁101% GPT-6.3 Astra，按照OpenAI工程师推荐的方式设置。完整的AGENTS.md，一次安装",
+    "en": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
+    "from": "description",
+    "at": "2026-12-22T05:35:38.255Z"
   }
 }
