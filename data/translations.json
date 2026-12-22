@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "ardov/map-it": {
-    "key": "ce8b87a5594d",
-    "zh": "在家中通过网络摄像头、投影仪和编码代理进行投影映射的起点。",
-    "en": "A starting point for projection mapping at home with a webcam, a projector and a coding agent.",
-    "from": "description",
-    "at": "2026-12-18T00:05:56.233Z"
-  },
   "wrong-nebula/glide": {
     "key": "ef63fdbfd1cd",
     "zh": "快速、本地优先的原生 Swift 6 macOS 语音和桌面代理，搭载 Raycast、FluidAudio ANE STT 和 Tailscale iPhone 镜像",
@@ -2798,5 +2791,12 @@
     "en": "Rune: Native UI framework",
     "from": "description",
     "at": "2026-12-22T06:05:31.921Z"
+  },
+  "Pillaroufigure/moon-animator-2-rblx-plugin": {
+    "key": "93886ce46f25",
+    "zh": "Moon Animator 2 是一款流行的 Roblox Studio 动画插件，具有时间线编辑器、关键帧缓动、摄像机绑定和多角色支持。游戏开发人员和机械创作者使用它来制作 Roblox 内的过场动画、复杂的角色动作和流畅的电影序列。",
+    "en": "Moon Animator 2 is a popular Roblox Studio animation plugin featuring a timeline editor, keyframe easing, camera rigging, and multi-character support. Game developers and machinima creators use it to craft cutscenes, complex character movements, and smooth cinematic sequences inside Roblox.",
+    "from": "description",
+    "at": "2026-12-22T07:21:02.372Z"
   }
 }
