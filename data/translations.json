@@ -6,26 +6,12 @@
     "from": "description",
     "at": "2026-12-20T22:47:44.484Z"
   },
-  "Zaneris/passenger": {
-    "key": "4dfe3516ccfb",
-    "zh": "适用于 Windows、macOS 和 Linux 上的 C# 和 .NET 的免费开源 IDE：逐步调试、热重载、CPU 和内存分析器、数据库工具、实时 XAML 预览、Godot 游戏、Aspire 和容器以及 AI 编码代理可以使用的工具。",
-    "en": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
-    "from": "description",
-    "at": "2026-12-17T15:38:32.480Z"
-  },
   "MengTo/Skills": {
     "key": "eb1766c470c7",
     "zh": "面向使用Codex、Claude、Cursor和其他AI编码代理的设计师和开发人员的代理技能。在DesignCode，我教授使用AI工具构建应用程序和游戏的课程。",
     "en": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
-  },
-  "knapcio/ds41-fast": {
-    "key": "f14e403a95fc",
-    "zh": "适用于 DeepSeek-V4.1-Flash-1214 的无损 4x NVIDIA DGX Spark TP4 推理引擎",
-    "en": "Lossless 4x NVIDIA DGX Spark TP4 inference engine for DeepSeek-V4.1-Flash-1214",
-    "from": "description",
-    "at": "2026-12-17T16:23:59.994Z"
   },
   "howtomakeaname/dsh-cua-turbo": {
     "key": "35710cba50e6",
@@ -2798,5 +2784,19 @@
     "en": "Skills for the Gemini API, SDK and model/agent interactions",
     "from": "description",
     "at": "2026-12-22T00:48:09.748Z"
+  },
+  "Limbo0x01/osm": {
+    "key": "0bd324d2bd7c",
+    "zh": "用于漏洞奖励、渗透测试和 CTF 的终端 AI 代理。沙盒命令，任何模型（本地或 API），来自真实输出的已验证标志，从成功中学习。纯 Go 语言，零依赖。",
+    "en": "The terminal AI agent for bug bounty, pentesting and CTF. Sandboxed commands, any model (local or API), flags proven from real output, learns from its wins. Pure Go, zero dependencies.",
+    "from": "description",
+    "at": "2026-12-22T01:03:38.285Z"
+  },
+  "web-casa/divemakeup": {
+    "key": "21ead6fb35c0",
+    "zh": "开源的 ~30 MB Go 替代方案，适用于 macOS 14+、Windows 和 Linux — 实时语音、点击式屏幕注释、默认只读、BYOK（Qwen、Gemini Live、OpenAI、Ollama）和 MCP。",
+    "en": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+    "from": "description",
+    "at": "2026-12-22T01:03:41.348Z"
   }
 }
