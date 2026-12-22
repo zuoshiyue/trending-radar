@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "Lossless-Scaling-New-Release/.github": {
-    "key": "d3deeca59e94",
-    "zh": "Lossless Scaling 是一款功能强大的 Windows 工具，为游戏和桌面应用程序引入了额外的图形增强选项。",
-    "en": "Lossless Scaling is a powerful Windows utility that introduces additional graphics enhancement options for games and desktop applications.",
-    "from": "description",
-    "at": "2026-12-18T00:05:28.494Z"
-  },
   "nanomena/miai-riichi-viewer": {
     "key": "b10e0ecf4233",
     "zh": "Miai 日麻观战器",
@@ -2798,5 +2791,12 @@
     "en": "Medusa is a third-party cheat utility associated with Sea of Thieves. It is designed for players looking for additional game-related tools and options outside the standard experience.",
     "from": "description",
     "at": "2026-12-22T01:17:59.927Z"
+  },
+  "monetcarlos2026/MonetSU": {
+    "key": "99ed01bdde58",
+    "zh": "莫奈苏",
+    "en": "MonetSU",
+    "from": "native",
+    "at": "2026-12-22T02:03:08.657Z"
   }
 }
