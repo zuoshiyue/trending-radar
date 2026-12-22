@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "wrong-nebula/glide": {
-    "key": "ef63fdbfd1cd",
-    "zh": "快速、本地优先的原生 Swift 6 macOS 语音和桌面代理，搭载 Raycast、FluidAudio ANE STT 和 Tailscale iPhone 镜像",
-    "en": "Fast, local-first native Swift 6 macOS voice & desktop agent with Raycast, FluidAudio ANE STT, and Tailscale iPhone mirror",
-    "from": "description",
-    "at": "2026-12-18T00:05:58.955Z"
-  },
   "nfzerox/macOSOniPad": {
     "key": "e559863a2a3e",
     "zh": "在 iPad Pro (A12Z) 上运行的 macOS Golden Gate 27 早期开发者预览版。目前可引导至 macOS 桌面，并支持 Metal 加速和多点触控。系统启动和额外驱动程序的实现工作正在进行中。",
@@ -2798,5 +2791,12 @@
     "en": "Moon Animator 2 is a popular Roblox Studio animation plugin featuring a timeline editor, keyframe easing, camera rigging, and multi-character support. Game developers and machinima creators use it to craft cutscenes, complex character movements, and smooth cinematic sequences inside Roblox.",
     "from": "description",
     "at": "2026-12-22T07:21:02.372Z"
+  },
+  "ninehills/weixin-runtime": {
+    "key": "d9cf854feae8",
+    "zh": "将微信Linux桌面版（Selkies + Pelorus）和本地历史记录CLI/MCP（wx-cli）统一到一个容器中",
+    "en": "Unified WeChat Linux desktop (Selkies + Pelorus) and local history CLI/MCP (wx-cli) in one container",
+    "from": "description",
+    "at": "2026-12-22T08:05:29.245Z"
   }
 }
