@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "nfzerox/macOSOniPad": {
-    "key": "e559863a2a3e",
-    "zh": "在 iPad Pro (A12Z) 上运行的 macOS Golden Gate 27 早期开发者预览版。目前可引导至 macOS 桌面，并支持 Metal 加速和多点触控。系统启动和额外驱动程序的实现工作正在进行中。",
-    "en": "Early developer preview of macOS Golden Gate 27 on iPad Pro (A12Z). Currently boots to macOS desktop with Metal acceleration and multi-touch. Bringup and additional driver implementation are ongoing.",
-    "from": "description",
-    "at": "2026-12-18T00:06:01.374Z"
-  },
   "ChampionPond/rrvaley-robrun": {
     "key": "aa027874c228",
     "zh": "ROB RUN 免费作弊：瞄准辅助、透视、穿墙、无后坐力、雷达透视、直播防封。无需激活码，无需付费。Windows 10/11。免费下载：rrvaley.lol",
@@ -2798,5 +2791,12 @@
     "en": "Unified WeChat Linux desktop (Selkies + Pelorus) and local history CLI/MCP (wx-cli) in one container",
     "from": "description",
     "at": "2026-12-22T08:05:29.245Z"
+  },
+  "musadosmeme/Project-Genesis": {
+    "key": "ce1741216638",
+    "zh": "为 GPT-Ada 建造的人工生命实验室：模型编写物理定律，进化完成剩下的工作。具有可遗传 DNA 和可进化神经大脑的数字生物会狩猎、学习并学会逃跑。",
+    "en": "Artificial-life lab built for GPT-Ada: the model writes the laws of physics, evolution does the rest. Digital organisms with heritable DNA and evolvable neural brains hunt, school and learn to flee.",
+    "from": "description",
+    "at": "2026-12-22T09:50:46.288Z"
   }
 }
