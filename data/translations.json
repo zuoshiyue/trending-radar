@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "andykog/pi-binder": {
-    "key": "804eb78bd975",
-    "zh": "Pi 扩展，使用 TUI 查看器，将座席工作的工程记录（计划、调查结果、检查、决策）按会话保存在一个活页夹中。",
-    "en": "Pi extension that keeps the engineering story of agent work (plan, findings, checks, decisions) in one binder per session, with a TUI viewer.",
-    "from": "description",
-    "at": "2026-12-18T00:05:53.923Z"
-  },
   "ardov/map-it": {
     "key": "ce8b87a5594d",
     "zh": "在家中通过网络摄像头、投影仪和编码代理进行投影映射的起点。",
@@ -2798,5 +2791,12 @@
     "en": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
     "from": "description",
     "at": "2026-12-22T05:35:38.255Z"
+  },
+  "anomalyco/rune": {
+    "key": "77aa9780784d",
+    "zh": "Rune：原生 UI 框架",
+    "en": "Rune: Native UI framework",
+    "from": "description",
+    "at": "2026-12-22T06:05:31.921Z"
   }
 }
