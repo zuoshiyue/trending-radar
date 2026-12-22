@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "jaredfreellm/ai-key-checker": {
-    "key": "493b15980b36",
-    "zh": "检查 AI 提供商的 API 密钥是否仍然有效。Windows，便携式。",
-    "en": "Checks whether AI provider API keys are still valid. Windows, portable.",
-    "from": "description",
-    "at": "2026-12-18T14:39:39.033Z"
-  },
   "binkljinokef/robo-advisor": {
     "key": "765bcb4cbfc3",
     "zh": "智能投顾——开源的资产配置与再平衡命令行界面：从风险调查到ETF配置，再到精确的再平衡指令。无需API密钥。",
@@ -2798,5 +2791,12 @@
     "en": "dsh unrestricted is a Python CLI that toggles an unrestricted delivery profile for DeepSeek​ Harness prompts with five sections — deliver_first, no_disclaimer, full_code, step_by_step and plain_langua",
     "from": "description",
     "at": "2026-12-22T20:49:33.825Z"
+  },
+  "SolicitorWall/Lossless-Scaling-Desktop": {
+    "key": "caa855178e83",
+    "zh": "Lossless Scaling是一款多功能应用程序，可无损地调整图像和视频大小，支持多种格式和算法，同时确保在各种平台上以任何分辨率保持清晰度。",
+    "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+    "from": "description",
+    "at": "2026-12-22T21:04:37.395Z"
   }
 }
