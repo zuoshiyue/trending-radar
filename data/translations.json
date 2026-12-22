@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "web-casa/divemakeup": {
-    "key": "114d3a174eb5",
-    "zh": "开源、跨平台的 Skydive 替代方案 — 100% Go + MyGo 原生 GPU 实时可视化桌面导师和可控 AI 计算机使用代理工具（macOS 14+、Windows、Linux）",
-    "en": "Open-source, cross-platform Skydive alternative — 100% Go + MyGo Native GPU real-time visual desktop tutor & controllable AI Computer Use Agent Harness (macOS 14+, Windows, Linux)",
-    "from": "description",
-    "at": "2026-12-17T11:25:42.228Z"
-  },
   "knapcio/ds41-fast": {
     "key": "f14e403a95fc",
     "zh": "适用于 DeepSeek-V4.1-Flash-1214 的无损 4x NVIDIA DGX Spark TP4 推理引擎",
@@ -2798,5 +2791,12 @@
     "en": "MCP Filesystem Tools",
     "from": "description",
     "at": "2026-12-22T00:33:25.636Z"
+  },
+  "google-gemini/gemini-skills": {
+    "key": "cb068e05dcc5",
+    "zh": "用于 Gemini API、SDK 和模型/代理交互的技能",
+    "en": "Skills for the Gemini API, SDK and model/agent interactions",
+    "from": "description",
+    "at": "2026-12-22T00:48:09.748Z"
   }
 }
