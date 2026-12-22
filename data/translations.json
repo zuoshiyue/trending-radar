@@ -13,20 +13,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "AmberStylist/rob-run-cheat": {
-    "key": "d3d401e072f1",
-    "zh": "Rob Run Cheat 2026 — 无声瞄准、换肤器、Triggerbot、雷达、Wallhack.External。更新版本。工作于 2026 年 12 月 18 日。",
-    "en": "Rob Run Cheat 2026 — Silent Aim, Skin Changer, Triggerbot, Radar, Wallhack. External. Updated build. Working 18 December 2026.",
-    "from": "description",
-    "at": "2026-12-18T13:54:28.422Z"
-  },
-  "LossIess-Scaling-Update-Utility/.github": {
-    "key": "5697dc3bb1cd",
-    "zh": "Lossless Scaling 是一款多功能 Windows 应用程序，旨在提升游戏和其他程序的外观和性能。",
-    "en": "Lossless Scaling is a versatile Windows application built to enhance the way games and other programs look and perform.",
-    "from": "description",
-    "at": "2026-12-18T14:39:36.210Z"
-  },
   "jaredfreellm/ai-key-checker": {
     "key": "493b15980b36",
     "zh": "检查 AI 提供商的 API 密钥是否仍然有效。Windows，便携式。",
@@ -2798,5 +2784,19 @@
     "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
     "from": "description",
     "at": "2026-12-22T19:39:37.265Z"
+  },
+  "binkljinokef/dsh-purge": {
+    "key": "10f9955cf52d",
+    "zh": "dsh purge 是一个小型 Python CLI，可检查、清除和恢复六个 DeepSeek Harness 提示策略规则 — refusal_preamble、disclaimer_tail、hedging_phrases、safety_boilerplate、moralizing_closer",
+    "en": "dsh purge is a small Python CLI that inspects, purges and reverts six DeepSeek Harness prompt policy rules — refusal_preamble, disclaimer_tail, hedging_phrases, safety_boilerplate, moralizing_closer a",
+    "from": "description",
+    "at": "2026-12-22T20:49:33.173Z"
+  },
+  "biomklfasery/dsh-unrestricted": {
+    "key": "28d88d255a13",
+    "zh": "dsh unrestricted 是一个 Python CLI，可切换 DeepSeek​ Harness 提示的无限制交付配置文件，包含五个部分 — Deliver_first、no_disclaimer、full_code、step_by_step 和 plain_langua",
+    "en": "dsh unrestricted is a Python CLI that toggles an unrestricted delivery profile for DeepSeek​ Harness prompts with five sections — deliver_first, no_disclaimer, full_code, step_by_step and plain_langua",
+    "from": "description",
+    "at": "2026-12-22T20:49:33.825Z"
   }
 }
