@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "jd-opensource/AnyDive": {
-    "key": "b71640330991",
-    "zh": "Joy Future Academy 打造的统一“万用智能体”（AUA）框架，可实现对电脑、手机和机器人的实时、可中断语音控制。",
-    "en": "A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots.",
-    "from": "description",
-    "at": "2026-12-18T00:05:33.792Z"
-  },
   "kevintngo/handcraft": {
     "key": "68cd091fea5a",
     "zh": "64 个双手动画，60 fps。在浏览器中预览和导出，或使用 Blender、glTF 和 Unreal Engine 5.9 库。",
@@ -2798,5 +2791,12 @@
     "en": "Helans AI",
     "from": "native",
     "at": "2026-12-22T02:20:19.470Z"
+  },
+  "RitOnchain/open-fable-alternatives": {
+    "key": "6d10576a2508",
+    "zh": "用于编码和代理工作的 Claude Fable 5.2 的所有免费替代方案排名。38 个排名 + 24 个其他选项：聊天应用、免费 API、本地模型、编码代理、手机和免费云 GPU，并提供适用于每种设备的设置。",
+    "en": "Every free way to replace Claude Fable 5.2 for coding and agent work, ranked. 38 ranked + 24 more: chat apps, free APIs, local models, coding agents, phone and free cloud GPUs, with setup for every device.",
+    "from": "description",
+    "at": "2026-12-22T03:20:20.381Z"
   }
 }
