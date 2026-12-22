@@ -20,20 +20,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "google-gemini/gemini-skills": {
-    "key": "cb068e05dcc5",
-    "zh": "用于 Gemini API、SDK 和模型/代理交互的技能",
-    "en": "Skills for the Gemini API, SDK and model/agent interactions",
-    "from": "description",
-    "at": "2026-12-17T11:10:25.000Z"
-  },
-  "commaai/openpilot": {
-    "key": "905d03523eeb",
-    "zh": "openpilot是一款机器人操作系统。目前，它为300多款支持的车型升级了驾驶辅助系统。",
-    "en": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-    "from": "description",
-    "at": "2026-12-17T11:10:28.310Z"
-  },
   "web-casa/divemakeup": {
     "key": "114d3a174eb5",
     "zh": "开源、跨平台的 Skydive 替代方案 — 100% Go + MyGo 原生 GPU 实时可视化桌面导师和可控 AI 计算机使用代理工具（macOS 14+、Windows、Linux）",
@@ -2798,5 +2784,19 @@
     "en": "Caramel-2, a voice model that runs on your MacBook",
     "from": "description",
     "at": "2026-12-22T00:19:01.264Z"
+  },
+  "xzx34/PaperDraw": {
+    "key": "5fc43bf1ead3",
+    "zh": "PaperDraw 是一款用于绘制研究论文中的图表和表格的工具，由 Claude Code 和 Codex 等代理操作。",
+    "en": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
+    "from": "description",
+    "at": "2026-12-22T00:33:22.563Z"
+  },
+  "openai/mcpfs": {
+    "key": "cb7608760fd7",
+    "zh": "MCP 文件系统工具",
+    "en": "MCP Filesystem Tools",
+    "from": "description",
+    "at": "2026-12-22T00:33:25.636Z"
   }
 }
