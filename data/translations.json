@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "jonathanmuller/NoModem": {
-    "key": "f29874e715bb",
-    "zh": "5 美元的 ESP32-S3 上的 LTE：无调制解调器芯片，无 SIM 卡。Wi-Fi 无线电成为一款搭载 SoftSIM、真实 IP、UDP 和 TCP 套接字的软件定义 LTE 手机。包括一个仅接收的蜂窝扫描器。",
-    "en": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
-    "from": "description",
-    "at": "2026-12-18T00:05:41.924Z"
-  },
   "vbc-official/vn-tmdt-compliance": {
     "key": "70f3fc5ca0c4",
     "zh": "越南电子商务合规性 - 根据《2025年电子商务法》、第248/2026/NĐ-CP号法令及第30/2020/NĐ-CP号法令，对越南电子商务网站进行法律规范化的工具包与人工智能技能",
@@ -2798,5 +2791,12 @@
     "en": "Gemini-chan Elements — Carbon, Neon & Helium animated UI theme trilogy for Google Antigravity",
     "from": "description",
     "at": "2026-12-22T04:05:25.505Z"
+  },
+  "OpenSourceAds/developer-spotlight": {
+    "key": "002294cdd0fc",
+    "zh": "人工智能会根据没人认为值得评判的事情来评判你的 GitHub 个人资料。每天都有新类别。用一个小小的拉取请求添加你自己。",
+    "en": "AI judges your GitHub profile on things nobody thought were worth judging. New categories every day. Add yourself with one tiny pull request.",
+    "from": "description",
+    "at": "2026-12-22T04:20:35.106Z"
   }
 }
