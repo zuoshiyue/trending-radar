@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "kevintngo/handcraft": {
-    "key": "68cd091fea5a",
-    "zh": "64 个双手动画，60 fps。在浏览器中预览和导出，或使用 Blender、glTF 和 Unreal Engine 5.9 库。",
-    "en": "64 hand animations for both hands at 60 fps. Preview and export in the browser, or use the Blender, glTF and Unreal Engine 5.9 libraries.",
-    "from": "description",
-    "at": "2026-12-18T00:05:36.973Z"
-  },
   "MuhammadShahzeb123/Unlimited-Astra": {
     "key": "8bb72634950a",
     "zh": "Workspace Bridge MCP 服务器：一个项目文件夹的远程文件访问",
@@ -2798,5 +2791,12 @@
     "en": "Every free way to replace Claude Fable 5.2 for coding and agent work, ranked. 38 ranked + 24 more: chat apps, free APIs, local models, coding agents, phone and free cloud GPUs, with setup for every device.",
     "from": "description",
     "at": "2026-12-22T03:20:20.381Z"
+  },
+  "xaronnn/anthropic-ip-blocklist": {
+    "key": "0832804b60cd",
+    "zh": "通过 IP 或用户代理拦截 ClaudeBot 和 Anthropic 爬虫。提供 Cloudflare WAF 设置指南、NGINX、Apache、Caddy、HAProxy、nftables 和 IPv4/IPv6 拦截列表。",
+    "en": "Block ClaudeBot and Anthropic crawlers by IP or User-Agent. Guided Cloudflare WAF setup, NGINX, Apache, Caddy, HAProxy, nftables and IPv4/IPv6 blocklists.",
+    "from": "description",
+    "at": "2026-12-22T03:50:24.947Z"
   }
 }
