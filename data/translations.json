@@ -13,20 +13,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "Ray-lea/Argus": {
-    "key": "faae96ebf255",
-    "zh": "一款使用 Rust 和 GPUI Kit 构建的现代化 Windows 任务管理器。",
-    "en": "A modern task manager for Windows, built with Rust and GPUI Kit.",
-    "from": "native",
-    "at": "2026-12-18T10:53:57.158Z"
-  },
-  "zed-industries/gpui": {
-    "key": "e8db7cca26e3",
-    "zh": "一个面向 Rust 的 GPU 加速开源 UI 框架，结合了即时模式和保留模式。🚀",
-    "en": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-    "from": "description",
-    "at": "2026-12-18T10:53:59.591Z"
-  },
   "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
     "key": "0de23318a9d6",
     "zh": "Path of Building 2社区欢迎来到Path of Building 2，这是《流放之路2》的离线角色构建规划工具！下载前往“版本”页面下载安装向导或便携式压缩包。功能全面的攻防计算：计算您的技能DPS、随时间推移的伤害、",
@@ -2798,5 +2784,19 @@
     "en": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
     "from": "description",
     "at": "2026-12-22T18:37:37.112Z"
+  },
+  "fastrepl/anarlog": {
+    "key": "9b3c208ad6d3",
+    "zh": "用于私人会议的开源、本地优先的 AI 记事本。无机器人、本地 SQLite、BYOK 和 Granola 的本机 Rust/GPUI 替代品。",
+    "en": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+    "from": "description",
+    "at": "2026-12-22T18:52:43.016Z"
+  },
+  "VoltTsuchikage/Rob-Run-Hack-Menu": {
+    "key": "63a8238f729d",
+    "zh": "Rob Run Hack Menu - Rob Run 的功能丰富的外部训练器。包括具有人性化和运动预测的武器专用瞄准机器人、玩家/NPC/车辆/相机/战利品/抢劫 ESP、带离屏箭头的雷达、无后坐力、无扩散、自由摄像头、自定义视场和缩放。",
+    "en": "Rob Run Hack Menu - a feature-rich external trainer for Rob Run. Includes weapon-specific aimbot with humanization and movement prediction, Player/NPC/Vehicle/Camera/Loot/Heist ESP, radar with off-screen arrows, no recoil, no spread, freecam, custom FOV and zoom.",
+    "from": "description",
+    "at": "2026-12-22T18:53:01.209Z"
   }
 }
