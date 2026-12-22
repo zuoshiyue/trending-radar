@@ -13,20 +13,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "fastrepl/anarlog": {
-    "key": "9b3c208ad6d3",
-    "zh": "开源、本地优先的 AI 记事本，适用于私人会议。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI，是 Granola 的替代品。",
-    "en": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-    "from": "description",
-    "at": "2026-12-18T10:53:50.802Z"
-  },
-  "NVIDIA/physicsnemo": {
-    "key": "f67fc8903f55",
-    "zh": "PhysicsNeMo 是一个开源框架，用于研究、实施、训练和部署最先进的物理-AI 模型",
-    "en": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
-    "from": "description",
-    "at": "2026-12-18T10:53:53.798Z"
-  },
   "Ray-lea/Argus": {
     "key": "faae96ebf255",
     "zh": "一款使用 Rust 和 GPUI Kit 构建的现代化 Windows 任务管理器。",
@@ -2798,5 +2784,19 @@
     "en": "Cinematic launch films and motion design from code, directed by your coding agent.",
     "from": "description",
     "at": "2026-12-22T18:07:16.936Z"
+  },
+  "huami1314/splork": {
+    "key": "bb3a4cb300b8",
+    "zh": "实验性 iOS 沙箱 PoC",
+    "en": "Experimental iOS sandbox PoC",
+    "from": "description",
+    "at": "2026-12-22T18:37:35.821Z"
+  },
+  "51bodila/quant-trading-math": {
+    "key": "75f87882c408",
+    "zh": "量化交易机器人背后的数学：10 个级别、50 个公式、148 个经过测试的适用于任何交易系统的 Python 函数。包括面试问题。",
+    "en": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+    "from": "description",
+    "at": "2026-12-22T18:37:37.112Z"
   }
 }
