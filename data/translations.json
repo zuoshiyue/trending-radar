@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "vbc-official/vn-tmdt-compliance": {
-    "key": "70f3fc5ca0c4",
-    "zh": "越南电子商务合规性 - 根据《2025年电子商务法》、第248/2026/NĐ-CP号法令及第30/2020/NĐ-CP号法令，对越南电子商务网站进行法律规范化的工具包与人工智能技能",
-    "en": "VN TMĐT Compliance - Bộ công cụ & AI Skill chuẩn hóa pháp lý website Thương mại điện tử Việt Nam theo Luật TMĐT 2025, Nghị định 248/2026/NĐ-CP & Nghị định 30/2020/NĐ-CP",
-    "from": "description",
-    "at": "2026-12-18T00:05:44.565Z"
-  },
   "51bodila/101-percent-of-astra-6.3": {
     "key": "fe8853b0dcfd",
     "zh": "解锁101%的GPT-6.3 Astra，按照OpenAI工程师的建议进行设置。完整的AGENTS.md，一次安装",
@@ -2798,5 +2791,12 @@
     "en": "AI judges your GitHub profile on things nobody thought were worth judging. New categories every day. Add yourself with one tiny pull request.",
     "from": "description",
     "at": "2026-12-22T04:20:35.106Z"
+  },
+  "jonathanmuller/NoModem": {
+    "key": "f29874e715bb",
+    "zh": "5 美元的 ESP32-S3 上的 LTE：没有调制解调器芯片，没有 SIM 卡。Wi-Fi 无线电成为软件定义的 LTE 手机，具有 SoftSIM、真实 IP、UDP 和 TCP 套接字。包括仅接收的小区扫描仪。",
+    "en": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+    "from": "description",
+    "at": "2026-12-22T04:35:28.803Z"
   }
 }
