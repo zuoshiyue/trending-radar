@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "51bodila/101-percent-of-astra-6.3": {
-    "key": "fe8853b0dcfd",
-    "zh": "解锁101%的GPT-6.3 Astra，按照OpenAI工程师的建议进行设置。完整的AGENTS.md，一次安装",
-    "en": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
-    "from": "description",
-    "at": "2026-12-18T00:05:46.786Z"
-  },
   "cryptopeanutbutter/slowverb": {
     "key": "f238454965e0",
     "zh": "减速、混响并录制任何浏览器标签页。100% 本地。",
@@ -2798,5 +2791,12 @@
     "en": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
     "from": "description",
     "at": "2026-12-22T04:35:28.803Z"
+  },
+  "zhaoboy9692/txsp-media-relay": {
+    "key": "81d197f7ad00",
+    "zh": "用于 txsp 和 ystjg 的轻量级 Go HTTP 媒体中继（仅限教育和协议研究）",
+    "en": "Lightweight Go HTTP media relay for txsp & ystjg (educational & protocol research only)",
+    "from": "description",
+    "at": "2026-12-22T05:20:36.757Z"
   }
 }
