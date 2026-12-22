@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "cayden970207/pixel-barista": {
-    "key": "ad3a90358c60",
-    "zh": "☕ Pixel Barista — 独立工作室级像素艺术游戏 AI 代理技能、着色器和独立工具的精选汇编（角色·等距场景·2.5D 水和图层）。",
-    "en": "☕ Pixel Barista — Curated compilation of independent studio-grade pixel-art game AI Agent skills, shaders & indie tools (Characters · Isometric Scenes · 2.5D Water & Layers).",
-    "from": "description",
-    "at": "2026-12-18T07:54:03.912Z"
-  },
   "ndragun92/gamedev-craft": {
     "key": "b0c551622502",
     "zh": "AI 编码代理的实用游戏开发技能和指南。构建和发布真实游戏的经验教训。与 Claude Code、Codex 和其他 AI 代理兼容。",
@@ -2798,5 +2791,12 @@
     "en": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
     "from": "description",
     "at": "2026-12-22T10:35:58.608Z"
+  },
+  "erlansandi76/AI-Futa-Manhwa-Generator": {
+    "key": "6307046fa6e9",
+    "zh": "未经审查的 AI futa 和 manhwa 角色生成器：动漫或网络漫画风格的跨性别和 futa 风格成人角色，带有聊天、图片和短视频。仅限 18+。尝试一下：https://dchai.in/g/github.com/tn",
+    "en": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn",
+    "from": "description",
+    "at": "2026-12-22T10:51:01.447Z"
   }
 }
