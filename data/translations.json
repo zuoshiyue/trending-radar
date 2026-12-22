@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "unitycatalog/unitycatalog": {
-    "key": "5cb4a9bf9563",
-    "zh": "面向数据和人工智能的开放式多模态目录",
-    "en": "Open, Multi-modal Catalog for Data & AI",
-    "from": "description",
-    "at": "2026-12-18T10:53:48.210Z"
-  },
   "fastrepl/anarlog": {
     "key": "9b3c208ad6d3",
     "zh": "开源、本地优先的 AI 记事本，适用于私人会议。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI，是 Granola 的替代品。",
@@ -2798,5 +2791,12 @@
     "en": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
     "from": "description",
     "at": "2026-12-22T17:53:11.927Z"
+  },
+  "Leonxlnx/cinetic": {
+    "key": "5a0241b44fc5",
+    "zh": "由您的编码代理指导，通过代码进行电影放映和动作设计。",
+    "en": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "from": "description",
+    "at": "2026-12-22T18:07:16.936Z"
   }
 }
