@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "MuhammadShahzeb123/Unlimited-Astra": {
-    "key": "8bb72634950a",
-    "zh": "Workspace Bridge MCP 服务器：一个项目文件夹的远程文件访问",
-    "en": "Workspace Bridge MCP server: remote file access for one project folder",
-    "from": "description",
-    "at": "2026-12-18T00:05:39.287Z"
-  },
   "jonathanmuller/NoModem": {
     "key": "f29874e715bb",
     "zh": "5 美元的 ESP32-S3 上的 LTE：无调制解调器芯片，无 SIM 卡。Wi-Fi 无线电成为一款搭载 SoftSIM、真实 IP、UDP 和 TCP 套接字的软件定义 LTE 手机。包括一个仅接收的蜂窝扫描器。",
@@ -2798,5 +2791,12 @@
     "en": "Block ClaudeBot and Anthropic crawlers by IP or User-Agent. Guided Cloudflare WAF setup, NGINX, Apache, Caddy, HAProxy, nftables and IPv4/IPv6 blocklists.",
     "from": "description",
     "at": "2026-12-22T03:50:24.947Z"
+  },
+  "OrangeOrcaDraws/gemini-chan-theme": {
+    "key": "de80d0432df5",
+    "zh": "Gemini-chan Elements — Google Antigravity 的碳、霓虹灯和氦动画 UI 主题三部曲",
+    "en": "Gemini-chan Elements — Carbon, Neon & Helium animated UI theme trilogy for Google Antigravity",
+    "from": "description",
+    "at": "2026-12-22T04:05:25.505Z"
   }
 }
