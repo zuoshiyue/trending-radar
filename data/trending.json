@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T21:34:19.569Z",
+  "generatedAt": "2026-12-22T21:35:56.604Z",
   "source": "https://github.com/trending",
   "windows": {
     "daily": [
@@ -100,7 +100,7 @@
         "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 7626,
+        "stars": 7627,
         "forks": 775,
         "periodStars": 457,
         "topics": [],
@@ -193,7 +193,7 @@
         "description": "the LLM vulnerability scanner",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 12473,
+        "stars": 12474,
         "forks": 1874,
         "periodStars": 1024,
         "topics": [
@@ -225,7 +225,7 @@
         "description": "",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 32297,
+        "stars": 32298,
         "forks": 3195,
         "periodStars": 516,
         "topics": [],
@@ -251,7 +251,7 @@
         "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
         "language": "Go",
         "languageColor": "#00ADD8",
-        "stars": 59943,
+        "stars": 59944,
         "forks": 4651,
         "periodStars": 55,
         "topics": [
@@ -486,7 +486,7 @@
         "homepage": "https://anarlog.so",
         "defaultBranch": "main",
         "avatarUrl": "https://avatars.githubusercontent.com/u/142983232?v=4",
-        "openIssues": 52,
+        "openIssues": 53,
         "watchers": 38,
         "pushedAt": "2026-12-22T21:24:08Z",
         "createdAt": "2024-12-09T02:51:21Z",
@@ -504,7 +504,7 @@
         "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 128483,
+        "stars": 128484,
         "forks": 16706,
         "periodStars": 310,
         "topics": [],
@@ -565,7 +565,7 @@
         "description": "Next generation frontend tooling. It's fast!",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 84747,
+        "stars": 84748,
         "forks": 9337,
         "periodStars": 32,
         "topics": [
@@ -597,7 +597,7 @@
         "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 10326,
+        "stars": 10327,
         "forks": 642,
         "periodStars": 1932,
         "topics": [
@@ -630,7 +630,7 @@
         "description": "real time face swap and one-click video deepfake with only a single image",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 100583,
+        "stars": 100584,
         "forks": 14733,
         "periodStars": 412,
         "topics": [
@@ -677,7 +677,7 @@
         "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 10326,
+        "stars": 10327,
         "forks": 642,
         "periodStars": 1932,
         "topics": [
@@ -998,7 +998,7 @@
         "homepage": "https://anarlog.so",
         "defaultBranch": "main",
         "avatarUrl": "https://avatars.githubusercontent.com/u/142983232?v=4",
-        "openIssues": 52,
+        "openIssues": 53,
         "watchers": 38,
         "pushedAt": "2026-12-22T21:24:08Z",
         "createdAt": "2024-12-09T02:51:21Z",
@@ -1091,9 +1091,9 @@
         "homepage": "https://playhorizon.dev",
         "defaultBranch": "main",
         "avatarUrl": "https://avatars.githubusercontent.com/u/349008135?v=4",
-        "openIssues": 433,
+        "openIssues": 432,
         "watchers": 68,
-        "pushedAt": "2026-12-22T21:32:42Z",
+        "pushedAt": "2026-12-22T21:34:59Z",
         "createdAt": "2026-10-03T17:08:48Z",
         "htmlUrl": "https://github.com/horizon-rust/horizon",
         "readme": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/media/readme/title-dark.png\">\n    <img src=\"docs/media/readme/title-light.png\" alt=\"Horizon\" width=\"320\">\n  </picture>\n</p>\n\n<p align=\"center\">\n  <b>Minecraft 26.4.1, rewritten from scratch in Rust.</b><br>\n  Play on existing worlds and servers.\n</p>\n\n<p align=\"center\">\n  <a href=\"https://playhorizon.dev/download\"><img src=\"docs/media/readme/download-button.png\" alt=\"Download the Horizon launcher for Windows, macOS and Linux\" width=\"400\"></a><br>\n  <sub>You need your own copy of Minecraft: Java Edition. Download Horizon only from playhorizon.dev or this repository's <a href=\"https://github.com/horizon-rust/horizon/releases\">Releases</a>. Other sources are not Horizon. See <a href=\"docs/security.md#official-download-sources\">official download sources</a>.</sub>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://playhorizon.dev/docs/install\"><b>Install guide</b></a> ·\n  <a href=\"https://playhorizon.dev/docs/\"><b>Docs</b></a> ·\n  <a href=\"https://playhorizon.dev/mods\"><b>Mods</b></a> ·\n  <a href=\"#official-smp\"><b>SMP</b></a> ·\n  <a href=\"https://discord.gg/playhorizon\"><b>Discord</b></a>\n</p>\n\n<p align=\"center\">\n  <b>Official SMP:</b> <code>play.playhorizon.dev</code><br>\n  <sub>Running on Horizon's Rust server. Join with Horizon or any Minecraft: Java Edition 26.3 client.</sub>\n</p>\n\n<p align=\"center\">\n  <img src=\"docs/media/readme/hero-lookout.webp\" alt=\"A player's view from a wooden lookout over a village: a friend in diamond armour sneaks at the edge while a creeper flashes white behind her, another friend rides a horse between the houses below, and forest, snowy peaks and the sea run to the horizon\" width=\"100%\">\n</p>\n\n<p align=\"center\">\n  <img src=\"docs/media/readme/signs.webp\" alt=\"Three wooden signs: 3.5x faster start than modded Java, 38 percent more FPS than Java with Sodium, and a mod API to port your mods to Rust\" width=\"100%\">\n</p>\n\n<p align=\"center\">\n  <sub>*Against Java Edition with Sodium, Lithium, FerriteCore and ImmediatelyFast on a Ryzen 7 9800X3D with an RTX 5080. More computers on the <a href=\"https://playhorizon.dev/benchmarks\">benchmarks page</a>.</sub>\n</p>\n\n<h2 align=\"center\">Official SMP</h2>\n\n<p align=\"center\">\n  Our community survival server at <code>play.playhorizon.dev</code> runs on Horizon's own Rust server.<br>\n  Everyone is welcome with Horizon or any Minecraft: Java Edition 26.3 client, no mods required. Say hi on <a href=\"https://discord.gg/playhorizon\">Discord</a>.\n</p>\n\n<h2 align=\"center\">What you get</h2>\n\n- **Vanilla Minecraft:** survival, creative and hardcore in every dimension, with the same terrain, mobs, villagers and redstone. Your saves open as they are.\n- **Multiplayer:** play on vanilla and Horizon servers or over LAN, or share your world with friends by invite code. You can [host a server](https://playhorizon.dev/docs/hosting) too.",
@@ -1109,7 +1109,7 @@
         "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 16409,
+        "stars": 16411,
         "forks": 3356,
         "periodStars": 1794,
         "topics": [
@@ -1195,7 +1195,7 @@
         "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
         "language": "Go",
         "languageColor": "#00ADD8",
-        "stars": 49715,
+        "stars": 49716,
         "forks": 17925,
         "periodStars": 34294,
         "topics": [
@@ -1345,7 +1345,7 @@
         "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 204708,
+        "stars": 204709,
         "forks": 13282,
         "periodStars": 70792,
         "topics": [
@@ -1376,7 +1376,7 @@
         "avatarUrl": "https://avatars.githubusercontent.com/u/127256420?v=4",
         "openIssues": 15767,
         "watchers": 224,
-        "pushedAt": "2026-12-22T21:33:02Z",
+        "pushedAt": "2026-12-22T21:35:50Z",
         "createdAt": "2026-03-17T03:28:57Z",
         "htmlUrl": "https://github.com/stablyai/orca",
         "readme": "<h1 align=\"center\">\n  <a href=\"https://orca.dev\"><img src=\"resources/build/icon.png\" alt=\"Orca\" width=\"64\" valign=\"middle\" /></a> Orca\n</h1>\n\n<p align=\"center\">\n  <a href=\"https://github.com/stablyai/orca\"><img src=\"https://img.shields.io/github/stars/stablyai/orca?style=flat&amp;label=%E2%98%85&amp;color=08C\" alt=\"GitHub stars\" /></a>\n  <a href=\"https://github.com/stablyai/orca/releases\"><img src=\"docs/assets/readme-downloads.svg\" alt=\"Total downloads across all releases\" /></a>\n  <img src=\"https://img.shields.io/badge/license-MIT-08C?style=flat\" alt=\"License: MIT\" />\n  <a href=\"https://discord.gg/fzjDKHxv8Q\"><img src=\"https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=white\" alt=\"Join the Orca Discord\" /></a>\n  <a href=\"https://x.com/orca_build\"><img src=\"https://img.shields.io/badge/X-000000?logo=x&logoColor=white\" alt=\"Follow Orca on X\" /></a>\n  <img src=\"https://img.shields.io/badge/macOS%20%7C%20Windows%20%7C%20Linux-4493F8?style=flat-square\" alt=\"Supported platforms: macOS, Windows, and Linux\" />\n</p>\n\n<p align=\"center\">\n  <sub><a href=\"docs/readme/README.zh-CN.md\">中文</a> · <a href=\"docs/readme/README.ja.md\">日本語</a> · <a href=\"docs/readme/README.ko.md\">한국어</a> · <a href=\"docs/readme/README.es.md\">Español</a> · <a href=\"docs/readme/README.fr.md\">Français</a> · <a href=\"docs/readme/README.pt.md\">Português</a> · <a href=\"docs/readme/README.tr.md\">Türkçe</a> · <a href=\"docs/readme/README.ru.md\">Русский</a> · <a href=\"docs/readme/README.uk.md\">Українська</a></sub>\n</p>\n\n<h2 align=\"center\">Bots inside your agent IDE.</h2>\n\n<p align=\"center\">\n  Open source. Bring your own everything: your Claude Code or Codex, your local or remote machines, your tools. Ask from Slack or your phone. When it needs you, it's one tab away.\n</p>\n\n<h3 align=\"center\"><a href=\"https://orca.dev/download\"><ins>Download Orca</ins></a> &nbsp;·&nbsp; <a href=\"https://orca.dev/bots\"><ins>Explore bots →</ins></a></h3>\n\n<p align=\"center\">\n  <img src=\"docs/assets/readme-hero.jpg\" alt=\"Orca desktop app with bots, an agent chat, a diff and its changed files, and the Orca mobile app in front showing the same fix in a bot chat\" width=\"960\" />\n</p>\n\n## Features\n\n<table>\n<tr>\n<td width=\"50%\" valign=\"middle\">\n\n### Orca Bots\n\nAsk a bot in Slack, Linear, or GitHub to fix a bug, and come back to a tested pull request. It runs on your own Claude Code or Codex. Open its work in Orca to review it or step in.\n\n[Overview](https://orca.dev/bots) · [Security](https://orca.dev/docs/bots/security) · [Docs →](https://orca.dev/docs/bots)\n\n</td>\n<td width=\"50%\">\n  <a href=\"https://orca.dev/bots\"><picture><source srcset=\"docs/assets/readme-features/bots.webp\" type=\"image/webp\"><img src=\"docs/assets/readme-features/bots.poster.jpg\" alt=\"A bot in Orca that fixed a checkout bug with two workers, linked the pull request, and is waiting on a question under Needs you\" width=\"100%\" /></picture></a>\n</td>\n</tr>\n<tr>\n<td width=\"50%\" valign=\"middle\">\n\n### Chat or Terminal\n",
@@ -1439,7 +1439,7 @@
         "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
         "language": "",
         "languageColor": "",
-        "stars": 144336,
+        "stars": 144340,
         "forks": 15499,
         "periodStars": 15657,
         "topics": [
@@ -1475,8 +1475,8 @@
         "description": "The best way to control Claude Code, Codex and more from any computer or phone",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 108710,
-        "forks": 18062,
+        "stars": 108712,
+        "forks": 18061,
         "periodStars": 39454,
         "topics": [
           "agent-orchestration",
@@ -1492,9 +1492,9 @@
         "homepage": "https://t3.codes",
         "defaultBranch": "main",
         "avatarUrl": "https://avatars.githubusercontent.com/u/89191727?v=4",
-        "openIssues": 5669,
+        "openIssues": 5672,
         "watchers": 157,
-        "pushedAt": "2026-12-22T21:33:48Z",
+        "pushedAt": "2026-12-22T21:35:43Z",
         "createdAt": "2026-02-08T23:46:22Z",
         "htmlUrl": "https://github.com/pingdotgg/t3code",
         "readme": "<p align=\"center\">\n  <a href=\"https://t3.codes\">\n    <img src=\"./assets/prod/t3-black-web-icon-192x192.png\" width=\"80\" height=\"80\" alt=\"T3 Code logo\" />\n  </a>\n</p>\n\n<h1 align=\"center\">T3 Code</h1>\n\n<p align=\"center\">The open-source control plane for coding agents.</p>\n\n<p align=\"center\">\n  <a href=\"https://t3.codes/download\"><strong>Download</strong></a> ·\n  <a href=\"https://apps.apple.com/us/app/t3-code-remote-claude-more/id6787819824\">iOS</a> ·\n  <a href=\"https://play.google.com/store/apps/details?id=com.t3tools.t3code\">Android</a> ·\n  <a href=\"https://app.t3.codes\">Web</a> ·\n  <a href=\"./docs/README.md\">Docs</a> ·\n  <a href=\"https://discord.gg/jn4EGJjrvv\">Discord</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://t3.codes\">\n    <img src=\"./.github/readme/hero.webp\" width=\"100%\" alt=\"T3 Code on desktop with a finished Claude thread, next to the phone app asking to approve a command from Codex\" />\n  </a>\n</p>\n\nT3 Code runs the coding agents on your machine and gives them one fast interface. Start a thread at your desk, then approve the next step from your phone.\n\nIt works with Claude Code, Codex, OpenCode, Grok Build, Antigravity, Kiro, Pi, Muse Code, fx, and any [ACP](./docs/user/providers-acp.md) agent. If an agent is set up on your computer, T3 Code can control it.\n\n## What you get\n\n- **Your subscriptions.** T3 Code does not resell tokens. It drives the agents you are already signed in to.\n- **Every agent in one place.** Change models in the middle of a thread. Let Claude hand a task to Codex.\n- **Desktop, web, and phone.** One server, and every client shows the same threads. There are apps for iOS and Android.\n- **Remote ready.** Run agents on any machine. Connect over your local network, Tailscale, or [T3 Connect](./docs/user/remote-access.md).\n- **Git built in.** Each thread can work in its own worktree. Review the diff, then commit, push, and open a pull request with one button.\n- **Fast.** Performance is a feature here. We measure it, and we treat a dropped frame as a bug.\n- **Open.** Source code is MIT licensed. If you don't like something, fork it under your own branding (see [Trademarks and forks](#trademarks-and-forks)).\n\n## Install\n\n### Desktop app\n\n[Download T3 Code](https://t3.codes/download) for macOS, Windows, or Linux. You can also use a package manager:\n\n| Platform       | Command                                                              |\n| -------------- | -------------------------------------------------------------------- |\n| macOS          | `brew install --cask t3-code`                                        |\n| Windows        | `winget install T3Tools.T3Code` or `scoop install extras/t3code`     |\n| Arch Linux     | `yay -S t3code-bin`                                                  |\n| Nix            | `nix profile add github:NixOS/nixpkgs/nixos-unstable#t3code`         |\n| Debian, Ubuntu | `.deb` from [Releases](https://github.com/pingdotgg/t3code/releases) |\n",
@@ -3814,5 +3814,5 @@
       "from": "description"
     }
   },
-  "translatedAt": "2026-12-22T21:34:43.042Z"
+  "translatedAt": "2026-12-22T21:36:17.312Z"
 }
