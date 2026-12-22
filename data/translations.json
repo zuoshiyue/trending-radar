@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "hawerjamon/ai-stock-picker": {
-    "key": "a0def5a4b8e7",
-    "zh": "人工智能选股工具——将CLI：价值、质量、动量、增长和情绪得分作为因素，纳入一份附带理由的美国股票排名候选名单。",
-    "en": "AI stock picker — factor scoring CLI: value, quality, momentum, growth and sentiment scores into a ranked US stock shortlist with a why.",
-    "from": "description",
-    "at": "2026-12-18T14:54:46.090Z"
-  },
   "vunokfertoas/dividend-calculator": {
     "key": "b86f9a82cb66",
     "zh": "股息计算器 — 在纯Python CLI中进行DRIP复利、股息增长和预扣税预测。",
@@ -2798,5 +2791,12 @@
     "en": "A retro CRT terminal chat room set on 3 Jan 2009 — a small local LLM playing Satoshi Nakamoto",
     "from": "description",
     "at": "2026-12-22T21:34:42.071Z"
+  },
+  "taylorotwell/tables": {
+    "key": "b37974313c2a",
+    "zh": "一个原生的、最小的 macOS 电子表格应用程序，灵感来自 Apple Notes。",
+    "en": "A native, minimal macOS spreadsheet app, inspired by Apple Notes.",
+    "from": "description",
+    "at": "2026-12-22T23:19:58.783Z"
   }
 }
