@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-23T01:19:57.679Z"
   },
-  "seemoo-lab/openhaystack": {
-    "key": "58979abb27a0",
-    "zh": "立即构建您自己的“AirTags”🏷！通过 Apple 庞大的“查找我的”网络跟踪个人蓝牙设备的框架。",
-    "en": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
-    "from": "description",
-    "at": "2026-12-19T10:41:42.590Z"
-  },
   "immich-app/immich": {
     "key": "0db011c2cfaa",
     "zh": "高性能自托管照片和视频管理解决方案。",
@@ -2798,5 +2791,12 @@
     "en": "Automated hardening, machineKey rotation, and compromise assessment toolkit for ASP.NET & Microsoft IIS against NemesIIS (CVE-2026-142748 / CVE-2026-105519).",
     "from": "description",
     "at": "2026-12-23T14:22:48.544Z"
+  },
+  "0x4m4/hexstrike-ai": {
+    "key": "1d5485c9c951",
+    "zh": "HexStrike AI MCP Agents 是一款先进的 MCP 服务器，可让 AI 代理（Claude、GPT、Copilot 等）自主运行 150 多个网络安全工具，用于自动渗透测试、漏洞发现、错误赏金自动化和安全研究。将 LLM 与现实世界的攻击性安全功能无缝连接起来。",
+    "en": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+    "from": "description",
+    "at": "2026-12-23T14:37:34.614Z"
   }
 }
