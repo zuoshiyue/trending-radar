@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-23T01:19:57.679Z"
   },
-  "HKUDS/Vibe-Trading": {
-    "key": "b68c16100d01",
-    "zh": "“Vibe-Trading：您的私人交易代理”",
-    "en": "\"Vibe-Trading: Your Personal Trading Agent\"",
-    "from": "description",
-    "at": "2026-12-19T10:41:44.016Z"
-  },
   "DanteboIz420/immersive-section-skill": {
     "key": "282e108509e6",
     "zh": "Claude 和 ChatGPT 的免费技能：将一张参考图像和一个凌乱的想法变成 3D、滚动驱动的网站部分。由 Oversight Supply 提供。",
@@ -2798,5 +2791,12 @@
     "en": "Why shaking never works. A fluid simulation of the last drop, tested on 1,000 virtual men. Includes a patch, a game and regression tests for boxers.",
     "from": "description",
     "at": "2026-12-23T15:37:59.610Z"
+  },
+  "erfanzar/inferrax": {
+    "key": "d079ce0b29c5",
+    "zh": "适用于 Apple Silicon 的独立 Rust + Metal 4.1 LLM 推理和Serving引擎——在约 23 GiB 的内存中运行 950 亿参数的 MoE 模型",
+    "en": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+    "from": "description",
+    "at": "2026-12-23T16:52:36.181Z"
   }
 }
