@@ -13,27 +13,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "shubhamchandel0987/dragon-s-dogma-2-nsfw-mod": {
-    "key": "ea595539a7ac",
-    "zh": "切换《龙之信条2》NPC按ID、队伍或性别显示；恢复原来的服装。",
-    "en": "Toggle Dragon's Dogma 2 NPC states by ID, party, or gender; restore original outfits.",
-    "from": "description",
-    "at": "2026-12-19T00:08:48.404Z"
-  },
-  "trygghelseklinikk/xcom-2-nsfw-mod": {
-    "key": "f3a0931ef847",
-    "zh": "交换成人 XCOM 2 模型，切换每个士兵或平民的可选裸体。",
-    "en": "Swap adult XCOM 2 models, toggling optional nudity per soldier or civilian.",
-    "from": "description",
-    "at": "2026-12-19T00:08:49.274Z"
-  },
-  "arysyo/black-desert-online-nsfw-mod": {
-    "key": "849db0362b88",
-    "zh": "黑色沙漠 Online Nsfw Mod 切换角色和 NPC 的成熟成人外观。",
-    "en": "Black Desert Online Nsfw Mod toggles mature adult appearances for characters and NPCs.",
-    "from": "description",
-    "at": "2026-12-19T00:08:49.752Z"
-  },
   "Shan413/the-last-of-us-part-ii-remastered-nsfw-mod": {
     "key": "5cb241cf5e9e",
     "zh": "切换成人裸体——角色在游戏过程中将服装换成裸体模特。",
@@ -2798,5 +2777,26 @@
     "en": "An OpenType font that underlines AI clichés as you type. Try it locally in your browser.",
     "from": "description",
     "at": "2026-12-23T07:37:24.482Z"
+  },
+  "Xin200203/UMI-GT": {
+    "key": "4e6f7cad9526",
+    "zh": "UMI-GT：基于惯性参考的视觉几何，用于从手持示范中获取度量式末端执行器轨迹",
+    "en": "UMI-GT: Inertially Grounded Visual Geometry for Metric End-Effector Trajectories from Handheld Demonstrations",
+    "from": "description",
+    "at": "2026-12-23T08:07:32.694Z"
+  },
+  "houlong-xiong/Harmonic-Reasoning": {
+    "key": "f46aef44d724",
+    "zh": "像Gen0这样的谐波推理，使机器人策略具有反应性",
+    "en": "harmonic reasoning like Gen0，，make robot policy reactive",
+    "from": "description",
+    "at": "2026-12-23T08:07:35.300Z"
+  },
+  "Xin200203/EmbodiedDINO": {
+    "key": "5b1d609cba11",
+    "zh": "EmbodiedDINO：使用密集视觉表示稳定在线 3D 实例分割（AAAI-27）",
+    "en": "EmbodiedDINO: Stabilizing Online 3D Instance Segmentation with Dense Visual Representations (AAAI-27)",
+    "from": "description",
+    "at": "2026-12-23T08:07:38.411Z"
   }
 }
