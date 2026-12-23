@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-23T01:19:57.679Z"
   },
-  "Shaan-Chinnappa/free-nsfw-ai-generators-unlimited-uncensored-video-image-tools": {
-    "key": "26c5d2713e82",
-    "zh": "根据提示生成未经过滤的成人静态图像和视频片段；为选定帧添加动画效果。",
-    "en": "Generate uncensored adult stills and clips from prompts; animate a selected frame.",
-    "from": "description",
-    "at": "2026-12-19T14:57:42.173Z"
-  },
   "cig-oss/sc-stardeck-plugin": {
     "key": "bcff62fb9b88",
     "zh": "《星际公民》StreamDeck插件",
@@ -2798,5 +2791,12 @@
     "en": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
     "from": "description",
     "at": "2026-12-23T20:58:55.889Z"
+  },
+  "khanhduytran0/3uFPSync": {
+    "key": "cde05d27f444",
+    "zh": "用于将 3uTools 的 FairPlay 凭据安装到设备的独立脚本，允许对已下架的应用进行永久签名",
+    "en": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+    "from": "description",
+    "at": "2026-12-23T21:14:00.239Z"
   }
 }
