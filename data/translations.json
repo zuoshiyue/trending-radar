@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "yb819952-prog/pathfinder-wrath-of-the-righteous-nsfw-mod": {
-    "key": "e17a00ed2ab9",
-    "zh": "在《正义之怒》中重建同伴的外观并切换仅限成人的裸体。",
-    "en": "Rebuild companion looks and toggle adult-only nudity in Wrath of the Righteous.",
-    "from": "description",
-    "at": "2026-12-19T00:08:47.972Z"
-  },
   "shubhamchandel0987/dragon-s-dogma-2-nsfw-mod": {
     "key": "ea595539a7ac",
     "zh": "切换《龙之信条2》NPC按ID、队伍或性别显示；恢复原来的服装。",
@@ -2798,5 +2791,12 @@
     "en": "✨✨MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
     "from": "description",
     "at": "2026-12-23T06:37:24.337Z"
+  },
+  "context-dot-dev/slopsans": {
+    "key": "418d59ae2d3b",
+    "zh": "一款 OpenType 字体，在您输入时将 AI 陈词滥调加下划线。请在您的浏览器中本地试用。",
+    "en": "An OpenType font that underlines AI clichés as you type. Try it locally in your browser.",
+    "from": "description",
+    "at": "2026-12-23T07:37:24.482Z"
   }
 }
