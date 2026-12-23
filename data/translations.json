@@ -13,48 +13,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "Minecraft-Jenny-Mods/.github": {
-    "key": "bab7dd6c4e53",
-    "zh": "Minecraft Jenny Mod 是粉丝制作的修改版，通过自定义角色、同伴互动、动画和其他游戏元素来扩展 Minecraft 体验。",
-    "en": "Minecraft Jenny Mod is a fan-made modification that expands the Minecraft experience with custom characters, companion interactions, animations, and additional gameplay elements.",
-    "from": "description",
-    "at": "2026-12-18T23:53:30.533Z"
-  },
-  "Free-Fire-Aimbot-Modmenu/.github": {
-    "key": "890adf008aa0",
-    "zh": "Free Fire Aim Bot + Radar 是一个第三方工具概念，与 Garena Free Fire 中的目标辅助和额外的敌人意识相关。",
-    "en": "Free Fire Aim Bot + Radar is a third-party tool concept associated with aim assistance and additional enemy awareness in Garena Free Fire.",
-    "from": "description",
-    "at": "2026-12-18T23:53:30.688Z"
-  },
-  "ismaco324/elden-ring-nsfw-mod": {
-    "key": "781cb30b098d",
-    "zh": "为成人 NPC 和您的《Elden Ring》角色启用可选的裸体模型",
-    "en": "Enable optional nude models for adult NPCs and your Elden Ring character",
-    "from": "description",
-    "at": "2026-12-19T00:08:40.622Z"
-  },
-  "chandim2k04/fallout-76-helper-aio": {
-    "key": "868f8c2172fd",
-    "zh": "Fallout 76 Helper Aio 勾勒出生物的轮廓并穿过墙壁进行掠夺，锁定目标。",
-    "en": "Fallout 76 Helper Aio outlines creatures and loot through walls, locks aim.",
-    "from": "description",
-    "at": "2026-12-19T00:08:41.356Z"
-  },
-  "iruomachukwuzeph/arc-raiders-external-extraction-radar-loot-cesalor": {
-    "key": "75f48c22ec2f",
-    "zh": "通过距离和生命值提取雷达覆盖发现战利品容器和附近的袭击者",
-    "en": "Spot loot containers and nearby raiders through a distance-and-health extraction radar overlay",
-    "from": "description",
-    "at": "2026-12-19T00:08:41.664Z"
-  },
-  "sumitchandrayaan-code/enshrouded-server-ubuntu-setup": {
-    "key": "8b327fe31ee8",
-    "zh": "通过 SteamCMD 在 Ubuntu 上部署 Enshrouded 服务器 - 将其注册为服务。",
-    "en": "Deploy an Enshrouded server on Ubuntu via SteamCMD — register it as a service.",
-    "from": "description",
-    "at": "2026-12-19T00:08:41.809Z"
-  },
   "ryan374/sbox-cheat-menu": {
     "key": "0787f0ff00ec",
     "zh": "使用 Sbox 作弊菜单生成道具、测试物理陷阱以及 noclip 穿墙。",
@@ -2798,5 +2756,47 @@
     "en": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
     "from": "description",
     "at": "2026-12-23T00:20:08.005Z"
+  },
+  "RadianPenguinBewitch/CyberCAT-SimpleGUI-Afterglow": {
+    "key": "acd6b01df8f4",
+    "zh": "非官方Windows分支。一款适用于《赛博朋克2077》的Windows存档编辑器，具备分支工作副本、字段级比较和库存变更选择性审核功能。",
+    "en": "Unofficial Windows fork. A Windows save editor for Cyberpunk 2077 with branching work copies, field-level comparisons and selective review of inventory changes.",
+    "from": "description",
+    "at": "2026-12-23T01:35:15.263Z"
+  },
+  "RamCarrierHelix/Lumafly-Lantern": {
+    "key": "d6d07152a8b7",
+    "zh": "非官方 Windows 版本。一款适用于《空洞骑士》的 Windows 模组包伴侣，提供练习路线、离线就绪性检查以及在模组集之间切换的返回计划。",
+    "en": "Unofficial Windows fork. A Windows modpack companion for Hollow Knight with practice routes, offline readiness checks and a return plan for switching between mod sets.",
+    "from": "description",
+    "at": "2026-12-23T01:35:18.282Z"
+  },
+  "Radianceunderspade/Converseen-Prism": {
+    "key": "757d258611da",
+    "zh": "非官方 Windows 分支。一种 Windows 批处理图像工作流，具有多尺寸导出方案、缩略图校样以及针对网页和打印交付件的文件名冲突检查功能。",
+    "en": "Unofficial Windows fork. A Windows batch image workflow with multi-size export recipes, contact-sheet proofs and filename collision checks for web and print deliverables.",
+    "from": "description",
+    "at": "2026-12-23T01:35:21.264Z"
+  },
+  "Rayuifortress/Stardrop-Enhanced": {
+    "key": "ecd08aba6d70",
+    "zh": "非官方Windows分支。一款适用于Stardew Valley的Windows版存档规划工具，提供针对特定农场的模组说明、多人合作模式对比以及面向SMAPI玩家的可逆季节性更新。",
+    "en": "Unofficial Windows fork. A Windows profile planner for Stardew Valley with farm-specific mod notes, co-op comparisons and reversible seasonal updates for SMAPI players.",
+    "from": "description",
+    "at": "2026-12-23T01:35:24.059Z"
+  },
+  "RealmObelisk/AQUA-Studio": {
+    "key": "666ccec80e1a",
+    "zh": "非官方 Windows 分支。一个适用于 Equalizer APO 的 Windows 参数化均衡器工作区，带有成对预设、差异曲线和特定于设备的聆听说明。",
+    "en": "Unofficial Windows fork. A Windows parametric EQ workspace for Equalizer APO with paired presets, a difference curve and device-specific listening notes.",
+    "from": "description",
+    "at": "2026-12-23T01:35:26.694Z"
+  },
+  "RapidLordVestibule/SatisfactoryModManager-Foundry": {
+    "key": "c0f7b8b3de2e",
+    "zh": "非官方Windows分支。一款适用于《Satisfactory》的Windows版模组规划工具，提供依赖关系影响图、工厂备注以及维护窗口前的客户端与服务器版本检查功能。",
+    "en": "Unofficial Windows fork. A Windows mod planner for Satisfactory with dependency impact maps, factory notes and client-to-server version checks before a maintenance window.",
+    "from": "description",
+    "at": "2026-12-23T01:35:29.496Z"
   }
 }
