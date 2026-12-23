@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "V3sr/chonk.cpp": {
-    "key": "52a0f95bab9b",
-    "zh": "llama.cpp 的 CUDA 扩展将 MoE 专家缓存在 VRAM 中，并将 PCIe 传输与推理重叠。",
-    "en": "CUDA extensions for llama.cpp that cache MoE experts in VRAM and overlap PCIe transfers with inference.",
-    "from": "description",
-    "at": "2026-12-19T07:44:57.055Z"
-  },
   "google/GNM": {
     "key": "4f6299020de0",
     "zh": "参数化人体模型和感知堆栈的开放生态系统，从 GNM Head 开始。",
@@ -2798,5 +2791,12 @@
     "en": "Open GEO & AI Search Visibility benchmarks (34 SaaS/AI brands, 6,694 cited URLs across ChatGPT & Perplexity) + 10-platform GEO tool comparison matrix.",
     "from": "description",
     "at": "2026-12-23T13:22:42.341Z"
+  },
+  "ridgeboltpliers/voxshift": {
+    "key": "84edc9b04be4",
+    "zh": "适用于 Windows 的 AI 变声器，具有约 30 毫秒延迟的实时变声功能、10 分钟音频的本地语音克隆、250 多种免费语音、音效板热键以及适用于 Discord 和游戏的虚拟麦克风。",
+    "en": "AI voice changer for Windows with real-time voice conversion at ~30 ms latency, local voice cloning from 10 minutes of audio, 250+ free voices, soundboard hotkeys and a virtual microphone for Discord and games.",
+    "from": "description",
+    "at": "2026-12-23T13:37:43.605Z"
   }
 }
