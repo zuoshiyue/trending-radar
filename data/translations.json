@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "IA-pour-adultes/ai-best-video-tool": {
-    "key": "37571f5ce532",
-    "zh": "创建热门 AI 照片和视频，不受所有烦人的限制。结果真实，生成速度快，每天已有数百万人使用它。立即尝试并获取免费积分 - https://tinyurl.com/ai-hot-git",
-    "en": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git",
-    "from": "description",
-    "at": "2026-12-19T00:08:52.290Z"
-  },
   "Shrutika-Goyal/bloodstrike-helper": {
     "key": "63019b763f62",
     "zh": "血袭助手透过掩体绘制敌人轮廓并标记附近的战利品。",
@@ -2798,5 +2791,12 @@
     "en": "A Windows workspace for local projects, npm services, Git and GitHub. Built with Rust, Tauri and React.",
     "from": "description",
     "at": "2026-12-23T09:52:48.040Z"
+  },
+  "yushu-ing/MacOverseas": {
+    "key": "5796c3ba458e",
+    "zh": "深思·GPT",
+    "en": "DeepSeek · GPT",
+    "from": "native",
+    "at": "2026-12-23T10:07:49.391Z"
   }
 }
