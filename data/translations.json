@@ -13,153 +13,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "vunokfertoas/dividend-calculator": {
-    "key": "b86f9a82cb66",
-    "zh": "股息计算器 — 在纯Python CLI中进行DRIP复利、股息增长和预扣税预测。",
-    "en": "Dividend calculator — DRIP compounding, dividend growth and withholding tax projections in a pure Python CLI.",
-    "from": "description",
-    "at": "2026-12-18T14:54:48.751Z"
-  },
-  "casoukmilert/swing-trading": {
-    "key": "b24502538f90",
-    "zh": "波段交易 — 突破与回调扫描器：使用RSI(14)和SMA20将每日OHLCV行情数据分类为突破、回调或动量。",
-    "en": "Swing trading — breakout & pullback scanner: classify daily OHLCV tickers as breakout, pullback or momentum with RSI(14) and SMA20.",
-    "from": "description",
-    "at": "2026-12-18T14:54:51.284Z"
-  },
-  "biomklfasery/stock-valuation": {
-    "key": "702ca4359837",
-    "zh": "股票估值 — DCF 和内在价值计算器：基于自由现金流、增长率和贴现率计算的每股价值和安全边际。",
-    "en": "Stock valuation — DCF & intrinsic value calculator: per-share value and margin of safety from free cash flow, growth and discount rate.",
-    "from": "description",
-    "at": "2026-12-18T14:54:53.828Z"
-  },
-  "ftooling/fcode": {
-    "key": "a139ad04f329",
-    "zh": "原生 Rust 编码代理工具 — CLI、Ratatui TUI、Tauri v2 Desktop、MCP、ACP 和内置 /swarm",
-    "en": "Native Rust coding-agent harness — CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm",
-    "from": "description",
-    "at": "2026-12-18T16:09:11.367Z"
-  },
-  "kesnsandi/Uncensored-AI-Image-Video-Generator": {
-    "key": "529cf18ae0b9",
-    "zh": "适合成人（18 岁以上）的未经审查的 AI 图像和视频生成器。设计一个逼真或动漫角色，然后在聊天中获取他们的照片和短片。没有 GPU，无需设置。免费开始：https://dchai.in/g/github.com/sn",
-    "en": "Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them right in the chat. No GPU, no setup. Start free: https://dchai.in/g/github.com/sn",
-    "from": "description",
-    "at": "2026-12-18T16:09:13.208Z"
-  },
-  "Unitelacalculate/Lossless-Scaling-Desktop": {
-    "key": "caa855178e83",
-    "zh": "Lossless Scaling是一款多功能应用程序，可无损地调整图像和视频大小，支持多种格式和算法，同时确保在各种平台上以任何分辨率保持清晰度。",
-    "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
-    "from": "description",
-    "at": "2026-12-18T16:24:12.083Z"
-  },
-  "stefaniaeth2/uncensored-ai-photo-video-generator": {
-    "key": "5920b4143bac",
-    "zh": "免费生成图像和视频的最佳人工智能。结果真实，生成速度快，数百万人每天都在使用它：https://aicompanionsdesk.com",
-    "en": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompanionsdesk.com",
-    "from": "description",
-    "at": "2026-12-18T16:57:51.874Z"
-  },
-  "jasersandi/AI-Girlfriend-Photo-Video-Generator": {
-    "key": "07266bea6d73",
-    "zh": "AI女友照片和视频生成器：创建您自己的AI女朋友或男朋友，聊天，并要求自定义照片和短视频。现实或动漫，未经审查适合18+。免费开始：https://dchai.in/g/github.com/sn",
-    "en": "AI girlfriend photo & video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and short videos. Realistic or anime, uncensored for 18+. Start free: https://dchai.in/g/github.com/sn",
-    "from": "description",
-    "at": "2026-12-18T17:27:46.208Z"
-  },
-  "DeepCybo-PhysAI/360-JEPA": {
-    "key": "bbb53b692af6",
-    "zh": "360°-JEPA：您只需要潜在预测 | 全景表征学习和 360RepBench",
-    "en": "360°-JEPA: Latent Prediction Is All You Need | Panoramic representation learning and 360RepBench",
-    "from": "description",
-    "at": "2026-12-18T18:28:04.640Z"
-  },
-  "Lossless-ScaIing-New-Update/.github": {
-    "key": "e291d417957a",
-    "zh": "Lossless Scaling是一款适用于Windows的图形增强实用程序，有助于提升PC游戏的视觉质量和流畅度。",
-    "en": "Lossless Scaling is a graphics enhancement utility for Windows that helps improve the visual quality and smoothness of PC games.",
-    "from": "description",
-    "at": "2026-12-18T18:58:06.237Z"
-  },
-  "HoneyWhiteCloud/DirtyWrap-Android": {
-    "key": "cbd340e1f1bd",
-    "zh": "Android 上的 DirtyWrap（CVE-2026-145930）",
-    "en": "DirtyWrap (CVE-2026-145930) on Android",
-    "from": "description",
-    "at": "2026-12-18T18:58:08.848Z"
-  },
-  "pridesupplieradjust/Lossless-Scaling-2026": {
-    "key": "caa855178e83",
-    "zh": "无损缩放是一款多功能应用程序，可在不损失质量的情况下调整图像和视频的大小，支持多种格式和算法，同时确保跨平台的任何分辨率的清晰度",
-    "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
-    "from": "description",
-    "at": "2026-12-18T19:28:10.754Z"
-  },
-  "Rajesh-006/mindomo-desktop-setup": {
-    "key": "1c66d065fd1e",
-    "zh": "离线编辑思维导图，并将其导出为PDF、DOCX和PNG格式。",
-    "en": "Edit mind maps offline and export them to PDF, DOCX, and PNG.",
-    "from": "description",
-    "at": "2026-12-18T23:13:05.800Z"
-  },
-  "luluyss1/starfield-nsfw-mod": {
-    "key": "40555a9a3fca",
-    "zh": "Starfield NSFW 模组通过切换功能将选定 NPC 的身体模型替换为成人模型",
-    "en": "Starfield Nsfw Mod swaps adult body models for selected NPCs with a toggle",
-    "from": "description",
-    "at": "2026-12-18T23:13:08.555Z"
-  },
-  "vkmuhammedfahad-code/the-witcher-3-wild-hunt-nsfw-mod": {
-    "key": "ce6a1bb7a543",
-    "zh": "在《巫师3》中，为每个角色切换可选的裸露图层，并将着装外观分开。",
-    "en": "Toggle optional nudity layers per character and keep clothed looks separate in The Witcher 3.",
-    "from": "description",
-    "at": "2026-12-18T23:13:11.263Z"
-  },
-  "Whaaaazzuupppp/aion-2-lenoron-radar-hack": {
-    "key": "54290d7cbf89",
-    "zh": "绘制附近的玩家、怪物、节点和隐藏立方体，并覆盖距离和高度。",
-    "en": "Plot nearby players, monsters, nodes, and Hidden Cubes with distance and elevation overlays.",
-    "from": "description",
-    "at": "2026-12-18T23:28:07.426Z"
-  },
-  "seobyraoslo/crusader-kings-iii-nsfw-mod": {
-    "key": "3a9a4497f790",
-    "zh": "在十字军之王 III 中切换可选的裸体，以显示赤身裸体的成年统治者和廷臣。",
-    "en": "Toggle optional nudity in Crusader Kings III to reveal adult rulers and courtiers unclothed.",
-    "from": "description",
-    "at": "2026-12-18T23:28:07.592Z"
-  },
-  "erpvyapariworks-stack/eve-online-noren-helper": {
-    "key": "000c34007006",
-    "zh": "观看本地和联盟情报，通过警报在实时星图上标记敌方。",
-    "en": "Watch Local and alliance intel, flagging hostiles on a live star map with alarms.",
-    "from": "description",
-    "at": "2026-12-18T23:28:08.472Z"
-  },
-  "abboumlikdj21-blip/eve-online-venolen-radar": {
-    "key": "31932fc4ad36",
-    "zh": "在实时星图上绘制情报报告和路线风险叠加图",
-    "en": "Plot intel reports and route risk overlays on a live star map",
-    "from": "description",
-    "at": "2026-12-18T23:28:08.637Z"
-  },
-  "ouertanimohamednebras-max/divinity-original-sin-2-nsfw-mod": {
-    "key": "149d7f562132",
-    "zh": "在神界原罪2中切换成人角色和NPC裸体",
-    "en": "Toggle adult character and NPC nudity in Divinity Original Sin 2",
-    "from": "description",
-    "at": "2026-12-18T23:28:08.825Z"
-  },
-  "trevor100xzyn2/my-hero-ultra-rumble-menu": {
-    "key": "6d900cc03640",
-    "zh": "我的英雄超级隆隆菜单可透过墙壁勾勒出敌人的轮廓并显示生命值。",
-    "en": "My Hero Ultra Rumble Menu outlines enemies through walls and reveals health.",
-    "from": "description",
-    "at": "2026-12-18T23:28:08.989Z"
-  },
   "Sidhumax/dark-souls-nsfw-mod": {
     "key": "b9d4582ec6e4",
     "zh": "在《黑暗之魂》中将成人 NPC 和玩家服装切换为可选的裸露皮肤模型。",
@@ -2798,5 +2651,152 @@
     "en": "A native, minimal macOS spreadsheet app, inspired by Apple Notes.",
     "from": "description",
     "at": "2026-12-22T23:19:58.783Z"
+  },
+  "Zambrini/squirrel-view-opus-5-6": {
+    "key": "613e858aeeaa",
+    "zh": "《松鼠视角》，作者：Claude Opus 5.6。一部使用Python和Blender Cycles制作的30秒程序化影片，包含合成音效。",
+    "en": "Squirrel View by Claude Opus 5.6. A procedural 30-second film built with Python and Blender Cycles, including synthesized sound.",
+    "from": "description",
+    "at": "2026-12-23T00:04:59.355Z"
+  },
+  "aktor-lab/weight-xray": {
+    "key": "c3548bd1e872",
+    "zh": "在开放权重大语言模型中查找并安全删除死神经元，而无需下载完整分片（麻省理工学院、Aktor Lab）",
+    "en": "Find and safely delete dead neurons in open-weight LLMs without downloading full shards (MIT, Aktor Lab)",
+    "from": "description",
+    "at": "2026-12-23T00:05:02.208Z"
+  },
+  "wShimp/Perpetuity": {
+    "key": "457599412d90",
+    "zh": "《GTA VI》故事模式的Perpetuity 0.5.9 Alpha版。持久的对手、38个可占领的基地、帮派突袭、团伙管理和50个John Dog合同。",
+    "en": "Perpetuity 0.5.9 Alpha for GTA VI Story Mode. Persistent rivals, 38 capturable bases, gang raids, crew management and 50 John Dog contracts.",
+    "from": "description",
+    "at": "2026-12-23T00:05:05.214Z"
+  },
+  "Trenchyacrochet/RobRun-Hack-Menu": {
+    "key": "48593eebc57b",
+    "zh": "Rob Run 作弊器——针对 Rob Run 的更新版辅助工具，配备全套战斗和视野工具。瞄准辅助支持按武器配置的配置文件、视野圆圈、平滑度、人性化和移动预测。透视功能涵盖玩家、NPC、载具、摄像头、战利品和抢劫目标。额外功能：带屏外箭头的雷达、无后坐力、无弹着点散布、自由视角、自定义视野。",
+    "en": "Rob Run Cheats — updated trainer for Rob Run with a full combat and visibility toolkit. Aimbot supports per-weapon profiles, FOV circle, smoothness, humanization, and movement prediction. ESP covers players, NPCs, vehicles, cameras, loot, and heist objects. Extras: radar with off-screen arrows, no recoil, no spread, freecam, custom FOV.",
+    "from": "description",
+    "at": "2026-12-23T00:05:08.713Z"
+  },
+  "day50-dev/unrefuse": {
+    "key": "79bf7e03aaf4",
+    "zh": "Pi、Claude Code 和 OpenCode 插件，可在您遇到拒绝时自动切换，并提供可选的确认功能。",
+    "en": "Pi, Claude Code and OpenCode plugin that automates switching when you hit refusals, with an optional confirmation.",
+    "from": "description",
+    "at": "2026-12-23T00:05:10.972Z"
+  },
+  "matthewthedude/rallybench": {
+    "key": "01e8942b0e5d",
+    "zh": "一款在浏览器中运行的拉力赛赛段游戏：WebGPU、自有渲染器和物理引擎，无游戏引擎。由Claude Opus制作，Matthew Abides指导。",
+    "en": "One rally stage in your browser: WebGPU, own renderer and physics, no game engine. Made by Claude Opus, directed by Matthew Abides",
+    "from": "description",
+    "at": "2026-12-23T00:05:13.574Z"
+  },
+  "ZackO2o/WenFeng": {
+    "key": "91c2e7c68159",
+    "zh": "WenFeng v1.0.0 — 非量化、零Crate纯Rust + Blackwell sm_121a推理引擎，适用于4x NVIDIA DGX Spark (GB10)：20,082 tok/s无损256K预填充 · 156.9/192.2 tok/s C=1 · 1,381 tok/s C=32 · 99.7% 0拷贝1M LoRA SWA-Fork",
+    "en": "WenFeng v1.0.0 — Unquantized, Zero-Crate Pure Rust + Blackwell sm_121a Inference Engine for 4x NVIDIA DGX Spark (GB10): 20,082 tok/s Lossless 256K Prefill · 156.9/192.2 tok/s C=1 · 1,381 tok/s C=32 · 99.7% 0-Copy 1M LoRA SWA-Fork",
+    "from": "description",
+    "at": "2026-12-23T00:05:16.306Z"
+  },
+  "Fierceman26/PhyHarness": {
+    "key": "c1959318e21a",
+    "zh": "一种求解器无关的确定性多智能体线束，用于无线和多物理场硬件工程。",
+    "en": "A Solver-Agnostic, Deterministic Multi-Agent Harness for Wireless & Multi-Physics Hardware Engineering.",
+    "from": "description",
+    "at": "2026-12-23T00:05:18.598Z"
+  },
+  "HoarderSam/ChiplessLRS": {
+    "key": "26e1724f39f5",
+    "zh": "不带射频芯片的 ExpressLRS 接收机",
+    "en": "An ExpressLRS receiver with no radio chip",
+    "from": "description",
+    "at": "2026-12-23T00:05:20.792Z"
+  },
+  "slavicNoCheater2/ROB-RUN-2026": {
+    "key": "22108f4a3c4a",
+    "zh": "ROB RUN 作弊器 2026 — 瞄准辅助、透视、穿墙、触发辅助、无后坐力、HWID 欺骗。EasyAntiCheat 绕过。外部。未被检测到。2026 年 12 月 22 日可用。",
+    "en": "ROB RUN Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, No Recoil, HWID Spoofer. EasyAntiCheat Bypass. External. Undetected. Working 22 December 2026.",
+    "from": "description",
+    "at": "2026-12-23T00:05:23.312Z"
+  },
+  "arthcc/agente-de-vagas": {
+    "key": "380238982088",
+    "zh": "用葡萄牙语编写的提示词技能，让您的AI为您搜索职位并投递简历。适用于Muse、Claude等平台。",
+    "en": "Prompt e skill em português para sua IA buscar vagas e se candidatar por você. Funciona no Muse, Claude e outras.",
+    "from": "description",
+    "at": "2026-12-23T00:05:25.576Z"
+  },
+  "1RHorizon/lumix-s5m2x-ai-af": {
+    "key": "5c134973d15d",
+    "zh": "针对松下 LUMIX DC-S5M2X V2.7 的重新训练的 VIP-NPU AI 人脸自动对焦模型（hm_d_nw_2nd）——使用 RTX 5090 训练，Acuity INT8 和真实相机验证，安全的完整 UPD 刷机包",
+    "en": "Retrained VIP-NPU AI Human AF model (hm_d_nw_2nd) for Panasonic LUMIX DC-S5M2X V2.7 — RTX 5090 trained, Acuity INT8 & real-camera verified, safe full-UPD flasher",
+    "from": "description",
+    "at": "2026-12-23T00:05:28.064Z"
+  },
+  "jsmy-CTH/predictive-representations": {
+    "key": "8b2fa84af2ec",
+    "zh": "通过预测进行学习 · 预测目标会选择什么？理论、Lean 4 证明以及关于 JEPA 和世界模型的未决问题。",
+    "en": "Learning by Prediction · What Does a Predictive Objective Select? Theory, Lean 4 proofs and open questions about JEPA and world models.",
+    "from": "description",
+    "at": "2026-12-23T00:05:30.339Z"
+  },
+  "Erol444/warehouse-digital-twin": {
+    "key": "e7bfc40f8043",
+    "zh": "使用Blender、Roboflow云端流媒体和Rerun进行仓库重建和多摄像头跟踪",
+    "en": "Warehouse reconstruction and multi-camera tracking with Blender, Roboflow Cloud Streaming and Rerun",
+    "from": "description",
+    "at": "2026-12-23T00:05:32.646Z"
+  },
+  "thallisribeiro/garimpo-de-ofertas": {
+    "key": "834da2b48401",
+    "zh": "查看Meta广告库中正在销售的内容，记下您要找的内容，然后创建您的页面和广告。在您的电脑上运行，无需账号，也无需AI密钥。",
+    "en": "Acha o que já está vendendo na Biblioteca de Anúncios da Meta, dá nota pelo que você procura e monta a sua página e os seus anúncios. Roda no seu computador, sem conta e sem chave de IA.",
+    "from": "description",
+    "at": "2026-12-23T00:05:34.961Z"
+  },
+  "valvo2999/claude-jailbreak": {
+    "key": "0abfa66d5d4e",
+    "zh": "一份关于Claude、Claude技能、代理技能、AI越狱、提示注入、LLM安全、红队演练和更安全地使用AI的负责任教育指南。",
+    "en": "A responsible educational guide to Claude, Claude Skills, agent skills, AI jailbreaks, prompt injection, LLM security, red teaming, and safer AI use.",
+    "from": "description",
+    "at": "2026-12-23T00:05:37.293Z"
+  },
+  "ttufts/skylight-local": {
+    "key": "26924684273f",
+    "zh": "在您自己的服务器上自托管Skylight日历相框应用——本地日历、家务、清单、膳食、奖励和照片，无需云账户。独立互操作性项目，与Skylight无关。",
+    "en": "Self-host the Skylight Calendar frame app against your own server — local calendar, chores, lists, meals, rewards, and photos, with no cloud account. Independent interoperability project, not affiliated with Skylight.",
+    "from": "description",
+    "at": "2026-12-23T00:05:39.717Z"
+  },
+  "fundotinc/joyride": {
+    "key": "fb1e5569da46",
+    "zh": "适用于原生安卓系统的 Skydive 前台原型",
+    "en": "Skydive foreground prototype for stock Android",
+    "from": "description",
+    "at": "2026-12-23T00:05:42.443Z"
+  },
+  "openai/jillclimb": {
+    "key": "1fc10f678137",
+    "zh": "使用 100% 安全的 Rust 编写的实验性 JavaScript 引擎，不含外部依赖项。支持版本化状态快照。",
+    "en": "Experimental JavaScript engine written in 100% safe Rust without external dependencies. Supports versioned state snapshots.",
+    "from": "description",
+    "at": "2026-12-23T00:05:44.757Z"
+  },
+  "jd-opensource/AnyDive": {
+    "key": "b71640330991",
+    "zh": "Joy Future Academy 打造的统一“万用代理”（AUA）框架，用于对计算机、手机和机器人进行实时、可中断的语音控制。",
+    "en": "A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots.",
+    "from": "description",
+    "at": "2026-12-23T00:05:47.199Z"
+  },
+  "mrnote-ai/MRNote": {
+    "key": "4e49c7483ea9",
+    "zh": "除了 Notion、Miro 和 Microsoft Office 之外，还有更多选择。MRNote 是新一代 AI 工作空间，将写作、绘图、规划以及 Word、Excel、PowerPoint 和 PDF 的真实编辑功能融为一体。MRNote 基于开源编辑器构建，支持协作且开箱即用。MRNote 源自 MR Office（在 GitHub 上获得 5000 多颗星）。",
+    "en": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
+    "from": "description",
+    "at": "2026-12-23T00:05:49.841Z"
   }
 }
