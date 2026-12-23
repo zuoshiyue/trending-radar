@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "MURAD135/AgeBloom": {
-    "key": "d8e680015e6c",
-    "zh": "多语言年龄计算器，带有实时计数器、生日倒计时和四个日历。在浏览器中本地运行。",
-    "en": "A multilingual age calculator with a live counter, birthday countdown and four calendars. Runs locally in your browser.",
-    "from": "description",
-    "at": "2026-12-19T00:23:37.020Z"
-  },
   "KAUSHTUBH10/grand-theft-auto-vi-nsfw-mod": {
     "key": "82e2136d7c52",
     "zh": "切换《GTA VI》中的成人内容——在正常游戏中显示替换模型。",
@@ -2798,5 +2791,12 @@
     "en": "Everyday AI tools that learn from corrections, with receipts sealed on Robinhood Chain.",
     "from": "description",
     "at": "2026-12-23T11:37:14.809Z"
+  },
+  "bandmovercottage78/cs2-fps-fix": {
+    "key": "1754f02f83ff",
+    "zh": "Windows 上《反恐精英 2》的免费、开源 FPS 修复：适合您 PC 的最佳 CS2 图形和启动设置，修复烟雾和关键时刻的卡顿，前后基准测试。一键恢复。",
+    "en": "Free, open-source FPS fix for Counter-Strike 2 on Windows: best CS2 graphics and launch settings for your PC, fixes stutter in smokes and clutch moments, benchmark before and after. One-click restore.",
+    "from": "description",
+    "at": "2026-12-23T12:07:26.154Z"
   }
 }
