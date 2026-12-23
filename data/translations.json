@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-23T01:19:57.679Z"
   },
-  "immich-app/immich": {
-    "key": "0db011c2cfaa",
-    "zh": "高性能自托管照片和视频管理解决方案。",
-    "en": "High performance self-hosted photo and video management solution.",
-    "from": "description",
-    "at": "2026-12-19T10:41:42.878Z"
-  },
   "HKUDS/Vibe-Trading": {
     "key": "b68c16100d01",
     "zh": "“Vibe-Trading：您的私人交易代理”",
@@ -2798,5 +2791,12 @@
     "en": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
     "from": "description",
     "at": "2026-12-23T14:37:34.614Z"
+  },
+  "1kleos1/Last-Drop": {
+    "key": "9e89a73ca53e",
+    "zh": "为什么摇晃永远不管用。对最后一滴的流体模拟，在1000名虚拟男性身上进行了测试。包括一个补丁、一个游戏和针对拳击手的回归测试。",
+    "en": "Why shaking never works. A fluid simulation of the last drop, tested on 1,000 virtual men. Includes a patch, a game and regression tests for boxers.",
+    "from": "description",
+    "at": "2026-12-23T15:37:59.610Z"
   }
 }
