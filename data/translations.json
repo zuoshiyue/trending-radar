@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "nekt0/free-trading-apis": {
-    "key": "1de85152a326",
-    "zh": "OpenTape — 免费的现货价格、订单簿、资金费率和链上数据交易API。在您的浏览器或终端中探索42个公共端点。",
-    "en": "OpenTape — Free trading APIs for spot prices, order books, funding rates and on-chain data. Explore 42 public endpoints in your browser or terminal.",
-    "from": "description",
-    "at": "2026-12-19T04:09:18.544Z"
-  },
   "JoasASantos/artex-arsenal-kit": {
     "key": "59d24018c5f4",
     "zh": "ARTEX完整升级套件：技能、自定义工具、MCP预设、加固规则、隐身配置文件以及适用于Windows、macOS和Linux的跨平台安装程序。",
@@ -2798,5 +2791,12 @@
     "en": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
     "from": "description",
     "at": "2026-12-23T12:52:40.481Z"
+  },
+  "typhoonhealerfly/apex-fps-fix": {
+    "key": "3410cd7a6178",
+    "zh": "适用于 Windows 版《Apex 英雄》的免费开源帧率修复和设置优化工具：解除帧率上限，应用最适合您电脑的图形设置，修复战斗中的卡顿现象，并使用基准测试衡量效果。一键还原。",
+    "en": "Free, open-source FPS fix and settings optimizer for Apex Legends on Windows: removes the FPS cap, applies the best graphics settings for your PC, fixes stutters in fights and measures the result with a benchmark. One-click restore.",
+    "from": "description",
+    "at": "2026-12-23T13:07:40.765Z"
   }
 }
