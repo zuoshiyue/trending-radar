@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-23T01:19:57.679Z"
   },
-  "heartchameleonneedle/Lossless-Scaling-2026": {
-    "key": "caa855178e83",
-    "zh": "Lossless Scaling 是一款多功能应用程序，可无损地调整图像和视频大小，支持多种格式和算法，同时确保在所有平台上以任何分辨率呈现清晰画质。",
-    "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
-    "from": "description",
-    "at": "2026-12-19T14:57:36.370Z"
-  },
   "khanhduytran0/3uFPSync": {
     "key": "cde05d27f444",
     "zh": "用于将 3uTools 的 FairPlay 凭据安装到设备的独立脚本，允许对已下架的应用程序进行永久签名",
@@ -2798,5 +2791,12 @@
     "en": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
     "from": "description",
     "at": "2026-12-23T18:43:38.178Z"
+  },
+  "ConnorAILaurent/PawMuse": {
+    "key": "10ed24b3af0f",
+    "zh": "适用于 macOS、Windows 和 Web 的动态 3D 桌面 AI 宠物",
+    "en": "Live 3D Desktop AI Pet for macOS, Windows & Web",
+    "from": "native",
+    "at": "2026-12-23T19:58:45.869Z"
   }
 }
