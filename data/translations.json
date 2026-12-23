@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "kapologa-ux/nier-automata-nsfw-mod": {
-    "key": "eadf855b3895",
-    "zh": "在游戏中切换成人角色和 NPC 的标准服装和裸体外观。",
-    "en": "Toggle adult characters and NPCs between standard outfits and nude appearances in-game.",
-    "from": "description",
-    "at": "2026-12-19T00:08:47.521Z"
-  },
   "msnanjalah-code/fc-27-mod-manager": {
     "key": "889fdb16742f",
     "zh": "将 .fifamod 和 .fbmod 包拖到 FC 27 Mod Manager 中；发现冲突。",
@@ -2798,5 +2791,12 @@
     "en": "Device location spoofing via the CVE-2026-114015 gs-loc MITM. Based on wloc-ios.",
     "from": "description",
     "at": "2026-12-23T04:05:02.753Z"
+  },
+  "quanliew28/baremetal.llm": {
+    "key": "21bf4b891fb6",
+    "zh": "我们删除了操作系统，手机仍然运行 LLM。🔥 没有 Linux。没有 Android。只是一个 Rust 内核，可以将 POCO F3 直接启动到 Qwen3.5。也可以在 QEMU 中运行，作为 Android 应用程序并在您的计算机上运行。",
+    "en": "We deleted the operating system and the phone still runs an LLM. 🔥 No Linux. No Android. Just a Rust kernel that boots a POCO F3 straight into Qwen3.5. Also runs in QEMU, as an Android app and on your computer.",
+    "from": "description",
+    "at": "2026-12-23T05:20:11.260Z"
   }
 }
