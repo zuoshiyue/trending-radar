@@ -13,20 +13,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "KAUSHTUBH10/grand-theft-auto-vi-nsfw-mod": {
-    "key": "82e2136d7c52",
-    "zh": "切换《GTA VI》中的成人内容——在正常游戏中显示替换模型。",
-    "en": "Toggle adult content in GTA VI — swapped models show in normal play.",
-    "from": "description",
-    "at": "2026-12-19T01:08:43.393Z"
-  },
-  "ashu001-001/ai-video-generator": {
-    "key": "756bdb1149bd",
-    "zh": "AI 视频生成器可将提示和静态图像转换为短片，供您审核。",
-    "en": "Ai Video Generator turns prompts and stills into short clips for review.",
-    "from": "description",
-    "at": "2026-12-19T02:54:03.464Z"
-  },
   "nekt0/free-trading-apis": {
     "key": "1de85152a326",
     "zh": "OpenTape — 免费的现货价格、订单簿、资金费率和链上数据交易API。在您的浏览器或终端中探索42个公共端点。",
@@ -2798,5 +2784,19 @@
     "en": "Free, open-source FPS fix for Counter-Strike 2 on Windows: best CS2 graphics and launch settings for your PC, fixes stutter in smokes and clutch moments, benchmark before and after. One-click restore.",
     "from": "description",
     "at": "2026-12-23T12:07:26.154Z"
+  },
+  "owencherry/NemesIIS-Shield": {
+    "key": "b1da7e60efed",
+    "zh": "针对 Microsoft IIS/ASP.NET 中 NemesIIS 漏洞（CVE-2026-142748 和 CVE-2026-105519）的企业级审计、受损评估和自动化修复工具包",
+    "en": "Enterprise-grade audit, compromise assessment, and automated remediation toolkit for the NemesIIS vulnerability (CVE-2026-142748 & CVE-2026-105519) in Microsoft IIS /ASP.NET",
+    "from": "description",
+    "at": "2026-12-23T12:52:37.172Z"
+  },
+  "PycKamil/skyfall": {
+    "key": "321bf30dd275",
+    "zh": "一款由 Gemma 和 Apple Core AI 提供支持的本地优先 macOS 电脑使用代理。它能理解您的屏幕内容，并提出操作建议，而无需将数据发送到云端。",
+    "en": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+    "from": "description",
+    "at": "2026-12-23T12:52:40.481Z"
   }
 }
