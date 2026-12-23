@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "ryan374/sbox-cheat-menu": {
-    "key": "0787f0ff00ec",
-    "zh": "使用 Sbox 作弊菜单生成道具、测试物理陷阱以及 noclip 穿墙。",
-    "en": "Spawn props, test physics traps, and noclip through walls using Sbox Cheat Menu.",
-    "from": "description",
-    "at": "2026-12-19T00:08:42.265Z"
-  },
   "NawazHamza/arma4-radar": {
     "key": "f9e513bc1acb",
     "zh": "使用方位、屏幕外箭头和距离环标记 Arma Reforger 周围的敌人和车辆。",
@@ -2798,5 +2791,12 @@
     "en": "Unofficial Windows fork. A Windows mod planner for Satisfactory with dependency impact maps, factory notes and client-to-server version checks before a maintenance window.",
     "from": "description",
     "at": "2026-12-23T01:35:29.496Z"
+  },
+  "anomalyco/blood": {
+    "key": "f25facb56a48",
+    "zh": "一种快得离谱的语言，可用于构建任何东西。",
+    "en": "A stupidly fast language for building anything.",
+    "from": "description",
+    "at": "2026-12-23T02:19:52.199Z"
   }
 }
