@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "NawazHamza/arma4-radar": {
-    "key": "f9e513bc1acb",
-    "zh": "使用方位、屏幕外箭头和距离环标记 Arma Reforger 周围的敌人和车辆。",
-    "en": "Mark enemies and vehicles around Arma Reforger with bearings, off-screen arrows, and distance rings.",
-    "from": "description",
-    "at": "2026-12-19T00:08:42.651Z"
-  },
   "nagasri167/lol-auto-tool": {
     "key": "def55c4707df",
     "zh": "哈哈自动工具会锁定你的英雄并自动接受队列弹出。",
@@ -2798,5 +2791,12 @@
     "en": "A stupidly fast language for building anything.",
     "from": "description",
     "at": "2026-12-23T02:19:52.199Z"
+  },
+  "OnlyTerp/TerpPilot": {
+    "key": "c9298ce9df9a",
+    "zh": "与您的电脑对话。剩下的交给它。开源语音助手，与您一起使用您的 Windows 应用。",
+    "en": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
+    "from": "description",
+    "at": "2026-12-23T03:04:53.481Z"
   }
 }
