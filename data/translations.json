@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "nagasri167/lol-auto-tool": {
-    "key": "def55c4707df",
-    "zh": "哈哈自动工具会锁定你的英雄并自动接受队列弹出。",
-    "en": "Lol Auto Tool locks your champion and accepts queue pops automatically.",
-    "from": "description",
-    "at": "2026-12-19T00:08:43.781Z"
-  },
   "verjelnn7-arch/rust-cheat-menu": {
     "key": "2e098a094db5",
     "zh": "Rust Cheat Menu 扫描地图，通过墙壁标记威胁，并稳定喷雾。",
@@ -2798,5 +2791,12 @@
     "en": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
     "from": "description",
     "at": "2026-12-23T03:04:53.481Z"
+  },
+  "21ar/open-ui": {
+    "key": "040e645c184f",
+    "zh": "精心策划的真实世界UI交互、动效模式和设计指南合集，面向设计师和开发者。",
+    "en": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+    "from": "description",
+    "at": "2026-12-23T03:34:55.435Z"
   }
 }
