@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "Sidhumax/dark-souls-nsfw-mod": {
-    "key": "b9d4582ec6e4",
-    "zh": "在《黑暗之魂》中将成人 NPC 和玩家服装切换为可选的裸露皮肤模型。",
-    "en": "Toggle adult NPC and player outfits to optional bare-skin models in Dark Souls.",
-    "from": "description",
-    "at": "2026-12-18T23:38:30.514Z"
-  },
   "Minecraft-Jenny-Mods/.github": {
     "key": "bab7dd6c4e53",
     "zh": "Minecraft Jenny Mod 是粉丝制作的修改版，通过自定义角色、同伴互动、动画和其他游戏元素来扩展 Minecraft 体验。",
@@ -2798,5 +2791,12 @@
     "en": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
     "from": "description",
     "at": "2026-12-23T00:05:49.841Z"
+  },
+  "stefaniaeth2/uncensored-ai-photo-video-generator": {
+    "key": "1c18c36bb221",
+    "zh": "用于免费生成图像和视频的最佳人工智能。逼真的效果、快速的生成速度，已有数百万人每天使用：https://aicompaniondesk.com",
+    "en": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
+    "from": "description",
+    "at": "2026-12-23T00:20:08.005Z"
   }
 }
