@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-23T01:19:57.679Z"
   },
-  "andrianapoplavskaya923-arch/ai-video-training": {
-    "key": "951bca6754f8",
-    "zh": "2026 年最佳、最真实的 AI 图像和视频生成器。无需注册，免费列表。https://huggingface.co/nsfw-ai-generator。https://huggingface.co/undres-ai-apps",
-    "en": "Best And Realistic AI Image And Video Generators of 2026. No Signup, free lists. https://huggingface.co/nsfw-ai-generator. https://huggingface.co/undres-ai-apps",
-    "from": "description",
-    "at": "2026-12-19T12:57:09.533Z"
-  },
   "heartchameleonneedle/Lossless-Scaling-2026": {
     "key": "caa855178e83",
     "zh": "Lossless Scaling 是一款多功能应用程序，可无损地调整图像和视频大小，支持多种格式和算法，同时确保在所有平台上以任何分辨率呈现清晰画质。",
@@ -2798,5 +2791,12 @@
     "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
     "from": "description",
     "at": "2026-12-23T18:28:29.453Z"
+  },
+  "Bndrwe/bob": {
+    "key": "fbcec96c2ee4",
+    "zh": "一款用于 AI 代理的 3D 建模、光照和渲染引擎。一个 1.16 MB 文件，无依赖项。",
+    "en": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
+    "from": "description",
+    "at": "2026-12-23T18:43:38.178Z"
   }
 }
