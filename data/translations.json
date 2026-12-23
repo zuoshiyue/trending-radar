@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "google/GNM": {
-    "key": "4f6299020de0",
-    "zh": "参数化人体模型和感知堆栈的开放生态系统，从 GNM Head 开始。",
-    "en": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-    "from": "description",
-    "at": "2026-12-19T10:41:35.217Z"
-  },
   "sickn33/agentic-awesome-skills": {
     "key": "255e4e3373bf",
     "zh": "3913+ 项可重复使用的 AI 代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增了本地目录发现、代理自有选择和计划预览功能。CLI、MCP 和插件。",
@@ -2798,5 +2791,12 @@
     "en": "AI voice changer for Windows with real-time voice conversion at ~30 ms latency, local voice cloning from 10 minutes of audio, 250+ free voices, soundboard hotkeys and a virtual microphone for Discord and games.",
     "from": "description",
     "at": "2026-12-23T13:37:43.605Z"
+  },
+  "owencherry/CVE-2026-142748-Defender": {
+    "key": "7a2626c819c8",
+    "zh": "针对 Microsoft IIS 和 ASP.NET 环境中的 NemesIIS（CVE-2026-142748 / CVE-2026-105519）的主动威胁检测、虚拟补丁和自动化防御工具包。",
+    "en": "Active threat detection, virtual patching, and automated defense toolkit for NemesIIS (CVE-2026-142748 / CVE-2026-105519) in Microsoft IIS & ASP.NET environments.",
+    "from": "description",
+    "at": "2026-12-23T13:52:44.284Z"
   }
 }
