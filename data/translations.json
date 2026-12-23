@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "shawgaurav62-creator/radamar-fin-helper": {
-    "key": "3b0c6d1de927",
-    "zh": "跟踪兑现距离和状态；用生命条穿过墙壁勾勒出敌人的轮廓，控制后坐力。",
-    "en": "Track cashout distance and status; outline enemies through walls with health bars, control recoil.",
-    "from": "description",
-    "at": "2026-12-19T00:23:35.950Z"
-  },
   "MURAD135/AgeBloom": {
     "key": "d8e680015e6c",
     "zh": "多语言年龄计算器，带有实时计数器、生日倒计时和四个日历。在浏览器中本地运行。",
@@ -2798,5 +2791,12 @@
     "en": "Loopback-VPN-free, Wi-Fi-free on-device lockdownd access on iOS 26.4+/27 — research note and diagnostic PoC.",
     "from": "description",
     "at": "2026-12-23T11:07:59.208Z"
+  },
+  "charles-grove/grove": {
+    "key": "c0c80df7709e",
+    "zh": "日常人工智能工具可以从更正中学习，收据密封在 Robinhood 链上。",
+    "en": "Everyday AI tools that learn from corrections, with receipts sealed on Robinhood Chain.",
+    "from": "description",
+    "at": "2026-12-23T11:37:14.809Z"
   }
 }
