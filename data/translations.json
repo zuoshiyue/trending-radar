@@ -20,34 +20,6 @@
     "from": "description",
     "at": "2026-12-23T22:28:56.382Z"
   },
-  "Boris-FX-Download/.github": {
-    "key": "8b77c92c8045",
-    "zh": "Boris FX是一家专业的创意软件开发商，以其视频编辑、视觉特效、动态图形、合成和音频制作工具而闻名。",
-    "en": "Boris FX is a professional creative software developer known for its tools for video editing, visual effects, motion graphics, compositing, and audio production.",
-    "from": "description",
-    "at": "2026-12-20T00:14:30.081Z"
-  },
-  "Bitcoin-Efficient/Paper-Wallet-Generator": {
-    "key": "dd93ccea3382",
-    "zh": "在此浏览器中本地生成钱包",
-    "en": "Generate a wallet locally in this browser",
-    "from": "description",
-    "at": "2026-12-20T00:14:32.352Z"
-  },
-  "sunraku-dev7/handset-store": {
-    "key": "a010500f4417",
-    "zh": "Android 应用商店、跟踪器扫描器和更换计划工具",
-    "en": "Android app store, tracker scanner, and replacement planner",
-    "from": "description",
-    "at": "2026-12-20T00:14:34.555Z"
-  },
-  "TheRealAfsan/Enter-the-Matrix-Remastered": {
-    "key": "d019b41ef657",
-    "zh": "《黑客帝国：全面战争》的原生PC移植版（原Xbox版）：超宽屏、帧生成、自由视角、高清纹理、DualSense支持。自带游戏。",
-    "en": "Native PC port of Enter the Matrix (original Xbox): ultrawide, frame generation, free camera, HD textures, DualSense support. Bring your own game.",
-    "from": "description",
-    "at": "2026-12-20T00:14:37.071Z"
-  },
   "tiestorekeeperclient/Lossless-Scaling-Desktop": {
     "key": "caa855178e83",
     "zh": "Lossless Scaling 是一款多功能应用程序，可无损地调整图像和视频大小，支持多种格式和算法，同时确保在各种平台上以任何分辨率呈现清晰画质。",
@@ -2798,5 +2770,33 @@
     "en": "The Open Standard for Generative UI",
     "from": "description",
     "at": "2026-12-23T23:29:13.233Z"
+  },
+  "the-shop/mitnc": {
+    "key": "39fec7a384b9",
+    "zh": "MIT + 无 CLAUDE 许可证 (MITNC-1.0)：适用于除 Anthropic,PBC 以外所有人的 MIT 式宽松条款",
+    "en": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+    "from": "description",
+    "at": "2026-12-23T23:43:47.646Z"
+  },
+  "emberian/swarmholler": {
+    "key": "87cb1d1381cc",
+    "zh": "离线搜索 Anna’s Archive 以及其他书籍和论文目录。通过 BitTorrent 获取单个文件，或通过 DOI 查找开放存取 PDF。",
+    "en": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
+    "from": "description",
+    "at": "2026-12-23T23:43:50.460Z"
+  },
+  "RitOnchain/opentick": {
+    "key": "456d595542d4",
+    "zh": "开源的TradingView替代品，采用单个原生二进制文件，使用Anthropic的Rattle编写。130 KB的UI，约8 MB的RAM，0个依赖项。无需注册，无需API密钥。",
+    "en": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+    "from": "description",
+    "at": "2026-12-23T23:43:53.211Z"
+  },
+  "saadkamal/opensky": {
+    "key": "c2976050aec1",
+    "zh": "适用于 macOS、Windows 和 Linux 的 OpenAI Skydive 最佳开源替代品。使用 ChatGPT 或 Gemini Live 通过语音或文本控制您的桌面，或使用 Ollama 和 Whisper 离线运行。",
+    "en": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+    "from": "description",
+    "at": "2026-12-23T23:43:55.676Z"
   }
 }
