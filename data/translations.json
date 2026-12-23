@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-23T01:19:57.679Z"
   },
-  "Bndrwe/bob": {
-    "key": "a2bde6258e9c",
-    "zh": "一款用于 AI 代理的 3D 建模、照明和路径跟踪引擎，位于一个 1.03 MB 文件中。比 Blender 快 220 倍。",
-    "en": "A 3D modeling, lighting and path-tracing engine for AI agents, in one 1.03 MB file. Up to 220x faster than Blender.",
-    "from": "description",
-    "at": "2026-12-19T12:57:08.708Z"
-  },
   "andrianapoplavskaya923-arch/ai-video-training": {
     "key": "951bca6754f8",
     "zh": "2026 年最佳、最真实的 AI 图像和视频生成器。无需注册，免费列表。https://huggingface.co/nsfw-ai-generator。https://huggingface.co/undres-ai-apps",
@@ -2798,5 +2791,12 @@
     "en": "\"Vibe-Trading: Your Personal Trading Agent\"",
     "from": "description",
     "at": "2026-12-23T17:07:18.637Z"
+  },
+  "southforemancrack/Lossless-Scaling-Desktop": {
+    "key": "caa855178e83",
+    "zh": "无损缩放是一款多功能应用程序，可在不损失质量的情况下调整图像和视频的大小，支持多种格式和算法，同时确保跨平台的任何分辨率的清晰度",
+    "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+    "from": "description",
+    "at": "2026-12-23T18:28:29.453Z"
   }
 }
