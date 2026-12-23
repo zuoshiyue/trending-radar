@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "verjelnn7-arch/rust-cheat-menu": {
-    "key": "2e098a094db5",
-    "zh": "Rust Cheat Menu 扫描地图，通过墙壁标记威胁，并稳定喷雾。",
-    "en": "Rust Cheat Menu scans map, marks threats through walls, and steadies sprays.",
-    "from": "description",
-    "at": "2026-12-19T00:08:47.227Z"
-  },
   "izzymeker23/batman-arkham-knight-nsfw-mod": {
     "key": "fb619e6f6209",
     "zh": "交换成人 NPC 模型并选择服装来控制阿卡姆骑士的外观。",
@@ -2798,5 +2791,12 @@
     "en": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
     "from": "description",
     "at": "2026-12-23T03:34:55.435Z"
+  },
+  "IwannaYuJie/dorobot": {
+    "key": "8f89622bd40c",
+    "zh": "DoroBot — 开源AI代理工作空间和多机器人协作平台",
+    "en": "DoroBot — Open-source AI agent workspace and multi-bot collaboration platform",
+    "from": "description",
+    "at": "2026-12-23T03:49:58.112Z"
   }
 }
