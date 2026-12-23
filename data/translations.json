@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "Shrutika-Goyal/bloodstrike-helper": {
-    "key": "63019b763f62",
-    "zh": "血袭助手透过掩体绘制敌人轮廓并标记附近的战利品。",
-    "en": "Bloodstrike Helper draws enemy outlines through cover and marks nearby loot.",
-    "from": "description",
-    "at": "2026-12-19T00:23:34.888Z"
-  },
   "shawgaurav62-creator/radamar-fin-helper": {
     "key": "3b0c6d1de927",
     "zh": "跟踪兑现距离和状态；用生命条穿过墙壁勾勒出敌人的轮廓，控制后坐力。",
@@ -2798,5 +2791,12 @@
     "en": "DeepSeek · GPT",
     "from": "native",
     "at": "2026-12-23T10:07:49.391Z"
+  },
+  "zhosix/ldprobe": {
+    "key": "48dc9be2d8d8",
+    "zh": "iOS 26.4+/27 上无环回 VPN、无 Wi-Fi 的设备上锁定访问 — 研究报告和诊断 PoC。",
+    "en": "Loopback-VPN-free, Wi-Fi-free on-device lockdownd access on iOS 26.4+/27 — research note and diagnostic PoC.",
+    "from": "description",
+    "at": "2026-12-23T11:07:59.208Z"
   }
 }
