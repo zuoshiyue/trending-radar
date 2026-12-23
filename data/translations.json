@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-23T01:19:57.679Z"
   },
-  "DanteboIz420/immersive-section-skill": {
-    "key": "282e108509e6",
-    "zh": "Claude 和 ChatGPT 的免费技能：将一张参考图像和一个凌乱的想法变成 3D、滚动驱动的网站部分。由 Oversight Supply 提供。",
-    "en": "Free skill for Claude and ChatGPT: turn one reference image and a messy idea into a 3D, scroll-driven website section. By Oversight Supply.",
-    "from": "description",
-    "at": "2026-12-19T12:27:16.840Z"
-  },
   "Bndrwe/bob": {
     "key": "a2bde6258e9c",
     "zh": "一款用于 AI 代理的 3D 建模、照明和路径跟踪引擎，位于一个 1.03 MB 文件中。比 Blender 快 220 倍。",
@@ -2798,5 +2791,12 @@
     "en": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
     "from": "description",
     "at": "2026-12-23T16:52:36.181Z"
+  },
+  "HKUDS/Vibe-Trading": {
+    "key": "b68c16100d01",
+    "zh": "“Vibe-Trading：您的私人交易代理”",
+    "en": "\"Vibe-Trading: Your Personal Trading Agent\"",
+    "from": "description",
+    "at": "2026-12-23T17:07:18.637Z"
   }
 }
