@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "JoasASantos/artex-arsenal-kit": {
-    "key": "59d24018c5f4",
-    "zh": "ARTEX完整升级套件：技能、自定义工具、MCP预设、加固规则、隐身配置文件以及适用于Windows、macOS和Linux的跨平台安装程序。",
-    "en": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.",
-    "from": "description",
-    "at": "2026-12-19T06:29:36.027Z"
-  },
   "V3sr/chonk.cpp": {
     "key": "52a0f95bab9b",
     "zh": "llama.cpp 的 CUDA 扩展将 MoE 专家缓存在 VRAM 中，并将 PCIe 传输与推理重叠。",
@@ -2798,5 +2791,12 @@
     "en": "Free, open-source FPS fix and settings optimizer for Apex Legends on Windows: removes the FPS cap, applies the best graphics settings for your PC, fixes stutters in fights and measures the result with a benchmark. One-click restore.",
     "from": "description",
     "at": "2026-12-23T13:07:40.765Z"
+  },
+  "Albert-Weasker/awesome-geo-benchmarks": {
+    "key": "920e3e6b10ba",
+    "zh": "开放式 GEO 和 AI 搜索可见性基准（34 个 SaaS/AI 品牌，ChatGPT 和 Perplexity 中有 6,694 个被引用网址）+ 10 个平台的 GEO 工具比较矩阵。",
+    "en": "Open GEO & AI Search Visibility benchmarks (34 SaaS/AI brands, 6,694 cited URLs across ChatGPT & Perplexity) + 10-platform GEO tool comparison matrix.",
+    "from": "description",
+    "at": "2026-12-23T13:22:42.341Z"
   }
 }
