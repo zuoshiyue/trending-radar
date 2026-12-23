@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "Shan413/the-last-of-us-part-ii-remastered-nsfw-mod": {
-    "key": "5cb241cf5e9e",
-    "zh": "切换成人裸体——角色在游戏过程中将服装换成裸体模特。",
-    "en": "Toggle adult nudity—characters swap outfits for nude models during play.",
-    "from": "description",
-    "at": "2026-12-19T00:08:50.089Z"
-  },
   "yushu-ing/MacOverseas": {
     "key": "461b9426cfa6",
     "zh": "原生macOS Apple智能与生态解锁启动板（Liquid Glass）",
@@ -2798,5 +2791,12 @@
     "en": "EmbodiedDINO: Stabilizing Online 3D Instance Segmentation with Dense Visual Representations (AAAI-27)",
     "from": "description",
     "at": "2026-12-23T08:07:38.411Z"
+  },
+  "Taichu-AI/ZDTaichu5.1-4B": {
+    "key": "2e3f6c3fe272",
+    "zh": "ZDTaichu5.1-4B：一种用于理解物理世界和长时程具身动作的多模态基础模型",
+    "en": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+    "from": "description",
+    "at": "2026-12-23T09:07:44.258Z"
   }
 }
