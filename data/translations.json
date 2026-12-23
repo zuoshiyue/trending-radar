@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "msnanjalah-code/fc-27-mod-manager": {
-    "key": "889fdb16742f",
-    "zh": "将 .fifamod 和 .fbmod 包拖到 FC 27 Mod Manager 中；发现冲突。",
-    "en": "Drag .fifamod and .fbmod packages into FC 27 Mod Manager; spot conflicts.",
-    "from": "description",
-    "at": "2026-12-19T00:08:47.826Z"
-  },
   "yb819952-prog/pathfinder-wrath-of-the-righteous-nsfw-mod": {
     "key": "e17a00ed2ab9",
     "zh": "在《正义之怒》中重建同伴的外观并切换仅限成人的裸体。",
@@ -2798,5 +2791,12 @@
     "en": "We deleted the operating system and the phone still runs an LLM. 🔥 No Linux. No Android. Just a Rust kernel that boots a POCO F3 straight into Qwen3.5. Also runs in QEMU, as an Android app and on your computer.",
     "from": "description",
     "at": "2026-12-23T05:20:11.260Z"
+  },
+  "MiG-NJU/MiniSkydive": {
+    "key": "a3c68a777d56",
+    "zh": "✨✨MiniSkydive：探索用于实时计算机使用和交互的开源全双工代理",
+    "en": "✨✨MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+    "from": "description",
+    "at": "2026-12-23T06:37:24.337Z"
   }
 }
