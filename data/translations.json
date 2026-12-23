@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-21T09:38:53.038Z"
   },
-  "izzymeker23/batman-arkham-knight-nsfw-mod": {
-    "key": "fb619e6f6209",
-    "zh": "交换成人 NPC 模型并选择服装来控制阿卡姆骑士的外观。",
-    "en": "Swap adult NPC models and choose costumes to control Arkham Knight appearances.",
-    "from": "description",
-    "at": "2026-12-19T00:08:47.372Z"
-  },
   "kapologa-ux/nier-automata-nsfw-mod": {
     "key": "eadf855b3895",
     "zh": "在游戏中切换成人角色和 NPC 的标准服装和裸体外观。",
@@ -2798,5 +2791,12 @@
     "en": "DoroBot — Open-source AI agent workspace and multi-bot collaboration platform",
     "from": "description",
     "at": "2026-12-23T03:49:58.112Z"
+  },
+  "huami1314/mloc": {
+    "key": "37278c524626",
+    "zh": "通过 CVE-2026-114015 gs-loc MITM 进行设备位置欺骗。基于 wloc-ios。",
+    "en": "Device location spoofing via the CVE-2026-114015 gs-loc MITM. Based on wloc-ios.",
+    "from": "description",
+    "at": "2026-12-23T04:05:02.753Z"
   }
 }
