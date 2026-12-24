@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-23T22:28:56.382Z"
   },
-  "hitxueliang/cancel-without-pain": {
-    "key": "7a06cca4b6a4",
-    "zh": "提供50多项美国/英国/澳大利亚服务的直接订阅取消网址、隐藏的降级流程和账单支持脚本（无暗黑模式迷宫）。",
-    "en": "Direct subscription cancellation URLs, hidden downgrade flows & billing support scripts across 50+ US/UK/AU services (no dark-pattern mazes).",
-    "from": "description",
-    "at": "2026-12-20T19:16:33.823Z"
-  },
   "BitterSecurity/Decepticon": {
     "key": "67acb3c9faed",
     "zh": "用于红队的自主黑客代理",
@@ -2798,5 +2791,12 @@
     "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
     "from": "description",
     "at": "2026-12-24T15:36:55.653Z"
+  },
+  "future-agi/omega": {
+    "key": "dfba8548e86d",
+    "zh": "用于长期运行、自我改进的自主 AI 代理和代理团队的下一代开源框架 (Apache-2.0)",
+    "en": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+    "from": "description",
+    "at": "2026-12-24T15:51:56.525Z"
   }
 }
