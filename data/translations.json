@@ -20,27 +20,6 @@
     "from": "description",
     "at": "2026-12-23T22:28:56.382Z"
   },
-  "avelino/awesome-go": {
-    "key": "042d1c31213a",
-    "zh": "精选的优秀 Go 框架、库和软件列表",
-    "en": "A curated list of awesome Go frameworks, libraries and software",
-    "from": "description",
-    "at": "2026-12-20T14:16:37.980Z"
-  },
-  "tensorflow/tensorflow": {
-    "key": "ca705a486b95",
-    "zh": "面向所有人的开源机器学习框架",
-    "en": "An Open Source Machine Learning Framework for Everyone",
-    "from": "description",
-    "at": "2026-12-20T14:16:40.159Z"
-  },
-  "microsoft/vscode": {
-    "key": "8e998620fa5f",
-    "zh": "Visual Studio Code",
-    "en": "Visual Studio Code",
-    "from": "description",
-    "at": "2026-12-20T14:16:42.446Z"
-  },
   "ossu/computer-science": {
     "key": "a9f37b297dc9",
     "zh": "🎓 计算机科学自学成才的免费之路！",
@@ -2798,5 +2777,26 @@
     "en": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
     "from": "description",
     "at": "2026-12-24T13:36:39.303Z"
+  },
+  "yt-dlp/yt-dlp": {
+    "key": "ae019a50a00e",
+    "zh": "功能丰富的命令行音频/视频下载器",
+    "en": "A feature-rich command-line audio/video downloader",
+    "from": "description",
+    "at": "2026-12-24T13:51:38.544Z"
+  },
+  "n8n-io/n8n": {
+    "key": "7c8a512f88d1",
+    "zh": "具有原生 AI 功能的公平代码工作流程自动化平台。将可视化构建与自定义代码、自托管或云、400 多个集成相结合。",
+    "en": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+    "from": "description",
+    "at": "2026-12-24T13:51:39.086Z"
+  },
+  "microsoft/markitdown": {
+    "key": "d8e5622eb124",
+    "zh": "用于将文件和 Office 文档转换为 Markdown 的 Python 工具。",
+    "en": "Python tool for converting files and office documents to Markdown.",
+    "from": "description",
+    "at": "2026-12-24T13:51:39.247Z"
   }
 }
