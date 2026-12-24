@@ -20,27 +20,6 @@
     "from": "description",
     "at": "2026-12-23T22:28:56.382Z"
   },
-  "practical-tutorials/project-based-learning": {
-    "key": "251ef8c33ebf",
-    "zh": "精选的项目式教程列表",
-    "en": "Curated list of project-based tutorials",
-    "from": "description",
-    "at": "2026-12-20T14:01:36.384Z"
-  },
-  "torvalds/linux": {
-    "key": "7a3b0e67f627",
-    "zh": "Linux 内核源代码树",
-    "en": "Linux kernel source tree",
-    "from": "description",
-    "at": "2026-12-20T14:01:38.595Z"
-  },
-  "react/react": {
-    "key": "334e931590d9",
-    "zh": "用于 Web 和原生用户界面的库。",
-    "en": "The library for web and native user interfaces.",
-    "from": "description",
-    "at": "2026-12-20T14:01:40.948Z"
-  },
   "anomalyco/opencode": {
     "key": "a7c63a3ac309",
     "zh": "开源编码代理。",
@@ -2798,5 +2777,26 @@
     "en": "A list of Free Software network services and web applications which can be hosted on your own servers",
     "from": "description",
     "at": "2026-12-24T12:51:32.774Z"
+  },
+  "vinta/awesome-python": {
+    "key": "f1e429cec358",
+    "zh": "回答“我想用 Python 做 X，我应该使用哪个工具？”的最终列表",
+    "en": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
+    "from": "description",
+    "at": "2026-12-24T13:06:30.822Z"
+  },
+  "affaan-m/ECC": {
+    "key": "6954833f64d0",
+    "zh": "该代理利用性能优化系统。技能、本能、内存、安全性以及 Claude Code、Codex、Opencode、Cursor 等的研究优先开发。",
+    "en": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+    "from": "description",
+    "at": "2026-12-24T13:06:31.317Z"
+  },
+  "deepseek-ai/deepseek-harness": {
+    "key": "64d8e34caf29",
+    "zh": "DeepSeek Harness：一切都是插件。",
+    "en": "DeepSeek Harness: Everything is a Plugin.",
+    "from": "description",
+    "at": "2026-12-24T13:06:31.802Z"
   }
 }
