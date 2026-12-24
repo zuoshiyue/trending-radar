@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-23T22:28:56.382Z"
   },
-  "google/anneal": {
-    "key": "cebef061feae",
-    "zh": "使用 Lean 4 对 Rust 程序进行形式化验证",
-    "en": "Formal verification for Rust programs in Lean 4",
-    "from": "description",
-    "at": "2026-12-20T13:51:19.698Z"
-  },
   "public-apis/public-apis": {
     "key": "3dc1b747a73c",
     "zh": "免费API的汇总列表",
@@ -2798,5 +2791,12 @@
     "en": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor & other agentskills.io agents.",
     "from": "description",
     "at": "2026-12-24T11:13:56.783Z"
+  },
+  "ABurakk/paywall-expert": {
+    "key": "e5684479f396",
+    "zh": "克劳德代码付费专区和定价决策技巧：发货、保留或回滚，背后有钱。",
+    "en": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+    "from": "description",
+    "at": "2026-12-24T11:29:18.504Z"
   }
 }
