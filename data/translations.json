@@ -20,27 +20,6 @@
     "from": "description",
     "at": "2026-12-23T22:28:56.382Z"
   },
-  "openclaw/openclaw": {
-    "key": "c4ee1465327a",
-    "zh": "真正能办成事的AI。任何操作系统。任何平台。Lobster的方式。🦞",
-    "en": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
-    "from": "description",
-    "at": "2026-12-20T13:51:31.533Z"
-  },
-  "nilbuild/developer-roadmap": {
-    "key": "dfdca60b66db",
-    "zh": "互动式路线图、指南和其他教育内容，帮助开发者在职业生涯中成长。",
-    "en": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
-    "from": "description",
-    "at": "2026-12-20T13:51:33.924Z"
-  },
-  "awesome-selfhosted/awesome-selfhosted": {
-    "key": "470cdafe29dc",
-    "zh": "可托管在您自己的服务器上的自由软件网络服务和Web应用程序列表",
-    "en": "A list of Free Software network services and web applications which can be hosted on your own servers",
-    "from": "description",
-    "at": "2026-12-20T14:01:26.346Z"
-  },
   "vinta/awesome-python": {
     "key": "f1e429cec358",
     "zh": "这份权威清单将回答“我想在Python中做X，我应该使用哪种工具？”的问题。",
@@ -2798,5 +2777,26 @@
     "en": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
     "from": "description",
     "at": "2026-12-24T12:14:20.296Z"
+  },
+  "vestigonhq/vestigonhq": {
+    "key": "daf627861039",
+    "zh": "找到您的 MCP 客户端留下的钱包密钥，并在运行之前检查服务器更新。",
+    "en": "Find the wallet keys your MCP clients left behind, and check server updates before they run.",
+    "from": "description",
+    "at": "2026-12-24T12:36:29.191Z"
+  },
+  "freeCodeCamp/freeCodeCamp": {
+    "key": "501300117adb",
+    "zh": "freeCodeCamp.org 的开源代码库和课程。免费学习数学、编程和计算机科学。",
+    "en": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
+    "from": "description",
+    "at": "2026-12-24T12:36:30.477Z"
+  },
+  "EbookFoundation/free-programming-books": {
+    "key": "57e49207ce48",
+    "zh": "：书籍：免费提供的编程书籍",
+    "en": ":books: Freely available programming books",
+    "from": "description",
+    "at": "2026-12-24T12:36:30.773Z"
   }
 }
