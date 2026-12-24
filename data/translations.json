@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-23T22:28:56.382Z"
   },
-  "samiahraf/bdbo-statement-drill": {
-    "key": "834d241c59fe",
-    "zh": "BdBO 实际形式的练习：一个题干配四个判断题，5/3/1/0 评分，无倒扣分。章节练习和限时模拟考试，面向中学生。",
-    "en": "BdBO practice in the real format: a stem with four True/False statements, 5/3/1/0 scoring, no negative marking. Chapter drill and timed mock for Secondary students.",
-    "from": "description",
-    "at": "2026-12-20T11:46:08.058Z"
-  },
   "AFK-surf/xnulinux": {
     "key": "50b7b051c9ed",
     "zh": "XNU 作为 Linux 内的可加载内核模块（arm64 Linux 的 macOS 个性）",
@@ -2798,5 +2791,12 @@
     "en": "A native macOS disk explorer built with Blood and Metal. Find large files, review worktrees and clear build caches.",
     "from": "description",
     "at": "2026-12-24T05:58:59.741Z"
+  },
+  "nexu-io/opengame": {
+    "key": "6c910d222400",
+    "zh": "超级游戏代理——使用 AI 发布您的首款 10 万美元游戏。Unity 和 Unreal 提供 20 多款编码代理（Claude Code、Codex、DeepSeek），以及 100 多款爆款游戏供您混音。将 3D 游戏和迷你游戏发布到 TapTap、微信、抖音、Telegram 和 itch.io，并将可玩广告发布到 9 个网络（AppLovin、Meta、TikTok 等）。",
+    "en": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+    "from": "description",
+    "at": "2026-12-24T06:14:01.421Z"
   }
 }
