@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-23T22:28:56.382Z"
   },
-  "UrbanChameleon/Lossless-Scaling-2026": {
-    "key": "caa855178e83",
-    "zh": "Lossless Scaling 是一款多功能应用程序，可无损地调整图像和视频大小，支持多种格式和算法，同时确保在各种平台上以任何分辨率呈现清晰画质。",
-    "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
-    "from": "description",
-    "at": "2026-12-20T12:31:14.274Z"
-  },
   "vreauestimare/vreauestimare-mcp": {
     "key": "7e73ea19202d",
     "zh": "VreauEstimare pentru firme：一款开源 MCP 服务器，可让 AI 助手为某家罗马尼亚企业的员工查找 VreauEstimare.ro 上的企业页面并进行认领，或注册一家新企业。",
@@ -2798,5 +2791,12 @@
     "en": "hyperframes is an open-source AI video editor: edit footage, create and remake any video with Claude Code on a frame-accurate timeline.",
     "from": "description",
     "at": "2026-12-24T07:29:11.748Z"
+  },
+  "sangcodex/OpenUniGames": {
+    "key": "53109274b799",
+    "zh": "Origami Campus — 一款开源的纸质大学游戏",
+    "en": "Origami Campus — an open-source paper university game",
+    "from": "description",
+    "at": "2026-12-24T08:14:19.317Z"
   }
 }
