@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-23T22:28:56.382Z"
   },
-  "nvdriver/nvdriver": {
-    "key": "515f0a51d525",
-    "zh": "适用于 NVIDIA GPU（Maxwell 至 Blackwell）的无尘室 Rust Linux 内核驱动程序，具有原厂 580/620 CUDA、NVML、Vulkan 和 DRM/KMS 兼容性",
-    "en": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
-    "from": "description",
-    "at": "2026-12-20T09:50:12.211Z"
-  },
   "noclipepe/poseidons-kiss": {
     "key": "2de6cd2d6ad1",
     "zh": "马桶形状是否可以防止溅水？一项针对54种马桶造型的探索性二维流体模拟，共进行了888次模拟。",
@@ -2798,5 +2791,12 @@
     "en": "Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2",
     "from": "description",
     "at": "2026-12-24T02:29:07.899Z"
+  },
+  "rokartur/rscode": {
+    "key": "d03204993261",
+    "zh": "使用 Rust 重建的 Visual Studio Code",
+    "en": "Visual Studio Code, rebuilt in Rust",
+    "from": "description",
+    "at": "2026-12-24T02:44:10.045Z"
   }
 }
