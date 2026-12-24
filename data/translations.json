@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-23T22:28:56.382Z"
   },
-  "magnitudedev/magnitude": {
-    "key": "a03a83dd906c",
-    "zh": "开源推理引擎，可将模型分布到您的 GPU、RAM 和 SSD 上，以便在日常使用的 Mac 和 PC 上运行。适用于 Apple Silicon、NVIDIA、AMD、Intel 或仅使用 CPU。",
-    "en": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-    "from": "description",
-    "at": "2026-12-20T18:16:14.411Z"
-  },
   "hitxueliang/cancel-without-pain": {
     "key": "7a06cca4b6a4",
     "zh": "提供50多项美国/英国/澳大利亚服务的直接订阅取消网址、隐藏的降级流程和账单支持脚本（无暗黑模式迷宫）。",
@@ -2798,5 +2791,12 @@
     "en": "The agent that grows with you",
     "from": "description",
     "at": "2026-12-24T15:06:54.030Z"
+  },
+  "ArcticDictatorVeil/Lossless-Scaling-Desktop": {
+    "key": "caa855178e83",
+    "zh": "无损缩放是一款多功能应用程序，可在不损失质量的情况下调整图像和视频的大小，支持多种格式和算法，同时确保跨平台的任何分辨率的清晰度",
+    "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+    "from": "description",
+    "at": "2026-12-24T15:36:55.653Z"
   }
 }
