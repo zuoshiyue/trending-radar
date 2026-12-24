@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-23T22:28:56.382Z"
   },
-  "4lwayz/portwatch-vi": {
-    "key": "1882d52ebbf9",
-    "zh": "《GTA VI》能在PC上运行了吗？社区重新编译和模拟工作的实时跟踪器，每日更新。",
-    "en": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
-    "from": "description",
-    "at": "2026-12-20T09:20:08.091Z"
-  },
   "rokartur/rscode": {
     "key": "d03204993261",
     "zh": "使用 Rust 重建的 Visual Studio Code",
@@ -2798,5 +2791,12 @@
     "en": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
     "from": "description",
     "at": "2026-12-24T00:32:28.694Z"
+  },
+  "thom-heinrich/piratecontextprotocol": {
+    "key": "dd1699494d0e",
+    "zh": "您只需一个链接即可将大语言模型 (LLM) 连接到您控制的任何内容。这就是 PCP（海盗上下文协议）背后的前提。无需插件、SDK 或供应商批准。PCP 会覆盖 GET（我们知道这很糟糕），因为打开链接是几乎所有 AI 代理都能做的一件事。",
+    "en": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do.",
+    "from": "description",
+    "at": "2026-12-24T01:59:12.490Z"
   }
 }
