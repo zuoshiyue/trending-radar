@@ -20,27 +20,6 @@
     "from": "description",
     "at": "2026-12-23T22:28:56.382Z"
   },
-  "vinta/awesome-python": {
-    "key": "f1e429cec358",
-    "zh": "这份权威清单将回答“我想在Python中做X，我应该使用哪种工具？”的问题。",
-    "en": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
-    "from": "description",
-    "at": "2026-12-20T14:01:28.961Z"
-  },
-  "affaan-m/ECC": {
-    "key": "6954833f64d0",
-    "zh": "代理程序性能优化系统。针对 Claude Code、Codex、Opencode、Cursor 等的技能、直觉、记忆、安全性和“研究先行”开发。",
-    "en": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-    "from": "description",
-    "at": "2026-12-20T14:01:31.758Z"
-  },
-  "deepseek-ai/deepseek-harness": {
-    "key": "64d8e34caf29",
-    "zh": "DeepSeek Harness：一切皆插件。",
-    "en": "DeepSeek Harness: Everything is a Plugin.",
-    "from": "description",
-    "at": "2026-12-20T14:01:34.082Z"
-  },
   "practical-tutorials/project-based-learning": {
     "key": "251ef8c33ebf",
     "zh": "精选的项目式教程列表",
@@ -2798,5 +2777,26 @@
     "en": ":books: Freely available programming books",
     "from": "description",
     "at": "2026-12-24T12:36:30.773Z"
+  },
+  "openclaw/openclaw": {
+    "key": "c4ee1465327a",
+    "zh": "真正做事的人工智能。任何操作系统。任何平台。龙虾方式。🦞",
+    "en": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+    "from": "description",
+    "at": "2026-12-24T12:51:30.038Z"
+  },
+  "nilbuild/developer-roadmap": {
+    "key": "dfdca60b66db",
+    "zh": "交互式路线图、指南和其他教育内容可帮助开发人员在职业生涯中成长。",
+    "en": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
+    "from": "description",
+    "at": "2026-12-24T12:51:31.378Z"
+  },
+  "awesome-selfhosted/awesome-selfhosted": {
+    "key": "470cdafe29dc",
+    "zh": "可以在您自己的服务器上托管的自由软件网络服务和 Web 应用程序的列表",
+    "en": "A list of Free Software network services and web applications which can be hosted on your own servers",
+    "from": "description",
+    "at": "2026-12-24T12:51:32.774Z"
   }
 }
