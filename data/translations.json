@@ -20,20 +20,6 @@
     "from": "description",
     "at": "2026-12-23T22:28:56.382Z"
   },
-  "freeCodeCamp/freeCodeCamp": {
-    "key": "501300117adb",
-    "zh": "freeCodeCamp.org 的开源代码库和课程。免费学习数学、编程和计算机科学。",
-    "en": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
-    "from": "description",
-    "at": "2026-12-20T13:51:27.019Z"
-  },
-  "EbookFoundation/free-programming-books": {
-    "key": "57e49207ce48",
-    "zh": ":books:免费提供的编程书籍",
-    "en": ":books: Freely available programming books",
-    "from": "description",
-    "at": "2026-12-20T13:51:29.211Z"
-  },
   "openclaw/openclaw": {
     "key": "c4ee1465327a",
     "zh": "真正能办成事的AI。任何操作系统。任何平台。Lobster的方式。🦞",
@@ -2798,5 +2784,19 @@
     "en": "A collective list of free APIs",
     "from": "description",
     "at": "2026-12-24T11:59:19.300Z"
+  },
+  "zidhuship/silvex": {
+    "key": "87ce1c2f11b7",
+    "zh": "适用于 Apple Silicon 的游戏启动器，具有 1080p 预设、60 Hz 帧生成和稳定的声音",
+    "en": "A game launcher for Apple Silicon with 1080p presets, 60 Hz frame generation and steady sound",
+    "from": "description",
+    "at": "2026-12-24T12:14:18.983Z"
+  },
+  "morluto/rea": {
+    "key": "11fe23a36d3f",
+    "zh": "对任何东西进行逆向工程，重新想象一切。从应用程序行为到本机二进制文件的任何东西。Discord：https://discord.gg/reatools",
+    "en": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
+    "from": "description",
+    "at": "2026-12-24T12:14:20.296Z"
   }
 }
