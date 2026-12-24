@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-24T17:37:01.445Z"
   },
-  "zhu-j-faceonlive/diffusers.js": {
-    "key": "17de55b7ffd4",
-    "zh": "Diffusers.js：使用WebGPU在浏览器中生成AI图像、视频和音乐。集成指南、可运行示例和实时演示。非官方社区分支。",
-    "en": "Diffusers.js: AI image, video and music generation in the browser with WebGPU. Integration guides, runnable examples and a live demo. Unofficial community fork.",
-    "from": "description",
-    "at": "2026-12-21T00:12:40.075Z"
-  },
   "forrestchang/beanmic": {
     "key": "ab1e50693bfe",
     "zh": "通过 BlackHole 2ch 将 Anker soundcore Work（D3200/飞书 AI 录音豆）用作实时 48 kHz macOS 外置麦克风",
@@ -2798,5 +2791,12 @@
     "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
     "from": "description",
     "at": "2026-12-24T19:21:58.298Z"
+  },
+  "taehnkim/webxtract": {
+    "key": "ccdf6605b651",
+    "zh": "用于从 HTML 中提取字段的 99KB ML 模型",
+    "en": "99KB ML model for extracting fields from HTML",
+    "from": "description",
+    "at": "2026-12-24T21:06:44.102Z"
   }
 }
