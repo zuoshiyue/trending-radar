@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-23T22:28:56.382Z"
   },
-  "gary23w/f-ck_data_brokers": {
-    "key": "cb3bbc1f5266",
-    "zh": "f*ck_data_brokers.py 是一款免费的开源 Python 脚本，可代您向数据经纪商发送退出和删除请求。",
-    "en": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-    "from": "description",
-    "at": "2026-12-20T10:19:47.999Z"
-  },
   "EL4CTEO/fast-anything": {
     "key": "6f9c9976b00f",
     "zh": "找出速度慢的地方，在私有副本中测试修复方案，并通过差异和内存成本来证明节省的时间。提供命令行界面 (CLI)、MCP 服务器和用于编码代理的插件。",
@@ -2798,5 +2791,12 @@
     "en": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
     "from": "description",
     "at": "2026-12-24T02:59:23.841Z"
+  },
+  "alesha-pro/llm.asm": {
+    "key": "2cb59ebbbbb7",
+    "zh": "超越 Linux、CUDA 和操作系统：裸机 UEFI Ring-0 自进化 AI 操作系统，在单块 RTX 3090 上运行 Qwen4-35B-A3B，采用纯 x86-64 NASM 和 SM86 SASS（150 个 token/秒，64K 上下文，22 GB VRAM，Tiny C + 热重载）。",
+    "en": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+    "from": "description",
+    "at": "2026-12-24T03:29:26.278Z"
   }
 }
