@@ -1,11 +1,4 @@
 {
-  "elementalsouls/Claude-BugHunter": {
-    "key": "ce720c9dba9d",
-    "zh": "用于漏洞挖掘和外部红队工作的 Claude Code 技能包——88 项技能、17 个斜杠命令、681 个披露报告模式（涵盖 24 个核心漏洞类别），外加企业身份 + 基础设施攻击矩阵。",
-    "en": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-    "from": "description",
-    "at": "2026-12-20T22:47:44.484Z"
-  },
   "MengTo/Skills": {
     "key": "eb1766c470c7",
     "zh": "面向使用Codex、Claude、Cursor和其他AI编码代理的设计师和开发人员的代理技能。在DesignCode，我教授使用AI工具构建应用程序和游戏的课程。",
@@ -19,13 +12,6 @@
     "en": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
     "from": "description",
     "at": "2026-12-24T17:37:01.445Z"
-  },
-  "DLSS-5-Swapper-Port-DownIoad/.github": {
-    "key": "9bed8dda475e",
-    "zh": "DLSS 5 Swapper 是一款 Windows 实用工具，旨在简化 NVIDIA DLSS 5 神经渲染在兼容的 PC 游戏和受支持的模拟器中的安装、配置和管理。",
-    "en": "DLSS 5 Swapper is a Windows utility designed to simplify the installation, configuration, and management of NVIDIA DLSS 5 Neural Rendering in compatible PC games and supported emulators.",
-    "from": "description",
-    "at": "2026-12-21T00:12:28.707Z"
   },
   "zhu-j-faceonlive/Chotu-TTS": {
     "key": "467d18d93236",
@@ -2798,5 +2784,19 @@
     "en": "Artificial life, digital evolution, and immersive 3D universes - built around the GPT-ADA creator architecture.",
     "from": "description",
     "at": "2026-12-24T17:51:44.429Z"
+  },
+  "stablyai/orca": {
+    "key": "0c627aabcd3a",
+    "zh": "Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远程运行时使用。",
+    "en": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "from": "description",
+    "at": "2026-12-24T18:06:22.447Z"
+  },
+  "sai2fast/zword": {
+    "key": "f499d8d9cb73",
+    "zh": "为人工智能代理构建的逆向工程引擎。在几秒钟内反编译整个二进制文件；每个答案都有原始字节支持。",
+    "en": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+    "from": "description",
+    "at": "2026-12-24T18:06:40.555Z"
   }
 }
