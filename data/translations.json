@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-24T17:37:01.445Z"
   },
-  "forrestchang/beanmic": {
-    "key": "ab1e50693bfe",
-    "zh": "通过 BlackHole 2ch 将 Anker soundcore Work（D3200/飞书 AI 录音豆）用作实时 48 kHz macOS 外置麦克风",
-    "en": "Use Anker soundcore Work (D3200 / Feishu AI Recording Bean) as a real-time 48 kHz macOS external microphone via BlackHole 2ch",
-    "from": "description",
-    "at": "2026-12-21T00:12:42.710Z"
-  },
   "gokayfem/caldera": {
     "key": "d03560f6de47",
     "zh": "一间浴室，24种材质。GLSL源代码、PBR贴图、Blender工作室和一个独立的材质查看器。",
@@ -2798,5 +2791,12 @@
     "en": "99KB ML model for extracting fields from HTML",
     "from": "description",
     "at": "2026-12-24T21:06:44.102Z"
+  },
+  "URBoRTEX/fartuk-resto": {
+    "key": "8c7dac9b5cf0",
+    "zh": "Resto 前台系统——iiko（艾可）和 r_keeper 的最佳替代方案，适用于咖啡馆和餐厅。如何选择 POS 系统、比较成本并迁移菜单。基于 Rust 的收银系统、CRM、外卖、二维码菜单和酒店客房服务。",
+    "en": "Фартук Ресто — Лучшая альтернатива iiko (Айки) и r_keeper для кафе и ресторанов. Как выбрать POS, сравнить стоимость и перенести меню. Касса на Rust, CRM, доставка, QR-меню и рум-сервис для отелей",
+    "from": "native",
+    "at": "2026-12-24T22:36:57.211Z"
   }
 }
