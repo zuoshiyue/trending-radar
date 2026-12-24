@@ -13,20 +13,6 @@
     "from": "description",
     "at": "2026-12-24T17:37:01.445Z"
   },
-  "zhu-j-faceonlive/Chotu-TTS": {
-    "key": "467d18d93236",
-    "zh": "1 兆字节流式文本转语音 (TTS)。在单个 CPU 内核上以约 100 倍实时速度运行，离线，使用 Python 或通过 ONNX + WebAssembly 在浏览器中运行。专为 LLM 语音代理和边缘设备打造。",
-    "en": "One-megabyte streaming text-to-speech (TTS). Runs ~100x real time on a single CPU core, offline, in Python or in the browser via ONNX + WebAssembly. Built for LLM voice agents and edge devices.",
-    "from": "description",
-    "at": "2026-12-21T00:12:32.023Z"
-  },
-  "anywhens/CS2-External": {
-    "key": "d09664b930a9",
-    "zh": "CS2 外挂 2026 — 瞄准辅助、透视、连跳、自动转向、直播防护（OBS 和 Discord）、皮肤更换器。2026 年 12 月 20 日可用。",
-    "en": "CS2 Cheat 2026 — Aimbot, ESP, Bhop, Autostrafe, Stream Proof (OBS & Discord), Skin Changer. Working 20 December 2026.",
-    "from": "description",
-    "at": "2026-12-21T00:12:35.088Z"
-  },
   "DenisSergeevitch/whales2human": {
     "key": "2a1ff9ee3a76",
     "zh": "关于抹香鲸交流的开放式人工智能研究。测试一个预测，质疑一项发现，或在拉取请求中提供新证据。",
@@ -2798,5 +2784,19 @@
     "en": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
     "from": "description",
     "at": "2026-12-24T18:06:40.555Z"
+  },
+  "elementalsouls/Claude-BugHunter": {
+    "key": "ce720c9dba9d",
+    "zh": "一个用于漏洞挖掘和外部红队工作的 Claude Code 技能包——88 项技能、17 个斜杠命令、681 个披露报告模式（涵盖 24 个核心漏洞类别），外加企业身份 + 基础设施攻击矩阵。",
+    "en": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+    "from": "description",
+    "at": "2026-12-24T18:21:41.154Z"
+  },
+  "sunhalthq/vestigonhq": {
+    "key": "daf627861039",
+    "zh": "找到您的MCP客户遗留的钱包密钥，并在服务器更新运行之前进行检查。",
+    "en": "Find the wallet keys your MCP clients left behind, and check server updates before they run.",
+    "from": "description",
+    "at": "2026-12-24T18:21:53.423Z"
   }
 }
