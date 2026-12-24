@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-23T22:28:56.382Z"
   },
-  "vreauestimare/vreauestimare-mcp": {
-    "key": "7e73ea19202d",
-    "zh": "VreauEstimare pentru firme：一款开源 MCP 服务器，可让 AI 助手为某家罗马尼亚企业的员工查找 VreauEstimare.ro 上的企业页面并进行认领，或注册一家新企业。",
-    "en": "VreauEstimare pentru firme: an open-source MCP server that lets an AI assistant find a Romanian business's page on VreauEstimare.ro and claim it, or sign up a new business, for a person at that business.",
-    "from": "description",
-    "at": "2026-12-20T12:31:17.834Z"
-  },
   "LewisOrton/tailremote": {
     "key": "b94a3621d8a9",
     "zh": "最快的远程桌面。0.5 MB 原生主机（macOS · Windows · Omarchy），超低延迟，流畅如丝，通过 Tailscale 和局域网连接。",
@@ -2798,5 +2791,12 @@
     "en": "Origami Campus — an open-source paper university game",
     "from": "description",
     "at": "2026-12-24T08:14:19.317Z"
+  },
+  "cvhris144/uncensored-ai-photo-video-generators": {
+    "key": "b6cd04f7152f",
+    "zh": "完全未经审查的 AI 图像和视频生成器，适合成人（18 岁以上），具有自然的语音和文本。在这里选择最好的生成器：https://aicompaniondesk.com",
+    "en": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com",
+    "from": "description",
+    "at": "2026-12-24T08:59:22.773Z"
   }
 }
