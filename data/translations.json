@@ -20,27 +20,6 @@
     "from": "description",
     "at": "2026-12-23T22:28:56.382Z"
   },
-  "ossu/computer-science": {
-    "key": "a9f37b297dc9",
-    "zh": "🎓 计算机科学自学成才的免费之路！",
-    "en": "🎓 Path to a free self-taught education in Computer Science!",
-    "from": "description",
-    "at": "2026-12-20T14:16:44.689Z"
-  },
-  "walidboulanouar/freefall": {
-    "key": "7cafa5cb1b8d",
-    "zh": "OpenAI Skydive 的首选开源替代方案。Talk,it clicks。适用于 macOS 的语音 + 屏幕代理，可与任何模型配合使用。",
-    "en": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-    "from": "description",
-    "at": "2026-12-20T14:31:24.279Z"
-  },
-  "ultraworkers/claw-code": {
-    "key": "2cea13937bfb",
-    "zh": "一个由代理管理、使用 Rust 和 Gajae-Code/LazyCodex 构建的博物馆展览，在无人为干预的情况下开发和维护。",
-    "en": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
-    "from": "description",
-    "at": "2026-12-20T14:31:28.672Z"
-  },
   "ohmyzsh/ohmyzsh": {
     "key": "e6bdfae460c5",
     "zh": "🙃 一个令人愉悦的、由社区驱动的框架，用于管理您的 zsh 配置。由 2600 多名贡献者打造，拥有数百个插件（git、rails、laravel、node、python、docker、kubectl、aws 等）、让您的终端焕然一新的主题，以及让您的命令行始终如一的自动更新功能。",
@@ -2798,5 +2777,26 @@
     "en": "Python tool for converting files and office documents to Markdown.",
     "from": "description",
     "at": "2026-12-24T13:51:39.247Z"
+  },
+  "avelino/awesome-go": {
+    "key": "042d1c31213a",
+    "zh": "很棒的 Go 框架、库和软件的精选列表",
+    "en": "A curated list of awesome Go frameworks, libraries and software",
+    "from": "description",
+    "at": "2026-12-24T14:06:43.499Z"
+  },
+  "tensorflow/tensorflow": {
+    "key": "ca705a486b95",
+    "zh": "适合所有人的开源机器学习框架",
+    "en": "An Open Source Machine Learning Framework for Everyone",
+    "from": "description",
+    "at": "2026-12-24T14:06:43.659Z"
+  },
+  "microsoft/vscode": {
+    "key": "8e998620fa5f",
+    "zh": "视觉工作室代码",
+    "en": "Visual Studio Code",
+    "from": "description",
+    "at": "2026-12-24T14:06:43.822Z"
   }
 }
