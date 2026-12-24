@@ -20,20 +20,6 @@
     "from": "description",
     "at": "2026-12-23T22:28:56.382Z"
   },
-  "ycwdjb599-hub/ThreadFit": {
-    "key": "8182a1d2790f",
-    "zh": "C++和WebAssembly中的交互式布料模拟。在浏览器中尝试自由裁剪、多层布料、风力和惯性。",
-    "en": "Interactive cloth simulation in C++ and WebAssembly. Try freehand cutting, multilayer clothing, wind and inertia in your browser.",
-    "from": "description",
-    "at": "2026-12-20T08:50:00.340Z"
-  },
-  "skuza-oss/vodka": {
-    "key": "b8019ac6aba1",
-    "zh": "VODKA — 由 skuza 开发的高性能 Windows D3D12 Xbox Series 兼容层和桌面启动器。社区：https://fluxer.gg/KWtkSeP9",
-    "en": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-    "from": "description",
-    "at": "2026-12-20T09:05:06.358Z"
-  },
   "4lwayz/portwatch-vi": {
     "key": "1882d52ebbf9",
     "zh": "《GTA VI》能在PC上运行了吗？社区重新编译和模拟工作的实时跟踪器，每日更新。",
@@ -2798,5 +2784,19 @@
     "en": "Curated list of awesome Claude trading resources.",
     "from": "description",
     "at": "2026-12-24T00:28:57.486Z"
+  },
+  "Sudhendra/pretrain-index": {
+    "key": "60f61bbffe1e",
+    "zh": "以Markdown为先的预训练知识库和轻量级图谱：354个规范、1,450条边、24个前沿实验室集群、1,104个实时验证来源、REST/Scalar API和MCP",
+    "en": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+    "from": "description",
+    "at": "2026-12-24T00:32:25.514Z"
+  },
+  "wrong-nebula/sculta": {
+    "key": "1cbc10b6b8b3",
+    "zh": "一款 1.2 MB 的纯 Rust 3D 建模引擎，适用于 AI 代理，是无界面 Blender 的独立替代方案：B-rep 建模、CLI 和 MCP 服务器",
+    "en": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+    "from": "description",
+    "at": "2026-12-24T00:32:28.694Z"
   }
 }
