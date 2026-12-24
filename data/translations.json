@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-23T22:28:56.382Z"
   },
-  "Reukix/Reloc": {
-    "key": "5cc55151a6e6",
-    "zh": "iOS 配件级位置模拟器 (iAP2/MFi-v3/NMEA)",
-    "en": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
-    "from": "description",
-    "at": "2026-12-20T12:41:38.810Z"
-  },
   "baidu/Unlimited-SVG": {
     "key": "0862943d9f44",
     "zh": "无限SVG作品：描摹开启——将视觉世界投射到SVG-Anything中",
@@ -2798,5 +2791,12 @@
     "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
     "from": "description",
     "at": "2026-12-24T09:29:29.501Z"
+  },
+  "LewisOrton/tailremote": {
+    "key": "0a937d192f23",
+    "zh": "最快的远程桌面。0.5 MB本机主机（macOS·Windows·Linux），超低延迟，黄油般流畅，通过Tailscale和LAN。",
+    "en": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+    "from": "description",
+    "at": "2026-12-24T09:44:34.028Z"
   }
 }
