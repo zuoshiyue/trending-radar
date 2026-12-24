@@ -20,20 +20,6 @@
     "from": "description",
     "at": "2026-12-24T17:37:01.445Z"
   },
-  "sai2fast/zword": {
-    "key": "f499d8d9cb73",
-    "zh": "专为 AI 代理构建的逆向工程引擎。在几秒钟内反编译整个二进制文件；每个答案都以原始字节为依据。",
-    "en": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-    "from": "description",
-    "at": "2026-12-20T21:47:40.734Z"
-  },
-  "stablyai/orca": {
-    "key": "0c627aabcd3a",
-    "zh": "Orca 让您可以使用自己的订阅（例如 Claude Code、Grok、Agy、Codex）来运行一组机器人。适用于桌面端、移动端和远程运行时。",
-    "en": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-    "from": "description",
-    "at": "2026-12-20T22:02:37.225Z"
-  },
   "DLSS-5-Swapper-Port-DownIoad/.github": {
     "key": "9bed8dda475e",
     "zh": "DLSS 5 Swapper 是一款 Windows 实用工具，旨在简化 NVIDIA DLSS 5 神经渲染在兼容的 PC 游戏和受支持的模拟器中的安装、配置和管理。",
@@ -2798,5 +2784,19 @@
     "en": "Zero-distraction native macOS background browser-use, embedded WebKit, and Apple Silicon hardware media SDK built in Blood.",
     "from": "description",
     "at": "2026-12-24T17:07:11.784Z"
+  },
+  "adaptyteam/paywall-expert": {
+    "key": "e5684479f396",
+    "zh": "用于付费墙和定价决策的 Claude Code 技能：发布、搁置或回滚，并提供背后的资金情况。",
+    "en": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+    "from": "description",
+    "at": "2026-12-24T17:51:41.147Z"
+  },
+  "startvoyager/project-genesis": {
+    "key": "4fa295a0b967",
+    "zh": "以GPT-ADA创作者架构为核心，打造人工智能生命、数字进化和沉浸式3D宇宙。",
+    "en": "Artificial life, digital evolution, and immersive 3D universes - built around the GPT-ADA creator architecture.",
+    "from": "description",
+    "at": "2026-12-24T17:51:44.429Z"
   }
 }
