@@ -20,27 +20,6 @@
     "from": "description",
     "at": "2026-12-23T22:28:56.382Z"
   },
-  "yt-dlp/yt-dlp": {
-    "key": "ae019a50a00e",
-    "zh": "功能丰富的命令行音频/视频下载器",
-    "en": "A feature-rich command-line audio/video downloader",
-    "from": "description",
-    "at": "2026-12-20T14:16:30.940Z"
-  },
-  "n8n-io/n8n": {
-    "key": "7c8a512f88d1",
-    "zh": "具备原生人工智能功能的公平代码工作流自动化平台。将可视化构建与自定义代码相结合，可自托管或部署在云端，提供400多项集成。",
-    "en": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-    "from": "description",
-    "at": "2026-12-20T14:16:33.558Z"
-  },
-  "microsoft/markitdown": {
-    "key": "d8e5622eb124",
-    "zh": "用于将文件和办公文档转换为 Markdown 的 Python 工具。",
-    "en": "Python tool for converting files and office documents to Markdown.",
-    "from": "description",
-    "at": "2026-12-20T14:16:35.757Z"
-  },
   "avelino/awesome-go": {
     "key": "042d1c31213a",
     "zh": "精选的优秀 Go 框架、库和软件列表",
@@ -2798,5 +2777,26 @@
     "en": "The library for web and native user interfaces.",
     "from": "description",
     "at": "2026-12-24T13:21:35.613Z"
+  },
+  "LEXUGE/robotic": {
+    "key": "d8928a4d032d",
+    "zh": "阻止已知的人为源网络",
+    "en": "Block known Anthropic source networks",
+    "from": "description",
+    "at": "2026-12-24T13:36:38.048Z"
+  },
+  "anomalyco/opencode": {
+    "key": "a7c63a3ac309",
+    "zh": "开源编码代理。",
+    "en": "The open source coding agent.",
+    "from": "description",
+    "at": "2026-12-24T13:36:38.565Z"
+  },
+  "firecrawl/firecrawl": {
+    "key": "c1ce6df38780",
+    "zh": "Firecrawl 是让您的代理变得更聪明的知识基础设施。它将您的代理连接到网络以及我们的图书馆 Alexandria。",
+    "en": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+    "from": "description",
+    "at": "2026-12-24T13:36:39.303Z"
   }
 }
