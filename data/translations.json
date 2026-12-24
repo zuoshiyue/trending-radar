@@ -20,34 +20,6 @@
     "from": "description",
     "at": "2026-12-23T22:28:56.382Z"
   },
-  "outsidejaguarhope/Claude-Code-73-agents": {
-    "key": "cc1fd50cb3c7",
-    "zh": "73 个专业的 Claude Code 代理，其工作方式就像一个完整的开发团队——产品经理、架构师、前端/后端、QA、DevOps——并进行交叉评审，以便一个代理能够纠正另一个代理的错误。免费，适用于网站、应用程序、API 和机器人。",
-    "en": "73 specialized Claude Code agents that work like a full dev team — PM, architects, frontend/backend, QA, DevOps — with cross-review so one agent fixes another's mistakes. Free, for websites, apps, APIs and bots",
-    "from": "description",
-    "at": "2026-12-20T08:04:55.238Z"
-  },
-  "mihawk-99/PS5_Mariachii": {
-    "key": "8e9a86fd7596",
-    "zh": "为PS5从头开始打造的独立NX2模拟器。并非Lichii或任何Yuzu衍生项目的分支。",
-    "en": "Independent NX2 emulator built from scratch for PS5. NOT a fork of Lichii or any Yuzu-derived project.",
-    "from": "description",
-    "at": "2026-12-20T08:04:57.884Z"
-  },
-  "Sudhendra/pretrain-index": {
-    "key": "12bbf2f1489e",
-    "zh": "以Markdown为先、针对代理优化的索引，以及基础模型预训练技术的精简图表，还有24个前沿实验室硬件集群（331个规格、1,347个边缘、30个方案、REST API、Scalar文档和MCP）。",
-    "en": "Markdown-first, agent-optimized index & lite-graph of foundation model pre-training techniques & 24 frontier lab hardware fleets (331 specs, 1,347 edges, 30 recipes, REST API, Scalar docs & MCP).",
-    "from": "description",
-    "at": "2026-12-20T08:19:58.481Z"
-  },
-  "wrong-nebula/sculta": {
-    "key": "1cbc10b6b8b3",
-    "zh": "一款 1.2 MB 的纯 Rust 3D 建模引擎，适用于 AI 代理，是无界面 Blender 的独立替代方案：B-rep 建模、CLI 和 MCP 服务器",
-    "en": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-    "from": "description",
-    "at": "2026-12-20T08:20:02.128Z"
-  },
   "ycwdjb599-hub/ThreadFit": {
     "key": "8182a1d2790f",
     "zh": "C++和WebAssembly中的交互式布料模拟。在浏览器中尝试自由裁剪、多层布料、风力和惯性。",
@@ -2798,5 +2770,33 @@
     "en": "artex: an AI autonomous penetration-testing system — self-hosted, model-agnostic, MCP tool ecosystem, evidence-driven finding reports, one-click Docker deploy.",
     "from": "description",
     "at": "2026-12-24T00:14:29.560Z"
+  },
+  "tiann/iDroid": {
+    "key": "37b0bc5cda03",
+    "zh": "在普通应用中，在Android上原生运行未修改的iOS。同样适用于iPadOS、macOS、watchOS和tvOS。无需Root，无需模拟。",
+    "en": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
+    "from": "description",
+    "at": "2026-12-24T00:28:49.443Z"
+  },
+  "51bodila/all-uncensored-ai": {
+    "key": "47f785b85921",
+    "zh": "您自己的无审查人工智能，安装在您的电脑或手机上。一条命令即可检查您的设备，选择排名最高的模型，并在Ollama中安装和调优。免费、离线、私密。",
+    "en": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+    "from": "description",
+    "at": "2026-12-24T00:28:52.179Z"
+  },
+  "ACE-Music/ACE-Music-V1-Flash": {
+    "key": "e2fb9f94d235",
+    "zh": "ACE Music V1 Flash：在您自己的电脑上将文本转换为完整歌曲，流式传输速度比播放速度更快。一个循环的2B语言模型、一个DiT和一个适用于MLX、PyTorch/vLLM和C++的音频解码器。",
+    "en": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+    "from": "description",
+    "at": "2026-12-24T00:28:55.190Z"
+  },
+  "RitOnchain/awesome-claude-trading": {
+    "key": "e5036326cf24",
+    "zh": "精选的优秀Claude交易资源列表。",
+    "en": "Curated list of awesome Claude trading resources.",
+    "from": "description",
+    "at": "2026-12-24T00:28:57.486Z"
   }
 }
