@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-23T22:28:56.382Z"
   },
-  "AFK-surf/xnulinux": {
-    "key": "50b7b051c9ed",
-    "zh": "XNU 作为 Linux 内的可加载内核模块（arm64 Linux 的 macOS 个性）",
-    "en": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
-    "from": "description",
-    "at": "2026-12-20T11:46:09.495Z"
-  },
   "UrbanChameleon/Lossless-Scaling-2026": {
     "key": "caa855178e83",
     "zh": "Lossless Scaling 是一款多功能应用程序，可无损地调整图像和视频大小，支持多种格式和算法，同时确保在各种平台上以任何分辨率呈现清晰画质。",
@@ -2798,5 +2791,12 @@
     "en": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
     "from": "description",
     "at": "2026-12-24T06:14:01.421Z"
+  },
+  "binkljinokef/hyperframes": {
+    "key": "9414e63de4ac",
+    "zh": "hyperframes 是一款开源 AI 视频编辑器：使用 Claude Code 在帧精确的时间轴上编辑素材、创建和重新制作任何视频。",
+    "en": "hyperframes is an open-source AI video editor: edit footage, create and remake any video with Claude Code on a frame-accurate timeline.",
+    "from": "description",
+    "at": "2026-12-24T07:29:11.748Z"
   }
 }
