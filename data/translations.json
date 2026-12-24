@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-24T17:37:01.445Z"
   },
-  "gokayfem/caldera": {
-    "key": "d03560f6de47",
-    "zh": "一间浴室，24种材质。GLSL源代码、PBR贴图、Blender工作室和一个独立的材质查看器。",
-    "en": "One bathhouse, 24 materials. GLSL source, PBR maps, a Blender studio and a self-contained material viewer.",
-    "from": "description",
-    "at": "2026-12-21T00:12:45.010Z"
-  },
   "aronhy/clothlab-3d": {
     "key": "b178ee50642e",
     "zh": "实时交互式 3D 布料与紧固件松开物理沙盒（Three.js + XPBD）",
@@ -2798,5 +2791,12 @@
     "en": "Фартук Ресто — Лучшая альтернатива iiko (Айки) и r_keeper для кафе и ресторанов. Как выбрать POS, сравнить стоимость и перенести меню. Касса на Rust, CRM, доставка, QR-меню и рум-сервис для отелей",
     "from": "native",
     "at": "2026-12-24T22:36:57.211Z"
+  },
+  "BreadJS/elnino": {
+    "key": "3e03641c023a",
+    "zh": "适用于 14.00、14.10、14.20、14.22 和 14.23 的 PS5 越狱仍在开发中 https://breadjs.github.io/elnino/",
+    "en": "PS5 Jailbreak for 14.00, 14.10, 14.20, 14.22 and 14.23. is still WIP https://breadjs.github.io/elnino/",
+    "from": "description",
+    "at": "2026-12-24T23:07:00.687Z"
   }
 }
