@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-23T22:28:56.382Z"
   },
-  "rokartur/rscode": {
-    "key": "d03204993261",
-    "zh": "使用 Rust 重建的 Visual Studio Code",
-    "en": "Visual Studio Code, rebuilt in Rust",
-    "from": "description",
-    "at": "2026-12-20T09:35:06.943Z"
-  },
   "nvdriver/nvdriver": {
     "key": "515f0a51d525",
     "zh": "适用于 NVIDIA GPU（Maxwell 至 Blackwell）的无尘室 Rust Linux 内核驱动程序，具有原厂 580/620 CUDA、NVML、Vulkan 和 DRM/KMS 兼容性",
@@ -2798,5 +2791,12 @@
     "en": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do.",
     "from": "description",
     "at": "2026-12-24T01:59:12.490Z"
+  },
+  "Sujalx77/Rustyrar": {
+    "key": "15961edeeaa0",
+    "zh": "使用 Rust 和 Tauri v2 构建的快速、内存安全、多线程桌面归档管理器",
+    "en": "Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2",
+    "from": "description",
+    "at": "2026-12-24T02:29:07.899Z"
   }
 }
