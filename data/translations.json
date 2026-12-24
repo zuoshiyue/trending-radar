@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-24T17:37:01.445Z"
   },
-  "DenisSergeevitch/whales2human": {
-    "key": "2a1ff9ee3a76",
-    "zh": "关于抹香鲸交流的开放式人工智能研究。测试一个预测，质疑一项发现，或在拉取请求中提供新证据。",
-    "en": "Open AI research on sperm whale communication. Test a prediction, challenge a finding, or bring new evidence in a pull request.",
-    "from": "description",
-    "at": "2026-12-21T00:12:37.587Z"
-  },
   "zhu-j-faceonlive/diffusers.js": {
     "key": "17de55b7ffd4",
     "zh": "Diffusers.js：使用WebGPU在浏览器中生成AI图像、视频和音乐。集成指南、可运行示例和实时演示。非官方社区分支。",
@@ -2798,5 +2791,12 @@
     "en": "Find the wallet keys your MCP clients left behind, and check server updates before they run.",
     "from": "description",
     "at": "2026-12-24T18:21:53.423Z"
+  },
+  "graphviceroymodify/Lossless-Scaling-Desktop": {
+    "key": "caa855178e83",
+    "zh": "无损缩放是一款多功能应用程序，可在不损失质量的情况下调整图像和视频的大小，支持多种格式和算法，同时确保跨平台的任何分辨率的清晰度",
+    "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+    "from": "description",
+    "at": "2026-12-24T19:21:58.298Z"
   }
 }
