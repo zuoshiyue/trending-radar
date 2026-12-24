@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-23T22:28:56.382Z"
   },
-  "public-apis/public-apis": {
-    "key": "3dc1b747a73c",
-    "zh": "免费API的汇总列表",
-    "en": "A collective list of free APIs",
-    "from": "description",
-    "at": "2026-12-20T13:51:22.407Z"
-  },
   "morluto/rea": {
     "key": "11fe23a36d3f",
     "zh": "对任何事物进行逆向工程，重新构想一切。对从应用程序行为到原生二进制文件的任何事物进行逆向工程。Discord：https://discord.gg/reatools",
@@ -2798,5 +2791,12 @@
     "en": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
     "from": "description",
     "at": "2026-12-24T11:29:18.504Z"
+  },
+  "google/anneal": {
+    "key": "cebef061feae",
+    "zh": "Lean 4 中 Rust 程序的形式化验证",
+    "en": "Formal verification for Rust programs in Lean 4",
+    "from": "description",
+    "at": "2026-12-24T11:44:12.823Z"
   }
 }
