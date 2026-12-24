@@ -20,41 +20,6 @@
     "from": "description",
     "at": "2026-12-23T22:28:56.382Z"
   },
-  "jwasham/coding-interview-university": {
-    "key": "b59a50d197ae",
-    "zh": "成为软件工程师的完整计算机科学学习计划。",
-    "en": "A complete computer science study plan to become a software engineer.",
-    "from": "description",
-    "at": "2026-12-20T14:31:40.936Z"
-  },
-  "massgravel/Microsoft-Activation-Scripts": {
-    "key": "6e0246d8579f",
-    "zh": "开源的 Windows 和 Office 激活工具，提供 HWID、Ohook、TSforge 和在线 KMS 激活方法，以及高级故障排除功能。",
-    "en": "Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting.",
-    "from": "description",
-    "at": "2026-12-20T14:31:43.300Z"
-  },
-  "twobirdsfly/Hentai-Park": {
-    "key": "f44ab349eb90",
-    "zh": "跨平台成人内容客户端，提供图片、视频、ASMR、小说和游戏资源；统一的搜索、排名、阅读、播放、订阅、离线下载和隐私控制功能",
-    "en": "Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-    "from": "native",
-    "at": "2026-12-20T14:46:18.407Z"
-  },
-  "mksglu/context-mode": {
-    "key": "f7fb265f8717",
-    "zh": "免费的本地插件，可将工具输出内容排除在您的编码代理上下文窗口之外。沙盒和 SQLite FTS5 搜索，上下文中的字节数减少 99%。可与 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 和另外 4 个代理配合使用。零遥测。",
-    "en": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-    "from": "description",
-    "at": "2026-12-20T14:46:21.629Z"
-  },
-  "abhinavxd/libredesk": {
-    "key": "f76da7e1000d",
-    "zh": "开源、自托管的客户支持服务台，采用单个二进制文件。是 Intercom、Zendesk、Chatwoot 的轻量级替代方案。",
-    "en": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
-    "from": "description",
-    "at": "2026-12-20T14:46:24.356Z"
-  },
   "NousResearch/hermes-agent": {
     "key": "c26b1a7cdd92",
     "zh": "与您共同成长的代理商",
@@ -2798,5 +2763,40 @@
     "en": "🎓 Path to a free self-taught education in Computer Science!",
     "from": "description",
     "at": "2026-12-24T14:21:44.647Z"
+  },
+  "Thysrael/Horizon": {
+    "key": "8b27a5d60c9e",
+    "zh": "📡 您自己的人工智能新闻雷达。生成英文和中文的每日简报。",
+    "en": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese.",
+    "from": "native",
+    "at": "2026-12-24T14:36:31.831Z"
+  },
+  "codecrafters-io/build-your-own-x": {
+    "key": "f291e7252742",
+    "zh": "通过从头开始重新创建您最喜欢的技术来掌握编程。",
+    "en": "Master programming by recreating your favorite technologies from scratch.",
+    "from": "description",
+    "at": "2026-12-24T14:36:48.497Z"
+  },
+  "TheAlgorithms/Python": {
+    "key": "fa7e6ca742bc",
+    "zh": "所有算法均用Python实现",
+    "en": "All Algorithms implemented in Python",
+    "from": "description",
+    "at": "2026-12-24T14:36:48.670Z"
+  },
+  "ohmyzsh/ohmyzsh": {
+    "key": "e6bdfae460c5",
+    "zh": "🙃 一个令人愉快的、社区驱动的框架，用于管理您的 zsh 配置。由 2,600 多名贡献者构建，具有数百个插件（git、rails、laravel、node、python、docker、kubectl、aws 等）、为您的终端增添趣味的主题，以及让您的命令行感觉像家一样的自动更新。",
+    "en": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
+    "from": "description",
+    "at": "2026-12-24T14:36:49.010Z"
+  },
+  "ollama/ollama": {
+    "key": "d365883ffe6c",
+    "zh": "启动并运行 Inkling、Kimi、GLM、MiniMax、DeepSeek、gpt-oss、Qwen、Gemma 和其他模型。",
+    "en": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+    "from": "description",
+    "at": "2026-12-24T14:36:49.558Z"
   }
 }
