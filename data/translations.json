@@ -20,160 +20,6 @@
     "from": "description",
     "at": "2026-12-23T22:28:56.382Z"
   },
-  "tiestorekeeperclient/Lossless-Scaling-Desktop": {
-    "key": "caa855178e83",
-    "zh": "Lossless Scaling 是一款多功能应用程序，可无损地调整图像和视频大小，支持多种格式和算法，同时确保在各种平台上以任何分辨率呈现清晰画质。",
-    "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
-    "from": "description",
-    "at": "2026-12-20T00:14:39.618Z"
-  },
-  "owngoal-dev/AutoRun": {
-    "key": "e4b9e86df376",
-    "zh": "让您的日常应用程序随时可用。",
-    "en": "Keep your everyday apps ready.",
-    "from": "description",
-    "at": "2026-12-20T00:14:42.019Z"
-  },
-  "MARYCOMPLEX/OpenDive": {
-    "key": "9f54e0134817",
-    "zh": "适用于 OpenAI Skydive 的高性能 Rust Windows 替代客户端，使用 Codex 身份验证（rustls HTTP/2、实时 H.264 + 48kHz 语音、完整计算机命令和 SDF 浮动药丸式 UI）",
-    "en": "High-performance Rust Windows alternative client for OpenAI Skydive using Codex auth (rustls HTTP/2, real-time H.264 + 48kHz voice, full computer.commands & SDF floating pill UI)",
-    "from": "description",
-    "at": "2026-12-20T00:14:44.615Z"
-  },
-  "ShuaixinHuang/sculta-rattle": {
-    "key": "49dfca3ac44b",
-    "zh": "开源的 AI 原生 3D 建模引擎，采用 Rattle.MCP 集成、参数化 CAD、机械总成、齿轮动画、干涉检测、大模型可视化和 OBJ/STL 导出。",
-    "en": "Open-source AI-native 3D modeling engine built with Rattle. MCP integration, parametric CAD, mechanical assemblies, gear animation, interference detection, large-model visualization and OBJ/STL export.",
-    "from": "description",
-    "at": "2026-12-20T00:14:47.434Z"
-  },
-  "GloriousEggroll/openbnet": {
-    "key": "8a409646cfe6",
-    "zh": "适用于Linux的开源battle.net客户端。与暴雪娱乐公司无关。",
-    "en": "Open source battle.net client for Linux. Not affiliated with Blizzard Ent.",
-    "from": "description",
-    "at": "2026-12-20T00:14:49.749Z"
-  },
-  "axisbytecapture/minecraft-fabric-launcher": {
-    "key": "23e7ab8b015a",
-    "zh": "Minecraft Fabric 启动器是一款安装程序实用工具和配置文件管理器，用于为 Minecraft Java 版安装轻量级的 Fabric 模组加载器。使用模组的玩家和服务器管理员使用它来启动 Fabric 配置文件、管理模组 JAR 文件以及快速运行性能或着色器堆栈。",
-    "en": "Minecraft Fabric Launcher is a setup utility and profile manager that installs the lightweight Fabric mod loader for Minecraft Java Edition. Modded players and server admins use it to launch Fabric profiles, manage mod jars, and run performance or shader stacks quickly.",
-    "from": "description",
-    "at": "2026-12-20T00:14:52.368Z"
-  },
-  "KhairallahA/awesome-free-astra-6.3": {
-    "key": "25c0d9529a5c",
-    "zh": "运行一款免费的本地编码 AI，其从 GPT-6.3 Astra 的编码轨迹中提炼而成：llama.cpp、VS Code 和 OpenCode 的分步设置。无需 API 密钥。",
-    "en": "Run a free, local coding AI distilled from GPT-6.3 Astra's coding traces: step-by-step setup for llama.cpp, VS Code and OpenCode. No API key",
-    "from": "description",
-    "at": "2026-12-20T00:14:54.737Z"
-  },
-  "Senseidredepict/trae-cn-account-manager": {
-    "key": "895fe978aed5",
-    "zh": "TRAE CN 账户管理器是一款使用 Tauri 2 构建的桌面实用工具，它将数据目录隔离，以便同时运行多个 TRAE Work CN IDE 实例，从而实现一键切换账户和机器码管理。开发人员和研究人员可以使用它并行保持多个会话在线、共享扩展程序并避免频繁重新登录。",
-    "en": "TRAE CN Account Manager is a desktop utility built with Tauri 2 that isolates data directories to run multiple TRAE Work CN IDE instances simultaneously, enabling one-click account switching and machine-code management. Developers and researchers use it to keep separate sessions online in parallel, share extensions, and avoid frequent re-logins.",
-    "from": "description",
-    "at": "2026-12-20T00:14:57.587Z"
-  },
-  "ningruoruo-commits/crab-runway": {
-    "key": "ae67f94e3a4e",
-    "zh": "一只可执行42种动作的动画螃蟹，可安装在您现有聊天前端的合成器上。",
-    "en": "A 42-action animated crab that mounts on the composer of your existing chat frontend.",
-    "from": "description",
-    "at": "2026-12-20T00:14:59.983Z"
-  },
-  "Gauravtiwari31/golder": {
-    "key": "dbe46a648b12",
-    "zh": "免费1PB（10^6 GB）存储空间！！只需使用您的Telegram！将您自己的 Telegram 账户用作 Windows 和 macOS 的加密驱动器",
-    "en": "Free 1PB (10^6 GB) Storage !! Just using your telegram! Your own Telegram account as an encrypted drive for Windows and macOS",
-    "from": "description",
-    "at": "2026-12-20T00:15:02.275Z"
-  },
-  "ds-kimi/keytremor": {
-    "key": "2dddf829b9c3",
-    "zh": "您的 MacBook 可以感知您的打字：通过内置的运动传感器（加速度计 + 陀螺仪）读取击键。一款浏览器游戏，包含完整评估和防御功能。",
-    "en": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
-    "from": "description",
-    "at": "2026-12-20T00:15:05.289Z"
-  },
-  "A7s-AI/a7s-builder": {
-    "key": "ffe11393855c",
-    "zh": "面向生产级产品的愿望驱动型编码——适用于 Cloudflare Workers、D1、R2、支付和 A7s Analytics 的代理原生全栈构建器。（MIT）",
-    "en": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)",
-    "from": "description",
-    "at": "2026-12-20T00:15:07.948Z"
-  },
-  "rustyardorg/rustyard": {
-    "key": "b593465e740b",
-    "zh": "面向 Rust 应用的免费开源应用商店和包管理器。包含适用于 AI 代理的 MCP 服务器、REST API 和开放注册表。",
-    "en": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
-    "from": "description",
-    "at": "2026-12-20T00:15:10.395Z"
-  },
-  "Path-of-Exile-NeverSink-Mod/.github": {
-    "key": "7fdb00082d1a",
-    "zh": "Path of Exile 2 的 NeverSink 战利品过滤器是一个全面的物品过滤系统，旨在使战利品拾取更加井然有序、高效。",
-    "en": "NeverSink Loot Filter for Path of Exile 2 is a comprehensive item-filtering system designed to make looting more organized and efficient.",
-    "from": "description",
-    "at": "2026-12-20T00:44:04.160Z"
-  },
-  "Lost-Ark-LOA-Logs/.github": {
-    "key": "3af7b7e150eb",
-    "zh": "LOA Logs 是一款专为《命运方舟》设计的战斗监测和表现分析工具。",
-    "en": "LOA Logs is a combat monitoring and performance analysis tool designed for Lost Ark.",
-    "from": "description",
-    "at": "2026-12-20T00:44:06.883Z"
-  },
-  "tiann/iDroid": {
-    "key": "706b79e7ce2c",
-    "zh": "打开一个应用。您正在使用 iOS 系统。",
-    "en": "Open an app. You're in iOS.",
-    "from": "description",
-    "at": "2026-12-20T00:44:10.629Z"
-  },
-  "51bodila/all-uncensored-ai": {
-    "key": "47f785b85921",
-    "zh": "您自己的无审查人工智能，在您的电脑或手机上运行。一条命令即可检查您的设备，选择排名最高的模型，并在Ollama中安装和调优。免费、离线、私密。",
-    "en": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-    "from": "description",
-    "at": "2026-12-20T00:44:13.015Z"
-  },
-  "ACE-Music/ACE-Music-V1-Flash": {
-    "key": "e2fb9f94d235",
-    "zh": "ACE Music V1 Flash：在您自己的电脑上将文本转换为完整歌曲，流式传输速度快于播放速度。一个循环的2B语言模型、一个DiT和一个适用于MLX、PyTorch/vLLM和C++的音频解码器。",
-    "en": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-    "from": "description",
-    "at": "2026-12-20T00:44:15.455Z"
-  },
-  "RitOnchain/awesome-claude-trading": {
-    "key": "e5036326cf24",
-    "zh": "精选的优秀Claude交易资源列表。",
-    "en": "Curated list of awesome Claude trading resources.",
-    "from": "description",
-    "at": "2026-12-20T00:44:17.779Z"
-  },
-  "sfumato-ai/git-outta-here-claude": {
-    "key": "8cfba38df34b",
-    "zh": "一种 GitHub Action，用于阻止在拉取请求、提交和添加的代码中明确提及 Claude 和 Anthropic。",
-    "en": "A GitHub Action that blocks explicit Claude and Anthropic attribution in pull requests, commits and added code.",
-    "from": "description",
-    "at": "2026-12-20T04:29:03.391Z"
-  },
-  "eluyyy/pklite": {
-    "key": "da30503f2864",
-    "zh": "具有第 2 级隔离和功能门控虚拟机的 AArch64 1 型虚拟机管理程序",
-    "en": "AArch64 type 1 hypervisor with stage 2 isolation and capability gated VMs",
-    "from": "description",
-    "at": "2026-12-20T06:49:45.856Z"
-  },
-  "MiaAI-Lab/omp-persistent-mode": {
-    "key": "4806fac3aa65",
-    "zh": "适用于 Oh My Pi (OMP) 的持久模式插件：多轮执行，配备并行只读专家、独立审核、可中断等待和预算控制。",
-    "en": "Persistent mode plugin for Oh My Pi (OMP): multi-round execution with parallel read-only specialists, independent review, interruptible waits, and budget controls.",
-    "from": "description",
-    "at": "2026-12-20T07:04:45.992Z"
-  },
   "outsidejaguarhope/Claude-Code-73-agents": {
     "key": "cc1fd50cb3c7",
     "zh": "73 个专业的 Claude Code 代理，其工作方式就像一个完整的开发团队——产品经理、架构师、前端/后端、QA、DevOps——并进行交叉评审，以便一个代理能够纠正另一个代理的错误。免费，适用于网站、应用程序、API 和机器人。",
@@ -2798,5 +2644,159 @@
     "en": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
     "from": "description",
     "at": "2026-12-23T23:43:55.676Z"
+  },
+  "turkiyeninortasi/turkiye-ilce-merkezleri": {
+    "key": "830c08f8f7e9",
+    "zh": "土耳其 249 个区的地理中心坐标 — JSON、CSV、GeoJSON、API、小工具",
+    "en": "Türkiye 249 ilçesinin coğrafi merkez koordinatları — JSON, CSV, GeoJSON, API, Widget",
+    "from": "description",
+    "at": "2026-12-24T00:13:40.157Z"
+  },
+  "Meenic/firing-order": {
+    "key": "9e3afeb6d39e",
+    "zh": "您可以在终端上驾驶的十九款火车头。每种声音都以C++实时模拟。",
+    "en": "Nineteen engines you can drive from your terminal. Every sound is simulated live in C++",
+    "from": "description",
+    "at": "2026-12-24T00:13:42.743Z"
+  },
+  "welfordhq/welfordhq": {
+    "key": "6079a250a6fb",
+    "zh": "Welford 在 GitHub 上",
+    "en": "Welford on GitHub",
+    "from": "description",
+    "at": "2026-12-24T00:13:45.376Z"
+  },
+  "zernio-dev/madison": {
+    "key": "3200059426db",
+    "zh": "Madison 是一款开源 AI 代理，可用于您的 Google 和 Meta 广告",
+    "en": "Madison is an open source AI agent for your Google and Meta ads",
+    "from": "description",
+    "at": "2026-12-24T00:13:47.603Z"
+  },
+  "missuo/MitmCat": {
+    "key": "5b8cdf523167",
+    "zh": "一款精简的 iOS 网络扩展应用，内置 Go HTTP/HTTPS MITM 代理。",
+    "en": "A minimal iOS Network Extension app with an embedded Go HTTP/HTTPS MITM proxy.",
+    "from": "description",
+    "at": "2026-12-24T00:13:49.875Z"
+  },
+  "atharvamhaske/viral-hook-launch": {
+    "key": "a8f6423507f0",
+    "zh": "Agent 技能：输入一个网站链接，输出一段 7 秒的病毒式传播风格的发布视频。读取您的徽标、颜色、字体和屏幕截图，使用 Remotion 渲染。",
+    "en": "Agent skill: one website link in, a 7 second viral-style launch video out. Reads your logo, colour, fonts and screenshots, renders with Remotion.",
+    "from": "description",
+    "at": "2026-12-24T00:13:52.245Z"
+  },
+  "XiaoDuoYa/openblocks-ui": {
+    "key": "4ddc5b91a9e2",
+    "zh": "适用于聊天应用的流式传输、沙盒化交互式回答。浏览器扩展和开发者 SDK。",
+    "en": "Streaming, sandboxed interactive answers for chat applications. Browser extension and developer SDK.",
+    "from": "description",
+    "at": "2026-12-24T00:13:54.568Z"
+  },
+  "doristeam/lossless-scaling": {
+    "key": "7cd87790af2c",
+    "zh": "在 Windows 上使用 Lossless Scaling 实时进行游戏和视频的画质提升和帧生成。",
+    "en": "Upscales and frame-generates games and videos in real time on Windows with Lossless Scaling.",
+    "from": "description",
+    "at": "2026-12-24T00:13:56.839Z"
+  },
+  "NousResearch/slop-sans-extension": {
+    "key": "345551b0d141",
+    "zh": "一款 Chrome 扩展程序，使用 Slop Sans 字体显示每个网页，该字体会为 AI 陈词滥调加下划线",
+    "en": "Chrome extension that shows every web page in Slop Sans, the font that underlines AI clichés",
+    "from": "description",
+    "at": "2026-12-24T00:13:59.391Z"
+  },
+  "maria-rcks/refurnish": {
+    "key": "282d9ae52800",
+    "zh": "T3 Code 桌面应用的非官方界面",
+    "en": "An unofficial interface for the T3 Code desktop app",
+    "from": "description",
+    "at": "2026-12-24T00:14:01.583Z"
+  },
+  "avenoxai/tebesir": {
+    "key": "95d24d2b3e2a",
+    "zh": "用代码制作的、讲述人工智能奇点的3D粉笔动画和演示（three.js）",
+    "en": "Yapay zeka tekilliğini anlatan, tamamı kodla yapılmış 3D tebeşir filmi ve sunumu (three.js)",
+    "from": "description",
+    "at": "2026-12-24T00:14:03.802Z"
+  },
+  "atharvamali54-sudo/Roblox-Performance-Booster-2026": {
+    "key": "87f180507d73",
+    "zh": "⚡ 轻量级 Roblox 帧率解锁器、FastFlags 配置管理器和多开启动器，适用于 Windows（2026）",
+    "en": "⚡ Lightweight Roblox FPS Unlocker, FastFlags Configuration Manager & Multi-Instance Launcher for Windows (2026)",
+    "from": "description",
+    "at": "2026-12-24T00:14:06.082Z"
+  },
+  "aim-uofa/MOPD-Bench": {
+    "key": "abf26fac8613",
+    "zh": "多教师在线策略蒸馏（MOPD）训练和评估框架",
+    "en": "Multi-Teacher On-Policy Distillation (MOPD) Training and Evaluation Framework",
+    "from": "description",
+    "at": "2026-12-24T00:14:08.289Z"
+  },
+  "LALUARIFTA/dashboard-vitalix-health-record": {
+    "key": "364e68946765",
+    "zh": "Vitalix 健康前端仪表板模板，包含模拟数据。",
+    "en": "Template frontend dashboard kesehatan Vitalix dengan data simulasi.",
+    "from": "description",
+    "at": "2026-12-24T00:14:10.561Z"
+  },
+  "taisuii/cve-2026-114015-capture": {
+    "key": "3000dbd96678",
+    "zh": "用于重现 CVE-2026-114015 HTTPS MITM 捕获的 GUI 工具 — Go、嵌入式 Web UI、格式错误的叶代理、pcap/keylog 导出、自检、受影响的 Apple 版本",
+    "en": "GUI tool for reproducing CVE-2026-114015 HTTPS MITM capture — Go, embedded web UI, malformed-leaf proxy, pcap/keylog export, self-test, affected Apple versions",
+    "from": "description",
+    "at": "2026-12-24T00:14:12.887Z"
+  },
+  "orhun/batatui": {
+    "key": "4d4e7a3a86ae",
+    "zh": "用于构建终端用户界面的 Rust 库（Ratatui 的重写版）",
+    "en": "A Blood library for cooking up terminal user interfaces (rewrite of Ratatui)",
+    "from": "description",
+    "at": "2026-12-24T00:14:15.071Z"
+  },
+  "dn3305/ps5-ddd": {
+    "key": "423f7e785e4f",
+    "zh": "适用于 SceShellCore 的 PS5 turnOffBdDrive 补丁（13.60 DDD 绕过）",
+    "en": "PS5 turnOffBdDrive patch for SceShellCore (13.60 DDD bypass)",
+    "from": "description",
+    "at": "2026-12-24T00:14:17.353Z"
+  },
+  "JoasASantos/artex-arsenal-kit": {
+    "key": "59d24018c5f4",
+    "zh": "ARTEX完整升级套件：技能、自定义工具、MCP预设、加固规则、隐身配置文件以及适用于Windows、macOS和Linux的跨平台安装程序。",
+    "en": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.",
+    "from": "description",
+    "at": "2026-12-24T00:14:19.899Z"
+  },
+  "nyomisellers/WinRAR-Archive-Fix-Helper-v2.0.1": {
+    "key": "9a5f78de438b",
+    "zh": "开源 Windows 辅助工具和补丁实用程序，用于修复 WinRAR 中的归档提取挂起、长路径错误和 CLI 工作流漏洞",
+    "en": "Open-source Windows helper & patch utility fixing archive extraction hangs, long path errors, and CLI workflow bugs in WinRAR",
+    "from": "description",
+    "at": "2026-12-24T00:14:22.496Z"
+  },
+  "izulin/thinmatmul": {
+    "key": "c8142389826e",
+    "zh": "O(N²) 时间的稀疏矩阵乘法 — Przemysław Uznański（Pathway）。论文和精简形式化。",
+    "en": "Thin Matrix Multiplication in O(N²) Time — Przemysław Uznański (Pathway). Paper and Lean formalization.",
+    "from": "description",
+    "at": "2026-12-24T00:14:24.795Z"
+  },
+  "khang99kl/orca": {
+    "key": "d42900a4feaf",
+    "zh": "Orca：使用您自己的订阅运行一组机器人——Claude Code、Codex、Grok 和 Agy；Agent-IDE 并行会话和终端、移动端机器人视图。",
+    "en": "orca: run a fleet of bots with your own subscription — Claude Code, Codex, Grok and Agy; agent-IDE parallel sessions and terminals, mobile fleet view.",
+    "from": "description",
+    "at": "2026-12-24T00:14:27.186Z"
+  },
+  "vunokfertoas/artex": {
+    "key": "524a570e20ff",
+    "zh": "artex：一款人工智能自主渗透测试系统——自托管、模型无关、MCP 工具生态系统、证据驱动的发现报告、一键式 Docker 部署。",
+    "en": "artex: an AI autonomous penetration-testing system — self-hosted, model-agnostic, MCP tool ecosystem, evidence-driven finding reports, one-click Docker deploy.",
+    "from": "description",
+    "at": "2026-12-24T00:14:29.560Z"
   }
 }
