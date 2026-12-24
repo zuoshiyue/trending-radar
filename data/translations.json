@@ -20,27 +20,6 @@
     "from": "description",
     "at": "2026-12-23T22:28:56.382Z"
   },
-  "anomalyco/opencode": {
-    "key": "a7c63a3ac309",
-    "zh": "开源编码代理。",
-    "en": "The open source coding agent.",
-    "from": "description",
-    "at": "2026-12-20T14:01:43.155Z"
-  },
-  "LEXUGE/robotic": {
-    "key": "d8928a4d032d",
-    "zh": "拦截已知的Anthropic来源网络",
-    "en": "Block known Anthropic source networks",
-    "from": "description",
-    "at": "2026-12-20T14:16:24.603Z"
-  },
-  "firecrawl/firecrawl": {
-    "key": "c1ce6df38780",
-    "zh": "Firecrawl 是一种知识基础设施，旨在让您的代理更智能。它将您的代理连接到网络，并连接到我们的全方位知识库 Alexandria。",
-    "en": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-    "from": "description",
-    "at": "2026-12-20T14:16:28.241Z"
-  },
   "yt-dlp/yt-dlp": {
     "key": "ae019a50a00e",
     "zh": "功能丰富的命令行音频/视频下载器",
@@ -2798,5 +2777,26 @@
     "en": "DeepSeek Harness: Everything is a Plugin.",
     "from": "description",
     "at": "2026-12-24T13:06:31.802Z"
+  },
+  "practical-tutorials/project-based-learning": {
+    "key": "251ef8c33ebf",
+    "zh": "基于项目的教程精选列表",
+    "en": "Curated list of project-based tutorials",
+    "from": "description",
+    "at": "2026-12-24T13:21:35.316Z"
+  },
+  "torvalds/linux": {
+    "key": "7a3b0e67f627",
+    "zh": "Linux 内核源码树",
+    "en": "Linux kernel source tree",
+    "from": "description",
+    "at": "2026-12-24T13:21:35.463Z"
+  },
+  "react/react": {
+    "key": "334e931590d9",
+    "zh": "Web 和本机用户界面的库。",
+    "en": "The library for web and native user interfaces.",
+    "from": "description",
+    "at": "2026-12-24T13:21:35.613Z"
   }
 }
