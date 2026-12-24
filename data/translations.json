@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-23T22:28:56.382Z"
   },
-  "mxhm11cr/WSM": {
-    "key": "55636a54d308",
-    "zh": "在 Windows 上以独立窗口运行 Mac 应用，并支持 Xcode、iOS 模拟器和桌面集成。macOS 27 支持处于实验阶段。请仅从官方存储库下载：https://github.com/mxhm11cr/WSM/releases",
-    "en": "Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. macOS 27 support is experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
-    "from": "description",
-    "at": "2026-12-20T10:34:52.521Z"
-  },
   "HKUDS/Game-Anything": {
     "key": "7c15ecfe92b5",
     "zh": "Game-Anything：玩游戏。学知识。",
@@ -2798,5 +2791,12 @@
     "en": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
     "from": "description",
     "at": "2026-12-24T03:44:24.407Z"
+  },
+  "wangyenjen/MimicNow": {
+    "key": "2c833cd94063",
+    "zh": "MimicNow：通过世界模型课程在几分钟内实现全覆盖的大规模运动跟踪",
+    "en": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+    "from": "description",
+    "at": "2026-12-24T04:14:33.186Z"
   }
 }
