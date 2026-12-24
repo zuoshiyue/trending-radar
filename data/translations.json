@@ -20,55 +20,6 @@
     "from": "description",
     "at": "2026-12-23T22:28:56.382Z"
   },
-  "google-research/harness2": {
-    "key": "1231c49e1fe1",
-    "zh": "用于开放世界的递归代理 Harnessing Harness 是围绕模型构建的系统，使模型能够充当代理：提示、工具、记忆、技能、编排等。Harnessing 是优化该系统的过程。Harness² 是一个即插即用的框架，用于递归代理 Harnessing。",
-    "en": "Recursive Agent Harnessing for an Open World A harness is the system around a model that enables it to act as an agent: prompts, tools, memory, skills, orchestration, and more. Harnessing is the process of optimizing that system. Harness² is a plug-and-play framework for recursive agent harnessing",
-    "from": "readme",
-    "at": "2026-12-20T13:31:09.607Z"
-  },
-  "SnailSploit/Claude-Red": {
-    "key": "3d731635774e",
-    "zh": "claude-red 是一个精心策划的进攻性安全技能库，专为 Claude 技能系统设计。每项技能都是一个结构化的 SKILL.md 文件，为 Claude 提供针对特定攻击面的专家级方法，涵盖 SQL 注入、Shellcode、EDR 规避、漏洞利用开发等。",
-    "en": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
-    "from": "description",
-    "at": "2026-12-20T13:31:12.712Z"
-  },
-  "openhackai/OpenHack": {
-    "key": "2fcb30c77cbc",
-    "zh": "排名第一的开源渗透测试工具",
-    "en": "The #1 Open Source Pentest Harness",
-    "from": "description",
-    "at": "2026-12-20T13:31:15.990Z"
-  },
-  "ZigZagBoi1/V14.00-v14.23-Research": {
-    "key": "59cd7cfa36de",
-    "zh": "开源 PS5 14.00 内核 R/W V14.00-14.23 越狱研究。内核 R/W 已完成。克隆它并构建您自己的内核。",
-    "en": "Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.",
-    "from": "description",
-    "at": "2026-12-20T13:31:18.541Z"
-  },
-  "debpalash/VoiceStudio": {
-    "key": "8ac0835f9590",
-    "zh": "VoiceStudio 是一款开源的、完全本地化的 ElevenLabs 替代产品，支持 646 种语言的语音克隆、语音设计、视频配音、听写、转录和有声读物制作。",
-    "en": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-    "from": "description",
-    "at": "2026-12-20T13:31:21.284Z"
-  },
-  "xikhar/papercraft": {
-    "key": "91d4ba1e9112",
-    "zh": "以手工制作的立体纸艺风格打造游戏、互动场景、网页和动画的代理技能",
-    "en": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
-    "from": "description",
-    "at": "2026-12-20T13:31:39.337Z"
-  },
-  "bizbox-asia/box-adb": {
-    "key": "91b04f04ef50",
-    "zh": "使用 Rust 重写的 ADB：速度提升高达 483 倍。热会话、结构化 UI 树、直接 UTF-8 输入、快速截屏、文件传输、logcat、Wi-Fi 配对以及 30 个用于 AI 代理的 MCP 工具。可与您现有的 ADB 服务器配合使用。",
-    "en": "ADB rewritten in Rust: up to 483× faster. Warm sessions, structured UI tree, direct UTF-8 input, fast screenshots, file transfer, logcat, Wi-Fi pairing, and 30 MCP tools for AI agents. Works with your existing ADB server.",
-    "from": "description",
-    "at": "2026-12-20T13:51:16.086Z"
-  },
   "google/anneal": {
     "key": "cebef061feae",
     "zh": "使用 Lean 4 对 Rust 程序进行形式化验证",
@@ -2798,5 +2749,54 @@
     "en": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
     "from": "description",
     "at": "2026-12-24T10:44:50.184Z"
+  },
+  "google-gemini/demolab": {
+    "key": "41e98e55cb19",
+    "zh": "用于构建和重现 Gemini 模型演示的技能、提示和脚本",
+    "en": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+    "from": "description",
+    "at": "2026-12-24T11:13:44.992Z"
+  },
+  "BerriAI/litellm": {
+    "key": "2cb5055f9bfe",
+    "zh": "最快、最精简的 AI 网关。带有 Python SDK 的 Rust 核心。以 OpenAI（或本机）格式调用 100 多个 LLM API，具有成本跟踪、护栏、负载平衡和日志记录 [Bedrock、Azure、OpenAI、Anthropic、OpenAI、VertexAI、vLLM、Nvidia NIM]",
+    "en": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+    "from": "description",
+    "at": "2026-12-24T11:13:47.557Z"
+  },
+  "anthropics/sandbox-runtime": {
+    "key": "13707dbbebbe",
+    "zh": "一种轻量级沙箱工具，用于在操作系统级别对任意进程实施文件系统和网络限制，而无需容器。",
+    "en": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+    "from": "description",
+    "at": "2026-12-24T11:13:48.954Z"
+  },
+  "pydantic/monty": {
+    "key": "b2e88a45dacf",
+    "zh": "一个安全的 Python 沙箱，用 Rust 编写，用于 AI 编写的代码。",
+    "en": "A secure Python sandbox, written in Rust, for code written by AI.",
+    "from": "description",
+    "at": "2026-12-24T11:13:49.439Z"
+  },
+  "x119/OpenIHU": {
+    "key": "77f8a1950fbc",
+    "zh": "掌控您的沃尔沃。",
+    "en": "Take control of your Volvo.",
+    "from": "description",
+    "at": "2026-12-24T11:13:49.734Z"
+  },
+  "immich-app/immich": {
+    "key": "0db011c2cfaa",
+    "zh": "高性能自托管照片和视频管理解决方案。",
+    "en": "High performance self-hosted photo and video management solution.",
+    "from": "description",
+    "at": "2026-12-24T11:13:53.472Z"
+  },
+  "wondelai/skills": {
+    "key": "f6019e49879b",
+    "zh": "Wondel.ai 代理技能 — 来自畅销书籍的商业、营销、用户体验和编码框架。50 项技能 + 12 个 Claude Code、Codex、Cursor 和其他agentskills.io 代理的指导旅程。",
+    "en": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor & other agentskills.io agents.",
+    "from": "description",
+    "at": "2026-12-24T11:13:56.783Z"
   }
 }
