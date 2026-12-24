@@ -20,20 +20,6 @@
     "from": "description",
     "at": "2026-12-23T22:28:56.382Z"
   },
-  "noclipepe/poseidons-kiss": {
-    "key": "2de6cd2d6ad1",
-    "zh": "马桶形状是否可以防止溅水？一项针对54种马桶造型的探索性二维流体模拟，共进行了888次模拟。",
-    "en": "Can toilet bowl geometry prevent splashback? An exploratory 2D fluid simulation across 54 bowl designs and 888 simulation runs.",
-    "from": "description",
-    "at": "2026-12-20T10:05:11.276Z"
-  },
-  "alesha-pro/llm.asm": {
-    "key": "2cb59ebbbbb7",
-    "zh": "超越Linux、CUDA和操作系统：裸机UEFI Ring-0自进化AI操作系统，在单块RTX 3090上运行Qwen4-35B-A3B，采用纯x86-64 NASM和SM86 SASS（150个token/秒，22 GB VRAM中64K上下文，Tiny C +热重载）。",
-    "en": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
-    "from": "description",
-    "at": "2026-12-20T10:05:14.898Z"
-  },
   "gary23w/f-ck_data_brokers": {
     "key": "cb3bbc1f5266",
     "zh": "f*ck_data_brokers.py 是一款免费的开源 Python 脚本，可代您向数据经纪商发送退出和删除请求。",
@@ -2798,5 +2784,19 @@
     "en": "Visual Studio Code, rebuilt in Rust",
     "from": "description",
     "at": "2026-12-24T02:44:10.045Z"
+  },
+  "aminulzisan/kinetic-reel-editor": {
+    "key": "9a5fee5d28fc",
+    "zh": "适用于 Claude、Codex、Gemini CLI 和 Cursor 的 AI 视频编辑器技能。将“说话的头像”视频转变为带有动态字幕、动态图形、说话者背后的文字、音效和音乐的成品短片。",
+    "en": "AI video editor skill for Claude, Codex, Gemini CLI and Cursor. Turns a talking-head video into a finished reel with kinetic captions, motion graphics, text behind the speaker, sound effects and music.",
+    "from": "description",
+    "at": "2026-12-24T02:59:20.544Z"
+  },
+  "nvdriver/nvdriver": {
+    "key": "515f0a51d525",
+    "zh": "适用于 NVIDIA GPU（Maxwell 至 Blackwell）的无尘室 Rust Linux 内核驱动程序，具有原厂 580/620 CUDA、NVML、Vulkan 和 DRM/KMS 兼容性",
+    "en": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
+    "from": "description",
+    "at": "2026-12-24T02:59:23.841Z"
   }
 }
