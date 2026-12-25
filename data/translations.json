@@ -13,27 +13,6 @@
     "from": "description",
     "at": "2026-12-23T21:43:54.149Z"
   },
-  "sidecarthrift9294/flutter-riverpod-kit": {
-    "key": "6db266f273d9",
-    "zh": "Flutter 3.27、Dart 3和Riverpod状态管理工具包——为Claude Code、Cursor、Codex和Windsurf精心打造的Agent技能。",
-    "en": "Flutter 3.27, Dart 3 & Riverpod State Management Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
-    "from": "description",
-    "at": "2026-12-21T10:24:27.961Z"
-  },
-  "clickhouse981/shadcn-radix-kit": {
-    "key": "d3602f253752",
-    "zh": "shadcn/ui、Radix Primitives 和无障碍组件套件 — 为 Claude Code、Cursor、Codex 和 Windsurf 精选的 Agent 技能。",
-    "en": "shadcn/ui, Radix Primitives & Accessible Components Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
-    "from": "description",
-    "at": "2026-12-21T10:24:30.284Z"
-  },
-  "callback22/solana-anchor-rust-kit": {
-    "key": "90f687af915b",
-    "zh": "Solana程序、Anchor框架和SPL代币工具包——为Claude Code、Cursor、Codex和Windsurf精心策划的Agent技能。",
-    "en": "Solana Programs, Anchor Framework & SPL Token Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
-    "from": "description",
-    "at": "2026-12-21T10:24:32.601Z"
-  },
   "bRobbins485/domain-driven-architecture-kit": {
     "key": "1009e8a6b142",
     "zh": "领域驱动设计（DDD）、整洁架构和模块化整体式架构工具包——为Claude Code、Cursor、Codex和Windsurf精心打造的Agent技能。",
@@ -2798,5 +2777,26 @@
     "en": "Ai Voice assistant. Jarvis, Horny anime girls, anime boys, Trump etc.",
     "from": "description",
     "at": "2026-12-25T19:29:18.448Z"
+  },
+  "deepseek-ai/3FS": {
+    "key": "15307a60e228",
+    "zh": "高性能分布式文件系统，旨在解决人工智能训练和推理工作负载的挑战。",
+    "en": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+    "from": "description",
+    "at": "2026-12-25T19:44:06.552Z"
+  },
+  "VoltAgent/awesome-design-md": {
+    "key": "0e252c41a135",
+    "zh": "由流行品牌设计系统分析的 DESIGN.md 文件集合。将其中一个放入您的项目中，让编码代理生成匹配的 UI。",
+    "en": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+    "from": "description",
+    "at": "2026-12-25T19:44:11.728Z"
+  },
+  "codyrainy1/hustler-by-cointoss": {
+    "key": "97665c3800cb",
+    "zh": "CoinToss 的 Hustler - Hustler d137，支持 DLSS、HDR、Reflex、帧生成、F10 设置和针对特定 CPU 的版本",
+    "en": "Hustler by CoinToss - Hustler d137 with DLSS, HDR, Reflex, frame generation, F10 settings and CPU-specific builds",
+    "from": "description",
+    "at": "2026-12-25T19:44:23.867Z"
   }
 }
