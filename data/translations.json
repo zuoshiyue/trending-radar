@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-23T21:43:54.149Z"
   },
-  "lymvista/DeskDive": {
-    "key": "75c765ab03e1",
-    "zh": "适用于 Linux、Windows 和 macOS 的 OpenAI Skydive 的开源 ~10-14 MB Rust 替代方案。<6 毫秒捕获、DeepSeek / Gemini Live / Ollama / 任何模型 + stdio MCP。",
-    "en": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-    "from": "description",
-    "at": "2026-12-21T11:53:58.807Z"
-  },
   "samuraicockatooslat/Lossless-Scaling-Desktop": {
     "key": "caa855178e83",
     "zh": "Lossless Scaling 是一款多功能应用程序，可无损地调整图像和视频大小，支持多种格式和算法，同时确保在各种平台上以任何分辨率保持清晰度。",
@@ -2798,5 +2791,12 @@
     "en": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
     "from": "description",
     "at": "2026-12-25T22:29:55.155Z"
+  },
+  "anomalyco/bloodshot": {
+    "key": "7e93210d2c51",
+    "zh": "一部用鲜血写成的代码优先电影工作室",
+    "en": "A code-first film studio written in Blood",
+    "from": "description",
+    "at": "2026-12-25T22:44:08.261Z"
   }
 }
