@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-24T17:37:01.445Z"
   },
-  "miolini/iron5g": {
-    "key": "cc6494763e2f",
-    "zh": "Iron5G — Rust 5G NR UE、gNodeB 和核心模拟，支持 no_std + alloc",
-    "en": "Iron5G — Rust 5G NR UE, gNodeB and core simulation with no_std + alloc support",
-    "from": "description",
-    "at": "2026-12-21T03:58:00.233Z"
-  },
   "RitOnchain/terminal-zero": {
     "key": "c8ff900cbee8",
     "zh": "一款免费的开源彭博终端替代品，使用 Anthropic 的 Rattle 编写。30 条命令、46 个免费数据源、190 多个国家/地区、一个 200 KB 的页面，自托管时 RAM 占用不到 2 MB。无需注册，无需 API 密钥。",
@@ -2798,5 +2791,12 @@
     "en": "An agentic skills framework & software development methodology that works.",
     "from": "description",
     "at": "2026-12-25T00:37:22.563Z"
+  },
+  "AgentlyLabs/OpenFactory": {
+    "key": "c49bfd8be772",
+    "zh": "用于使用 AI 代理构建软件的开放标准。它定义了什么是软件工厂，根据该标准测试您的项目并为您设置项目，并且最上层的所有内容均可由您更改。",
+    "en": "The open standard for building software with AI agents. It defines what a software factory is, tests your project against it and sets yours up, and everything on top is yours to change.",
+    "from": "description",
+    "at": "2026-12-25T01:37:21.543Z"
   }
 }
