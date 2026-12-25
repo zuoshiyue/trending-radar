@@ -6,13 +6,6 @@
     "from": "description",
     "at": "2026-12-24T17:37:01.445Z"
   },
-  "osprey-valley/typescript-nodejs-kit": {
-    "key": "a9ca59632740",
-    "zh": "适用于 TypeScript 5.8、Node.js 22、Bun、Hono、tRPC、NestJS 和 GraphQL 的类型安全后端和全栈 Agent Skill。",
-    "en": "Type-safe backend and full-stack Agent Skills for TypeScript 5.8, Node.js 22, Bun, Hono, tRPC, NestJS, and GraphQL.",
-    "from": "description",
-    "at": "2026-12-21T10:09:11.394Z"
-  },
   "rupert863/security-auth-kit": {
     "key": "dbbb183aabef",
     "zh": "应用程序安全和身份验证Agent技能，用于实现更好的身份验证、Clerk、NextAuth、OAuth 2.1、JWT会话强化和OWASP安全审计。",
@@ -2798,5 +2791,12 @@
     "en": "OpenAI Plugins",
     "from": "description",
     "at": "2026-12-25T08:50:01.045Z"
+  },
+  "Symbolia-Assurance/hybrid-cls-v2": {
+    "key": "4936c0faaa2a",
+    "zh": "高效的 KV 缓存和快速权重预填充，适用于编码和语言",
+    "en": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
+    "from": "description",
+    "at": "2026-12-25T10:05:27.012Z"
   }
 }
