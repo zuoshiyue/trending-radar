@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-23T21:43:54.149Z"
   },
-  "samuraicockatooslat/Lossless-Scaling-Desktop": {
-    "key": "caa855178e83",
-    "zh": "Lossless Scaling 是一款多功能应用程序，可无损地调整图像和视频大小，支持多种格式和算法，同时确保在各种平台上以任何分辨率保持清晰度。",
-    "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
-    "from": "description",
-    "at": "2026-12-21T12:23:43.729Z"
-  },
   "teresamelendez/kling-ai-video-luma-dream-machine-kit": {
     "key": "9768c3de51dd",
     "zh": "Kling Ai视频与Luma Dream Machine的制作代理技能工具包（Claude Code、Cursor、Codex、Windsurf）。",
@@ -2798,5 +2791,12 @@
     "en": "A code-first film studio written in Blood",
     "from": "description",
     "at": "2026-12-25T22:44:08.261Z"
+  },
+  "lymvista/DeskDive": {
+    "key": "6d83c0e66d13",
+    "zh": "OpenAI Skydive（<= 21 MiB）的原生 Rust 替代方案，适用于 Linux、macOS 和 Windows。<6 毫秒捕获、即时接管、零遥测、任何模型 + MCP。",
+    "en": "Native Rust alternative to OpenAI Skydive (<= 21 MiB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, any model + MCP.",
+    "from": "description",
+    "at": "2026-12-25T23:29:19.150Z"
   }
 }
