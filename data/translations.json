@@ -6,13 +6,6 @@
     "from": "description",
     "at": "2026-12-24T17:37:01.445Z"
   },
-  "lock2049/nextjs-app-router-kit": {
-    "key": "35842426a472",
-    "zh": "Next.js App Router、服务器组件和边缘中间件套件——为 Claude Code、Cursor、Codex 和 Windsurf 精选的代理技能。",
-    "en": "Next.js App Router, Server Components & Edge Middleware Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
-    "from": "description",
-    "at": "2026-12-21T10:09:35.494Z"
-  },
   "NVIDIA/garak": {
     "key": "4ddd5d9fa833",
     "zh": "LLM 漏洞扫描器",
@@ -2798,5 +2791,12 @@
     "en": "Proposed Rust-first Smart TV platform on Redox OS, with a separate Tizen compatibility/migration track. Research and architecture scaffold; not an installable OS.",
     "from": "description",
     "at": "2026-12-25T14:50:19.168Z"
+  },
+  "truezardfadilah/gta6-vodka-port": {
+    "key": "857d66e3940d",
+    "zh": "Vodka Launcher 是 Grand Theft Auto VI 的跨平台 PC 启动器和模组平台。它提供游戏安装和启动管理、具有依赖项解析、配置文件、版本控制、可恢复下载的模组管理器、插件 API 和主题化 ImGui UI。内置于 C++20/CMake。不隶属于 Rockstar Games。",
+    "en": "Vodka Launcher is a cross-platform PC launcher and modding platform for Grand Theft Auto VI. It provides game installation and launch management, a mod manager with dependency resolution, profiles, version control, resumable downloads, a plugin API, and a themeable ImGui UI. Built in C++20/CMake. Not affiliated with Rockstar Games.",
+    "from": "description",
+    "at": "2026-12-25T17:29:04.621Z"
   }
 }
