@@ -13,20 +13,6 @@
     "from": "description",
     "at": "2026-12-24T17:37:01.445Z"
   },
-  "HeroesLament/newmodem": {
-    "key": "0e97428b3d3a",
-    "zh": "适用于 ESP32-S3 的 Rust 5G NR 手机 (UE)，是 NoModem 的迭代版本",
-    "en": "Rust 5G NR phone (UE) for the ESP32-S3, an iteration on NoModem",
-    "from": "description",
-    "at": "2026-12-21T09:23:56.329Z"
-  },
-  "shiyu-coder/Kronos": {
-    "key": "08bb4813f10e",
-    "zh": "Kronos：金融市场语言的基础模型",
-    "en": "Kronos: A Foundation Model for the Language of Financial Markets",
-    "from": "description",
-    "at": "2026-12-21T09:38:46.746Z"
-  },
   "qybaihe/skyphone": {
     "key": "002e897734d9",
     "zh": "与您的 Android 手机交谈：一个二进制 Rust CLI，可通过 WebRTC 将您的手机屏幕流式传输到 ChatGPT 的 Skydive 实时计算机使用引擎，并实时执行语音或文本命令。",
@@ -2798,5 +2784,19 @@
     "en": "LokoSpace AI Desktop",
     "from": "native",
     "at": "2026-12-25T03:22:05.789Z"
+  },
+  "fursonek/smooth": {
+    "key": "3877184c7c32",
+    "zh": "一款用 Rust 编写的适用于 Windows 11 的任务栏、主面板、开始菜单和窗口切换器",
+    "en": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+    "from": "description",
+    "at": "2026-12-25T06:49:47.509Z"
+  },
+  "brocketdesign/cat-cursor": {
+    "key": "23c7c8d73bfb",
+    "zh": "您的Mac指针被一只动画猫（或狐狸、兔子）取代。打造您的专属风格。",
+    "en": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
+    "from": "description",
+    "at": "2026-12-25T06:49:50.220Z"
   }
 }
