@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-24T17:37:01.445Z"
   },
-  "codejunkie99/zerochrome": {
-    "key": "0f9b5308c069",
-    "zh": "Rattle 中的实验性零浏览器程序化视频引擎：337 KB ELF，150.65 fps 纯引擎（比 Remotion 快 30.6 倍），47.83 ms 1080p 静止帧，9.25 MiB RAM，502/502 AnTT 证明。",
-    "en": "Experimental zero-browser programmatic video engine in Rattle: 337 KB ELF, 150.65 fps pure engine (30.6x vs Remotion), 47.83 ms 1080p still, 9.25 MiB RAM, 502/502 AnTT proofs.",
-    "from": "description",
-    "at": "2026-12-21T07:53:36.542Z"
-  },
   "SaveRift/ViceExchange": {
     "key": "b5ae1a055af4",
     "zh": "一款面向PS5和Xbox X|S的免费浏览器版《GTA VI》剧情存档编辑器。探索各种应用程序，打造自己的应用程序，并在本地游乐场中试用。",
@@ -2798,5 +2791,12 @@
     "en": "The Ombrine web browser",
     "from": "description",
     "at": "2026-12-25T01:52:25.374Z"
+  },
+  "Abomination81/magic-scraper": {
+    "key": "257961f9be5b",
+    "zh": "一款适用于终端或 AI 助手的本地 Python 网络爬虫。从网站、API 和文档中提取 JSON 和 CSV，跟踪产品字段并恢复中断的采集。",
+    "en": "A local Python web scraper for your terminal or AI assistant. Extract JSON and CSV from websites, APIs and documents, trace product fields and resume interrupted collections.",
+    "from": "description",
+    "at": "2026-12-25T02:37:05.642Z"
   }
 }
