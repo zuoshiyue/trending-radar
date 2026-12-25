@@ -6,55 +6,6 @@
     "from": "description",
     "at": "2026-12-24T17:37:01.445Z"
   },
-  "rupert863/security-auth-kit": {
-    "key": "dbbb183aabef",
-    "zh": "应用程序安全和身份验证Agent技能，用于实现更好的身份验证、Clerk、NextAuth、OAuth 2.1、JWT会话强化和OWASP安全审计。",
-    "en": "Application security and authentication Agent Skills for Better Auth, Clerk, NextAuth, OAuth 2.1, JWT session hardening, and OWASP security audits.",
-    "from": "description",
-    "at": "2026-12-21T10:09:13.996Z"
-  },
-  "tmux833/stripe-webhooks-kit": {
-    "key": "2992aa35c37d",
-    "zh": "适用于 Stripe 订阅、幂等 Webhook 处理程序、重新发送事务性电子邮件、Slack 应用和 Telegram 机器人的 SaaS 集成代理技能。",
-    "en": "SaaS integration Agent Skills for Stripe subscriptions, idempotent webhook handlers, Resend transactional email, Slack apps, and Telegram bots.",
-    "from": "description",
-    "at": "2026-12-21T10:09:16.434Z"
-  },
-  "openidumber/tailwind-shadcn-kit": {
-    "key": "919fc8f88329",
-    "zh": "针对 Tailwind CSS v4、shadcn/ui 组件、Radix 原语、OKLCH 设计令牌和无障碍 UI 架构精心挑选的代理技能。",
-    "en": "Curated Agent Skills for Tailwind CSS v4, shadcn/ui components, Radix primitives, OKLCH design tokens, and accessible UI architecture.",
-    "from": "description",
-    "at": "2026-12-21T10:09:18.829Z"
-  },
-  "monorepo5595/expo-mobile-kit": {
-    "key": "f7690ac14072",
-    "zh": "适用于 React Native、Expo SDK 52+、Flutter、Dart、SwiftUI iOS 和 Jetpack Compose Android 的跨平台和原生移动端 Agent Skills。",
-    "en": "Cross-platform and native mobile Agent Skills for React Native, Expo SDK 52+, Flutter, Dart, SwiftUI iOS, and Jetpack Compose Android.",
-    "from": "description",
-    "at": "2026-12-21T10:09:21.195Z"
-  },
-  "lumen160/threejs-gamedev-kit": {
-    "key": "f164f92e1d70",
-    "zh": "3D 图形、创意编程和游戏开发代理技能，适用于 Three.js、React Three Fiber (R3F)、WebGL 着色器、GSAP、Unity、Unreal 和 Godot。",
-    "en": "3D graphics, creative coding, and game development Agent Skills for Three.js, React Three Fiber (R3F), WebGL shaders, GSAP, Unity, Unreal, and Godot.",
-    "from": "description",
-    "at": "2026-12-21T10:09:23.618Z"
-  },
-  "fluentbitswagger724/python-fastapi-kit": {
-    "key": "83587e0894f6",
-    "zh": "适用于 Python 3.12、FastAPI、Pydantic v2 验证、SQLAlchemy 2.0、pytest 和异步微服务的生产代理技能。",
-    "en": "Production Agent Skills for Python 3.12, FastAPI, Pydantic v2 validation, SQLAlchemy 2.0, pytest, and async microservices.",
-    "from": "description",
-    "at": "2026-12-21T10:09:25.997Z"
-  },
-  "nCerny611/docker-kubernetes-kit": {
-    "key": "1d22e7dd46b3",
-    "zh": "适用于多阶段 Dockerfile、Kubernetes 部署、Terraform、AWS 和 Cloudflare Workers 的云基础设施和 DevOps 代理技能。",
-    "en": "Cloud infrastructure and DevOps Agent Skills for multi-stage Dockerfiles, Kubernetes deployments, Terraform, AWS, and Cloudflare Workers.",
-    "from": "description",
-    "at": "2026-12-21T10:09:28.427Z"
-  },
   "hammerfen/supabase-postgres-kit": {
     "key": "50c34c67e600",
     "zh": "适用于 PostgreSQL、Supabase RLS 策略、Prisma v7、Drizzle ORM、Neon Serverless 和查询优化的数据库工程代理技能。",
@@ -1001,11 +952,11 @@
     "at": "2026-12-22T10:20:40.694Z"
   },
   "Jakubantalik/transitions.dev": {
-    "key": "92a75028eaa3",
-    "zh": "UI 动作代理，一个包含 43 多个精心制作的过渡的库，一项适合您的工作流程的技能。",
-    "en": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+    "key": "80440fb8c0eb",
+    "zh": "UI Motion Agent，一个包含 66 多种精心设计的转场效果的库，提供适合您工作流程的技能。",
+    "en": "UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.",
     "from": "description",
-    "at": "2026-12-22T10:20:41.391Z"
+    "at": "2026-12-25T10:20:26.568Z"
   },
   "vitejs/vite": {
     "key": "2578769bfc91",
@@ -2798,5 +2749,54 @@
     "en": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
     "from": "description",
     "at": "2026-12-25T10:05:27.012Z"
+  },
+  "Gamer92000/echo-dot-assist": {
+    "key": "0b2d470ce8f1",
+    "zh": "将 Amazon Echo（Echo Dot 3、Echo Dot 2、Echo 2）转变为本地 Home Assistant 语音卫星。保留 Amazon 的麦克风处理和唤醒词引擎，用一个小型 C 守护进程代替 Alexa，该守护进程使用 ESPHome 或 Wyoming。通过 Music Assistant、蓝牙音箱和代理实现多房间音乐，无需云端。",
+    "en": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+    "from": "description",
+    "at": "2026-12-25T10:20:11.203Z"
+  },
+  "armanlife/arman-vpn-client": {
+    "key": "6554d246901a",
+    "zh": "适用于 Android、Windows、macOS 和 Linux 的非官方 Firefox VPN 客户端。可与您的 Mozilla 账户配合使用。",
+    "en": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+    "from": "description",
+    "at": "2026-12-25T10:20:14.531Z"
+  },
+  "0x0funky/agent-sprite-forge": {
+    "key": "faa8902519e1",
+    "zh": "将请求转化为 2D 游戏美术的智能体技能：角色、动作、地图，现在还有您可以在浏览器中游玩的完整游戏。",
+    "en": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "from": "description",
+    "at": "2026-12-25T10:20:18.042Z"
+  },
+  "1jehuang/jcode": {
+    "key": "38e5ec747437",
+    "zh": "高性能编码代理工具集，使用 Rust 编写，专为繁重的多代理开发工作流而打造",
+    "en": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+    "from": "description",
+    "at": "2026-12-25T10:20:23.910Z"
+  },
+  "jesdga95/basalt": {
+    "key": "6b2f93be8107",
+    "zh": "针对 NVIDIA Blackwell 优化的本地推理引擎",
+    "en": "Local inference engine optimized for NVIDIA Blackwell",
+    "from": "description",
+    "at": "2026-12-25T10:20:29.248Z"
+  },
+  "unslothai/unsloth": {
+    "key": "005d4b770e86",
+    "zh": "在本地运行和训练 LLM 和扩散模型。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等。",
+    "en": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+    "from": "description",
+    "at": "2026-12-25T10:20:35.114Z"
+  },
+  "jundot/omlx": {
+    "key": "40c88c46ff99",
+    "zh": "适用于 Apple Silicon 的 LLM 推理服务器，具备连续批处理和 SSD 缓存功能——从 macOS 菜单栏进行管理",
+    "en": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+    "from": "description",
+    "at": "2026-12-25T10:20:37.574Z"
   }
 }
