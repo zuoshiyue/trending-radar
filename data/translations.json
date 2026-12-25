@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-24T17:37:01.445Z"
   },
-  "SaveRift/ViceExchange": {
-    "key": "b5ae1a055af4",
-    "zh": "一款面向PS5和Xbox X|S的免费浏览器版《GTA VI》剧情存档编辑器。探索各种应用程序，打造自己的应用程序，并在本地游乐场中试用。",
-    "en": "A free, browser-based GTA VI story save editor for PS5 and Xbox X|S. Explore the apps, build your own and try them in the local playground.",
-    "from": "description",
-    "at": "2026-12-21T08:38:50.164Z"
-  },
   "HeroesLament/newmodem": {
     "key": "0e97428b3d3a",
     "zh": "适用于 ESP32-S3 的 Rust 5G NR 手机 (UE)，是 NoModem 的迭代版本",
@@ -2798,5 +2791,12 @@
     "en": "A local Python web scraper for your terminal or AI assistant. Extract JSON and CSV from websites, APIs and documents, trace product fields and resume interrupted collections.",
     "from": "description",
     "at": "2026-12-25T02:37:05.642Z"
+  },
+  "xingrui7878-crypto/LokoSpace-AI-Desktop": {
+    "key": "5c561a096ca8",
+    "zh": "LokoSpace AI 桌面",
+    "en": "LokoSpace AI Desktop",
+    "from": "native",
+    "at": "2026-12-25T03:22:05.789Z"
   }
 }
