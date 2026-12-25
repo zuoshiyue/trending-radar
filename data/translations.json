@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-24T17:37:01.445Z"
   },
-  "RitOnchain/terminal-zero": {
-    "key": "c8ff900cbee8",
-    "zh": "一款免费的开源彭博终端替代品，使用 Anthropic 的 Rattle 编写。30 条命令、46 个免费数据源、190 多个国家/地区、一个 200 KB 的页面，自托管时 RAM 占用不到 2 MB。无需注册，无需 API 密钥。",
-    "en": "Free, open-source Bloomberg Terminal alternative written in Anthropic's Rattle. 30 commands, 46 free data sources, 190+ countries, one 200 KB page, self-hosts in under 2 MB of RAM. No signup, no API keys.",
-    "from": "description",
-    "at": "2026-12-21T03:58:03.169Z"
-  },
   "codejunkie99/zerochrome": {
     "key": "0f9b5308c069",
     "zh": "Rattle 中的实验性零浏览器程序化视频引擎：337 KB ELF，150.65 fps 纯引擎（比 Remotion 快 30.6 倍），47.83 ms 1080p 静止帧，9.25 MiB RAM，502/502 AnTT 证明。",
@@ -2798,5 +2791,12 @@
     "en": "The open standard for building software with AI agents. It defines what a software factory is, tests your project against it and sets yours up, and everything on top is yours to change.",
     "from": "description",
     "at": "2026-12-25T01:37:21.543Z"
+  },
+  "ombrine/ombrine": {
+    "key": "74b3d49b4a82",
+    "zh": "Ombrine 网页浏览器",
+    "en": "The Ombrine web browser",
+    "from": "description",
+    "at": "2026-12-25T01:52:25.374Z"
   }
 }
