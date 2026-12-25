@@ -6,13 +6,6 @@
     "from": "description",
     "at": "2026-12-24T17:37:01.445Z"
   },
-  "openai/plugins": {
-    "key": "0c52a3a12e65",
-    "zh": "OpenAI 插件",
-    "en": "OpenAI Plugins",
-    "from": "description",
-    "at": "2026-12-21T10:08:49.242Z"
-  },
   "scheduler410/react-nextjs-kit": {
     "key": "e9294dceee38",
     "zh": "适用于 React 19、Next.js 15 App Router、服务器操作和 Vercel 部署的生产代理技能（Claude Code、Cursor、Codex、Windsurf）。",
@@ -2798,5 +2791,12 @@
     "en": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
     "from": "description",
     "at": "2026-12-25T08:20:06.248Z"
+  },
+  "mattpocock/skills": {
+    "key": "1e3161ec0161",
+    "zh": "适合真正工程师的技能。直接来自我的.agents目录。",
+    "en": "Skills for Real Engineers. Straight from my .agents directory.",
+    "from": "description",
+    "at": "2026-12-25T08:35:12.759Z"
   }
 }
