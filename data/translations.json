@@ -6,61 +6,12 @@
     "from": "description",
     "at": "2026-12-24T17:37:01.445Z"
   },
-  "HuskerMinion/techo5": {
-    "key": "17a72e4a37a4",
-    "zh": "适用于 Echo Show 5（第 1 代和第 2 代）的开源固件：使用 Alpine Linux 取代 Android，不含 Alexa。一款本地 Home Assistant 语音卫星设备，配备自有触摸屏、设备唤醒词、SSH 和 A/B 无线更新。",
-    "en": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
-    "from": "description",
-    "at": "2026-12-21T10:23:54.128Z"
-  },
-  "deepseek-ai/3FS": {
-    "key": "15307a60e228",
-    "zh": "一款高性能分布式文件系统，旨在应对人工智能训练和推理工作负载的挑战。",
-    "en": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-    "from": "description",
-    "at": "2026-12-21T10:23:56.822Z"
-  },
   "horizon-rust/horizon": {
     "key": "99ae09384353",
     "zh": "用 Rust 重写的 Minecraft 26.4。",
     "en": "Minecraft 26.4 rewritten in Rust.",
     "from": "description",
     "at": "2026-12-23T21:43:54.149Z"
-  },
-  "VoltAgent/awesome-design-md": {
-    "key": "0e252c41a135",
-    "zh": "由热门品牌设计系统分析的 DESIGN.md 文件集合。将一个文件拖入您的项目，让编码代理生成匹配的 UI。",
-    "en": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-    "from": "description",
-    "at": "2026-12-21T10:24:06.302Z"
-  },
-  "cedar4520/sentry-error-monitoring-kit": {
-    "key": "40befd8c9ce7",
-    "zh": "Sentry 错误跟踪、源代码映射和事件分流工具包——为 Claude Code、Cursor、Codex 和 Windsurf 精选的 Agent 技能。",
-    "en": "Sentry Error Tracking, Source Maps & Incident Triage Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
-    "from": "description",
-    "at": "2026-12-21T10:24:18.560Z"
-  },
-  "sotamullins7189/github-turborepo-kit": {
-    "key": "e1f5fe6cdaf9",
-    "zh": "适用于 GitHub Actions CI/CD、Turborepo 远程缓存、Nx monorepo、OpenAPI 规范和技术文档的开发者工作流 Agent 技能。",
-    "en": "Developer workflow Agent Skills for GitHub Actions CI/CD, Turborepo remote caching, Nx monorepos, OpenAPI specs, and technical documentation.",
-    "from": "description",
-    "at": "2026-12-21T10:24:20.954Z"
-  },
-  "artifactprairie/r3f-drei-kit": {
-    "key": "88681dff2d52",
-    "zh": "React Three Fiber (R3F)、Drei Helpers 和 Physics Kit — 为 Claude Code、Cursor、Codex 和 Windsurf 精选的 Agent 技能。",
-    "en": "React Three Fiber (R3F), Drei Helpers & Physics Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
-    "from": "description",
-    "at": "2026-12-21T10:24:23.334Z"
-  },
-  "falconer1340/vector-search-rag-kit": {
-    "key": "0d03c15d563c",
-    "zh": "混合向量搜索、重新排序、pgvector 和 Qdrant 套件——为 Claude Code、Cursor、Codex 和 Windsurf 精选的代理技能。",
-    "en": "Hybrid Vector Search, Reranking, pgvector & Qdrant Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
-    "from": "description",
-    "at": "2026-12-21T10:24:25.734Z"
   },
   "sidecarthrift9294/flutter-riverpod-kit": {
     "key": "6db266f273d9",
@@ -2798,5 +2749,54 @@
     "en": "the LLM vulnerability scanner",
     "from": "description",
     "at": "2026-12-25T18:28:58.930Z"
+  },
+  "dyno-lang/dyno": {
+    "key": "ff6b0922a554",
+    "zh": "一种机器人编程语言。在电机转动之前发现危险的错误。",
+    "en": "A programming language for robots. Catches dangerous mistakes before a motor turns.",
+    "from": "description",
+    "at": "2026-12-25T19:29:16.308Z"
+  },
+  "atharvamali07/rust-fps-optimizer": {
+    "key": "7be5ded10103",
+    "zh": "适用于 Windows 10/11 上 Rust 的免费 FPS 优化器和微卡顿修复：自动调整 RAM 中的 gc.buffer 大小、应用 Raid Ready 和 Potato 预设、清理 Steam 启动选项和基准帧时间。一键恢复，无需帐户。",
+    "en": "Free FPS optimizer & micro-stutter fix for Rust on Windows 10/11: auto-sizes gc.buffer from RAM, applies Raid Ready & Potato presets, cleans Steam launch options, and benchmarks frame times. One-click restore, no account.",
+    "from": "description",
+    "at": "2026-12-25T19:29:16.705Z"
+  },
+  "serhatcangrbz/ChatGPT-Astra-MAX-PC": {
+    "key": "61451f1a7ddd",
+    "zh": "ChatGPT Astra 和更多型号免费本地。",
+    "en": "ChatGPT Astra and more models free local.",
+    "from": "description",
+    "at": "2026-12-25T19:29:17.142Z"
+  },
+  "godtamilgamingofficial-hash/GLM-local-abliterated": {
+    "key": "054b98b75924",
+    "zh": "GLM 完整模型和更多模型免费本地。",
+    "en": "GLM Full models and more models free local.",
+    "from": "description",
+    "at": "2026-12-25T19:29:17.662Z"
+  },
+  "gsmrobinhossain-crypto/GTA-V-modemenu-panel-2026-und": {
+    "key": "78d49d0a70b4",
+    "zh": "GTA V 菜单（Undet）。完整版。适用于在线和离线。",
+    "en": "GTA V Menu (Undet). Full version. For online and offline.",
+    "from": "description",
+    "at": "2026-12-25T19:29:17.921Z"
+  },
+  "tbyte3583-prog/Abliterated-AI-Jail-and-Uncens-2026": {
+    "key": "918cade5853f",
+    "zh": "Claude + GLM + Codex + Cursor(Abliterated) + OpenRouter(Abliterated) + Gemini + AWS AI。完全未经审查和越狱。",
+    "en": "Claude + GLM + Codex + Cursor(Abliterated) + OpenRouter(Abliterated) + Gemini + AWS AI. Full uncensored and jailbreak.",
+    "from": "description",
+    "at": "2026-12-25T19:29:18.184Z"
+  },
+  "kevindestian0-byte/AI-Voice-Assistant-Collection-2026": {
+    "key": "019600b6d0a1",
+    "zh": "艾语音助手。贾维斯、角质动漫女孩、动漫男孩、特朗普等。",
+    "en": "Ai Voice assistant. Jarvis, Horny anime girls, anime boys, Trump etc.",
+    "from": "description",
+    "at": "2026-12-25T19:29:18.448Z"
   }
 }
