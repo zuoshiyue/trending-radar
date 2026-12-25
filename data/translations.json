@@ -6,13 +6,6 @@
     "from": "description",
     "at": "2026-12-24T17:37:01.445Z"
   },
-  "mattpocock/skills": {
-    "key": "1e3161ec0161",
-    "zh": "适合真正工程师的技能。直接来自我的.agents目录。",
-    "en": "Skills for Real Engineers. Straight from my .agents directory.",
-    "from": "description",
-    "at": "2026-12-21T09:53:50.248Z"
-  },
   "openai/plugins": {
     "key": "0c52a3a12e65",
     "zh": "OpenAI 插件",
@@ -2798,5 +2791,12 @@
     "en": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
     "from": "description",
     "at": "2026-12-25T08:04:56.970Z"
+  },
+  "qybaihe/skyphone": {
+    "key": "002e897734d9",
+    "zh": "与您的安卓手机对话：一款单二进制 Rust CLI，通过 WebRTC 将您的手机屏幕流式传输到 ChatGPT 的 Skydive 实时计算机使用引擎，并实时执行语音或文本命令。",
+    "en": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+    "from": "description",
+    "at": "2026-12-25T08:20:06.248Z"
   }
 }
