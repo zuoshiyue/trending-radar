@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-23T21:43:54.149Z"
   },
-  "timeseriesreplica880/golang-concurrency-kit": {
-    "key": "2ad31f2fe1c3",
-    "zh": "Go 并发模式、gRPC 和高吞吐量服务套件——为 Claude Code、Cursor、Codex 和 Windsurf 精选的 Agent 技能。",
-    "en": "Go Concurrency Patterns, gRPC & High-Throughput Services Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
-    "from": "description",
-    "at": "2026-12-21T10:24:37.347Z"
-  },
   "dixongarrett680/viem-wagmi-web3-kit": {
     "key": "fb8012854ea4",
     "zh": "Viem、Wagmi v2、账户抽象和EVM dApp工具包——为Claude Code、Cursor、Codex和Windsurf精心策划的Agent技能。",
@@ -2798,5 +2791,12 @@
     "en": "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Stanford's OpenJarvis.",
     "from": "description",
     "at": "2026-12-25T20:14:22.487Z"
+  },
+  "Het-Bhavsar/loop0": {
+    "key": "c03df1601bbe",
+    "zh": "一款无屏幕的开放式腕带：脉搏灯、心电图、运动和皮肤温度，以及您的原始数据。板、外壳、固件和 SDK。",
+    "en": "An open wrist band with no screen: pulse light, ECG, motion and skin temperature, with your raw data. Boards, case, firmware and SDK.",
+    "from": "description",
+    "at": "2026-12-25T20:59:30.796Z"
   }
 }
