@@ -6,13 +6,6 @@
     "from": "description",
     "at": "2026-12-24T17:37:01.445Z"
   },
-  "hammerfen/supabase-postgres-kit": {
-    "key": "50c34c67e600",
-    "zh": "适用于 PostgreSQL、Supabase RLS 策略、Prisma v7、Drizzle ORM、Neon Serverless 和查询优化的数据库工程代理技能。",
-    "en": "Database engineering Agent Skills for PostgreSQL, Supabase RLS policies, Prisma v7, Drizzle ORM, Neon Serverless, and query optimization.",
-    "from": "description",
-    "at": "2026-12-21T10:09:30.710Z"
-  },
   "trailansible/rust-golang-kit": {
     "key": "b4519416adc9",
     "zh": "系统工程代理技能，适用于 Rust、Axum、Tokio 异步运行时、Tauri v2 桌面应用、WebAssembly 和 Go 微服务。",
@@ -2798,5 +2791,12 @@
     "en": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
     "from": "description",
     "at": "2026-12-25T10:20:37.574Z"
+  },
+  "eymenhuda/elnino-autoloader": {
+    "key": "b13b11bf43c5",
+    "zh": "适用于 PS5 14.00-14.42 的离线 ElNino WebKit 自动加载器安装程序",
+    "en": "Offline ElNino WebKit autoloader installer for PS5 14.00-14.42",
+    "from": "description",
+    "at": "2026-12-25T11:34:52.505Z"
   }
 }
