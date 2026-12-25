@@ -13,27 +13,6 @@
     "from": "description",
     "at": "2026-12-24T17:37:01.445Z"
   },
-  "darrylmacleod/ai-security-fundamentals": {
-    "key": "7c9ca33d7b08",
-    "zh": "一款用于保障、治理、风险管理和审计人工智能的独立离线学习和参考应用程序。",
-    "en": "A standalone, offline study and reference app for securing, governing, risk-managing and auditing AI.",
-    "from": "description",
-    "at": "2026-12-21T02:57:57.553Z"
-  },
-  "cicinauramaya/NemesIIS-Mitigation": {
-    "key": "7c7ea9282f73",
-    "zh": "用于保护 Microsoft IIS 和 ASP.NET 服务器免受 NemesIIS (CVE-2026-142748) RCE 漏洞影响的自动化缓解、加固和修复工具。",
-    "en": "Automated mitigation, hardening, and remediation tool to protect Microsoft IIS and ASP.NET servers against the NemesIIS (CVE-2026-142748) RCE vulnerability.",
-    "from": "description",
-    "at": "2026-12-21T03:27:58.027Z"
-  },
-  "GuangYiDing/OPPO-Pad-Mini-macOS-Release": {
-    "key": "3076689fff05",
-    "zh": "OPPO Pad Mini（OPD2515，8.8 英寸 2.5K 144Hz OLED）上的原生 macOS 27.3，具有 iPadOS 级别的触摸用户体验、引导图像和双系统引导指南",
-    "en": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
-    "from": "description",
-    "at": "2026-12-21T03:43:00.835Z"
-  },
   "miolini/iron5g": {
     "key": "cc6494763e2f",
     "zh": "Iron5G — Rust 5G NR UE、gNodeB 和核心模拟，支持 no_std + alloc",
@@ -2798,5 +2777,26 @@
     "en": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
     "from": "description",
     "at": "2026-12-25T00:22:00.706Z"
+  },
+  "anthropics/skills": {
+    "key": "55b993d22419",
+    "zh": "客服代表技能的公共存储库",
+    "en": "Public repository for Agent Skills",
+    "from": "description",
+    "at": "2026-12-25T00:36:59.410Z"
+  },
+  "cursor/plugins": {
+    "key": "87cbe2567bbc",
+    "zh": "Cursor 插件规范和官方插件",
+    "en": "Cursor plugin specification and official plugins",
+    "from": "description",
+    "at": "2026-12-25T00:37:09.212Z"
+  },
+  "obra/superpowers": {
+    "key": "aa98c139b597",
+    "zh": "一个行之有效的代理技能框架和软件开发方法。",
+    "en": "An agentic skills framework & software development methodology that works.",
+    "from": "description",
+    "at": "2026-12-25T00:37:22.563Z"
   }
 }
