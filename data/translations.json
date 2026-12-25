@@ -13,69 +13,6 @@
     "from": "description",
     "at": "2026-12-23T21:43:54.149Z"
   },
-  "quail8286/postgres-rls-kit": {
-    "key": "bc2d37c41a9f",
-    "zh": "PostgreSQL 性能、行级安全和索引工具包——为 Claude Code、Cursor、Codex 和 Windsurf 精选的 Agent 技能。",
-    "en": "PostgreSQL Performance, Row-Level Security & Indexing Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
-    "from": "description",
-    "at": "2026-12-21T10:39:14.661Z"
-  },
-  "memoize783/nestjs-microservices-kit": {
-    "key": "fd1cefb7a95e",
-    "zh": "NestJS 企业架构、DI 和微服务套件 — 为 Claude Code、Cursor、Codex 和 Windsurf 精选的 Agent 技能。",
-    "en": "NestJS Enterprise Architecture, DI & Microservices Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
-    "from": "description",
-    "at": "2026-12-21T10:39:17.314Z"
-  },
-  "rolandglass79/threejs-shaders-kit": {
-    "key": "f90465393bc3",
-    "zh": "Three.js WebGL 着色器、后处理和 3D 场景套件 — 为 Claude Code、Cursor、Codex 和 Windsurf 策划的代理技能。",
-    "en": "Three.js WebGL Shaders, Postprocessing & 3D Scenes Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
-    "from": "description",
-    "at": "2026-12-21T11:38:36.871Z"
-  },
-  "sPennington55/better-auth-oauth-kit": {
-    "key": "61cfb0a5e18d",
-    "zh": "Better Auth、OAuth 2.1、密码和会话安全套件 — 为 Claude Code、Cursor、Codex 和 Windsurf 策划的代理技能。",
-    "en": "Better Auth, OAuth 2.1, Passkeys & Session Security Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
-    "from": "description",
-    "at": "2026-12-21T11:38:37.249Z"
-  },
-  "envoy326/resend-transactional-kit": {
-    "key": "113396bbe874",
-    "zh": "重新发送电子邮件、React 电子邮件模板和交付套件 — 为 Claude Code、Cursor、Codex 和 Windsurf 策划的代理技能。",
-    "en": "Resend Email, React Email Templates & Deliverability Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
-    "from": "description",
-    "at": "2026-12-21T11:38:38.040Z"
-  },
-  "jordan4391/supabase-edge-kit": {
-    "key": "d833325e5a4a",
-    "zh": "Supabase Auth、存储、实时和边缘功能套件 — 为 Claude Code、Cursor、Codex 和 Windsurf 策划的代理技能。",
-    "en": "Supabase Auth, Storage, Realtime & Edge Functions Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
-    "from": "description",
-    "at": "2026-12-21T11:38:38.625Z"
-  },
-  "vendoredverdigris/solidity-foundry-kit": {
-    "key": "9ab099e47762",
-    "zh": "Web3 和智能合约工程 Solidity 代理技能、Foundry 模糊测试、Viem/Wagmi dApps、Solana Anchor 程序和 DeFi 安全。",
-    "en": "Web3 and smart contract engineering Agent Skills for Solidity, Foundry fuzz testing, Viem/Wagmi dApps, Solana Anchor programs, and DeFi security.",
-    "from": "description",
-    "at": "2026-12-21T11:38:39.615Z"
-  },
-  "frederick659/code-review-debugging-kit": {
-    "key": "f073413d02e0",
-    "zh": "系统调试、根本原因分析和代码审查套件 - 针对 Claude Code、Cursor、Codex 和 Windsurf 的精选代理技能。",
-    "en": "Systematic Debugging, Root-Cause Analysis & Code Review Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
-    "from": "description",
-    "at": "2026-12-21T11:38:40.798Z"
-  },
-  "doorlessai/explainer-video": {
-    "key": "b23949e66f94",
-    "zh": "用纯 Three.js 和 Canvas 代码重新创建 100 多个病毒式 YouTube 3D 和动画频道（Vox、Kurzgesagt、Fern、3Blue1Brown 等）的视觉风格 — 0 美元 AI 视频成本。Claude Code、Codex、Antigravity 和 Cursor 的技能。",
-    "en": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
-    "from": "description",
-    "at": "2026-12-21T11:38:42.047Z"
-  },
   "AnthonyHester1488/shopify-commerce-kit": {
     "key": "129bf46f0f3b",
     "zh": "Shopify Hydrogen、Storefront GraphQL API 和结账扩展套件 — 针对 Claude Code、Cursor、Codex 和 Windsurf 精心策划的代理技能。",
@@ -2798,5 +2735,68 @@
     "en": "Fox It Editor Rajaron edits PDF text with reflow and OCRs scans.",
     "from": "description",
     "at": "2026-12-25T22:00:03.891Z"
+  },
+  "Enzoboq/mathcad-prime": {
+    "key": "c822d984b8b2",
+    "zh": "在可追溯的 Mathcad Prime 工作表中结合实时计算、单位、绘图和文本",
+    "en": "Combine live calculations, units, plots, and text in traceable Mathcad Prime worksheets",
+    "from": "description",
+    "at": "2026-12-25T22:14:42.093Z"
+  },
+  "montalesdennis877-cmd/wonder-share-full": {
+    "key": "5535701a0653",
+    "zh": "使用 Wondershare Full 编辑 PDF 文本、图像和布局，同时保留周围内容。",
+    "en": "Edit PDF text, images, and layouts while preserving surrounding content in Wonder Share Full.",
+    "from": "description",
+    "at": "2026-12-25T22:14:44.747Z"
+  },
+  "josuepastran080-ux/directory-opus-full": {
+    "key": "7315fce7731a",
+    "zh": "Directory Opus Full 可比较文件夹、排队复制文件和预览批量重命名。",
+    "en": "Directory Opus Full compares folders, queues copies, and previews batch renames.",
+    "from": "description",
+    "at": "2026-12-25T22:14:47.279Z"
+  },
+  "oluwaphonez/filmora": {
+    "key": "ae2f1f1255ab",
+    "zh": "在 Filmora 中调整关键帧和速度曲线，以改变运动和节奏。",
+    "en": "Adjust keyframes and speed curves to change motion and pacing in Filmora.",
+    "from": "description",
+    "at": "2026-12-25T22:14:49.488Z"
+  },
+  "essamalaa5500-hue/aida64-extreme": {
+    "key": "bed272d9059c",
+    "zh": "在可定制的 SensorPanel 表盘中监测温度、风扇转速和功耗。",
+    "en": "Monitor temperatures, fan speeds, and power draw in customizable SensorPanel gauges.",
+    "from": "description",
+    "at": "2026-12-25T22:14:51.754Z"
+  },
+  "marcoelinsaclemente-cyber/total-commander-x64-custom": {
+    "key": "becbfe7161e3",
+    "zh": "Total Commander X64 Custom 在双窗格中比较文件夹，并批量重命名文件。",
+    "en": "Total Commander X64 Custom compares folders in dual panes and batch-renames files.",
+    "from": "description",
+    "at": "2026-12-25T22:14:54.028Z"
+  },
+  "janezek1234/nicelabel-cedelen": {
+    "key": "6075abc6f4b4",
+    "zh": "Nicelabel Cedelen设计带有条形码和数据库字段的标签，并预览打印输出。",
+    "en": "Nicelabel Cedelen designs labels with barcodes and database fields, previewing print output.",
+    "from": "description",
+    "at": "2026-12-25T22:14:56.308Z"
+  },
+  "abiboss/fabfilter-saturn-2": {
+    "key": "24d62247bdcf",
+    "zh": "FabFilter Saturn 2 将音频分割成六个频段，以便对每个频段进行失真和饱和处理。",
+    "en": "FabFilter Saturn 2 splits audio into six bands for per-band distortion and saturation.",
+    "from": "description",
+    "at": "2026-12-25T22:14:58.620Z"
+  },
+  "DietrichGebert/ponytail": {
+    "key": "bfe92bdbc2b5",
+    "zh": "让您的 AI 代理像房间里最懒的高级开发人员一样思考。最好的代码是您从未写过的代码。",
+    "en": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+    "from": "description",
+    "at": "2026-12-25T22:15:01.712Z"
   }
 }

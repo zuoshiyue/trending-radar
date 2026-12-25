@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T21:59:28.397Z",
+  "generatedAt": "2026-12-25T22:14:20.836Z",
   "source": "https://github.com/trending",
   "windows": {
     "daily": [
@@ -11,7 +11,7 @@
         "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 17920,
+        "stars": 17931,
         "forks": 2547,
         "periodStars": 1026,
         "topics": [
@@ -47,7 +47,7 @@
         "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
         "language": "Dart",
         "languageColor": "#00B4AB",
-        "stars": 77509,
+        "stars": 77518,
         "forks": 3219,
         "periodStars": 2386,
         "topics": [
@@ -85,8 +85,8 @@
         "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "stars": 10122,
-        "forks": 632,
+        "stars": 10129,
+        "forks": 633,
         "periodStars": 882,
         "topics": [],
         "license": "Apache-2.0",
@@ -111,7 +111,7 @@
         "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
         "language": "Go",
         "languageColor": "#00ADD8",
-        "stars": 61238,
+        "stars": 61240,
         "forks": 4736,
         "periodStars": 455,
         "topics": [
@@ -144,7 +144,7 @@
         "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 30279,
+        "stars": 30280,
         "forks": 6844,
         "periodStars": 95,
         "topics": [
@@ -191,7 +191,7 @@
         "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 171645,
+        "stars": 171650,
         "forks": 17857,
         "periodStars": 1963,
         "topics": [
@@ -219,9 +219,9 @@
         "homepage": "https://www.uupm.cc/",
         "defaultBranch": "main",
         "avatarUrl": "https://avatars.githubusercontent.com/u/246974152?v=4",
-        "openIssues": 184,
+        "openIssues": 183,
         "watchers": 631,
-        "pushedAt": "2026-12-25T19:09:32Z",
+        "pushedAt": "2026-12-25T22:10:09Z",
         "createdAt": "2025-11-30T11:36:31Z",
         "htmlUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
         "readme": "# [UI UX Pro Max](https://uupm.cc)\n\n<p align=\"center\">\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.az.md\">🇦🇿 Azərbaycanca</a> |\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.ar.md\">🇸🇦 العربية</a> |\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.id.md\">🇮🇩 Bahasa Indonesia</a> |\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.ja.md\">🇯🇵 日本語</a> |\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.ko.md\">🇰🇷 한국어</a> |\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.vi.md\">🇻🇳 Tiếng Việt</a> |\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.zh.md\">🇨🇳 简体中文</a> |\n  <a href=\"README.zh-Hant.md\">🇭🇰 繁體中文</a> |\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.md\">🇺🇸 English</a> |\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.uk.md\">🇺🇦 Українська</a> |\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.fr.md\">🇫🇷 Français</a> |\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.fa.md\">🇮🇷 فارسی</a> |\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.tr.md\">🇹🇷 Türkçe</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/releases\"><img src=\"https://img.shields.io/github/v/release/nextlevelbuilder/ui-ux-pro-max-skill?style=for-the-badge&color=blue\" alt=\"GitHub Release\"></a>\n  <img src=\"https://img.shields.io/badge/reasoning_rules-194-green?style=for-the-badge\" alt=\"194 Reasoning Rules\">\n  <img src=\"https://img.shields.io/badge/UI_styles-80_searchable-purple?style=for-the-badge\" alt=\"80 searchable UI styles\">\n  <img src=\"https://img.shields.io/badge/python-3.x-yellow?style=for-the-badge&logo=python&logoColor=white\" alt=\"Python 3.x\">\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/LICENSE\"><img src=\"https://img.shields.io/github/license/nextlevelbuilder/ui-ux-pro-max-skill?style=for-the-badge&color=green\" alt=\"License\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://www.npmjs.com/package/ui-ux-pro-max-cli\"><img src=\"https://img.shields.io/npm/v/ui-ux-pro-max-cli?style=flat-square&logo=npm&label=CLI\" alt=\"npm\"></a>\n  <a href=\"https://www.npmjs.com/package/ui-ux-pro-max-cli\"><img src=\"https://img.shields.io/npm/dm/ui-ux-pro-max-cli?style=flat-square&label=downloads\" alt=\"npm downloads\"></a>\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/stargazers\"><img src=\"https://img.shields.io/github/stars/nextlevelbuilder/ui-ux-pro-max-skill?style=flat-square&logo=github\" alt=\"GitHub stars\"></a>",
@@ -237,7 +237,7 @@
         "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 11393,
+        "stars": 11403,
         "forks": 1061,
         "periodStars": 1522,
         "topics": [],
@@ -247,7 +247,7 @@
         "avatarUrl": "https://avatars.githubusercontent.com/u/92564081?v=4",
         "openIssues": 13,
         "watchers": 39,
-        "pushedAt": "2026-12-25T21:58:19Z",
+        "pushedAt": "2026-12-25T22:12:47Z",
         "createdAt": "2025-12-23T14:04:45Z",
         "htmlUrl": "https://github.com/kalil0321/reverse-api-engineer",
         "readme": "<div align=\"center\">\n  <img src=\"https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/assets/reverse-api-banner.png\" alt=\"Reverse API Engineer Banner\">\n  <br><br>\n  <a href=\"https://pypi.org/project/reverse-api-engineer/\"><img src=\"https://img.shields.io/pypi/v/reverse-api-engineer?style=flat&color=e50d75&labelColor=1f1f1f\" alt=\"PyPI\"></a>\n  <a href=\"https://www.python.org/downloads/\"><img src=\"https://img.shields.io/badge/python-3.11+-e50d75?style=flat&labelColor=1f1f1f\" alt=\"Python\"></a>\n  <a href=\"https://opensource.org/licenses/MIT\"><img src=\"https://img.shields.io/badge/license-MIT-e50d75?style=flat&labelColor=1f1f1f\" alt=\"License\"></a>\n  <br>\n\n[![Greptile: The War on Bugs](https://www.greptile.com/badge.svg)](https://www.greptile.com/?utm_source=oss_badge&utm_medium=readme&utm_campaign=greptile_for_open_source)\n\n</div>\n\n# Reverse API Engineer\n\n> **Turn websites into APIs.** Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses.\n\n<p align=\"center\">\n  <img src=\"https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/assets/rae-agent-steam.gif\" alt=\"Agent mode turning Steam's charts page into an API client\">\n  <br>\n  <em>Agent mode</em>\n</p>\n\n---\n\n## How it works\n\n1. You give it a website and a goal (\"fetch all Apple jobs\").\n2. A browser visits the site, either driven by you or by an AI agent.\n3. Network traffic is captured to a HAR file.\n4. Your configured model reads the traffic and writes a working API client in Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C, or PowerShell.\n\nNo more manually opening DevTools, copying cURL commands, and gluing together a client.\n\n## RAE Desktop preview\n\nWatch RAE Desktop turn an Airbnb search into a Python client that returns 18 New York City stays with prices and ratings.\n\n[![RAE Desktop recording an Airbnb search and running the generated Python client](assets/rae-desktop-demo.gif)](https://reverseapi.dev/demo/desktop-dark.mp4)\n\n[Watch the full-resolution demo (46 seconds, 4.8 MB)](https://reverseapi.dev/demo/desktop-dark.mp4)\n\n## Install\n\n```bash\nuv tool install reverse-api-engineer   # or: pip install reverse-api-engineer\n```\n\nThe secured cryptography dependency no longer supports Intel macOS or 32-bit Windows. Use Linux (including on Intel hardware), Apple Silicon macOS, or 64-bit Windows. Installing on the retired platforms may attempt an unsupported source build requiring Rust and OpenSSL development tools; this is not a supported installation path. Do not downgrade cryptography to restore old wheels. See the [upstream platform changes](https://cryptography.io/en/latest/changelog/#v49-0-0).\n\nAgent mode (the default) captures through Node.js browser tooling: browser MCP\nservers (Playwright or Chrome DevTools), which rae installs once per pinned version\nunder `~/.reverse-api/node`, or the Vercel `agent-browser` CLI. It needs no extra",
@@ -263,7 +263,7 @@
         "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
         "language": "C",
         "languageColor": "#555555",
-        "stars": 3715,
+        "stars": 3721,
         "forks": 339,
         "periodStars": 293,
         "topics": [
@@ -297,7 +297,7 @@
         "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 9633,
+        "stars": 9635,
         "forks": 466,
         "periodStars": 55,
         "topics": [
@@ -317,7 +317,7 @@
         "avatarUrl": "https://avatars.githubusercontent.com/u/268149062?v=4",
         "openIssues": 115,
         "watchers": 15,
-        "pushedAt": "2026-12-25T21:52:52Z",
+        "pushedAt": "2026-12-25T22:07:12Z",
         "createdAt": "2026-08-13T12:49:31Z",
         "htmlUrl": "https://github.com/ccch1mneyyy/dsh-TUI",
         "readme": "<p align=\"center\">\n  <strong>English</strong> · <a href=\"README_ZH.md\">简体中文</a> · <a href=\"docs/README.md\">Docs</a> · <a href=\"https://github.com/ccch1mneyyy/dsh-TUI/releases\">Releases</a>\n</p>\n\n<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/assets/readme/hero-en-dark.webp\">\n    <img src=\"docs/assets/readme/hero-en-light.webp\" alt=\"dsh-TUI: A craft terminal UI for DeepSeek Harness\" width=\"100%\">\n  </picture>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://www.npmjs.com/package/@deepseek-harness-tui/dsh-tui\"><img alt=\"npm\" src=\"https://img.shields.io/npm/v/@deepseek-harness-tui/dsh-tui?style=flat-square&color=4b6fff&labelColor=263146\"></a>\n  <a href=\"https://github.com/ccch1mneyyy/dsh-TUI/actions/workflows/ci.yml\"><img alt=\"CI\" src=\"https://github.com/ccch1mneyyy/dsh-TUI/actions/workflows/ci.yml/badge.svg\"></a>\n  <a href=\"LICENSE\"><img alt=\"MIT License\" src=\"https://img.shields.io/badge/license-MIT-4b6fff?style=flat-square&labelColor=263146\"></a>\n  <a href=\"https://github.com/ccch1mneyyy/dsh-TUI/stargazers\"><img alt=\"GitHub stars\" src=\"https://img.shields.io/github/stars/ccch1mneyyy/dsh-TUI?style=flat-square&color=4b6fff&labelColor=263146\"></a>\n  <a href=\"https://www.npmjs.com/package/@deepseek-harness-tui/dsh-tui\"><img alt=\"npm downloads\" src=\"https://img.shields.io/npm/dm/@deepseek-harness-tui/dsh-tui?style=flat-square&color=4b6fff&labelColor=263146\"></a>\n</p>\n\n## Quick Start\n\n- **Windows one-click installer (x64)**: download `dsh-tui-setup-win-x64.exe` from [Releases](https://github.com/ccch1mneyyy/dsh-TUI/releases) — per-user, no admin, fully offline, with Node and DSH bundled.\n- **CLI install** (Node `^24.22.3 || >=26.13.1` for current DSH, pnpm ≥10):\n\n```sh\nnpm install -g @deepseek-ai/dsh @deepseek-harness-tui/dsh-tui\ndsh-tui   # or short alias: dst\n```\n\nSign in via `/auth` or `/provider` (or set `DEEPSEEK_API_KEY`), and run `/update` anytime for a one-shot aligned upgrade. Full setup and troubleshooting: [Getting started](docs/getting-started.en.md).\n\n> **Windows security note**: the default Windows profile runs with `danger-full-access` and `never` approval. Tighten it before launching near sensitive credentials or untrusted repos — see [Permissions and security boundary](docs/architecture.en.md#permissions-and-security-boundary).\n\n<br>\n\n<h3 align=\"center\">Split Workspace, Side-by-Side Diffs &amp; Agent Teams</h3>\n\n<p align=\"center\">Streaming thinking, split diff cards, a resizable <code>Ctrl+B</code> side panel (9 built-in panels, plus a task timeline with the DSH timeline plugin), clickable timeline rail, segmented context bar, and live TPS gauge — rendered natively in your terminal.</p>\n\n<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/assets/readme/f-workspace-en-dark.webp\">",
@@ -333,7 +333,7 @@
         "description": "A secure Python sandbox, written in Rust, for code written by AI.",
         "language": "Rust",
         "languageColor": "#dea584",
-        "stars": 10183,
+        "stars": 10186,
         "forks": 602,
         "periodStars": 281,
         "topics": [
@@ -364,7 +364,7 @@
         "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
         "language": "Go",
         "languageColor": "#00ADD8",
-        "stars": 2445,
+        "stars": 2453,
         "forks": 153,
         "periodStars": 396,
         "topics": [
@@ -399,8 +399,8 @@
         "description": "The Open Standard for Generative UI",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 25906,
-        "forks": 1707,
+        "stars": 25915,
+        "forks": 1703,
         "periodStars": 301,
         "topics": [
           "ag-ui",
@@ -436,8 +436,8 @@
         "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 66027,
-        "forks": 14416,
+        "stars": 66031,
+        "forks": 14417,
         "periodStars": 267,
         "topics": [
           "ai-gateway",
@@ -463,7 +463,7 @@
         "avatarUrl": "https://avatars.githubusercontent.com/u/121462774?v=4",
         "openIssues": 6485,
         "watchers": 246,
-        "pushedAt": "2026-12-25T21:43:20Z",
+        "pushedAt": "2026-12-25T22:02:39Z",
         "createdAt": "2023-07-27T00:09:52Z",
         "htmlUrl": "https://github.com/BerriAI/litellm",
         "readme": "<h1 align=\"center\">\n        🚅 LiteLLM\n    </h1>\n    <p align=\"center\">\n        <p align=\"center\">LiteLLM AI Gateway\n        </p>\n        <p align=\"center\">Open Source AI Gateway for 100+ LLMs. Self-hosted. Enterprise-ready. Call any LLM in OpenAI format.</p>\n        <p align=\"center\">\n        <a href=\"https://render.com/deploy?repo=https://github.com/BerriAI/litellm&amp;blueprintPath=litellm/deploy/render/render.yaml\" target=\"_blank\" rel=\"nofollow\"><img src=\"https://render.com/images/deploy-to-render-button.svg\" alt=\"Deploy to Render\" height=\"40\"></a>\n        <a href=\"https://railway.com/deploy/RhvhdC?referralCode=7mRv9K&utm_medium=integration&utm_source=template&utm_campaign=generic\"><img src=\"https://railway.com/button.svg\" alt=\"Deploy on Railway\" height=\"40\"></a>\n        <a href=\"https://console.aws.amazon.com/cloudshell/home\" target=\"_blank\" rel=\"nofollow\"><img src=\"./.github/deploy-on-aws.png\" alt=\"Deploy on AWS\" height=\"40\"></a>\n        <a href=\"https://ssh.cloud.google.com/cloudshell/editor?cloudshell_git_repo=https%3A%2F%2Fgithub.com%2FBerriAI%2Fterraform-google-litellm&cloudshell_git_branch=v1.105.0&cloudshell_workspace=examples%2Fdefault&cloudshell_tutorial=TUTORIAL.md&cloudshell_image=gcr.io/ds-artifacts-cloudshell/deploystack_custom_image&shellonly=true\" target=\"_blank\" rel=\"nofollow\"><img src=\"./.github/deploy-on-gcp.png\" alt=\"Deploy on GCP\" height=\"40\"></a>\n        </p>\n    </p>\n<h4 align=\"center\"><a href=\"https://docs.litellm.ai/docs/simple_proxy\" target=\"_blank\">LiteLLM Proxy Server (AI Gateway)</a> | <a href=\"https://docs.litellm.ai/docs/enterprise#hosted-litellm-proxy\" target=\"_blank\"> Hosted Proxy</a> | <a href=\"https://litellm.ai/enterprise\"target=\"_blank\">Enterprise Tier</a> | <a href=\"https://www.litellm.ai/ai-gateway\" target=\"_blank\">Website</a></h4>\n<h4 align=\"center\">\n    <a href=\"https://pypi.org/project/litellm/\" target=\"_blank\">\n        <img src=\"https://img.shields.io/pypi/v/litellm.svg\" alt=\"PyPI Version\">\n    </a>\n    <a href=\"https://github.com/BerriAI/litellm\" target=\"_blank\">\n        <img src=\"https://img.shields.io/github/stars/BerriAI/litellm.svg?style=social\" alt=\"GitHub Stars\">\n    </a>\n    <a href=\"https://www.ycombinator.com/companies/berriai\">\n        <img src=\"https://img.shields.io/badge/Y%20Combinator-W23-orange?style=flat-square\" alt=\"Y Combinator W23\">\n    </a>\n    <a href=\"https://wa.link/huol9n\">\n        <img src=\"https://img.shields.io/static/v1?label=Chat%20on&message=WhatsApp&color=success&logo=WhatsApp&style=flat-square\" alt=\"Whatsapp\">\n    </a>\n    <a href=\"https://discord.gg/wuPM9dRgDw\">\n        <img src=\"https://img.shields.io/static/v1?label=Chat%20on&message=Discord&color=blue&logo=Discord&style=flat-square\" alt=\"Discord\">\n    </a>\n    <a href=\"https://www.litellm.ai/support\">\n        <img src=\"https://img.shields.io/static/v1?label=Chat%20on&message=Slack&color=black&logo=Slack&style=flat-square\" alt=\"Slack\">\n    </a>\n    <a href=\"https://x.com/LiteLLM\">",
@@ -479,7 +479,7 @@
         "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 7361,
+        "stars": 7366,
         "forks": 729,
         "periodStars": 127,
         "topics": [
@@ -515,8 +515,8 @@
         "description": "The best way to control Claude Code, Codex and more from any computer or phone",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 112143,
-        "forks": 18481,
+        "stars": 112153,
+        "forks": 18483,
         "periodStars": 1283,
         "topics": [
           "agent-orchestration",
@@ -532,9 +532,9 @@
         "homepage": "https://t3.codes",
         "defaultBranch": "main",
         "avatarUrl": "https://avatars.githubusercontent.com/u/89191727?v=4",
-        "openIssues": 2780,
+        "openIssues": 2788,
         "watchers": 161,
-        "pushedAt": "2026-12-25T21:58:09Z",
+        "pushedAt": "2026-12-25T22:13:34Z",
         "createdAt": "2026-02-08T23:46:22Z",
         "htmlUrl": "https://github.com/pingdotgg/t3code",
         "readme": "<p align=\"center\">\n  <a href=\"https://t3.codes\">\n    <img src=\"./assets/prod/t3-black-web-icon-192x192.png\" width=\"80\" height=\"80\" alt=\"T3 Code logo\" />\n  </a>\n</p>\n\n<h1 align=\"center\">T3 Code</h1>\n\n<p align=\"center\">The open-source control plane for coding agents.</p>\n\n<p align=\"center\">\n  <a href=\"https://t3.codes/download\"><strong>Download</strong></a> ·\n  <a href=\"https://apps.apple.com/us/app/t3-code-remote-claude-more/id6787819824\">iOS</a> ·\n  <a href=\"https://play.google.com/store/apps/details?id=com.t3tools.t3code\">Android</a> ·\n  <a href=\"https://app.t3.codes\">Web</a> ·\n  <a href=\"./docs/README.md\">Docs</a> ·\n  <a href=\"https://discord.gg/jn4EGJjrvv\">Discord</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://t3.codes\">\n    <img src=\"./.github/readme/hero.webp\" width=\"100%\" alt=\"T3 Code on desktop with a finished Claude thread, next to the phone app asking to approve a command from Codex\" />\n  </a>\n</p>\n\nT3 Code runs the coding agents on your machine and gives them one fast interface. Start a thread at your desk, then approve the next step from your phone.\n\nIt works with Claude Code, Codex, OpenCode, Grok Build, Antigravity, Kiro, Pi, Muse Code, fx, GitHub Copilot, and any [ACP](./docs/user/providers-acp.md) agent. If an agent is set up on your computer, T3 Code can control it.\n\n## What you get\n\n- **Your subscriptions.** T3 Code does not resell tokens. It drives the agents you are already signed in to.\n- **Every agent in one place.** Change models in the middle of a thread. Let Claude hand a task to Codex.\n- **Desktop, web, and phone.** One server, and every client shows the same threads. There are apps for iOS and Android.\n- **Remote ready.** Run agents on any machine. Connect over your local network, Tailscale, or [T3 Connect](./docs/user/remote-access.md).\n- **Git built in.** Each thread can work in its own worktree. Review the diff, then commit, push, and open a pull request with one button.\n- **Fast.** Performance is a feature here. We measure it, and we treat a dropped frame as a bug.\n- **Open.** Source code is MIT licensed. If you don't like something, fork it under your own branding (see [Trademarks and forks](#trademarks-and-forks)).\n\n## Install\n\n### Desktop app\n\n[Download T3 Code](https://t3.codes/download) for macOS, Windows, or Linux. You can also use a package manager:\n\n| Platform       | Command                                                              |\n| -------------- | -------------------------------------------------------------------- |\n| macOS          | `brew install --cask t3-code`                                        |\n| Windows        | `winget install T3Tools.T3Code` or `scoop install extras/t3code`     |\n| Arch Linux     | `yay -S t3code-bin`                                                  |\n| Nix            | `nix profile add github:NixOS/nixpkgs/nixos-unstable#t3code`         |\n| Debian, Ubuntu | `.deb` from [Releases](https://github.com/pingdotgg/t3code/releases) |\n",
@@ -552,7 +552,7 @@
         "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 12854,
+        "stars": 12859,
         "forks": 799,
         "periodStars": 9476,
         "topics": [
@@ -617,7 +617,7 @@
         "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 11393,
+        "stars": 11403,
         "forks": 1061,
         "periodStars": 1522,
         "topics": [],
@@ -627,7 +627,7 @@
         "avatarUrl": "https://avatars.githubusercontent.com/u/92564081?v=4",
         "openIssues": 13,
         "watchers": 39,
-        "pushedAt": "2026-12-25T21:58:19Z",
+        "pushedAt": "2026-12-25T22:12:47Z",
         "createdAt": "2025-12-23T14:04:45Z",
         "htmlUrl": "https://github.com/kalil0321/reverse-api-engineer",
         "readme": "<div align=\"center\">\n  <img src=\"https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/assets/reverse-api-banner.png\" alt=\"Reverse API Engineer Banner\">\n  <br><br>\n  <a href=\"https://pypi.org/project/reverse-api-engineer/\"><img src=\"https://img.shields.io/pypi/v/reverse-api-engineer?style=flat&color=e50d75&labelColor=1f1f1f\" alt=\"PyPI\"></a>\n  <a href=\"https://www.python.org/downloads/\"><img src=\"https://img.shields.io/badge/python-3.11+-e50d75?style=flat&labelColor=1f1f1f\" alt=\"Python\"></a>\n  <a href=\"https://opensource.org/licenses/MIT\"><img src=\"https://img.shields.io/badge/license-MIT-e50d75?style=flat&labelColor=1f1f1f\" alt=\"License\"></a>\n  <br>\n\n[![Greptile: The War on Bugs](https://www.greptile.com/badge.svg)](https://www.greptile.com/?utm_source=oss_badge&utm_medium=readme&utm_campaign=greptile_for_open_source)\n\n</div>\n\n# Reverse API Engineer\n\n> **Turn websites into APIs.** Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses.\n\n<p align=\"center\">\n  <img src=\"https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/assets/rae-agent-steam.gif\" alt=\"Agent mode turning Steam's charts page into an API client\">\n  <br>\n  <em>Agent mode</em>\n</p>\n\n---\n\n## How it works\n\n1. You give it a website and a goal (\"fetch all Apple jobs\").\n2. A browser visits the site, either driven by you or by an AI agent.\n3. Network traffic is captured to a HAR file.\n4. Your configured model reads the traffic and writes a working API client in Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C, or PowerShell.\n\nNo more manually opening DevTools, copying cURL commands, and gluing together a client.\n\n## RAE Desktop preview\n\nWatch RAE Desktop turn an Airbnb search into a Python client that returns 18 New York City stays with prices and ratings.\n\n[![RAE Desktop recording an Airbnb search and running the generated Python client](assets/rae-desktop-demo.gif)](https://reverseapi.dev/demo/desktop-dark.mp4)\n\n[Watch the full-resolution demo (46 seconds, 4.8 MB)](https://reverseapi.dev/demo/desktop-dark.mp4)\n\n## Install\n\n```bash\nuv tool install reverse-api-engineer   # or: pip install reverse-api-engineer\n```\n\nThe secured cryptography dependency no longer supports Intel macOS or 32-bit Windows. Use Linux (including on Intel hardware), Apple Silicon macOS, or 64-bit Windows. Installing on the retired platforms may attempt an unsupported source build requiring Rust and OpenSSL development tools; this is not a supported installation path. Do not downgrade cryptography to restore old wheels. See the [upstream platform changes](https://cryptography.io/en/latest/changelog/#v49-0-0).\n\nAgent mode (the default) captures through Node.js browser tooling: browser MCP\nservers (Playwright or Chrome DevTools), which rae installs once per pinned version\nunder `~/.reverse-api/node`, or the Vercel `agent-browser` CLI. It needs no extra",
@@ -643,7 +643,7 @@
         "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
         "language": "Rust",
         "languageColor": "#dea584",
-        "stars": 14448,
+        "stars": 14449,
         "forks": 1060,
         "periodStars": 3757,
         "topics": [
@@ -683,7 +683,7 @@
         "description": "from vibe coding to agentic engineering - practice makes claude perfect",
         "language": "HTML",
         "languageColor": "#e34c26",
-        "stars": 75875,
+        "stars": 75877,
         "forks": 7335,
         "periodStars": 3798,
         "topics": [
@@ -730,7 +730,7 @@
         "description": "the LLM vulnerability scanner",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 13220,
+        "stars": 13223,
         "forks": 1944,
         "periodStars": 2487,
         "topics": [
@@ -799,7 +799,7 @@
         "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
         "language": "Rust",
         "languageColor": "#dea584",
-        "stars": 37258,
+        "stars": 37264,
         "forks": 1210,
         "periodStars": 11887,
         "topics": [
@@ -833,8 +833,8 @@
         "description": "High performance self-hosted photo and video management solution.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 124085,
-        "forks": 8089,
+        "stars": 124086,
+        "forks": 8091,
         "periodStars": 2210,
         "topics": [
           "backup-tool",
@@ -876,7 +876,7 @@
         "description": "Rune: Native UI framework",
         "language": "Rust",
         "languageColor": "#dea584",
-        "stars": 14658,
+        "stars": 14660,
         "forks": 676,
         "periodStars": 3444,
         "topics": [],
@@ -902,7 +902,7 @@
         "description": "Skills for the Gemini API, SDK and model/agent interactions",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 8195,
+        "stars": 8196,
         "forks": 808,
         "periodStars": 2406,
         "topics": [
@@ -932,7 +932,7 @@
         "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
         "language": "Rust",
         "languageColor": "#dea584",
-        "stars": 24084,
+        "stars": 24085,
         "forks": 2809,
         "periodStars": 1402,
         "topics": [
@@ -971,7 +971,7 @@
         "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 16852,
+        "stars": 16854,
         "forks": 3412,
         "periodStars": 2115,
         "topics": [
@@ -1055,8 +1055,8 @@
         "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
         "language": "Go",
         "languageColor": "#00ADD8",
-        "stars": 52731,
-        "forks": 18984,
+        "stars": 52747,
+        "forks": 18988,
         "periodStars": 33170,
         "topics": [
           "ai",
@@ -1102,7 +1102,7 @@
         "description": "Local inference engine optimized for NVIDIA Blackwell",
         "language": "C++",
         "languageColor": "#f34b7d",
-        "stars": 9994,
+        "stars": 9999,
         "forks": 1735,
         "periodStars": 7833,
         "topics": [
@@ -1135,7 +1135,7 @@
         "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 49914,
+        "stars": 49915,
         "forks": 11385,
         "periodStars": 7115,
         "topics": [
@@ -1195,7 +1195,7 @@
         "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 213263,
+        "stars": 213270,
         "forks": 13867,
         "periodStars": 75633,
         "topics": [
@@ -1224,9 +1224,9 @@
         "homepage": "https://orca.dev",
         "defaultBranch": "main",
         "avatarUrl": "https://avatars.githubusercontent.com/u/127256420?v=4",
-        "openIssues": 14107,
+        "openIssues": 14127,
         "watchers": 239,
-        "pushedAt": "2026-12-25T21:58:27Z",
+        "pushedAt": "2026-12-25T22:12:40Z",
         "createdAt": "2026-03-17T03:28:57Z",
         "htmlUrl": "https://github.com/stablyai/orca",
         "readme": "<h1 align=\"center\">\n  <a href=\"https://orca.dev\"><img src=\"resources/build/icon.png\" alt=\"Orca\" width=\"64\" valign=\"middle\" /></a> Orca\n</h1>\n\n<p align=\"center\">\n  <a href=\"https://github.com/stablyai/orca\"><img src=\"https://img.shields.io/github/stars/stablyai/orca?style=flat&amp;label=%E2%98%85&amp;color=08C\" alt=\"GitHub stars\" /></a>\n  <a href=\"https://github.com/stablyai/orca/releases\"><img src=\"docs/assets/readme-downloads.svg\" alt=\"Total downloads across all releases\" /></a>\n  <img src=\"https://img.shields.io/badge/license-MIT-08C?style=flat\" alt=\"License: MIT\" />\n  <a href=\"https://discord.gg/fzjDKHxv8Q\"><img src=\"https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=white\" alt=\"Join the Orca Discord\" /></a>\n  <a href=\"https://x.com/orca_build\"><img src=\"https://img.shields.io/badge/X-000000?logo=x&logoColor=white\" alt=\"Follow Orca on X\" /></a>\n  <img src=\"https://img.shields.io/badge/macOS%20%7C%20Windows%20%7C%20Linux-4493F8?style=flat-square\" alt=\"Supported platforms: macOS, Windows, and Linux\" />\n</p>\n\n<p align=\"center\">\n  <sub><a href=\"docs/readme/README.zh-CN.md\">中文</a> · <a href=\"docs/readme/README.ja.md\">日本語</a> · <a href=\"docs/readme/README.ko.md\">한국어</a> · <a href=\"docs/readme/README.es.md\">Español</a> · <a href=\"docs/readme/README.fr.md\">Français</a> · <a href=\"docs/readme/README.pt.md\">Português</a> · <a href=\"docs/readme/README.tr.md\">Türkçe</a> · <a href=\"docs/readme/README.ru.md\">Русский</a> · <a href=\"docs/readme/README.uk.md\">Українська</a></sub>\n</p>\n\n<h2 align=\"center\">Bots inside of your ADE</h2>\n\n<p align=\"center\">\n  Open source. Bring your own everything: your Claude Code or Codex, your local or remote machines, your tools. Ask from Slack or your phone. When it needs you, it's one tab away.\n</p>\n\n<h3 align=\"center\"><a href=\"https://orca.dev/download\"><ins>Download Orca</ins></a> &nbsp;·&nbsp; <a href=\"https://orca.dev/bots\"><ins>Explore bots →</ins></a></h3>\n\n<p align=\"center\">\n  <img src=\"docs/assets/readme-hero.jpg\" alt=\"Orca desktop app with bots, an agent chat, a diff and its changed files, and the Orca mobile app in front showing the same fix in a bot chat\" width=\"960\" />\n</p>\n\n## Features\n\n<table>\n<tr>\n<td width=\"50%\" valign=\"middle\">\n\n### Orca Bots\n\nAsk a bot in Slack, Linear, or GitHub to fix a bug, and come back to a tested pull request. It runs on your own Claude Code or Codex. Open its work in Orca to review it or step in.\n\n[Overview](https://orca.dev/bots) · [Security](https://orca.dev/docs/bots/security) · [Docs →](https://orca.dev/docs/bots)\n\n</td>\n<td width=\"50%\">\n  <a href=\"https://orca.dev/bots\"><picture><source srcset=\"docs/assets/readme-features/bots.webp\" type=\"image/webp\"><img src=\"docs/assets/readme-features/bots.poster.jpg\" alt=\"A bot in Orca that fixed a checkout bug with two workers, linked the pull request, and is waiting on a question under Needs you\" width=\"100%\" /></picture></a>\n</td>\n</tr>\n<tr>\n<td width=\"50%\" valign=\"middle\">\n\n### Chat or Terminal\n",
@@ -1242,7 +1242,7 @@
         "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 27105,
+        "stars": 27107,
         "forks": 2558,
         "periodStars": 7830,
         "topics": [
@@ -1289,7 +1289,7 @@
         "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
         "language": "HTML",
         "languageColor": "#e34c26",
-        "stars": 14028,
+        "stars": 14029,
         "forks": 1457,
         "periodStars": 5720,
         "topics": [],
@@ -1315,7 +1315,7 @@
         "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
         "language": "",
         "languageColor": "",
-        "stars": 146285,
+        "stars": 146287,
         "forks": 15629,
         "periodStars": 17222,
         "topics": [
@@ -1351,7 +1351,7 @@
         "description": "Skills for the Gemini API, SDK and model/agent interactions",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 8195,
+        "stars": 8196,
         "forks": 808,
         "periodStars": 2406,
         "topics": [
@@ -1381,8 +1381,8 @@
         "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "stars": 44483,
-        "forks": 2925,
+        "stars": 44486,
+        "forks": 2926,
         "periodStars": 10117,
         "topics": [
           "antigravity",
@@ -1428,8 +1428,8 @@
         "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 87586,
-        "forks": 7792,
+        "stars": 87588,
+        "forks": 7791,
         "periodStars": 13821,
         "topics": [
           "agent-skills",
@@ -1475,7 +1475,7 @@
         "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 40912,
+        "stars": 40913,
         "forks": 3545,
         "periodStars": 20419,
         "topics": [
@@ -1518,7 +1518,7 @@
         "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
         "language": "Dart",
         "languageColor": "#00B4AB",
-        "stars": 77509,
+        "stars": 77518,
         "forks": 3219,
         "periodStars": 2386,
         "topics": [
@@ -1582,8 +1582,8 @@
         "description": "The Open Standard for Generative UI",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 25906,
-        "forks": 1707,
+        "stars": 25915,
+        "forks": 1703,
         "periodStars": 301,
         "topics": [
           "ag-ui",
@@ -1619,7 +1619,7 @@
         "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
         "language": "Shell",
         "languageColor": "#89e051",
-        "stars": 3977,
+        "stars": 3978,
         "forks": 390,
         "periodStars": 1041,
         "topics": [
@@ -1692,7 +1692,7 @@
         "language": "Python",
         "languageColor": "#3572A5",
         "stars": 85212,
-        "forks": 7998,
+        "forks": 7992,
         "periodStars": 5215,
         "topics": [
           "agent",
@@ -1722,7 +1722,7 @@
         "avatarUrl": "https://avatars.githubusercontent.com/u/150920049?v=4",
         "openIssues": 1169,
         "watchers": 400,
-        "pushedAt": "2026-12-25T21:55:20Z",
+        "pushedAt": "2026-12-25T22:13:32Z",
         "createdAt": "2023-11-29T16:50:09Z",
         "htmlUrl": "https://github.com/unslothai/unsloth",
         "readme": "<h1 align=\"center\" style=\"margin:0;\">\n  <a href=\"https://unsloth.ai/docs#gh-light-mode-only\"><img alt=\"Unsloth logo\" src=\"https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth%20logo%20black%20text.png\" height=\"76\" style=\"max-width:100%;\"></a>\n  <a href=\"https://unsloth.ai/docs#gh-dark-mode-only\"><img alt=\"Unsloth logo\" src=\"https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth%20logo%20white%20text.png\" height=\"76\" style=\"max-width:100%;\"></a>\n</h1>\n<h3 align=\"center\" style=\"margin: 0; margin-top: 0;\">\nUnsloth is the first desktop app to run and train models.\n</h3>\n\n<p align=\"center\">\n  <a href=\"#-features\">Features</a> •\n  <a href=\"#-get-started\">Quickstart</a> •\n  <a href=\"#-free-notebooks\">Notebooks</a> •\n  <a href=\"https://unsloth.ai/docs\">Documentation</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://unsloth.ai/docs/desktop\">\n    <img height=\"400\" alt=\"unsloth desktop\" src=\"https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth-desktop-qwen4.png\" />\n  </a>\n</p>\n\n## ⚡ Get started\nDownload the native Unsloth Desktop app for your operating system:\n<table>\n  <tr>\n    <td><b>Platform</b></td>\n    <td><b>Link</b></td>\n  </tr>\n  <tr>\n    <td><b>Windows (x64 and ARM64)</b></td>\n    <td><a href='https://github.com/unslothai/unsloth/releases/latest/download/Unsloth-Desktop-Windows.exe'>Download</a></td>\n  </tr>\n  <tr>\n    <td><b>macOS</b></td>\n    <td><a href='https://github.com/unslothai/unsloth/releases/latest/download/Unsloth-Desktop-MacOS.dmg'>Download</a></td>\n  </tr>\n  <tr>\n    <td><b>Linux / Ubuntu (deb)</b></td>\n    <td><a href='https://github.com/unslothai/unsloth/releases/latest/download/Unsloth-Desktop-Ubuntu.deb'>Download</a></td>\n  </tr>\n  <tr>\n    <td><b>Linux / Ubuntu (ARM64) (deb)</b></td>\n    <td><a href='https://github.com/unslothai/unsloth/releases/latest/download/Unsloth-Desktop-Ubuntu-ARM64.deb'>Download</a></td>\n  </tr>\n  <tr>\n    <td><b>Linux (AppImage)</b></td>\n    <td><a href='https://github.com/unslothai/unsloth/releases/latest/download/Unsloth-Desktop-Linux.AppImage'>Download</a></td>\n  </tr>\n</table>\n\nDownload from [Unsloth](https://unsloth.ai/download) or [GitHub Releases](https://github.com/unslothai/unsloth/releases).\n\nOr if you prefer to install manually:\n\n#### macOS, Linux, WSL:\n```bash\ncurl -fsSL https://unsloth.ai/install.sh | sh\n```\n\n#### Windows:\n```powershell\nirm https://unsloth.ai/install.ps1 | iex\n```\n#### Docker:\n\nThe [Unsloth Docker image](https://hub.docker.com/r/unsloth/unsloth) `unsloth/unsloth` is available on Docker. [Read guide.](https://unsloth.ai/docs/get-started/install/docker)\n\n#### Homebrew:\n```bash\nbrew install --cask unsloth\n```\n\n#### Winget (Windows):\n```powershell\nwinget install --id UnslothAI.Unsloth -e\n```\nIf endpoint protection blocks `irm ... | iex` on a managed PC, use winget.\n\n#### Community:\n\n- [Discord](https://discord.gg/unsloth)\n- [𝕏 (Twitter)](https://x.com/UnslothAI)\n- [Reddit](https://reddit.com/r/unsloth)\n\n## ⭐ Features",
@@ -1738,8 +1738,8 @@
         "description": "The best way to control Claude Code, Codex and more from any computer or phone",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 112143,
-        "forks": 18481,
+        "stars": 112153,
+        "forks": 18483,
         "periodStars": 1283,
         "topics": [
           "agent-orchestration",
@@ -1755,9 +1755,9 @@
         "homepage": "https://t3.codes",
         "defaultBranch": "main",
         "avatarUrl": "https://avatars.githubusercontent.com/u/89191727?v=4",
-        "openIssues": 2780,
+        "openIssues": 2788,
         "watchers": 161,
-        "pushedAt": "2026-12-25T21:58:09Z",
+        "pushedAt": "2026-12-25T22:13:34Z",
         "createdAt": "2026-02-08T23:46:22Z",
         "htmlUrl": "https://github.com/pingdotgg/t3code",
         "readme": "<p align=\"center\">\n  <a href=\"https://t3.codes\">\n    <img src=\"./assets/prod/t3-black-web-icon-192x192.png\" width=\"80\" height=\"80\" alt=\"T3 Code logo\" />\n  </a>\n</p>\n\n<h1 align=\"center\">T3 Code</h1>\n\n<p align=\"center\">The open-source control plane for coding agents.</p>\n\n<p align=\"center\">\n  <a href=\"https://t3.codes/download\"><strong>Download</strong></a> ·\n  <a href=\"https://apps.apple.com/us/app/t3-code-remote-claude-more/id6787819824\">iOS</a> ·\n  <a href=\"https://play.google.com/store/apps/details?id=com.t3tools.t3code\">Android</a> ·\n  <a href=\"https://app.t3.codes\">Web</a> ·\n  <a href=\"./docs/README.md\">Docs</a> ·\n  <a href=\"https://discord.gg/jn4EGJjrvv\">Discord</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://t3.codes\">\n    <img src=\"./.github/readme/hero.webp\" width=\"100%\" alt=\"T3 Code on desktop with a finished Claude thread, next to the phone app asking to approve a command from Codex\" />\n  </a>\n</p>\n\nT3 Code runs the coding agents on your machine and gives them one fast interface. Start a thread at your desk, then approve the next step from your phone.\n\nIt works with Claude Code, Codex, OpenCode, Grok Build, Antigravity, Kiro, Pi, Muse Code, fx, GitHub Copilot, and any [ACP](./docs/user/providers-acp.md) agent. If an agent is set up on your computer, T3 Code can control it.\n\n## What you get\n\n- **Your subscriptions.** T3 Code does not resell tokens. It drives the agents you are already signed in to.\n- **Every agent in one place.** Change models in the middle of a thread. Let Claude hand a task to Codex.\n- **Desktop, web, and phone.** One server, and every client shows the same threads. There are apps for iOS and Android.\n- **Remote ready.** Run agents on any machine. Connect over your local network, Tailscale, or [T3 Connect](./docs/user/remote-access.md).\n- **Git built in.** Each thread can work in its own worktree. Review the diff, then commit, push, and open a pull request with one button.\n- **Fast.** Performance is a feature here. We measure it, and we treat a dropped frame as a bug.\n- **Open.** Source code is MIT licensed. If you don't like something, fork it under your own branding (see [Trademarks and forks](#trademarks-and-forks)).\n\n## Install\n\n### Desktop app\n\n[Download T3 Code](https://t3.codes/download) for macOS, Windows, or Linux. You can also use a package manager:\n\n| Platform       | Command                                                              |\n| -------------- | -------------------------------------------------------------------- |\n| macOS          | `brew install --cask t3-code`                                        |\n| Windows        | `winget install T3Tools.T3Code` or `scoop install extras/t3code`     |\n| Arch Linux     | `yay -S t3code-bin`                                                  |\n| Nix            | `nix profile add github:NixOS/nixpkgs/nixos-unstable#t3code`         |\n| Debian, Ubuntu | `.deb` from [Releases](https://github.com/pingdotgg/t3code/releases) |\n",
@@ -1801,6 +1801,51 @@
     ]
   },
   "translations": {
+    "DietrichGebert/ponytail": {
+      "zh": "让您的 AI 代理像房间里最懒的高级开发人员一样思考。最好的代码是您从未写过的代码。",
+      "en": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "from": "description"
+    },
+    "abiboss/fabfilter-saturn-2": {
+      "zh": "FabFilter Saturn 2 将音频分割成六个频段，以便对每个频段进行失真和饱和处理。",
+      "en": "FabFilter Saturn 2 splits audio into six bands for per-band distortion and saturation.",
+      "from": "description"
+    },
+    "janezek1234/nicelabel-cedelen": {
+      "zh": "Nicelabel Cedelen设计带有条形码和数据库字段的标签，并预览打印输出。",
+      "en": "Nicelabel Cedelen designs labels with barcodes and database fields, previewing print output.",
+      "from": "description"
+    },
+    "marcoelinsaclemente-cyber/total-commander-x64-custom": {
+      "zh": "Total Commander X64 Custom 在双窗格中比较文件夹，并批量重命名文件。",
+      "en": "Total Commander X64 Custom compares folders in dual panes and batch-renames files.",
+      "from": "description"
+    },
+    "essamalaa5500-hue/aida64-extreme": {
+      "zh": "在可定制的 SensorPanel 表盘中监测温度、风扇转速和功耗。",
+      "en": "Monitor temperatures, fan speeds, and power draw in customizable SensorPanel gauges.",
+      "from": "description"
+    },
+    "oluwaphonez/filmora": {
+      "zh": "在 Filmora 中调整关键帧和速度曲线，以改变运动和节奏。",
+      "en": "Adjust keyframes and speed curves to change motion and pacing in Filmora.",
+      "from": "description"
+    },
+    "josuepastran080-ux/directory-opus-full": {
+      "zh": "Directory Opus Full 可比较文件夹、排队复制文件和预览批量重命名。",
+      "en": "Directory Opus Full compares folders, queues copies, and previews batch renames.",
+      "from": "description"
+    },
+    "montalesdennis877-cmd/wonder-share-full": {
+      "zh": "使用 Wondershare Full 编辑 PDF 文本、图像和布局，同时保留周围内容。",
+      "en": "Edit PDF text, images, and layouts while preserving surrounding content in Wonder Share Full.",
+      "from": "description"
+    },
+    "Enzoboq/mathcad-prime": {
+      "zh": "在可追溯的 Mathcad Prime 工作表中结合实时计算、单位、绘图和文本",
+      "en": "Combine live calculations, units, plots, and text in traceable Mathcad Prime worksheets",
+      "from": "description"
+    },
     "isleonardo78/fox-it-editor-rajaron": {
       "zh": "FoxIt Editor Rajaron 使用重排功能编辑 PDF 文本，并对扫描件进行 OCR 处理。",
       "en": "Fox It Editor Rajaron edits PDF text with reflow and OCRs scans.",
@@ -3755,52 +3800,7 @@
       "zh": "Shopify Hydrogen、Storefront GraphQL API 和结账扩展套件 — 针对 Claude Code、Cursor、Codex 和 Windsurf 精心策划的代理技能。",
       "en": "Shopify Hydrogen, Storefront GraphQL API & Checkout Extensions Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
       "from": "description"
-    },
-    "doorlessai/explainer-video": {
-      "zh": "用纯 Three.js 和 Canvas 代码重新创建 100 多个病毒式 YouTube 3D 和动画频道（Vox、Kurzgesagt、Fern、3Blue1Brown 等）的视觉风格 — 0 美元 AI 视频成本。Claude Code、Codex、Antigravity 和 Cursor 的技能。",
-      "en": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
-      "from": "description"
-    },
-    "frederick659/code-review-debugging-kit": {
-      "zh": "系统调试、根本原因分析和代码审查套件 - 针对 Claude Code、Cursor、Codex 和 Windsurf 的精选代理技能。",
-      "en": "Systematic Debugging, Root-Cause Analysis & Code Review Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
-      "from": "description"
-    },
-    "vendoredverdigris/solidity-foundry-kit": {
-      "zh": "Web3 和智能合约工程 Solidity 代理技能、Foundry 模糊测试、Viem/Wagmi dApps、Solana Anchor 程序和 DeFi 安全。",
-      "en": "Web3 and smart contract engineering Agent Skills for Solidity, Foundry fuzz testing, Viem/Wagmi dApps, Solana Anchor programs, and DeFi security.",
-      "from": "description"
-    },
-    "jordan4391/supabase-edge-kit": {
-      "zh": "Supabase Auth、存储、实时和边缘功能套件 — 为 Claude Code、Cursor、Codex 和 Windsurf 策划的代理技能。",
-      "en": "Supabase Auth, Storage, Realtime & Edge Functions Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
-      "from": "description"
-    },
-    "envoy326/resend-transactional-kit": {
-      "zh": "重新发送电子邮件、React 电子邮件模板和交付套件 — 为 Claude Code、Cursor、Codex 和 Windsurf 策划的代理技能。",
-      "en": "Resend Email, React Email Templates & Deliverability Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
-      "from": "description"
-    },
-    "sPennington55/better-auth-oauth-kit": {
-      "zh": "Better Auth、OAuth 2.1、密码和会话安全套件 — 为 Claude Code、Cursor、Codex 和 Windsurf 策划的代理技能。",
-      "en": "Better Auth, OAuth 2.1, Passkeys & Session Security Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
-      "from": "description"
-    },
-    "rolandglass79/threejs-shaders-kit": {
-      "zh": "Three.js WebGL 着色器、后处理和 3D 场景套件 — 为 Claude Code、Cursor、Codex 和 Windsurf 策划的代理技能。",
-      "en": "Three.js WebGL Shaders, Postprocessing & 3D Scenes Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
-      "from": "description"
-    },
-    "memoize783/nestjs-microservices-kit": {
-      "zh": "NestJS 企业架构、DI 和微服务套件 — 为 Claude Code、Cursor、Codex 和 Windsurf 精选的 Agent 技能。",
-      "en": "NestJS Enterprise Architecture, DI & Microservices Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
-      "from": "description"
-    },
-    "quail8286/postgres-rls-kit": {
-      "zh": "PostgreSQL 性能、行级安全和索引工具包——为 Claude Code、Cursor、Codex 和 Windsurf 精选的 Agent 技能。",
-      "en": "PostgreSQL Performance, Row-Level Security & Indexing Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
-      "from": "description"
     }
   },
-  "translatedAt": "2026-12-25T22:00:04.861Z"
+  "translatedAt": "2026-12-25T22:15:01.962Z"
 }
