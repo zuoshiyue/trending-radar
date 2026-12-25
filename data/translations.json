@@ -6,13 +6,6 @@
     "from": "description",
     "at": "2026-12-24T17:37:01.445Z"
   },
-  "scheduler410/react-nextjs-kit": {
-    "key": "e9294dceee38",
-    "zh": "适用于 React 19、Next.js 15 App Router、服务器操作和 Vercel 部署的生产代理技能（Claude Code、Cursor、Codex、Windsurf）。",
-    "en": "Production Agent Skills for React 19, Next.js 15 App Router, Server Actions, and Vercel deployments (Claude Code, Cursor, Codex, Windsurf).",
-    "from": "description",
-    "at": "2026-12-21T10:09:07.690Z"
-  },
   "osprey-valley/typescript-nodejs-kit": {
     "key": "a9ca59632740",
     "zh": "适用于 TypeScript 5.8、Node.js 22、Bun、Hono、tRPC、NestJS 和 GraphQL 的类型安全后端和全栈 Agent Skill。",
@@ -2798,5 +2791,12 @@
     "en": "Skills for Real Engineers. Straight from my .agents directory.",
     "from": "description",
     "at": "2026-12-25T08:35:12.759Z"
+  },
+  "openai/plugins": {
+    "key": "0c52a3a12e65",
+    "zh": "OpenAI 插件",
+    "en": "OpenAI Plugins",
+    "from": "description",
+    "at": "2026-12-25T08:50:01.045Z"
   }
 }
