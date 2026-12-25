@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-23T21:43:54.149Z"
   },
-  "bRobbins485/domain-driven-architecture-kit": {
-    "key": "1009e8a6b142",
-    "zh": "领域驱动设计（DDD）、整洁架构和模块化整体式架构工具包——为Claude Code、Cursor、Codex和Windsurf精心打造的Agent技能。",
-    "en": "Domain-Driven Design (DDD), Clean Architecture & Modular Monoliths Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
-    "from": "description",
-    "at": "2026-12-21T10:24:34.995Z"
-  },
   "timeseriesreplica880/golang-concurrency-kit": {
     "key": "2ad31f2fe1c3",
     "zh": "Go 并发模式、gRPC 和高吞吐量服务套件——为 Claude Code、Cursor、Codex 和 Windsurf 精选的 Agent 技能。",
@@ -2798,5 +2791,12 @@
     "en": "Hustler by CoinToss - Hustler d137 with DLSS, HDR, Reflex, frame generation, F10 settings and CPU-specific builds",
     "from": "description",
     "at": "2026-12-25T19:44:23.867Z"
+  },
+  "codeWithNitish01/OpenUltron": {
+    "key": "9f7cf42bec06",
+    "zh": "适用于 Windows 和 Android 的您自己的语音 AI 助手，价格为 0 美元。与它交谈，或者让 Pilot 为您使用您的 PC 或手机。在任何有风险的事情之前询问。免费 AI 密钥或完全离线。开源，基于斯坦福大学的 OpenJarvis 构建。",
+    "en": "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Stanford's OpenJarvis.",
+    "from": "description",
+    "at": "2026-12-25T20:14:22.487Z"
   }
 }
