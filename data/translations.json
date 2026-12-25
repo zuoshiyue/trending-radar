@@ -2247,11 +2247,11 @@
     "at": "2026-12-24T11:13:53.472Z"
   },
   "wondelai/skills": {
-    "key": "f6019e49879b",
-    "zh": "Wondel.ai 代理技能 — 来自畅销书籍的商业、营销、用户体验和编码框架。50 项技能 + 12 个 Claude Code、Codex、Cursor 和其他agentskills.io 代理的指导旅程。",
-    "en": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor & other agentskills.io agents.",
+    "key": "0fbd6f45bdb5",
+    "zh": "使用知名书籍中的方法解决业务、设计和代码问题。67 项代理技能，其中 14 项为引导式项目，适用于 Claude、ChatGPT、Codex、Gemini、Grok、Cursor、Copilot 等 AI 代理。",
+    "en": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
     "from": "description",
-    "at": "2026-12-24T11:13:56.783Z"
+    "at": "2026-12-25T01:07:11.559Z"
   },
   "ABurakk/paywall-expert": {
     "key": "e5684479f396",
