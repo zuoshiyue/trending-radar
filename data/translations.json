@@ -13,118 +13,6 @@
     "from": "description",
     "at": "2026-12-24T17:37:01.445Z"
   },
-  "aronhy/clothlab-3d": {
-    "key": "b178ee50642e",
-    "zh": "实时交互式 3D 布料与紧固件松开物理沙盒（Three.js + XPBD）",
-    "en": "Real-time interactive 3D cloth & fastener-untying physics sandbox (Three.js + XPBD)",
-    "from": "description",
-    "at": "2026-12-21T00:12:47.308Z"
-  },
-  "empero-org/intelligence-archive": {
-    "key": "48696f509f69",
-    "zh": "与机器学习/人工智能研究和培训相关的所有内容的档案。",
-    "en": "An archive of everything related to ML/AI research and training.",
-    "from": "description",
-    "at": "2026-12-21T00:12:49.555Z"
-  },
-  "zhu-j-faceonlive/Vidu-S3": {
-    "key": "e83643929267",
-    "zh": "Vidu S3 Avatar：将一张照片和一段语音片段转变为唇形同步的说话视频。集成指南（Python、JavaScript、REST、MCP）、可运行的示例和实时演示。非官方社区分支。",
-    "en": "Vidu S3 Avatar: turn one photo and a voice clip into a lip-synced talking video. Integration guides (Python, JavaScript, REST, MCP), runnable examples and a live demo. Unofficial community fork.",
-    "from": "description",
-    "at": "2026-12-21T00:12:52.042Z"
-  },
-  "JesseDev454/tradingview-desktop-builds-2026": {
-    "key": "b6210043982b",
-    "zh": "经过社区测试的桌面版构建，用于TradingView图表。提供学习资源、设置指南以及适用于Windows和macOS的稳定配置。",
-    "en": "ommunity-tested desktop builds for TradingView charting. Educational resources, setup guides, and stable configurations for Windows and macOS",
-    "from": "description",
-    "at": "2026-12-21T00:12:54.452Z"
-  },
-  "Hajimi0721owo/HachiMic": {
-    "key": "c2cd7a47d81a",
-    "zh": "HachiMic",
-    "en": "HachiMic",
-    "from": "native",
-    "at": "2026-12-21T00:12:56.797Z"
-  },
-  "cjurlavgia273/DiscordFix": {
-    "key": "f755072c9bfc",
-    "zh": "DiscordFix 12.1.22 — 适用于 Windows 的 Discord 和语音聊天修复程序，无需 VPN（zapret、goodbyedpi、绕过封锁、DPI 绕过）。下载 DiscordFix：语音、视频、屏幕共享。",
-    "en": "DiscordFix 12.1.22 — фикс Discord и голосовых чатов для Windows без VPN (zapret, goodbyedpi, обход блокировок, DPI bypass). Скачать DiscordFix: голос, видео, демо экрана.",
-    "from": "description",
-    "at": "2026-12-21T00:12:59.227Z"
-  },
-  "lizlegomn712/DiscordFix": {
-    "key": "f755072c9bfc",
-    "zh": "DiscordFix 12.1.22 — 适用于 Windows 的 Discord 和语音聊天修复程序，无需 VPN（zapret、goodbyedpi、绕过封锁、DPI 绕过）。下载 DiscordFix：语音、视频、屏幕共享。",
-    "en": "DiscordFix 12.1.22 — фикс Discord и голосовых чатов для Windows без VPN (zapret, goodbyedpi, обход блокировок, DPI bypass). Скачать DiscordFix: голос, видео, демо экрана.",
-    "from": "description",
-    "at": "2026-12-21T00:13:01.684Z"
-  },
-  "gfolihitaamse/DiscordFix": {
-    "key": "f755072c9bfc",
-    "zh": "DiscordFix 12.1.22 — 适用于 Windows 的 Discord 和语音聊天修复程序，无需 VPN（zapret、goodbyedpi、绕过封锁、DPI 绕过）。下载 DiscordFix：语音、视频、屏幕共享。",
-    "en": "DiscordFix 12.1.22 — фикс Discord и голосовых чатов для Windows без VPN (zapret, goodbyedpi, обход блокировок, DPI bypass). Скачать DiscordFix: голос, видео, демо экрана.",
-    "from": "description",
-    "at": "2026-12-21T00:13:04.386Z"
-  },
-  "Significant-Gravitas/AutoGPT": {
-    "key": "c9d8a9af2d37",
-    "zh": "AutoGPT为您提供一支由人工智能专家组成的团队，负责研究、内容、销售和运营。您可以使用托管平台，也可以使用自己的基础设施和模型访问权限进行自托管。",
-    "en": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-    "from": "description",
-    "at": "2026-12-21T00:13:07.603Z"
-  },
-  "f/prompts.chat": {
-    "key": "66627d334a2f",
-    "zh": "原名 Awesome ChatGPT Prompts。分享、发现和收集来自社区的提示词。免费且开源——为您的组织自托管，并享有完全的隐私。",
-    "en": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-    "from": "description",
-    "at": "2026-12-21T00:13:10.045Z"
-  },
-  "BaaRai/ARTEX": {
-    "key": "0017ac89299c",
-    "zh": "ARTEX：AI自主渗透测试系统。自托管、模型无关、有证据支持的发现。Autumn-27/ARTEX的社区延续，AGPL-3.0。",
-    "en": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-    "from": "description",
-    "at": "2026-12-21T00:27:19.416Z"
-  },
-  "mvanhorn/last30days-skill": {
-    "key": "bae7ea3255e1",
-    "zh": "排名第一的代理式社交搜索引擎。具备AI代理技能，可在Reddit、X、YouTube、TikTok、HN、Polymarket和15个以上来源中研究任何主题。",
-    "en": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-    "from": "description",
-    "at": "2026-12-21T00:27:22.532Z"
-  },
-  "p-e-w/heretic": {
-    "key": "7b2607788a93",
-    "zh": "无需训练的语言模型修改：去除审查、抑制胡言乱语、减少溜须拍马等",
-    "en": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-    "from": "description",
-    "at": "2026-12-21T00:27:25.567Z"
-  },
-  "pingdotgg/t3code": {
-    "key": "76c1f8200bf7",
-    "zh": "从任何电脑或手机控制 Claude Code、Codex 等的最佳方式",
-    "en": "The best way to control Claude Code, Codex and more from any computer or phone",
-    "from": "description",
-    "at": "2026-12-21T00:27:28.030Z"
-  },
-  "HKUDS/CLI-Anything": {
-    "key": "037293bb9b20",
-    "zh": "“CLI-Anything：让所有软件都原生支持代理” -- CLI-Hub：https://clianything.cc/",
-    "en": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-    "from": "description",
-    "at": "2026-12-21T00:27:30.571Z"
-  },
-  "google-labs-code/stitch-skills": {
-    "key": "9168d61fd1da",
-    "zh": "一个专为与 Stitch MCP 服务器配合使用的代理技能库。每项技能均遵循代理技能开放标准，以兼容 Antigravity、Gemini CLI、Claude Code、Cursor 等编码代理。",
-    "en": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-    "from": "description",
-    "at": "2026-12-21T00:27:33.514Z"
-  },
   "kajisho5/ffmpeg-skill": {
     "key": "9a844f1c4b06",
     "zh": "面向编码代理的本地视频编辑器：41 款 FFmpeg 工具，配备机器可读合约和 MCP 服务器，适用于 Claude Code、Cursor 和 Codex。剪辑、字幕、重构、音量、平台导出。无需云端，无需 API 密钥。",
@@ -2798,5 +2686,117 @@
     "en": "PS5 Jailbreak for 14.00, 14.10, 14.20, 14.22 and 14.23. is still WIP https://breadjs.github.io/elnino/",
     "from": "description",
     "at": "2026-12-24T23:07:00.687Z"
+  },
+  "aimrdy/dotta-experiments": {
+    "key": "24ead79bae12",
+    "zh": "高位风格的 Claude Code 技能：以清晰的像素艺术形式绘制的真实 3D 对象。配有武士刀、可拆卸的手枪和 F-35。WebGPU + Three.js。",
+    "en": "A Claude Code skill for hi-bit style: real 3D objects drawn as crisp pixel art. Comes with a katana, a pistol that comes apart and an F-35. WebGPU + Three.js.",
+    "from": "description",
+    "at": "2026-12-25T00:07:08.606Z"
+  },
+  "erkamyaman/blood-native": {
+    "key": "5e83631cee4b",
+    "zh": "在 Blood 中编写 iOS 和 Android 应用程序。真实的原生视图，与 Expo 一起运行。",
+    "en": "Write iOS and Android apps in Blood. Real native views, run with Expo.",
+    "from": "description",
+    "at": "2026-12-25T00:07:09.145Z"
+  },
+  "Ajian-Motion/ajian-motion": {
+    "key": "2ce347809818",
+    "zh": "程序化人体动画，具有可编辑手势、姿势重建、离线查看器和 Codex 技能。",
+    "en": "Procedural human animation with editable gestures, pose reconstruction, an offline viewer and a Codex Skill.",
+    "from": "description",
+    "at": "2026-12-25T00:07:09.790Z"
+  },
+  "Barrierpacut/vibe-audit": {
+    "key": "dc8a86a2f844",
+    "zh": "用于振动编码的本地优先 AI 代码安全扫描器。捕获缺少的身份验证中间件、IDOR、硬编码秘密以及 Claude Code、Cursor 和 Codex 提供的逻辑错误。单个二进制文件、零 Docker、SQLite 缓存。",
+    "en": "Local-first AI code security scanner for vibe coding. Catch missing auth middleware, IDOR, hardcoded secrets, and logic bugs shipped by Claude Code, Cursor & Codex. Single binary, zero Docker, SQLite cache.",
+    "from": "description",
+    "at": "2026-12-25T00:07:11.079Z"
+  },
+  "codyrainy-bit/hustler-by-cointoss": {
+    "key": "97665c3800cb",
+    "zh": "CoinToss 的 Hustler - Hustler d137 具有 DLSS、HDR、Reflex、帧生成、F10 设置和 CPU 特定版本",
+    "en": "Hustler by CoinToss - Hustler d137 with DLSS, HDR, Reflex, frame generation, F10 settings and CPU-specific builds",
+    "from": "description",
+    "at": "2026-12-25T00:07:11.527Z"
+  },
+  "Swordpdf/PS5SX3": {
+    "key": "bd3184ece210",
+    "zh": "RPCS3 PS3 模拟器到越狱 PS5 的非官方移植（正在进行中）。不隶属于 RPCS3 或索尼。",
+    "en": "Unofficial port of the RPCS3 PS3 emulator to a jailbroken PS5 (work in progress). Not affiliated with RPCS3 or Sony.",
+    "from": "description",
+    "at": "2026-12-25T00:07:12.535Z"
+  },
+  "TheEvilMF/Calypso": {
+    "key": "f2dcdfa922a1",
+    "zh": "PC 上的《扭曲金属》(2012)：具有在线游戏功能的本机端口、涂装店、邪恶 HD 和三辆新车。需要您自己的光盘。",
+    "en": "Twisted Metal (2012) on your PC: a native port with online play, a paint shop, Evil HD and three new cars. Your own disc needed.",
+    "from": "description",
+    "at": "2026-12-25T00:07:13.017Z"
+  },
+  "mizunoreisuke/AI-Video-Workflow": {
+    "key": "554a33b82fcc",
+    "zh": "便携式提示驱动视频制作工作流程，可为 ChatGPT 和 Claude 等 AI 助手生成个性化项目包。",
+    "en": "A portable prompt-driven video production workflow that generates personalized project packages for AI assistants like ChatGPT and Claude.",
+    "from": "description",
+    "at": "2026-12-25T00:07:13.610Z"
+  },
+  "InnerApothecaryGive/RobRun-Cheat": {
+    "key": "53ca46dfc024",
+    "zh": "罗布运行作弊 罗布运行作弊 罗布运行作弊 罗布运行作弊 罗布运行作弊 罗布运行作弊",
+    "en": "Rob Run Cheat Rob Run Cheat Rob Run Cheat Rob Run Cheat Rob Run Cheat Rob Run Cheat",
+    "from": "description",
+    "at": "2026-12-25T00:07:14.190Z"
+  },
+  "wrong-nebula/export2": {
+    "key": "2b926dea1b6e",
+    "zh": "适用于创意文件的 IFTTT：跨 90 种格式的确定性转换和管道（Rust CLI、WASM、Tauri v2）",
+    "en": "IFTTT for creative files: deterministic conversion & pipelines across 90 formats (Rust CLI, WASM, Tauri v2)",
+    "from": "description",
+    "at": "2026-12-25T00:07:14.504Z"
+  },
+  "rdj415/vodka-is-better": {
+    "key": "bb14d7bbd020",
+    "zh": "伏特加更好 • 大屏幕模式、rdj415 的控制器导航和启动器诊断。VODKA 的独立社区工作，最初由 skuza 创建。",
+    "en": "Vodka is Better • Big Screen Mode, controller navigation and launcher diagnostics by rdj415. Independent community work for VODKA, originally created by skuza.",
+    "from": "description",
+    "at": "2026-12-25T00:07:15.613Z"
+  },
+  "Gl0ttis/ps5-ddd-bypass": {
+    "key": "ff14d09f2d66",
+    "zh": "绕过 PS5 固件 7.00–13.60 上的可拆卸磁盘驱动器配对要求",
+    "en": "Bypass the detachable disc drive pairing requirement on PS5 firmware 7.00–13.60",
+    "from": "description",
+    "at": "2026-12-25T00:07:15.927Z"
+  },
+  "vixhal-baraiya/microgpt-blood": {
+    "key": "8dae19d58672",
+    "zh": "在纯净、无依赖的血液中训练和推理 GPT 的最原子方法",
+    "en": "The most atomic way to train and inference a GPT in pure, dependency-free Blood",
+    "from": "description",
+    "at": "2026-12-25T00:07:16.509Z"
+  },
+  "Edigax/ps5-14xx-host": {
+    "key": "742fd8c48cbf",
+    "zh": "具有离线功能的 PS5 14.00 - 14.40 WebKit 和内核漏洞利用主机（由 ElNino 提供支持），具有 AppCache 缓存",
+    "en": "Offline-capable PS5 14.00 - 14.40 WebKit & kernel exploit host (powered by ElNino) with AppCache caching",
+    "from": "description",
+    "at": "2026-12-25T00:07:17.420Z"
+  },
+  "blakecyze/smart-fonts": {
+    "key": "42b91dc83752",
+    "zh": "Geist 的八个版本会对您输入的内容做出反应。十六进制代码显示其颜色，列表变成图表。没有 JavaScript。",
+    "en": "Eight versions of Geist that react to what you type. Hex codes show their colour, lists turn into charts. No JavaScript.",
+    "from": "description",
+    "at": "2026-12-25T00:07:17.958Z"
+  },
+  "justianbuilds/OpenPersonGS": {
+    "key": "b0a20537444e",
+    "zh": "适用于单个 GPU (RTX 3090/4090/5090) 的开源单张照片到 3D 高斯泼溅 (3DGS) 人体头像和肖像管道。将 1 个图像转换为 1.63M-splat 60fps 3D 人体 — 包括 Codex/Claude 技能、QA 扫描和离线 WebGL 查看器。",
+    "en": "Open-source single-photo to 3D Gaussian Splatting (3DGS) human avatar & portrait pipeline for a single GPU (RTX 3090/4090/5090). Turn 1 image into a 1.63M-splat 60fps 3D human — includes Codex/Claude skill, QA sweep & offline WebGL viewer.",
+    "from": "description",
+    "at": "2026-12-25T00:07:18.733Z"
   }
 }
