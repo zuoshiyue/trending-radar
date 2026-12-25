@@ -6,13 +6,6 @@
     "from": "description",
     "at": "2026-12-24T17:37:01.445Z"
   },
-  "scenario-labs/skills": {
-    "key": "7ea323258661",
-    "zh": "从任何 AI 代理获取可投入生产的图像、视频、音频和 3D 内容：通过 Scenario MCP，具备选择合适模型、在支出前确定价格以及保持角色和品牌一致性的技能，外加熟练掌握 Blender、Maya、ZBrush、Unreal 和 Unity 的专家团队。",
-    "en": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
-    "from": "description",
-    "at": "2026-12-21T10:23:50.686Z"
-  },
   "HuskerMinion/techo5": {
     "key": "17a72e4a37a4",
     "zh": "适用于 Echo Show 5（第 1 代和第 2 代）的开源固件：使用 Alpine Linux 取代 Android，不含 Alexa。一款本地 Home Assistant 语音卫星设备，配备自有触摸屏、设备唤醒词、SSH 和 A/B 无线更新。",
@@ -2798,5 +2791,12 @@
     "en": "A Rust-based alternative to Screen Studio for polished and smooth screen recordings",
     "from": "description",
     "at": "2026-12-25T18:14:06.471Z"
+  },
+  "NVIDIA/garak": {
+    "key": "4ddd5d9fa833",
+    "zh": "LLM漏洞扫描器",
+    "en": "the LLM vulnerability scanner",
+    "from": "description",
+    "at": "2026-12-25T18:28:58.930Z"
   }
 }
