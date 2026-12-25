@@ -13,48 +13,6 @@
     "from": "description",
     "at": "2026-12-24T17:37:01.445Z"
   },
-  "kajisho5/ffmpeg-skill": {
-    "key": "9a844f1c4b06",
-    "zh": "面向编码代理的本地视频编辑器：41 款 FFmpeg 工具，配备机器可读合约和 MCP 服务器，适用于 Claude Code、Cursor 和 Codex。剪辑、字幕、重构、音量、平台导出。无需云端，无需 API 密钥。",
-    "en": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
-    "from": "description",
-    "at": "2026-12-21T00:27:37.460Z"
-  },
-  "cursor/plugins": {
-    "key": "87cbe2567bbc",
-    "zh": "Cursor 插件规范和官方插件",
-    "en": "Cursor plugin specification and official plugins",
-    "from": "description",
-    "at": "2026-12-21T00:42:26.419Z"
-  },
-  "anthropics/skills": {
-    "key": "55b993d22419",
-    "zh": "客服代表技能的公共存储库",
-    "en": "Public repository for Agent Skills",
-    "from": "description",
-    "at": "2026-12-21T00:42:29.663Z"
-  },
-  "obra/superpowers": {
-    "key": "aa98c139b597",
-    "zh": "一个行之有效的代理技能框架和软件开发方法。",
-    "en": "An agentic skills framework & software development methodology that works.",
-    "from": "description",
-    "at": "2026-12-21T00:42:32.554Z"
-  },
-  "LadybirdBrowser/ladybird": {
-    "key": "88fe2d5dee69",
-    "zh": "真正独立的网络浏览器",
-    "en": "Truly independent web browser",
-    "from": "description",
-    "at": "2026-12-21T00:42:35.067Z"
-  },
-  "woody20100715-collab/agentHub": {
-    "key": "69c7a9d243dd",
-    "zh": "Windows · 协调本地 AI 客户端 · 로컬 AI 클라이언트 협업",
-    "en": "Windows · Coordinate local AI clients · 로컬 AI 클라이언트 협업",
-    "from": "native",
-    "at": "2026-12-21T02:57:54.589Z"
-  },
   "darrylmacleod/ai-security-fundamentals": {
     "key": "7c9ca33d7b08",
     "zh": "一款用于保障、治理、风险管理和审计人工智能的独立离线学习和参考应用程序。",
@@ -2798,5 +2756,47 @@
     "en": "Open-source single-photo to 3D Gaussian Splatting (3DGS) human avatar & portrait pipeline for a single GPU (RTX 3090/4090/5090). Turn 1 image into a 1.63M-splat 60fps 3D human — includes Codex/Claude skill, QA sweep & offline WebGL viewer.",
     "from": "description",
     "at": "2026-12-25T00:07:18.733Z"
+  },
+  "f/prompts.chat": {
+    "key": "66627d334a2f",
+    "zh": "又名很棒的 ChatGPT 提示。从社区分享、发现和收集提示。免费且开源 — 为您的组织自行托管，并具有完全的隐私。",
+    "en": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+    "from": "description",
+    "at": "2026-12-25T00:21:50.525Z"
+  },
+  "pingdotgg/t3code": {
+    "key": "76c1f8200bf7",
+    "zh": "从任何计算机或手机控制 Claude Code、Codex 等的最佳方式",
+    "en": "The best way to control Claude Code, Codex and more from any computer or phone",
+    "from": "description",
+    "at": "2026-12-25T00:21:52.342Z"
+  },
+  "BaaRai/ARTEX": {
+    "key": "0017ac89299c",
+    "zh": "ARTEX：人工智能自主渗透测试系统。自托管、模型不可知、有证据支持的结果。Autumn-27/ARTEX、AGPL-3.0 的社区延续。",
+    "en": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+    "from": "description",
+    "at": "2026-12-25T00:21:57.173Z"
+  },
+  "p-e-w/heretic": {
+    "key": "7b2607788a93",
+    "zh": "免训练语言模型修改：消除审查、抑制言论、减少阿谀奉承等",
+    "en": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+    "from": "description",
+    "at": "2026-12-25T00:21:57.700Z"
+  },
+  "mvanhorn/last30days-skill": {
+    "key": "bae7ea3255e1",
+    "zh": "排名第一的代理社交搜索引擎。人工智能代理技能，可研究 Reddit、X、YouTube、TikTok、HN、Polymarket 和 15 多个来源中的任何主题。",
+    "en": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+    "from": "description",
+    "at": "2026-12-25T00:21:58.451Z"
+  },
+  "google-labs-code/stitch-skills": {
+    "key": "9168d61fd1da",
+    "zh": "旨在与 Stitch MCP 服务器配合使用的代理技能库。每个技能都遵循代理技能开放标准，以与 Antigravity、Gemini CLI、Claude Code、Cursor 等编码代理兼容。",
+    "en": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+    "from": "description",
+    "at": "2026-12-25T00:22:00.706Z"
   }
 }
