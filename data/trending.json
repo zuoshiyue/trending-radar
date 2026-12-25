@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T15:50:11.797Z",
+  "generatedAt": "2026-12-25T15:51:19.203Z",
   "source": "https://github.com/trending",
   "windows": {
     "daily": [
@@ -11,7 +11,7 @@
         "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
         "language": "Dart",
         "languageColor": "#00B4AB",
-        "stars": 77019,
+        "stars": 77021,
         "forks": 3195,
         "periodStars": 2386,
         "topics": [
@@ -49,7 +49,7 @@
         "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "stars": 9934,
+        "stars": 9937,
         "forks": 625,
         "periodStars": 882,
         "topics": [],
@@ -75,7 +75,7 @@
         "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
         "language": "Go",
         "languageColor": "#00ADD8",
-        "stars": 61138,
+        "stars": 61139,
         "forks": 4730,
         "periodStars": 455,
         "topics": [
@@ -155,8 +155,8 @@
         "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 171319,
-        "forks": 17827,
+        "stars": 171321,
+        "forks": 17828,
         "periodStars": 1963,
         "topics": [
           "ai-skills",
@@ -201,7 +201,7 @@
         "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 11023,
+        "stars": 11025,
         "forks": 1026,
         "periodStars": 1522,
         "topics": [],
@@ -227,7 +227,7 @@
         "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
         "language": "C",
         "languageColor": "#555555",
-        "stars": 3594,
+        "stars": 3595,
         "forks": 331,
         "periodStars": 293,
         "topics": [
@@ -261,7 +261,7 @@
         "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 9566,
+        "stars": 9568,
         "forks": 462,
         "periodStars": 55,
         "topics": [
@@ -328,7 +328,7 @@
         "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
         "language": "Go",
         "languageColor": "#00ADD8",
-        "stars": 2282,
+        "stars": 2284,
         "forks": 151,
         "periodStars": 396,
         "topics": [
@@ -363,7 +363,7 @@
         "description": "The Open Standard for Generative UI",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 25647,
+        "stars": 25650,
         "forks": 1686,
         "periodStars": 301,
         "topics": [
@@ -479,7 +479,7 @@
         "description": "The best way to control Claude Code, Codex and more from any computer or phone",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 111815,
+        "stars": 111820,
         "forks": 18448,
         "periodStars": 1283,
         "topics": [
@@ -496,7 +496,7 @@
         "homepage": "https://t3.codes",
         "defaultBranch": "main",
         "avatarUrl": "https://avatars.githubusercontent.com/u/89191727?v=4",
-        "openIssues": 2743,
+        "openIssues": 2744,
         "watchers": 160,
         "pushedAt": "2026-12-25T15:45:34Z",
         "createdAt": "2026-02-08T23:46:22Z",
@@ -581,7 +581,7 @@
         "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 11023,
+        "stars": 11025,
         "forks": 1026,
         "periodStars": 1522,
         "topics": [],
@@ -1029,7 +1029,7 @@
         "description": "UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.",
         "language": "HTML",
         "languageColor": "#e34c26",
-        "stars": 7998,
+        "stars": 7997,
         "forks": 374,
         "periodStars": 1036,
         "topics": [
@@ -1066,7 +1066,7 @@
         "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
         "language": "Go",
         "languageColor": "#00ADD8",
-        "stars": 52308,
+        "stars": 52309,
         "forks": 18870,
         "periodStars": 33170,
         "topics": [
@@ -1206,8 +1206,8 @@
         "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 212928,
-        "forks": 13839,
+        "stars": 212931,
+        "forks": 13841,
         "periodStars": 75633,
         "topics": [
           "ade",
@@ -1237,7 +1237,7 @@
         "avatarUrl": "https://avatars.githubusercontent.com/u/127256420?v=4",
         "openIssues": 14199,
         "watchers": 239,
-        "pushedAt": "2026-12-25T15:50:02Z",
+        "pushedAt": "2026-12-25T15:50:52Z",
         "createdAt": "2026-03-17T03:28:57Z",
         "htmlUrl": "https://github.com/stablyai/orca",
         "readme": "<h1 align=\"center\">\n  <a href=\"https://orca.dev\"><img src=\"resources/build/icon.png\" alt=\"Orca\" width=\"64\" valign=\"middle\" /></a> Orca\n</h1>\n\n<p align=\"center\">\n  <a href=\"https://github.com/stablyai/orca\"><img src=\"https://img.shields.io/github/stars/stablyai/orca?style=flat&amp;label=%E2%98%85&amp;color=08C\" alt=\"GitHub stars\" /></a>\n  <a href=\"https://github.com/stablyai/orca/releases\"><img src=\"docs/assets/readme-downloads.svg\" alt=\"Total downloads across all releases\" /></a>\n  <img src=\"https://img.shields.io/badge/license-MIT-08C?style=flat\" alt=\"License: MIT\" />\n  <a href=\"https://discord.gg/fzjDKHxv8Q\"><img src=\"https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=white\" alt=\"Join the Orca Discord\" /></a>\n  <a href=\"https://x.com/orca_build\"><img src=\"https://img.shields.io/badge/X-000000?logo=x&logoColor=white\" alt=\"Follow Orca on X\" /></a>\n  <img src=\"https://img.shields.io/badge/macOS%20%7C%20Windows%20%7C%20Linux-4493F8?style=flat-square\" alt=\"Supported platforms: macOS, Windows, and Linux\" />\n</p>\n\n<p align=\"center\">\n  <sub><a href=\"docs/readme/README.zh-CN.md\">中文</a> · <a href=\"docs/readme/README.ja.md\">日本語</a> · <a href=\"docs/readme/README.ko.md\">한국어</a> · <a href=\"docs/readme/README.es.md\">Español</a> · <a href=\"docs/readme/README.fr.md\">Français</a> · <a href=\"docs/readme/README.pt.md\">Português</a> · <a href=\"docs/readme/README.tr.md\">Türkçe</a> · <a href=\"docs/readme/README.ru.md\">Русский</a> · <a href=\"docs/readme/README.uk.md\">Українська</a></sub>\n</p>\n\n<h2 align=\"center\">Bots inside of your ADE</h2>\n\n<p align=\"center\">\n  Open source. Bring your own everything: your Claude Code or Codex, your local or remote machines, your tools. Ask from Slack or your phone. When it needs you, it's one tab away.\n</p>\n\n<h3 align=\"center\"><a href=\"https://orca.dev/download\"><ins>Download Orca</ins></a> &nbsp;·&nbsp; <a href=\"https://orca.dev/bots\"><ins>Explore bots →</ins></a></h3>\n\n<p align=\"center\">\n  <img src=\"docs/assets/readme-hero.jpg\" alt=\"Orca desktop app with bots, an agent chat, a diff and its changed files, and the Orca mobile app in front showing the same fix in a bot chat\" width=\"960\" />\n</p>\n\n## Features\n\n<table>\n<tr>\n<td width=\"50%\" valign=\"middle\">\n\n### Orca Bots\n\nAsk a bot in Slack, Linear, or GitHub to fix a bug, and come back to a tested pull request. It runs on your own Claude Code or Codex. Open its work in Orca to review it or step in.\n\n[Overview](https://orca.dev/bots) · [Security](https://orca.dev/docs/bots/security) · [Docs →](https://orca.dev/docs/bots)\n\n</td>\n<td width=\"50%\">\n  <a href=\"https://orca.dev/bots\"><picture><source srcset=\"docs/assets/readme-features/bots.webp\" type=\"image/webp\"><img src=\"docs/assets/readme-features/bots.poster.jpg\" alt=\"A bot in Orca that fixed a checkout bug with two workers, linked the pull request, and is waiting on a question under Needs you\" width=\"100%\" /></picture></a>\n</td>\n</tr>\n<tr>\n<td width=\"50%\" valign=\"middle\">\n\n### Chat or Terminal\n",
@@ -1529,7 +1529,7 @@
         "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
         "language": "Dart",
         "languageColor": "#00B4AB",
-        "stars": 77019,
+        "stars": 77021,
         "forks": 3195,
         "periodStars": 2386,
         "topics": [
@@ -1593,7 +1593,7 @@
         "description": "The Open Standard for Generative UI",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 25647,
+        "stars": 25650,
         "forks": 1686,
         "periodStars": 301,
         "topics": [
@@ -1731,9 +1731,9 @@
         "homepage": "https://unsloth.ai",
         "defaultBranch": "main",
         "avatarUrl": "https://avatars.githubusercontent.com/u/150920049?v=4",
-        "openIssues": 1156,
+        "openIssues": 1159,
         "watchers": 400,
-        "pushedAt": "2026-12-25T15:49:49Z",
+        "pushedAt": "2026-12-25T15:50:34Z",
         "createdAt": "2023-11-29T16:50:09Z",
         "htmlUrl": "https://github.com/unslothai/unsloth",
         "readme": "<h1 align=\"center\" style=\"margin:0;\">\n  <a href=\"https://unsloth.ai/docs#gh-light-mode-only\"><img alt=\"Unsloth logo\" src=\"https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth%20logo%20black%20text.png\" height=\"76\" style=\"max-width:100%;\"></a>\n  <a href=\"https://unsloth.ai/docs#gh-dark-mode-only\"><img alt=\"Unsloth logo\" src=\"https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth%20logo%20white%20text.png\" height=\"76\" style=\"max-width:100%;\"></a>\n</h1>\n<h3 align=\"center\" style=\"margin: 0; margin-top: 0;\">\nUnsloth is the first desktop app to run and train models.\n</h3>\n\n<p align=\"center\">\n  <a href=\"#-features\">Features</a> •\n  <a href=\"#-get-started\">Quickstart</a> •\n  <a href=\"#-free-notebooks\">Notebooks</a> •\n  <a href=\"https://unsloth.ai/docs\">Documentation</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://unsloth.ai/docs/desktop\">\n    <img height=\"400\" alt=\"unsloth desktop\" src=\"https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth-desktop-qwen4.png\" />\n  </a>\n</p>\n\n## ⚡ Get started\nDownload the native Unsloth Desktop app for your operating system:\n<table>\n  <tr>\n    <td><b>Platform</b></td>\n    <td><b>Link</b></td>\n  </tr>\n  <tr>\n    <td><b>Windows (x64 and ARM64)</b></td>\n    <td><a href='https://github.com/unslothai/unsloth/releases/latest/download/Unsloth-Desktop-Windows.exe'>Download</a></td>\n  </tr>\n  <tr>\n    <td><b>macOS</b></td>\n    <td><a href='https://github.com/unslothai/unsloth/releases/latest/download/Unsloth-Desktop-MacOS.dmg'>Download</a></td>\n  </tr>\n  <tr>\n    <td><b>Linux / Ubuntu (deb)</b></td>\n    <td><a href='https://github.com/unslothai/unsloth/releases/latest/download/Unsloth-Desktop-Ubuntu.deb'>Download</a></td>\n  </tr>\n  <tr>\n    <td><b>Linux / Ubuntu (ARM64) (deb)</b></td>\n    <td><a href='https://github.com/unslothai/unsloth/releases/latest/download/Unsloth-Desktop-Ubuntu-ARM64.deb'>Download</a></td>\n  </tr>\n  <tr>\n    <td><b>Linux (AppImage)</b></td>\n    <td><a href='https://github.com/unslothai/unsloth/releases/latest/download/Unsloth-Desktop-Linux.AppImage'>Download</a></td>\n  </tr>\n</table>\n\nDownload from [Unsloth](https://unsloth.ai/download) or [GitHub Releases](https://github.com/unslothai/unsloth/releases).\n\nOr if you prefer to install manually:\n\n#### macOS, Linux, WSL:\n```bash\ncurl -fsSL https://unsloth.ai/install.sh | sh\n```\n\n#### Windows:\n```powershell\nirm https://unsloth.ai/install.ps1 | iex\n```\n#### Docker:\n\nThe [Unsloth Docker image](https://hub.docker.com/r/unsloth/unsloth) `unsloth/unsloth` is available on Docker. [Read guide.](https://unsloth.ai/docs/get-started/install/docker)\n\n#### Homebrew:\n```bash\nbrew install --cask unsloth\n```\n\n#### Winget (Windows):\n```powershell\nwinget install --id UnslothAI.Unsloth -e\n```\nIf endpoint protection blocks `irm ... | iex` on a managed PC, use winget.\n\n#### Community:\n\n- [Discord](https://discord.gg/unsloth)\n- [𝕏 (Twitter)](https://x.com/UnslothAI)\n- [Reddit](https://reddit.com/r/unsloth)\n\n## ⭐ Features",
@@ -1749,7 +1749,7 @@
         "description": "The best way to control Claude Code, Codex and more from any computer or phone",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 111815,
+        "stars": 111820,
         "forks": 18448,
         "periodStars": 1283,
         "topics": [
@@ -1766,7 +1766,7 @@
         "homepage": "https://t3.codes",
         "defaultBranch": "main",
         "avatarUrl": "https://avatars.githubusercontent.com/u/89191727?v=4",
-        "openIssues": 2743,
+        "openIssues": 2744,
         "watchers": 160,
         "pushedAt": "2026-12-25T15:45:34Z",
         "createdAt": "2026-02-08T23:46:22Z",
@@ -3813,5 +3813,5 @@
       "from": "description"
     }
   },
-  "translatedAt": "2026-12-25T15:50:30.549Z"
+  "translatedAt": "2026-12-25T15:51:38.348Z"
 }
