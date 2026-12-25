@@ -6,13 +6,6 @@
     "from": "description",
     "at": "2026-12-24T17:37:01.445Z"
   },
-  "NVIDIA/garak": {
-    "key": "4ddd5d9fa833",
-    "zh": "LLM 漏洞扫描器",
-    "en": "the LLM vulnerability scanner",
-    "from": "description",
-    "at": "2026-12-21T10:23:47.427Z"
-  },
   "scenario-labs/skills": {
     "key": "7ea323258661",
     "zh": "从任何 AI 代理获取可投入生产的图像、视频、音频和 3D 内容：通过 Scenario MCP，具备选择合适模型、在支出前确定价格以及保持角色和品牌一致性的技能，外加熟练掌握 Blender、Maya、ZBrush、Unreal 和 Unity 的专家团队。",
@@ -2798,5 +2791,12 @@
     "en": "Vodka Launcher is a cross-platform PC launcher and modding platform for Grand Theft Auto VI. It provides game installation and launch management, a mod manager with dependency resolution, profiles, version control, resumable downloads, a plugin API, and a themeable ImGui UI. Built in C++20/CMake. Not affiliated with Rockstar Games.",
     "from": "description",
     "at": "2026-12-25T17:29:04.621Z"
+  },
+  "rammcodes/rust-studio": {
+    "key": "d7a029e38e68",
+    "zh": "基于 Rust 的 Screen Studio 替代品，可实现精美流畅的屏幕录制",
+    "en": "A Rust-based alternative to Screen Studio for polished and smooth screen recordings",
+    "from": "description",
+    "at": "2026-12-25T18:14:06.471Z"
   }
 }
