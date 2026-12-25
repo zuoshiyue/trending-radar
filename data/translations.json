@@ -1,11 +1,4 @@
 {
-  "MengTo/Skills": {
-    "key": "eb1766c470c7",
-    "zh": "面向使用Codex、Claude、Cursor和其他AI编码代理的设计师和开发人员的代理技能。在DesignCode，我教授使用AI工具构建应用程序和游戏的课程。",
-    "en": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
-    "from": "description",
-    "at": "2026-12-21T09:38:53.038Z"
-  },
   "sickn33/agentic-awesome-skills": {
     "key": "43ad6d2b7e66",
     "zh": "3946+ 项可重复使用的 AI 代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增了本地目录发现、代理自有选择和计划预览功能。CLI、MCP 和插件。",
@@ -2798,5 +2791,12 @@
     "en": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
     "from": "description",
     "at": "2026-12-25T06:49:50.220Z"
+  },
+  "Bitbenhandcuff/potassium-executor": {
+    "key": "65b2de28013d",
+    "zh": "Potassium Executor — Roblox 脚本执行器下载和 Windows 安装信息。页面更新日期：2026 年 12 月 25 日。",
+    "en": "Potassium Executor — Roblox script executor download and Windows setup information. Page updated 25 December 2026.",
+    "from": "description",
+    "at": "2026-12-25T07:50:05.746Z"
   }
 }
