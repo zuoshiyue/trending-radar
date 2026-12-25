@@ -6,13 +6,6 @@
     "from": "description",
     "at": "2026-12-24T17:37:01.445Z"
   },
-  "trailansible/rust-golang-kit": {
-    "key": "b4519416adc9",
-    "zh": "系统工程代理技能，适用于 Rust、Axum、Tokio 异步运行时、Tauri v2 桌面应用、WebAssembly 和 Go 微服务。",
-    "en": "Systems engineering Agent Skills for Rust, Axum, Tokio async runtimes, Tauri v2 desktop apps, WebAssembly, and Go microservices.",
-    "from": "description",
-    "at": "2026-12-21T10:09:33.083Z"
-  },
   "lock2049/nextjs-app-router-kit": {
     "key": "35842426a472",
     "zh": "Next.js App Router、服务器组件和边缘中间件套件——为 Claude Code、Cursor、Codex 和 Windsurf 精选的代理技能。",
@@ -2798,5 +2791,12 @@
     "en": "Offline ElNino WebKit autoloader installer for PS5 14.00-14.42",
     "from": "description",
     "at": "2026-12-25T11:34:52.505Z"
+  },
+  "spacesarmat/RustTVOS": {
+    "key": "91c39d22d4cd",
+    "zh": "在 Redox OS 上提出 Rust-first 智能电视平台，具有单独的 Tizen 兼容性/迁移轨道。研究和架构脚手架；不是可安装的操作系统。",
+    "en": "Proposed Rust-first Smart TV platform on Redox OS, with a separate Tizen compatibility/migration track. Research and architecture scaffold; not an installable OS.",
+    "from": "description",
+    "at": "2026-12-25T14:50:19.168Z"
   }
 }
