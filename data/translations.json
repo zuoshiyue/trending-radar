@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-23T21:43:54.149Z"
   },
-  "flagstone87/cursor-rules-workflows-kit": {
-    "key": "03dfa4ddbb26",
-    "zh": "Cursor IDE 规则、多文件重构和 Agent 工作流套件——为 Claude Code、Cursor、Codex 和 Windsurf 精选的 Agent 技能。",
-    "en": "Cursor IDE Rules, Multi-File Refactoring & Agent Workflows Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
-    "from": "description",
-    "at": "2026-12-21T12:54:03.018Z"
-  },
   "ElbertKidd/cpp-cmake-systems-kit": {
     "key": "45c48df24c42",
     "zh": "现代C++23、CMake预设和低延迟系统套件——为Claude Code、Cursor、Codex和Windsurf精心打造的Agent技能。",
@@ -2798,5 +2791,12 @@
     "en": "Test MCP bundles on Windows, macOS and Linux. A CLI and GitHub Action for packaging checks, stdio negotiation and tool discovery.",
     "from": "description",
     "at": "2026-12-26T02:39:46.695Z"
+  },
+  "rysana-os/ftlc": {
+    "key": "3fa529b2aff4",
+    "zh": "FTLC 是一款 C 和 C++ 编译器",
+    "en": "FTLC is a C and C++ compiler",
+    "from": "description",
+    "at": "2026-12-26T05:10:07.398Z"
   }
 }
