@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-23T21:43:54.149Z"
   },
-  "GTA-Vl-Port-DownIoad/.github": {
-    "key": "35192da7bb79",
-    "zh": "Grand Theft Auto VI 是一款雄心勃勃的开放世界冒险游戏，背景设定在虚构的列奥尼达州，以罪恶城及其周边地区为特色。",
-    "en": "Grand Theft Auto VI is an ambitious open-world adventure set in the fictional state of Leonida, featuring Vice City and its surrounding regions.",
-    "from": "description",
-    "at": "2026-12-21T20:47:45.013Z"
-  },
   "LossIess-Scaling-Download-Update/.github": {
     "key": "51e1935b5397",
     "zh": "无损缩放是一款 Windows 图形实用程序，旨在提高 PC 游戏中的图像质量和运动流畅度。",
@@ -2798,5 +2791,12 @@
     "en": "The most secure and performant http server and client.",
     "from": "description",
     "at": "2026-12-26T19:02:57.378Z"
+  },
+  "LegoFighter/pixelart-studio-engine": {
+    "key": "ed26a85f2d7e",
+    "zh": "开源像素艺术游戏引擎：您的专属AI通过MCP编写游戏，引擎运行游戏并将其打包为适用于Linux、Windows和网页的版本。",
+    "en": "Open-source pixel art game engine: your own AI writes the game over MCP, the Engine runs it and packs it for Linux, Windows and the web.",
+    "from": "description",
+    "at": "2026-12-26T20:03:03.459Z"
   }
 }
