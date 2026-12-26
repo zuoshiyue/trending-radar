@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-23T21:43:54.149Z"
   },
-  "covehypervisor/playwright-testing-kit": {
-    "key": "c8484e2c7dad",
-    "zh": "Playwright E2E 自动化、Vitest 单元测试、TDD 工作流程、系统调试和代码审查的质量工程代理技能。",
-    "en": "Quality engineering Agent Skills for Playwright E2E automation, Vitest unit testing, TDD workflows, systematic debugging, and code review.",
-    "from": "description",
-    "at": "2026-12-21T14:09:06.022Z"
-  },
   "lockfileverdigris15783/electron-windows-kit": {
     "key": "7464600f427d",
     "zh": "桌面和系统自动化 Electron IPC 安全、Windows 11 API、PowerShell 7 脚本、.NET 9 C# 和 WPF/WinUI 的代理技能。",
@@ -2798,5 +2791,12 @@
     "en": "Welcome, shooter enthusiasts and competitive gamers! If you have been grinding the arena mode and searching for a serious edge in your matches, this Rivals toolkit was crafted exactly for that purpose.",
     "from": "description",
     "at": "2026-12-26T10:13:52.614Z"
+  },
+  "arezoumarita2-spec/ai-image-video-generators-no-filter": {
+    "key": "924e61ea357f",
+    "zh": "通过质量、一致性和每个结果的成本来比较 AI 图像和视频生成器。在 https://aicompanionexplorer.com 上探索这些工具并阅读完整评论",
+    "en": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
+    "from": "description",
+    "at": "2026-12-26T10:28:49.311Z"
   }
 }
