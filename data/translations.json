@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-23T21:43:54.149Z"
   },
-  "kidd256/django-rest-vim-kit": {
-    "key": "47b5f49c71d6",
-    "zh": "Django Rest 生产代理技能和 Vim 代理技能套件（Claude Code、Cursor、Codex、Windsurf）。",
-    "en": "Production Agent Skills for Django Rest & Vim Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
-    "from": "description",
-    "at": "2026-12-21T18:09:18.500Z"
-  },
   "replicachisel/copilot-cloudflare-kit": {
     "key": "983b3d5a19ff",
     "zh": "适用于 Copilot 和 Cloudflare Agent 的生产代理技能技能工具包（Claude Code、Cursor、Codex、Windsurf）。",
@@ -2798,5 +2791,12 @@
     "en": "A lightweight C/C++ subset compiler targeting WebAssembly, featuring constant folding, a CLI and an interactive browser playground.",
     "from": "description",
     "at": "2026-12-26T12:43:39.735Z"
+  },
+  "gokayfem/conceptual-smooth-rigging": {
+    "key": "323eda86dc21",
+    "zh": "搅拌机索具工作流程、变形检查和兽人跑酷场景。",
+    "en": "Blender rigging workflow, deformation checks and a worked orc parkour scene.",
+    "from": "description",
+    "at": "2026-12-26T14:43:55.559Z"
   }
 }
