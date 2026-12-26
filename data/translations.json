@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-23T21:43:54.149Z"
   },
-  "joshpuckett/papero-engine": {
-    "key": "a58ae0cd1ebc",
-    "zh": "Papero 的基于浏览器的扫描件还原引擎。使用 TypeScript 实现页面拉直、透视校正、阴影柔化和边距匹配。",
-    "en": "Papero’s browser-based scan restoration engine. Straighten pages, correct perspective, soften shadows and match margins in TypeScript.",
-    "from": "description",
-    "at": "2026-12-22T00:18:22.446Z"
-  },
   "adhikary97/RingScope": {
     "key": "f866345d1e8c",
     "zh": "通过蓝牙连接 Oura Ring 4 的本地优先 iOS 控制面板",
@@ -2798,5 +2791,12 @@
     "en": "VAE-free streaming generative reference rendering",
     "from": "description",
     "at": "2026-12-26T21:18:23.359Z"
+  },
+  "Serion89/gamedev": {
+    "key": "eb39e05ee764",
+    "zh": "Claude Code 技能，可改善游戏的外观、动作、声音和运行方式。已在 Godot 和 Unity 中经过测试。",
+    "en": "Claude Code skill that improves how a game looks, moves, sounds and runs. Tested in Godot and Unity.",
+    "from": "description",
+    "at": "2026-12-26T22:09:20.509Z"
   }
 }
