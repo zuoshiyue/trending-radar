@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-23T21:43:54.149Z"
   },
-  "ElbertKidd/cpp-cmake-systems-kit": {
-    "key": "45c48df24c42",
-    "zh": "现代C++23、CMake预设和低延迟系统套件——为Claude Code、Cursor、Codex和Windsurf精心打造的Agent技能。",
-    "en": "Modern C++23, CMake Presets & Low-Latency Systems Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
-    "from": "description",
-    "at": "2026-12-21T12:54:05.439Z"
-  },
   "vendored883/unity-csharp-kit": {
     "key": "eb615a6b57e7",
     "zh": "Unity 6 C# 架构、Shader Graph 和 DOTS 性能套件 — 为 Claude Code、Cursor、Codex 和 Windsurf 精选的 Agent 技能。",
@@ -2798,5 +2791,12 @@
     "en": "FTLC is a C and C++ compiler",
     "from": "description",
     "at": "2026-12-26T05:10:07.398Z"
+  },
+  "madewithcue/cuedesign": {
+    "key": "6263b8effbec",
+    "zh": "75 多个免费 React 组件，适合每个买不起高级但值得品质的人。400 多个专业组件随时可用",
+    "en": "75+ free React components, for everyone who can't afford premium but deserves quality. 400+ pro ones on cue",
+    "from": "description",
+    "at": "2026-12-26T06:13:08.257Z"
   }
 }
