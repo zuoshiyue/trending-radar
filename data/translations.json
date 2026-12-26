@@ -13,34 +13,6 @@
     "from": "description",
     "at": "2026-12-23T21:43:54.149Z"
   },
-  "Minecraft-Jenny-Mod-Download/.github": {
-    "key": "bab7dd6c4e53",
-    "zh": "Minecraft Jenny Mod 是粉丝制作的修改版，通过自定义角色、同伴互动、动画和其他游戏元素来扩展 Minecraft 体验。",
-    "en": "Minecraft Jenny Mod is a fan-made modification that expands the Minecraft experience with custom characters, companion interactions, animations, and additional gameplay elements.",
-    "from": "description",
-    "at": "2026-12-21T21:32:52.852Z"
-  },
-  "ktiays/UiUi": {
-    "key": "ee31cb978881",
-    "zh": "UIKit 风格的跨平台 C++20 UI 框架，具备视图、控件、导航、手势、弹簧动画和玻璃材质，适用于 iOS、macOS、Android 和 Web",
-    "en": "UIKit-style cross-platform C++20 UI framework with views, controls, navigation, gestures, spring animations, and glass materials for iOS, macOS, Android, and Web",
-    "from": "description",
-    "at": "2026-12-21T22:48:03.824Z"
-  },
-  "madriztra/Madify": {
-    "key": "cbd6bd0f351a",
-    "zh": "适用于 Windows 10 和 11 的轻量级网页浏览器，使用 Rust 编写。大小不到 1 MB，提供 12 款主题、加密 DNS、广告拦截和自动关闭的隐私标签页。",
-    "en": "Lightweight web browser for Windows 10 and 11, written in Rust. Under 1 MB, with 12 themes, encrypted DNS, ad blocking, and self-closing private tabs.",
-    "from": "description",
-    "at": "2026-12-22T00:18:16.654Z"
-  },
-  "Motionsites-AI/walk-in-skill": {
-    "key": "7fa4bd49ebd4",
-    "zh": "Walk-In 技能：让您的 AI 代理构建人们会访问的网站。这是适用于 Claude Code、Codex 和 Cursor 的免费技能，另有六个开源 Walk-In 网站及其构建提示。由 MotionSites 提供。",
-    "en": "Walk-In Skill: make your AI agent build websites people walk into. A free skill for Claude Code, Codex and Cursor, plus six open-source walk-in sites with their build prompts. By MotionSites.",
-    "from": "description",
-    "at": "2026-12-22T00:18:19.629Z"
-  },
   "joshpuckett/papero-engine": {
     "key": "a58ae0cd1ebc",
     "zh": "Papero 的基于浏览器的扫描件还原引擎。使用 TypeScript 实现页面拉直、透视校正、阴影柔化和边距匹配。",
@@ -2798,5 +2770,33 @@
     "en": "GTA 6 Vodka 0.9.3 - PC build of GTA 6. Lightweight, stable, ready to run.",
     "from": "description",
     "at": "2026-12-26T20:48:10.225Z"
+  },
+  "User-fpj/-NSFW-AI-Image-Video-Generator": {
+    "key": "90cae71336c0",
+    "zh": "对 AI 伴侣、NSFW 聊天以及 AI 图片和 AI 视频生成器平台的 2026 条评价和比较。探索功能、定价、输出质量、隐私控制和限制，以找到合适的服务。完整指南：https://aicompaniondesk.com/",
+    "en": "2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/",
+    "from": "description",
+    "at": "2026-12-26T21:18:15.486Z"
+  },
+  "traefik49/rustcht": {
+    "key": "a2f8ea1e0dd5",
+    "zh": "免费的《RUST》PC版透视、瞄准辅助、雷达、无后坐力等功能！",
+    "en": "Free RUST PC ESP, Aimbot, Radar, NO Recoil & More!",
+    "from": "description",
+    "at": "2026-12-26T21:18:18.313Z"
+  },
+  "samyin999/busy-clawd": {
+    "key": "1b10b30b244d",
+    "zh": "Claude桌面应用消息框中的一个小Clawd，会模仿Claude的动作",
+    "en": "A small Clawd on the Claude desktop app's message box who acts out what Claude is doing",
+    "from": "description",
+    "at": "2026-12-26T21:18:21.109Z"
+  },
+  "Enderfga/PixRenderer": {
+    "key": "6e857c8cb27e",
+    "zh": "无 VAE 流式生成参考渲染",
+    "en": "VAE-free streaming generative reference rendering",
+    "from": "description",
+    "at": "2026-12-26T21:18:23.359Z"
   }
 }
