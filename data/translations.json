@@ -1,10 +1,10 @@
 {
   "sickn33/agentic-awesome-skills": {
-    "key": "24c18c0b733f",
-    "zh": "3967+ 项可重复使用的 AI 代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增了本地目录发现、代理自有选择和计划预览功能。CLI、MCP 和插件。",
-    "en": "3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "key": "db87ad0c7d60",
+    "zh": "3978+ 项可重复使用的人工智能代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增了本地目录发现、代理自有选择和计划预览功能。CLI、MCP 和插件。",
+    "en": "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
     "from": "description",
-    "at": "2026-12-26T01:24:24.396Z"
+    "at": "2026-12-26T19:02:41.688Z"
   },
   "horizon-rust/horizon": {
     "key": "99ae09384353",
@@ -12,13 +12,6 @@
     "en": "Minecraft 26.4 rewritten in Rust.",
     "from": "description",
     "at": "2026-12-23T21:43:54.149Z"
-  },
-  "sixm-qbcore/sixm-qbcore": {
-    "key": "0c9df0a31df1",
-    "zh": "GTA VI 角色扮演 (RP) — SixM • LeonidaMP 是一个独立的 FiveM 风格的多人游戏平台。加入 RP 服务器，托管您自己的城市，并构建自定义脚本。",
-    "en": "GTA VI Roleplay (RP) — SixM • LeonidaMP is an independent FiveM-style multiplayer platform. Join RP servers, host your own city, and build custom scripts.",
-    "from": "description",
-    "at": "2026-12-21T20:02:35.353Z"
   },
   "GTA-Vl-Port-DownIoad/.github": {
     "key": "35192da7bb79",
@@ -2798,5 +2791,12 @@
     "en": "An anime character built from code in Clay Engine",
     "from": "description",
     "at": "2026-12-26T17:46:25.615Z"
+  },
+  "davidfowl/wirelab": {
+    "key": "ad50716d05da",
+    "zh": "最安全、性能最高的 HTTP 服务器和客户端。",
+    "en": "The most secure and performant http server and client.",
+    "from": "description",
+    "at": "2026-12-26T19:02:57.378Z"
   }
 }
