@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-23T21:43:54.149Z"
   },
-  "iclayton74114/python-uv-ruff-kit": {
-    "key": "cfa6200cbe4b",
-    "zh": "现代Python工具（uv、Ruff、Pytest、Mypy）套件——为Claude Code、Cursor、Codex和Windsurf精心挑选的Agent技能。",
-    "en": "Modern Python Tooling (uv, Ruff, Pytest, Mypy) Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
-    "from": "description",
-    "at": "2026-12-21T12:54:00.630Z"
-  },
   "flagstone87/cursor-rules-workflows-kit": {
     "key": "03dfa4ddbb26",
     "zh": "Cursor IDE 规则、多文件重构和 Agent 工作流套件——为 Claude Code、Cursor、Codex 和 Windsurf 精选的 Agent 技能。",
@@ -2798,5 +2791,12 @@
     "en": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "from": "description",
     "at": "2026-12-26T00:54:28.059Z"
+  },
+  "davynaut/mcp-compat": {
+    "key": "6981ef762ac1",
+    "zh": "在 Windows、macOS 和 Linux 上测试 MCP 捆绑包。用于打包检查、stdio 协商和工具发现的 CLI 和 GitHub Action。",
+    "en": "Test MCP bundles on Windows, macOS and Linux. A CLI and GitHub Action for packaging checks, stdio negotiation and tool discovery.",
+    "from": "description",
+    "at": "2026-12-26T02:39:46.695Z"
   }
 }
