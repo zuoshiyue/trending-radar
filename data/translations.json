@@ -13,20 +13,6 @@
     "from": "description",
     "at": "2026-12-23T21:43:54.149Z"
   },
-  "alanholman230/tailwind-github-kit": {
-    "key": "48e2ef70f9a4",
-    "zh": "Tailwind 的生产代理技能和 Github 代理技能工具包（Claude Code、Cursor、Codex、Windsurf）。",
-    "en": "Production Agent Skills for Tailwind & Github Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
-    "from": "description",
-    "at": "2026-12-21T15:51:59.974Z"
-  },
-  "TiElixir/blender-anything": {
-    "key": "41eb5a9b3d3c",
-    "zh": "用手机拍摄一个地方，然后在Blender中以实际尺寸还原。这是一项先测量再标记猜测结果的代理技能。",
-    "en": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
-    "from": "description",
-    "at": "2026-12-21T15:54:22.486Z"
-  },
   "lemomo-ai/lemo-opuscar": {
     "key": "bb1235f44170",
     "zh": "一个为 Claude Code:99 编写的电影风格工具箱，随时可用，也属于您自己。每种风格都包含一个风格提示和一个完全由 Claude Opus 5.5 用代码制作的演示电影，不使用视频模型。由 Lemomo 制作。",
@@ -2798,5 +2784,19 @@
     "en": "AutoClip",
     "from": "native",
     "at": "2026-12-26T10:43:51.161Z"
+  },
+  "whstudio123/ChipCell": {
+    "key": "6325441e1057",
+    "zh": "基于 ESP32-S31 的单芯片 LTE 基站。一个微控制器对测试 SIM 卡进行身份验证，并通过 4G 向手机提供网页。已在屏蔽实验室中对 iPhone 16 和 vivo S17t 进行过测试。",
+    "en": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
+    "from": "description",
+    "at": "2026-12-26T10:58:58.982Z"
+  },
+  "azakhary/humanoit": {
+    "key": "0980b7d3a10a",
+    "zh": "用于身体和面部雕刻、基于发束的头发造型、服装设计和动画的开源3D角色编辑器。",
+    "en": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+    "from": "description",
+    "at": "2026-12-26T10:59:02.129Z"
   }
 }
