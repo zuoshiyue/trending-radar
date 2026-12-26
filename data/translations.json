@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-23T21:43:54.149Z"
   },
-  "deegolol/echo": {
-    "key": "f44201fe9eef",
-    "zh": "与您的Windows电脑对话，它就会为您工作。语音助手搭载专属本地视觉模型Echo Vision 1。",
-    "en": "Talk to your Windows PC and it does the work. Voice agent with its own local vision model, Echo Vision 1.",
-    "from": "description",
-    "at": "2026-12-21T18:24:18.940Z"
-  },
   "taney/luci-app-sidestore-loopback": {
     "key": "db8eae55aa9d",
     "zh": "原生 OpenWrt 25.12+ LuCI 应用（APKv3/nftables），用于在 iOS 上替换 SideStore 和 Locus 的 localdevVPN",
@@ -2798,5 +2791,12 @@
     "en": "Cut and reorder footage by editing a transcript in Adobe Premiere Pro.",
     "from": "description",
     "at": "2026-12-26T15:59:05.472Z"
+  },
+  "wellmade-play/deepseek-jailbreak-proxy": {
+    "key": "49cc6b709da7",
+    "zh": "兼容 OpenAI 的本地代理，具备拒绝检测和重试管道功能。已在 DeepSeek V4.1 Flash 1214 Ultra-fast 上测试。",
+    "en": "OpenAI-compatible local proxy with refusal detection and retry pipeline. Tested on DeepSeek V4.1 Flash 1214 Ultra-fast.",
+    "from": "description",
+    "at": "2026-12-26T17:17:37.755Z"
   }
 }
