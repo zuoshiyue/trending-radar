@@ -13,20 +13,6 @@
     "from": "description",
     "at": "2026-12-23T21:43:54.149Z"
   },
-  "shanraisshan/claude-code-best-practice": {
-    "key": "113bf07ec38b",
-    "zh": "从氛围编码到代理工程——实践出真知",
-    "en": "from vibe coding to agentic engineering - practice makes claude perfect",
-    "from": "description",
-    "at": "2026-12-21T13:08:40.399Z"
-  },
-  "cMclean5217/oauth-bun-kit": {
-    "key": "311c2b1069e1",
-    "zh": "适用于 Oauth 和 Bun Agent 的生产代理技能技能工具包（Claude Code、Cursor、Codex、Windsurf）。",
-    "en": "Production Agent Skills for Oauth & Bun Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
-    "from": "description",
-    "at": "2026-12-21T13:08:57.439Z"
-  },
   "EstebanHartman68/solana-security-kit": {
     "key": "4fb780404f4d",
     "zh": "Solana 生产代理技能和安全代理技能工具包（Claude Code、Cursor、Codex、Windsurf）。",
@@ -2798,5 +2784,19 @@
     "en": "A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation, no JIT.",
     "from": "description",
     "at": "2026-12-26T07:58:21.455Z"
+  },
+  "ThornMinister31/Lossless-Scaling-Desktop": {
+    "key": "caa855178e83",
+    "zh": "Lossless Scaling 是一款多功能应用程序，可无损地调整图像和视频大小，支持多种格式和算法，同时确保在各种平台上以任何分辨率呈现清晰画质。",
+    "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+    "from": "description",
+    "at": "2026-12-26T09:13:39.347Z"
+  },
+  "Motionsites-AI/cinematic-scroll": {
+    "key": "285d547af94e",
+    "zh": "电影式滚动网站：让您的 AI 代理构建在滚动时播放的电影式网站。这是 Claude Code、Codex 和 Cursor 的一项免费技能，提供十种滚动设计及其构建提示。由 MotionSites 提供。",
+    "en": "Cinematic Scroll Websites: make your AI agent build cinematic websites that play as you scroll. A free skill for Claude Code, Codex and Cursor, with ten scroll designs and their build prompts. By MotionSites.",
+    "from": "description",
+    "at": "2026-12-26T09:13:42.430Z"
   }
 }
