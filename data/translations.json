@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-23T21:43:54.149Z"
   },
-  "replicachisel/copilot-cloudflare-kit": {
-    "key": "983b3d5a19ff",
-    "zh": "适用于 Copilot 和 Cloudflare Agent 的生产代理技能技能工具包（Claude Code、Cursor、Codex、Windsurf）。",
-    "en": "Production Agent Skills for Copilot & Cloudflare Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
-    "from": "description",
-    "at": "2026-12-21T18:09:20.826Z"
-  },
   "samiahraf/proxy-server": {
     "key": "2f94d3ba2dca",
     "zh": "免费的代理收集器、健康检查器和 API 服务器。抓取 500 多个公共来源，通过真实的 HTTP 检查验证代理，通过 REST API 和仪表板提供实时结果。实时演示：https://samiahrafnirob.com/proxy-server/",
@@ -2798,5 +2791,12 @@
     "en": "Blender rigging workflow, deformation checks and a worked orc parkour scene.",
     "from": "description",
     "at": "2026-12-26T14:43:55.559Z"
+  },
+  "ashhart/HKV": {
+    "key": "0b2136c62c3c",
+    "zh": "地平线KV",
+    "en": "HorizonKV",
+    "from": "description",
+    "at": "2026-12-26T15:29:02.979Z"
   }
 }
