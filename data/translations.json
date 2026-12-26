@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-23T21:43:54.149Z"
   },
-  "taney/luci-app-sidestore-loopback": {
-    "key": "db8eae55aa9d",
-    "zh": "原生 OpenWrt 25.12+ LuCI 应用（APKv3/nftables），用于在 iOS 上替换 SideStore 和 Locus 的 localdevVPN",
-    "en": "Native OpenWrt 25.12+ LuCI app (APKv3 / nftables) to replace localdevVPN on iOS for SideStore & Locus",
-    "from": "description",
-    "at": "2026-12-21T18:39:24.372Z"
-  },
   "sixm-qbcore/sixm-qbcore": {
     "key": "0c9df0a31df1",
     "zh": "GTA VI 角色扮演 (RP) — SixM • LeonidaMP 是一个独立的 FiveM 风格的多人游戏平台。加入 RP 服务器，托管您自己的城市，并构建自定义脚本。",
@@ -2798,5 +2791,12 @@
     "en": "OpenAI-compatible local proxy with refusal detection and retry pipeline. Tested on DeepSeek V4.1 Flash 1214 Ultra-fast.",
     "from": "description",
     "at": "2026-12-26T17:17:37.755Z"
+  },
+  "andrewtdiz/anime-pilot": {
+    "key": "780f8ba74b8d",
+    "zh": "使用 Clay Engine 中的代码构建的动漫角色",
+    "en": "An anime character built from code in Clay Engine",
+    "from": "description",
+    "at": "2026-12-26T17:46:25.615Z"
   }
 }
