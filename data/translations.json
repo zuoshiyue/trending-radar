@@ -13,125 +13,6 @@
     "from": "description",
     "at": "2026-12-23T21:43:54.149Z"
   },
-  "teresamelendez/kling-ai-video-luma-dream-machine-kit": {
-    "key": "9768c3de51dd",
-    "zh": "Kling Ai视频与Luma Dream Machine的制作代理技能工具包（Claude Code、Cursor、Codex、Windsurf）。",
-    "en": "Production Agent Skills for Kling Ai Video & Luma Dream Machine Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
-    "from": "description",
-    "at": "2026-12-21T12:38:48.251Z"
-  },
-  "bashkubernetes/grafana-cline-kit": {
-    "key": "a65613443730",
-    "zh": "适用于 Grafana 的生产代理技能与 Cline 代理技能套件（Claude Code、Cursor、Codex、Windsurf）。",
-    "en": "Production Agent Skills for Grafana & Cline Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
-    "from": "description",
-    "at": "2026-12-21T12:38:51.033Z"
-  },
-  "butteremacs14/blockchain-openai-api-kit": {
-    "key": "7a847ad65221",
-    "zh": "适用于区块链和Openai API代理技能工具包（Claude Code、Cursor、Codex、Windsurf）的生产代理技能。",
-    "en": "Production Agent Skills for Blockchain & Openai Api Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
-    "from": "description",
-    "at": "2026-12-21T12:38:53.793Z"
-  },
-  "kettlerollback/pnpm-typescript-best-practices-kit": {
-    "key": "b4901e7d7f71",
-    "zh": "Pnpm 和 Typescript 最佳实践生产代理技能代理技能工具包（Claude Code、Cursor、Codex、Windsurf）。",
-    "en": "Production Agent Skills for Pnpm & Typescript Best Practices Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
-    "from": "description",
-    "at": "2026-12-21T12:38:56.202Z"
-  },
-  "timeseriesbalancer7807/terminal-web-scraping-kit": {
-    "key": "0261f66325d1",
-    "zh": "终端与网页抓取代理技能工具包的生产代理技能（Claude Code、Cursor、Codex、Windsurf）。",
-    "en": "Production Agent Skills for Terminal & Web Scraping Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
-    "from": "description",
-    "at": "2026-12-21T12:38:58.742Z"
-  },
-  "kestrelsnapshot/anthropic-mastra-kit": {
-    "key": "2a9236ebbf1d",
-    "zh": "适用于 Anthropic 和 Mastra Agent Skills Kit（Claude Code、Cursor、Codex、Windsurf）的生产代理技能。",
-    "en": "Production Agent Skills for Anthropic & Mastra Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
-    "from": "description",
-    "at": "2026-12-21T12:39:01.217Z"
-  },
-  "nightjar38/powershell-golang-backend-kit": {
-    "key": "a20cc299bc5d",
-    "zh": "适用于 PowerShell 和 Golang 后端代理技能工具包的生产代理技能（Claude Code、Cursor、Codex、Windsurf）。",
-    "en": "Production Agent Skills for Powershell & Golang Backend Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
-    "from": "description",
-    "at": "2026-12-21T12:39:03.564Z"
-  },
-  "rolandhorvath74/sora-video-prompts-video-edit-kit": {
-    "key": "47e41a5b7cd8",
-    "zh": "Sora 视频提示词的生产代理技能和视频编辑代理技能套件（Claude Code、Cursor、Codex、Windsurf）。",
-    "en": "Production Agent Skills for Sora Video Prompts & Video Edit Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
-    "from": "description",
-    "at": "2026-12-21T12:39:05.885Z"
-  },
-  "hypervisor93/wan-2-1-video-gen-hunyuan-video-workflow-kit": {
-    "key": "c7c1c91290a8",
-    "zh": "适用于 Wan 2 1 Video Gen 和 Hunyuan Video 工作流代理的代理技能工具包（Claude Code、Cursor、Codex、Windsurf）。",
-    "en": "Production Agent Skills for Wan 2 1 Video Gen & Hunyuan Video Workflow Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
-    "from": "description",
-    "at": "2026-12-21T12:39:08.239Z"
-  },
-  "donaldmoss/rails-crewai-kit": {
-    "key": "c50f3f3af2e5",
-    "zh": "适用于 Rails 和 CrewAI 的生产代理技能（Claude Code、Cursor、Codex、Windsurf）。",
-    "en": "Production Agent Skills for Rails & Crewai Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
-    "from": "description",
-    "at": "2026-12-21T12:39:10.456Z"
-  },
-  "adaezenoble202/deforum-zoom-prompts-cinematic-camera-prompts-kit": {
-    "key": "f7df4c2af135",
-    "zh": "用于Deforum Zoom提示词和电影镜头提示词的生产代理技能代理技能工具包（Claude Code、Cursor、Codex、Windsurf）。",
-    "en": "Production Agent Skills for Deforum Zoom Prompts & Cinematic Camera Prompts Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
-    "from": "description",
-    "at": "2026-12-21T12:39:12.747Z"
-  },
-  "robin79537/turborepo-react-native-kit": {
-    "key": "7a85a28f43b4",
-    "zh": "适用于 Turborepo 和 React Native 的生产代理技能代理技能工具包（Claude Code、Cursor、Codex、Windsurf）。",
-    "en": "Production Agent Skills for Turborepo & React Native Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
-    "from": "description",
-    "at": "2026-12-21T12:39:15.142Z"
-  },
-  "Mario1462/sdxl-lora-training-controlnet-pose-video-kit": {
-    "key": "f52c165cb3fa",
-    "zh": "用于 Sdxl Lora 训练和 Controlnet 姿势视频的生产代理技能代理技能工具包（Claude Code、Cursor、Codex、Windsurf）。",
-    "en": "Production Agent Skills for Sdxl Lora Training & Controlnet Pose Video Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
-    "from": "description",
-    "at": "2026-12-21T12:39:17.441Z"
-  },
-  "mockup932/stable-video-diffusion-animatediff-pipelines-kit": {
-    "key": "89ab3c374948",
-    "zh": "用于稳定视频扩散和Animatediff管道的生产代理技能代理技能工具包（Claude Code、Cursor、Codex、Windsurf）。",
-    "en": "Production Agent Skills for Stable Video Diffusion & Animatediff Pipelines Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
-    "from": "description",
-    "at": "2026-12-21T12:39:19.722Z"
-  },
-  "kjefferson69/nextjs-slack-kit": {
-    "key": "42f58d924628",
-    "zh": "适用于 Next.js 和 Slack Agent Skills Kit 的生产代理技能（Claude Code、Cursor、Codex、Windsurf）。",
-    "en": "Production Agent Skills for Nextjs & Slack Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
-    "from": "description",
-    "at": "2026-12-21T12:39:22.041Z"
-  },
-  "henryk149/langchain-ai-sdk-kit": {
-    "key": "4fd81d35f418",
-    "zh": "适用于 Vercel AI SDK v4、LangChain、LangGraph、RAG 管道、混合向量搜索和本地 LLM 编排的 AI 工程代理技能。",
-    "en": "AI engineering Agent Skills for Vercel AI SDK v4, LangChain, LangGraph, RAG pipelines, hybrid vector search, and local LLM orchestration.",
-    "from": "description",
-    "at": "2026-12-21T12:53:52.841Z"
-  },
-  "dwayne3677/fastapi-async-kit": {
-    "key": "8c663a5048f8",
-    "zh": "FastAPI、Pydantic v2、SQLAlchemy 2.0 和 AsyncIO 套件——为 Claude Code、Cursor、Codex 和 Windsurf 精选的代理技能。",
-    "en": "FastAPI, Pydantic v2, SQLAlchemy 2.0 & AsyncIO Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
-    "from": "description",
-    "at": "2026-12-21T12:53:55.547Z"
-  },
   "Astrid896/seo-scraping-kit": {
     "key": "5eb8d2bd2713",
     "zh": "搜索优化、浏览器自动化和增长工程代理技能，用于技术 SEO、结构化数据、网页抓取和云沙盒。",
@@ -2798,5 +2679,124 @@
     "en": "Native Rust alternative to OpenAI Skydive (<= 21 MiB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, any model + MCP.",
     "from": "description",
     "at": "2026-12-25T23:29:19.150Z"
+  },
+  "traxprahzz/nolly-x-noralin": {
+    "key": "9cb3e9075a85",
+    "zh": "Nolly X Noralin 使用建模放大器和定制脉冲响应（IR）塑造吉他音色。",
+    "en": "Nolly X Noralin shapes guitar tones with modeled amps and custom IRs.",
+    "from": "description",
+    "at": "2026-12-26T00:09:23.214Z"
+  },
+  "budimaru/xy-plorer-manager": {
+    "key": "f718065aeb67",
+    "zh": "在选项卡中比较文件夹，并在 XYplorer Manager 中运行布尔搜索",
+    "en": "Compare folders in tabs and run Boolean searches in Xy Plorer Manager",
+    "from": "description",
+    "at": "2026-12-26T00:09:25.826Z"
+  },
+  "Abhinav00163/slack-daleven": {
+    "key": "d5b09622149d",
+    "zh": "Slack Daleven 在聊天中发布频道更新、回答命令并传送提醒。",
+    "en": "Slack Daleven posts channel updates, answers commands, and routes alerts inside chat.",
+    "from": "description",
+    "at": "2026-12-26T00:09:28.373Z"
+  },
+  "nithishvsbec2023-a11y/3ds-max-mavelin": {
+    "key": "abab16c8af60",
+    "zh": "使用可编辑的修改器和粒子模拟，在 3Ds Max Mavelin 中建模和动画化 3D 场景。",
+    "en": "Model and animate 3D scenes in 3Ds Max Mavelin with editable modifiers and particle simulation.",
+    "from": "description",
+    "at": "2026-12-26T00:09:30.704Z"
+  },
+  "GhubbTestingIdk/disk-drill-beleron": {
+    "key": "17b08d489e87",
+    "zh": "扫描内部驱动器和存储卡——在保存之前预览可恢复的文件。",
+    "en": "Scan internal drives and memory cards — preview recoverable files before saving.",
+    "from": "description",
+    "at": "2026-12-26T00:09:32.939Z"
+  },
+  "Raythekitty/t-racks-6-max": {
+    "key": "0c7811448d03",
+    "zh": "T-Racks 6 Max 将均衡器、动态和效果串联起来，以比较四种母带处理设置。",
+    "en": "T Racks 6 Max chains EQ, dynamics, and effects to compare four mastering settings.",
+    "from": "description",
+    "at": "2026-12-26T00:09:35.255Z"
+  },
+  "loaihachani4-svg/copytrans-contacts": {
+    "key": "470e5e3c55af",
+    "zh": "CopyTrans Contacts 可将联系人导出为 VCF、CSV、XLS 格式，并对其进行编辑和分组。",
+    "en": "CopyTrans Contacts exports contacts to VCF, CSV, XLS — edit and group them.",
+    "from": "description",
+    "at": "2026-12-26T00:09:37.461Z"
+  },
+  "Glegen65/imazing-kanoron": {
+    "key": "89e8e69224d0",
+    "zh": "iMazing Kanoron可以备份iPhone、导出聊天记录并恢复选定数据。",
+    "en": "Imazing Kanoron backs up iPhones, exports chats, and restores selected data.",
+    "from": "description",
+    "at": "2026-12-26T00:09:39.732Z"
+  },
+  "lbmdias/youtube-accountgenerator": {
+    "key": "4311d403b664",
+    "zh": "Youtube Accountgenerator 会填写注册字段、生成个人资料并记录登录凭据。",
+    "en": "Youtube Accountgenerator fills signup fields, generates profiles, and records login credentials.",
+    "from": "description",
+    "at": "2026-12-26T00:09:42.084Z"
+  },
+  "lapardeo4-blip/updf-ravelin": {
+    "key": "d463e0aa0c0a",
+    "zh": "直接在 Updf Ravelin 中编辑文本和图像，并对敏感内容进行密文处理",
+    "en": "Edit text and images directly in Updf Ravelin and redact sensitive content",
+    "from": "description",
+    "at": "2026-12-26T00:09:44.412Z"
+  },
+  "NOToggy67/dxo-photolab": {
+    "key": "0343d9f42e62",
+    "zh": "使用 DxO PhotoLab 减少高 ISO RAW 噪点并校正镜头畸变",
+    "en": "Reduce high-ISO RAW noise and correct lens distortion with DxO PhotoLab",
+    "from": "description",
+    "at": "2026-12-26T00:09:46.657Z"
+  },
+  "filipjunczyk6-cmd/originpro-fajamir": {
+    "key": "8c5db2c7c1c5",
+    "zh": "OriginPro Fajamir 可拟合多个峰值，并在多个文件间重复使用已保存的分析模板。",
+    "en": "OriginPro Fajamir fits multiple peaks and replays saved analysis templates across files.",
+    "from": "description",
+    "at": "2026-12-26T00:09:48.900Z"
+  },
+  "amirchamon312-hash/postman-ent": {
+    "key": "3a5fbdfbeaef",
+    "zh": "使用Postman Ent跟踪API治理警告并扫描暴露的密钥。",
+    "en": "Track API governance warnings and scan for exposed secrets with Postman Ent.",
+    "from": "description",
+    "at": "2026-12-26T00:09:51.150Z"
+  },
+  "j05294392-tech/nitro-prem-belor": {
+    "key": "2770aa8c2ce0",
+    "zh": "创建交互式 PDF 表单并添加页面注释，而无需更改原始文本。",
+    "en": "Build interactive PDF forms and annotate pages without altering original text.",
+    "from": "description",
+    "at": "2026-12-26T00:09:53.402Z"
+  },
+  "yashtyagi1113/active-file-recovery": {
+    "key": "8a57de0fa56d",
+    "zh": "Active File Recovery 会扫描已删除或已损坏的分区，并预览可恢复的文件。",
+    "en": "Active File Recovery scans deleted or damaged partitions and previews recoverable files.",
+    "from": "description",
+    "at": "2026-12-26T00:09:55.682Z"
+  },
+  "pingdotgg/t3os": {
+    "key": "320966dd7d94",
+    "zh": "一款面向客服代表的操作系统。相当粗糙。早期α版。请谨慎使用。",
+    "en": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+    "from": "description",
+    "at": "2026-12-26T00:09:58.388Z"
+  },
+  "Misakago/langcore-live2d-studio": {
+    "key": "3959b9ff8680",
+    "zh": "LangCore Live2D 工作室",
+    "en": "LangCore Live2D Studio",
+    "from": "native",
+    "at": "2026-12-26T00:10:00.795Z"
   }
 }
