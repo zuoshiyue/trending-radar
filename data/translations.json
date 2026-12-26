@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-23T21:43:54.149Z"
   },
-  "EstebanHartman68/solana-security-kit": {
-    "key": "4fb780404f4d",
-    "zh": "Solana 生产代理技能和安全代理技能工具包（Claude Code、Cursor、Codex、Windsurf）。",
-    "en": "Production Agent Skills for Solana & Security Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
-    "from": "description",
-    "at": "2026-12-21T13:09:00.302Z"
-  },
   "interrupthelm/prisma-neon-kit": {
     "key": "9705fae7c9ad",
     "zh": "Prisma 和 Neon 代理技能工具包的生产代理技能（Claude Code、Cursor、Codex、Windsurf）。",
@@ -2798,5 +2791,12 @@
     "en": "Cinematic Scroll Websites: make your AI agent build cinematic websites that play as you scroll. A free skill for Claude Code, Codex and Cursor, with ten scroll designs and their build prompts. By MotionSites.",
     "from": "description",
     "at": "2026-12-26T09:13:42.430Z"
+  },
+  "shanraisshan/claude-code-best-practice": {
+    "key": "113bf07ec38b",
+    "zh": "从氛围编码到代理工程——实践出真知",
+    "en": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "from": "description",
+    "at": "2026-12-26T09:28:26.920Z"
   }
 }
