@@ -13,20 +13,6 @@
     "from": "description",
     "at": "2026-12-23T21:43:54.149Z"
   },
-  "interrupthelm/prisma-neon-kit": {
-    "key": "9705fae7c9ad",
-    "zh": "Prisma 和 Neon 代理技能工具包的生产代理技能（Claude Code、Cursor、Codex、Windsurf）。",
-    "en": "Production Agent Skills for Prisma & Neon Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
-    "from": "description",
-    "at": "2026-12-21T13:23:57.521Z"
-  },
-  "yogurtharbour7092/mcp-claude-kit": {
-    "key": "50227cbfe487",
-    "zh": "用于构建模型上下文协议 (MCP) 服务器、Claude 代码子代理、游标规则和 OpenAI 代理的官方格式代理技能。",
-    "en": "Official-format Agent Skills for building Model Context Protocol (MCP) servers, Claude Code subagents, Cursor rules, and OpenAI Agents.",
-    "from": "description",
-    "at": "2026-12-21T14:09:05.510Z"
-  },
   "covehypervisor/playwright-testing-kit": {
     "key": "c8484e2c7dad",
     "zh": "Playwright E2E 自动化、Vitest 单元测试、TDD 工作流程、系统调试和代码审查的质量工程代理技能。",
@@ -2798,5 +2784,19 @@
     "en": "from vibe coding to agentic engineering - practice makes claude perfect",
     "from": "description",
     "at": "2026-12-26T09:28:26.920Z"
+  },
+  "jumatikah99/beeswarm": {
+    "key": "e810ebcee73a",
+    "zh": "欢迎使用最新版本的 Bee Swarm Simulator 脚本——一款精心打造的自动化工具包，专为希望更快进步、收集更多花粉并轻松征服 Boss 的玩家而设计。",
+    "en": "Welcome to the newest release of the Bee Swarm Simulator Script - a carefully crafted automation toolkit built for players who want to progress faster, collect more pollen, and dominate boss encounters without burning out.",
+    "from": "description",
+    "at": "2026-12-26T10:13:49.881Z"
+  },
+  "vetrovdj356/rivalls": {
+    "key": "2a803dae024a",
+    "zh": "欢迎各位射击游戏爱好者和竞技游戏玩家！如果您一直在苦练竞技场模式，并希望在比赛中获得显著优势，那么这款Rivals工具包就是为此而打造的。",
+    "en": "Welcome, shooter enthusiasts and competitive gamers! If you have been grinding the arena mode and searching for a serious edge in your matches, this Rivals toolkit was crafted exactly for that purpose.",
+    "from": "description",
+    "at": "2026-12-26T10:13:52.614Z"
   }
 }
