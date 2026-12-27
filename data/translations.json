@@ -13,55 +13,6 @@
     "from": "description",
     "at": "2026-12-23T21:43:54.149Z"
   },
-  "xaronnn/anthropic-ip-blocklist": {
-    "key": "0832804b60cd",
-    "zh": "通过 IP 或用户代理拦截 ClaudeBot 和 Anthropic 爬虫。提供 Cloudflare WAF 设置指南、NGINX、Apache、Caddy、HAProxy、nftables 和 IPv4/IPv6 拦截列表。",
-    "en": "Block ClaudeBot and Anthropic crawlers by IP or User-Agent. Guided Cloudflare WAF setup, NGINX, Apache, Caddy, HAProxy, nftables and IPv4/IPv6 blocklists.",
-    "from": "description",
-    "at": "2026-12-22T03:50:24.947Z"
-  },
-  "OrangeOrcaDraws/gemini-chan-theme": {
-    "key": "de80d0432df5",
-    "zh": "Gemini-chan Elements — Google Antigravity 的碳、霓虹灯和氦动画 UI 主题三部曲",
-    "en": "Gemini-chan Elements — Carbon, Neon & Helium animated UI theme trilogy for Google Antigravity",
-    "from": "description",
-    "at": "2026-12-22T04:05:25.505Z"
-  },
-  "OpenSourceAds/developer-spotlight": {
-    "key": "002294cdd0fc",
-    "zh": "人工智能会根据没人认为值得评判的事情来评判你的 GitHub 个人资料。每天都有新类别。用一个小小的拉取请求添加你自己。",
-    "en": "AI judges your GitHub profile on things nobody thought were worth judging. New categories every day. Add yourself with one tiny pull request.",
-    "from": "description",
-    "at": "2026-12-22T04:20:35.106Z"
-  },
-  "jonathanmuller/NoModem": {
-    "key": "f29874e715bb",
-    "zh": "5 美元的 ESP32-S3 上的 LTE：没有调制解调器芯片，没有 SIM 卡。Wi-Fi 无线电成为软件定义的 LTE 手机，具有 SoftSIM、真实 IP、UDP 和 TCP 套接字。包括仅接收的小区扫描仪。",
-    "en": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
-    "from": "description",
-    "at": "2026-12-22T04:35:28.803Z"
-  },
-  "zhaoboy9692/txsp-media-relay": {
-    "key": "81d197f7ad00",
-    "zh": "用于 txsp 和 ystjg 的轻量级 Go HTTP 媒体中继（仅限教育和协议研究）",
-    "en": "Lightweight Go HTTP media relay for txsp & ystjg (educational & protocol research only)",
-    "from": "description",
-    "at": "2026-12-22T05:20:36.757Z"
-  },
-  "Sujalx77/RustyRelay": {
-    "key": "47573ea43b00",
-    "zh": "从 Windows PC 到 Android 或任何浏览器的轻量级、洁净室、低延迟音频流 - 用 Rust 编写。",
-    "en": "Lightweight, clean-room, low-latency audio streaming from Windows PC to Android or any browser — written in Rust.",
-    "from": "description",
-    "at": "2026-12-22T05:35:37.727Z"
-  },
-  "51bodila/101-percent-of-astra-6.3": {
-    "key": "fe8853b0dcfd",
-    "zh": "解锁101% GPT-6.3 Astra，按照OpenAI工程师推荐的方式设置。完整的AGENTS.md，一次安装",
-    "en": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
-    "from": "description",
-    "at": "2026-12-22T05:35:38.255Z"
-  },
   "anomalyco/rune": {
     "key": "77aa9780784d",
     "zh": "Rune：原生 UI 框架",
@@ -2798,5 +2749,54 @@
     "en": "Unofficial HD-2D player for Final Fantasy VI on SNES. Windows and Linux downloads, release notes and bug reports. Requires your own ROM.",
     "from": "description",
     "at": "2026-12-27T07:33:14.591Z"
+  },
+  "Panniantong/Agent-Reach": {
+    "key": "a896907d930f",
+    "zh": "让您的 AI 代理有一双洞察整个互联网的眼睛。阅读和搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书 — 一个 CLI，零 API 费用。",
+    "en": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+    "from": "description",
+    "at": "2026-12-27T10:48:25.582Z"
+  },
+  "openai/whisper": {
+    "key": "64baf9636cc3",
+    "zh": "通过大规模弱监督实现鲁棒语音识别",
+    "en": "Robust Speech Recognition via Large-Scale Weak Supervision",
+    "from": "description",
+    "at": "2026-12-27T10:48:26.869Z"
+  },
+  "HeyPuter/everything": {
+    "key": "3895cfc851a5",
+    "zh": "我们正在从头开始重建和开源世界软件。",
+    "en": "We're rebuilding and open-sourcing the world’s software from scratch.",
+    "from": "description",
+    "at": "2026-12-27T10:48:27.154Z"
+  },
+  "lusor-ai/lusor": {
+    "key": "d579cad90701",
+    "zh": "将座席引入移动设备。在云中大规模部署真正的 iPhone 和 Android 设备。",
+    "en": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+    "from": "description",
+    "at": "2026-12-27T10:48:27.584Z"
+  },
+  "NVIDIA/warp": {
+    "key": "307d87120763",
+    "zh": "用于 GPU 加速模拟、机器人和机器学习的 Python 框架。",
+    "en": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+    "from": "description",
+    "at": "2026-12-27T10:48:28.154Z"
+  },
+  "openhackai/OpenHack": {
+    "key": "2fcb30c77cbc",
+    "zh": "#1 开源渗透测试工具",
+    "en": "The #1 Open Source Pentest Harness",
+    "from": "description",
+    "at": "2026-12-27T10:48:29.174Z"
+  },
+  "Wan-Video/Wan2.2": {
+    "key": "df04d895f28f",
+    "zh": "万：开放且先进的大规模视频生成模型",
+    "en": "Wan: Open and Advanced Large-Scale Video Generative Models",
+    "from": "description",
+    "at": "2026-12-27T10:48:37.151Z"
   }
 }
