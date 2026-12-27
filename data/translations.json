@@ -13,160 +13,6 @@
     "from": "description",
     "at": "2026-12-23T21:43:54.149Z"
   },
-  "adhikary97/RingScope": {
-    "key": "f866345d1e8c",
-    "zh": "通过蓝牙连接 Oura Ring 4 的本地优先 iOS 控制面板",
-    "en": "Local-first iOS dashboard for Oura Ring 4 over Bluetooth",
-    "from": "description",
-    "at": "2026-12-22T00:18:24.654Z"
-  },
-  "mengxizhuo/fuckAIGC": {
-    "key": "7ca0bea76c9b",
-    "zh": "AIGC 率较低",
-    "en": "Lower AIGC rate",
-    "from": "description",
-    "at": "2026-12-22T00:18:26.784Z"
-  },
-  "ojytebuwolakoru/webm-to-wav-converter": {
-    "key": "7e758aecab42",
-    "zh": "在 Chrome 中从 WebM 视频中提取 WAV 音频。保存 16 位 PCM 音频以进行编辑，保留选定的时间范围，并在本地处理文件。",
-    "en": "Extract WAV audio from WebM video in Chrome. Save 16-bit PCM audio for editing, keep a selected time range, and process the file locally.",
-    "from": "description",
-    "at": "2026-12-22T00:18:29.198Z"
-  },
-  "ojytebuwolakoru/webm-to-mp3-converter": {
-    "key": "df6fd1a16d65",
-    "zh": "在 Chrome 中将 WebM 视频转换为 MP3。从屏幕录制中提取音频，选择比特率，并将完整曲目或定时剪辑保存到本地。",
-    "en": "Convert WebM video to MP3 in Chrome. Extract audio from screen recordings, choose a bitrate, and save a full track or timed clip locally.",
-    "from": "description",
-    "at": "2026-12-22T00:18:31.675Z"
-  },
-  "Daniel-Ve/cadenca": {
-    "key": "b519db2ac4dd",
-    "zh": "Cadenca：面向团队和 AI 代理的项目工作空间（MCP 引擎、控制台、内置 Claude 助手）",
-    "en": "Cadenca: project workspace for teams and AI agents (MCP engine, console, built-in Claude assistant)",
-    "from": "description",
-    "at": "2026-12-22T00:18:33.933Z"
-  },
-  "kyronelabs/kyrone": {
-    "key": "2c05b6e142ab",
-    "zh": "AI模型的试金石：检查AI API背后的模型是否就是您所付费用的模型。在Robinhood Chain上做出裁定。",
-    "en": "The touchstone for AI models: checks that the model behind an AI API is the one you pay for. Verdicts on Robinhood Chain.",
-    "from": "description",
-    "at": "2026-12-22T00:18:36.346Z"
-  },
-  "ojytebuwolakoru/mp4-to-mp3-converter": {
-    "key": "2a2fc884f551",
-    "zh": "在 Chrome 中将 MP4 转换为 MP3，支持本地处理、128–320 kbps 位率选项、可选音频剪辑和离线使用。",
-    "en": "Convert MP4 to MP3 in Chrome with local processing, 128–320 kbps bitrate choices, optional audio trimming, and offline use.",
-    "from": "description",
-    "at": "2026-12-22T00:18:38.737Z"
-  },
-  "ojytebuwolakoru/webm-to-m4a-converter": {
-    "key": "7f48ce9f2fc7",
-    "zh": "在 Chrome 浏览器中将 WebM 视频转换为带 AAC 音频的 M4A 文件。选择比特率或时间段，即可在您的设备上提取一个紧凑的音频文件。",
-    "en": "Convert WebM video to M4A with AAC audio in Chrome. Choose a bitrate or timed segment and extract a compact listening file on your device.",
-    "from": "description",
-    "at": "2026-12-22T00:18:41.222Z"
-  },
-  "ojytebuwolakoru/video-to-mp3-cutter": {
-    "key": "6c8f2c63b6a0",
-    "zh": "适用于 Chrome 的视频转 MP3 剪辑工具。选择开始和结束时间，选择比特率，然后从本地视频文件导出音频片段。",
-    "en": "Video to MP3 cutter for Chrome. Choose start and end times, pick a bitrate, and export an audio excerpt from a local video file.",
-    "from": "description",
-    "at": "2026-12-22T00:18:43.602Z"
-  },
-  "ojytebuwolakoru/mpeg-to-mp3-converter": {
-    "key": "1191fa650cdb",
-    "zh": "在 Chrome 中将 MPEG 视频转换为 MP3。从本地 MPG 或 MPEG 录制中提取声音，选择比特率，并保存完整曲目或定时剪辑。",
-    "en": "Convert MPEG video to MP3 in Chrome. Extract sound from a local MPG or MPEG recording, choose a bitrate, and save a full track or timed clip.",
-    "from": "description",
-    "at": "2026-12-22T00:18:46.027Z"
-  },
-  "BlockFreighter/rrvaley-hwid-spoofer": {
-    "key": "90c40e657e8d",
-    "zh": "适用于 Windows 10/11 的免费 HWID 欺骗工具。一键重置磁盘、SMBIOS、MAC 和注册表 ID。备份与还原。无需密钥，无需付费。",
-    "en": "Free HWID Spoofer for Windows 10/11. One-click reset of disk, SMBIOS, MAC and registry IDs. Backup & restore. No key, no payment.",
-    "from": "description",
-    "at": "2026-12-22T00:18:48.484Z"
-  },
-  "ojytebuwolakoru/video-to-mp3-converter": {
-    "key": "366e57ae0881",
-    "zh": "适用于 Chrome 的视频转 MP3 转换器，提供 128–320 kbps 输出、可选音频剪辑以及对已保存视频文件的本地处理。",
-    "en": "Video to MP3 converter for Chrome with 128–320 kbps output, optional audio clipping, and local processing for saved video files.",
-    "from": "description",
-    "at": "2026-12-22T00:18:50.839Z"
-  },
-  "ojytebuwolakoru/mpeg-to-wav-converter": {
-    "key": "a7ae9750ae3b",
-    "zh": "在 Chrome 浏览器中从 MPEG 视频中提取 WAV 音频。将本地 MPG 或 MPEG 音轨保存为立体声 16 位 PCM，并为您的编辑项目选择一段。",
-    "en": "Extract WAV audio from MPEG video in Chrome. Save a local MPG or MPEG soundtrack as stereo 16-bit PCM and choose a section for your editing project.",
-    "from": "description",
-    "at": "2026-12-22T00:18:53.504Z"
-  },
-  "ojytebuwolakoru/video-to-m4a-converter": {
-    "key": "0544922a46b2",
-    "zh": "适用于 Chrome 的视频转 M4A 格式转换器。从本地录制中保存 AAC 音频，可选择比特率和时间范围，包括离线使用。",
-    "en": "Video to M4A converter for Chrome. Save AAC audio from local recordings with selectable bitrate and optional time ranges, including offline use.",
-    "from": "description",
-    "at": "2026-12-22T00:18:55.827Z"
-  },
-  "ojytebuwolakoru/offline-audio-extractor": {
-    "key": "7d6d16bf6287",
-    "zh": "适用于 Chrome 的离线音频提取器。在本地将已保存的视频转换为 MP3、WAV 或 M4A 格式，可选择时间范围，无需上传文件。",
-    "en": "Offline audio extractor for Chrome. Convert saved videos to MP3, WAV or M4A locally, with optional time ranges and no file upload.",
-    "from": "description",
-    "at": "2026-12-22T00:18:58.395Z"
-  },
-  "naklecha/caramel-2": {
-    "key": "bb707aec930c",
-    "zh": "Caramel-2，一款在您的MacBook上运行的语音模型",
-    "en": "Caramel-2, a voice model that runs on your MacBook",
-    "from": "description",
-    "at": "2026-12-22T00:19:01.264Z"
-  },
-  "xzx34/PaperDraw": {
-    "key": "5fc43bf1ead3",
-    "zh": "PaperDraw 是一款用于绘制研究论文中的图表和表格的工具，由 Claude Code 和 Codex 等代理操作。",
-    "en": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
-    "from": "description",
-    "at": "2026-12-22T00:33:22.563Z"
-  },
-  "openai/mcpfs": {
-    "key": "cb7608760fd7",
-    "zh": "MCP 文件系统工具",
-    "en": "MCP Filesystem Tools",
-    "from": "description",
-    "at": "2026-12-22T00:33:25.636Z"
-  },
-  "google-gemini/gemini-skills": {
-    "key": "cb068e05dcc5",
-    "zh": "用于 Gemini API、SDK 和模型/代理交互的技能",
-    "en": "Skills for the Gemini API, SDK and model/agent interactions",
-    "from": "description",
-    "at": "2026-12-22T00:48:09.748Z"
-  },
-  "Limbo0x01/osm": {
-    "key": "0bd324d2bd7c",
-    "zh": "用于漏洞奖励、渗透测试和 CTF 的终端 AI 代理。沙盒命令，任何模型（本地或 API），来自真实输出的已验证标志，从成功中学习。纯 Go 语言，零依赖。",
-    "en": "The terminal AI agent for bug bounty, pentesting and CTF. Sandboxed commands, any model (local or API), flags proven from real output, learns from its wins. Pure Go, zero dependencies.",
-    "from": "description",
-    "at": "2026-12-22T01:03:38.285Z"
-  },
-  "web-casa/divemakeup": {
-    "key": "21ead6fb35c0",
-    "zh": "开源的 ~30 MB Go 替代方案，适用于 macOS 14+、Windows 和 Linux — 实时语音、点击式屏幕注释、默认只读、BYOK（Qwen、Gemini Live、OpenAI、Ollama）和 MCP。",
-    "en": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
-    "from": "description",
-    "at": "2026-12-22T01:03:41.348Z"
-  },
-  "Hogwart-Legacy-Hck/.github": {
-    "key": "96bda12224bc",
-    "zh": "《霍格沃茨遗产》是一款以魔法世界为背景的开放世界动作角色扮演游戏，让玩家探索霍格沃茨，学习强大的咒语，并揭开古老的魔法秘密。",
-    "en": "Hogwarts Legacy is an open-world action RPG set in the Wizarding World, allowing players to explore Hogwarts, learn powerful spells, and uncover ancient magical secrets.",
-    "from": "description",
-    "at": "2026-12-22T01:17:59.509Z"
-  },
   "Sea-of-Thieves-Hck/.github": {
     "key": "c051e31e7cc6",
     "zh": "Medusa 是与《盗贼之海》相关的第三方作弊实用程序。它专为在标准体验之外寻找其他游戏相关工具和选项的玩家而设计。",
@@ -2798,5 +2644,159 @@
     "en": "Claude Code skill that improves how a game looks, moves, sounds and runs. Tested in Godot and Unity.",
     "from": "description",
     "at": "2026-12-26T22:09:20.509Z"
+  },
+  "enleg2027-cryo/Flash-usdt-btc-eth-sender-software-and-free-demo-guide": {
+    "key": "734c09bf3071",
+    "zh": "Flash Crypto软件生成器和模拟加密货币交易。支持多个钱包；在区块链上验证explorers.Guide/testing：WhatsApp：https://wa.me/4368054000719 Telegram：https://t.me/Cryptonic5252",
+    "en": "Flash Crypto Software Generator and simulated crypto transactions. Support Multiple Wallet; verify on blockchain explorers. Guide/testing: WhatsApp: https://wa.me/4368054000719 Telegram: https://t.me/Cryptonic5252",
+    "from": "description",
+    "at": "2026-12-27T00:07:23.580Z"
+  },
+  "JacksonDam/32Silicon": {
+    "key": "53fe4b6ae6a3",
+    "zh": "在 Apple 硅片上运行 32 位 Intel Mac 应用程序和游戏，无需 Rosetta",
+    "en": "Run 32-bit Intel Mac apps and games on Apple silicon, without Rosetta",
+    "from": "description",
+    "at": "2026-12-27T00:07:26.040Z"
+  },
+  "QazSmartVision-AI/PalmSDK-Android-iOS": {
+    "key": "f7175fb19eef",
+    "zh": "适用于Android和iOS的掌纹识别SDK。使用标准手机摄像头进行非接触式掌纹检测、注册和匹配。在设备上和离线使用，提供示例应用程序。",
+    "en": "Palm recognition SDK for Android and iOS. Contactless palm detection, enrollment and matching with a standard phone camera. On-device and offline, with sample apps.",
+    "from": "description",
+    "at": "2026-12-27T00:07:28.882Z"
+  },
+  "ReedG20/chop": {
+    "key": "f3fc1bbff5bf",
+    "zh": "一款适用于 Mac 的免费开源视频编辑器。使用您的 Claude 或 Codex 订阅制作视频。",
+    "en": "A free, open source video editor for Mac. Make videos with your Claude or Codex subscription.",
+    "from": "description",
+    "at": "2026-12-27T00:07:31.171Z"
+  },
+  "resarytrew/bookworm": {
+    "key": "d10d50a069b3",
+    "zh": "Bookworm是一款3D PDF、EPUB、FB2、TXT阅读器，具有逼真的翻页效果、手写注释、可调节的亮度以及浏览器本地书架。",
+    "en": "Bookworm is a 3D PDF, EPUB, FB2, TXT reader with realistic page turns, handwritten annotations, adjustable lighting and a browser-local bookshelf.",
+    "from": "description",
+    "at": "2026-12-27T00:07:33.516Z"
+  },
+  "IanCadle/synth-6k": {
+    "key": "781e75b1ddb0",
+    "zh": "Synth-6K v6.0：统一的3层神经PBR合成和纹理压缩（5 KiB无限NCA/126 KiB蓝图/523 KiB近1:1 NTC）— 38个便携式Slang内核（WGSL/SPIR-V/GLSL/HLSL），零运行时ML依赖项，MIT许可。",
+    "en": "Synth-6K v6.0: Unified 3-tier neural PBR synthesis & texture compression (5 KiB infinite NCA / 126 KiB Blueprint / 523 KiB near-1:1 NTC) — 38 portable Slang kernels (WGSL/SPIR-V/GLSL/HLSL), zero runtime ML deps, MIT licensed.",
+    "from": "description",
+    "at": "2026-12-27T00:07:36.066Z"
+  },
+  "amessafri/Lossless-Scaling-Release": {
+    "key": "c1cddecfda20",
+    "zh": "Lossless Scaling 最新版本是一款旨在通过缩放图像、提高感知帧率和增强视觉流畅性来提升游戏性能的工具。它支持多种缩放方法和帧生成技术，可在不同显示器上提供更好的游戏体验。",
+    "en": "Lossless Scaling Latest Release is a tool designed to improve gaming performance by scaling images, increasing perceived frame rates, and enhancing visual smoothness. It supports multiple scaling methods and frame generation technologies to deliver a better gaming experience across different displays.",
+    "from": "description",
+    "at": "2026-12-27T00:07:38.600Z"
+  },
+  "bikinmotion/bloodmotion": {
+    "key": "f727171b9abb",
+    "zh": "Hyperframes替代方案，以血语言编写，HTML转视频引擎，无需浏览器",
+    "en": "Hyperframes alternative, written in blood language, HTML to video engine, without a browser",
+    "from": "description",
+    "at": "2026-12-27T00:07:40.889Z"
+  },
+  "Ping-2o/lara-f2": {
+    "key": "307dec3c3de0",
+    "zh": "Lara 定制工具箱已移植到 ANE F2 plane-ID 内核读写漏洞利用（iPhone17,5 / iOS 27.0 RC 24A435）：libkrw F2 后端、仅数据漏洞利用后 SBX/VFS（SBX 转义选项 B、VFS 覆盖、namecache 文件管理器、APFS、应用解密、OTA/ScreenTime）。",
+    "en": "lara customization toolbox ported to the ANE F2 plane-ID kernel R/W exploit (iPhone17,5 / iOS 27.0 RC 24A435): libkrw F2 backend, data-only post-exploit SBX/VFS (SBX escape Option B, VFS overwrite, namecache File Manager, APFS, App Decrypt, OTA/ScreenTime).",
+    "from": "description",
+    "at": "2026-12-27T00:07:43.567Z"
+  },
+  "platoonlordheal/wave-executor": {
+    "key": "4aabeef585c3",
+    "zh": "Wave Executor 2026 — Wave Executor — 适用于 Roblox 的内部 Windows Luau 执行器，具备 100% sUNC、Luau 反编译器、RakNet 库、AI 脚本助手和 1200+ 脚本中心。页面更新于 2026 年 12 月 27 日。",
+    "en": "Wave Executor 2026 — Wave Executor — internal Windows Luau executor for Roblox with 100% sUNC, Luau decompiler, RakNet library, AI script assistant and 1200+ script hub. Page updated 27 December 2026.",
+    "from": "description",
+    "at": "2026-12-27T00:07:46.080Z"
+  },
+  "neerajthevillager/HappyTools-Roblox-FPS-Booster": {
+    "key": "7e1354f4a548",
+    "zh": "⚡ HappyTools — 终极 Roblox 帧率提升工具、性能优化工具、帧率解锁工具和卡顿修复工具，适用于 Windows（2026）。游戏加速器和图形增强工具，配备 FastFlags 管理器和多开启动器，可提升 Roblox 运行速度、提高帧率并消除低端电脑的卡顿现象。",
+    "en": "⚡ HappyTools — The ultimate Roblox FPS Booster, Performance Optimizer, FPS Unlocker & Lag Fixer for Windows (2026). Game accelerator and graphics enhancer with FastFlags Manager & Multi-Instance Launcher to speed up Roblox, boost frames, and eliminate stutters on low-end PCs.",
+    "from": "description",
+    "at": "2026-12-27T00:07:48.704Z"
+  },
+  "windeconomicsouk/solara-executor": {
+    "key": "10c0a16abadd",
+    "zh": "Solara Executor 2026 — Solara Executor 2026 — 免费、完全无密钥的外部 Luau 执行器，适用于 Windows。带选项卡的 Lua 编辑器、应用内脚本搜索、自定义主题、已固定的 Roblox 版本。属于执行器包的一部分。页面更新日期：2026 年 12 月 26 日。",
+    "en": "Solara Executor 2026 — Solara Executor 2026 — free, fully keyless external Luau executor for Windows. Tabbed Lua editor, in-app script search, custom themes, pinned Roblox version. Part of the executor-pack. Page updated 26 December 2026.",
+    "from": "description",
+    "at": "2026-12-27T00:07:51.200Z"
+  },
+  "MortalDomain/potassium-executor": {
+    "key": "129959c10153",
+    "zh": "Potassium Executor 2026 — Potassium Executor — 适用于 Roblox 的无密钥 Windows Luau 执行器，具有 99% 的 UNC 覆盖率、内置反编译器、RakNet 库和多实例附加功能。页面更新于 2026 年 12 月 26 日。",
+    "en": "Potassium Executor 2026 — Potassium Executor — keyless Windows Luau executor for Roblox with 99% UNC coverage, built-in decompiler, RakNet library and multi-instance attach. Page updated 26 December 2026.",
+    "from": "description",
+    "at": "2026-12-27T00:07:53.585Z"
+  },
+  "Cyclopsucorrect/luna-executor": {
+    "key": "3bb2d9b7ca2d",
+    "zh": "Luna Executor 2026 — Luna Executor 2026 — 用于 Windows 版 Roblox 的原生无密钥 Luau 执行器。快速注入、内置脚本中心和编辑器，sUNC 约 80–82%。属于执行器包的一部分。页面更新于 2026 年 12 月 27 日。",
+    "en": "Luna Executor 2026 — Luna Executor 2026 — natively keyless Luau executor for Roblox on Windows. Fast injection, built-in script hub and editor, sUNC around 80–82%. Part of the executor-pack. Page updated 27 December 2026.",
+    "from": "description",
+    "at": "2026-12-27T00:07:56.028Z"
+  },
+  "PlotRealmHollow/delta-executor": {
+    "key": "26c861bee001",
+    "zh": "Delta Executor 2026 — Delta Executor 2026 — 适用于 Android、iOS、Windows 和 Mac 的 Luau 脚本执行器，搭载 Gloop 引擎，具有高 UNC 覆盖率和内置脚本中心。属于执行器包的一部分。页面更新于 2026 年 12 月 26 日。",
+    "en": "Delta Executor 2026 — Delta Executor 2026 — Luau script executor for Android, iOS, Windows and Mac with the Gloop engine, high UNC coverage and a built-in script hub. Part of the executor-pack. Page updated 26 December 2026.",
+    "from": "description",
+    "at": "2026-12-27T00:07:58.469Z"
+  },
+  "mcncarl/Reed": {
+    "key": "ad0213528481",
+    "zh": "针对授权的微信、企业微信、QQ、飞书、Lark、Gmail 和 AI 对话快照的本地只读查询",
+    "en": "Local, read-only queries for authorized WeChat, WeCom, QQ, Feishu, Lark, Gmail and AI conversation snapshots",
+    "from": "description",
+    "at": "2026-12-27T00:08:00.941Z"
+  },
+  "ahmetsaban63/ZekeHub_Crack_2026": {
+    "key": "76d901668b4c",
+    "zh": "ZekeHub 是一个免费的多游戏脚本中心，适用于 Roblox",
+    "en": "ZekeHub is a free multi-game script hub for Roblox",
+    "from": "description",
+    "at": "2026-12-27T00:08:03.138Z"
+  },
+  "SiddDevZ/launch-video-skill": {
+    "key": "81f39eb95917",
+    "zh": "一种为您的产品制作炫酷发布视频的技巧。标志保持静止，其他所有内容都在其周围剪辑。",
+    "en": "A skill that makes a cool launch video for your product. The logo stays still, everything else cuts around it.",
+    "from": "description",
+    "at": "2026-12-27T00:08:05.513Z"
+  },
+  "kolbicz/Cyanide-terminus": {
+    "key": "5bbc0eb5167f",
+    "zh": "Private Cyanide 2.0 / Terminus iOS 27 开发",
+    "en": "Private Cyanide 2.0 / Terminus iOS 27 development",
+    "from": "description",
+    "at": "2026-12-27T00:08:07.690Z"
+  },
+  "ChetasLua/super-mario-realism": {
+    "key": "7b226fb4c214",
+    "zh": "超级达里奥：皇冠管道 • 达里奥来修理漏水。没人提到过有条龙。三个工地、一个大BOSS和一整套3D平台游戏，全在一个HTML文件中。非官方粉丝游戏。",
+    "en": "Super Dario: The Crown Conduit • Dario came to fix a leak. Nobody mentioned the dragon. Three worksites, one boss and a whole 3D platformer in one HTML file. Unofficial fan game.",
+    "from": "description",
+    "at": "2026-12-27T00:08:10.231Z"
+  },
+  "gwevans/skills": {
+    "key": "3d8f485be33d",
+    "zh": "适用于编码客服代表的技能",
+    "en": "Skills for coding agents",
+    "from": "description",
+    "at": "2026-12-27T00:08:13.056Z"
+  },
+  "madriztra/Madify": {
+    "key": "378786bfcc70",
+    "zh": "适用于 Windows 10 和 11 的轻量级网页浏览器，使用 Rust 编写。大小约 1 MB，提供 12 款主题、加密 DNS、广告拦截和自动关闭的隐私标签页。",
+    "en": "Lightweight web browser for Windows 10 and 11, written in Rust. About 1 MB, with 12 themes, encrypted DNS, ad blocking, and self-closing private tabs.",
+    "from": "description",
+    "at": "2026-12-27T00:08:15.434Z"
   }
 }
