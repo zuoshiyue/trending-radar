@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-23T21:43:54.149Z"
   },
-  "anomalyco/rune": {
-    "key": "77aa9780784d",
-    "zh": "Rune：原生 UI 框架",
-    "en": "Rune: Native UI framework",
-    "from": "description",
-    "at": "2026-12-22T06:05:31.921Z"
-  },
   "Pillaroufigure/moon-animator-2-rblx-plugin": {
     "key": "93886ce46f25",
     "zh": "Moon Animator 2 是一款流行的 Roblox Studio 动画插件，具有时间线编辑器、关键帧缓动、摄像机绑定和多角色支持。游戏开发人员和机械创作者使用它来制作 Roblox 内的过场动画、复杂的角色动作和流畅的电影序列。",
@@ -2798,5 +2791,12 @@
     "en": "Wan: Open and Advanced Large-Scale Video Generative Models",
     "from": "description",
     "at": "2026-12-27T10:48:37.151Z"
+  },
+  "jonathanmuller/NoModem": {
+    "key": "f29874e715bb",
+    "zh": "5 美元的 ESP32-S3 上的 LTE：没有调制解调器芯片，没有 SIM 卡。Wi-Fi 无线电成为软件定义的 LTE 手机，具有 SoftSIM、真实 IP、UDP 和 TCP 套接字。包括仅接收的小区扫描仪。",
+    "en": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+    "from": "description",
+    "at": "2026-12-27T11:03:08.930Z"
   }
 }
