@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "soci-art/3uFPSync-iOS": {
-    "key": "21c19cfd357f",
-    "zh": "上游 3uFPSync 端口，支持本机加密 IPA + 3uTools c1f2 双通道安装、设备上无线配对和内置环回。",
-    "en": "Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-channel install, on-device wireless pairing and built-in loopback.",
-    "from": "native",
-    "at": "2026-12-22T10:35:57.502Z"
-  },
   "clipy-recorder/clipy": {
     "key": "1cef9ae38cd1",
     "zh": "开源、AI原生屏幕录像机。录制您的屏幕和谈话；Claude Code、Codex 和 Cursor 等 AI 代理获取文字记录、关键时刻和屏幕截图。",
@@ -2798,5 +2791,12 @@
     "en": "Fortnite Cheat is a general term used to describe third-party software designed to modify or influence the standard gameplay experience in Fortnite.",
     "from": "description",
     "at": "2026-12-27T19:56:51.215Z"
+  },
+  "DoneitP1/DepBisect": {
+    "key": "056fe516a22e",
+    "zh": "在可重现的干净Python环境中，找到导致测试失败的依赖项更新组合。",
+    "en": "Find dependency-update combinations that break your tests in reproducible clean Python environments.",
+    "from": "description",
+    "at": "2026-12-27T20:57:05.120Z"
   }
 }
