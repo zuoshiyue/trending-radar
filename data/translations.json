@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-23T21:43:54.149Z"
   },
-  "ninehills/weixin-runtime": {
-    "key": "d9cf854feae8",
-    "zh": "将微信Linux桌面版（Selkies + Pelorus）和本地历史记录CLI/MCP（wx-cli）统一到一个容器中",
-    "en": "Unified WeChat Linux desktop (Selkies + Pelorus) and local history CLI/MCP (wx-cli) in one container",
-    "from": "description",
-    "at": "2026-12-22T08:05:29.245Z"
-  },
   "musadosmeme/Project-Genesis": {
     "key": "ce1741216638",
     "zh": "为 GPT-Ada 建造的人工生命实验室：模型编写物理定律，进化完成剩下的工作。具有可遗传 DNA 和可进化神经大脑的数字生物会狩猎、学习并学会逃跑。",
@@ -2798,5 +2791,12 @@
     "en": "US H-1B jobs · 113 postings mention sponsorship and 285 list employer history only. December 27, 2026 snapshot.",
     "from": "description",
     "at": "2026-12-27T11:18:18.834Z"
+  },
+  "superdesk-one/superdesk": {
+    "key": "6187291f86e8",
+    "zh": "AI 分析台 + 用于代币化股票、RWA、IPO 和加密货币的混合终端。用于 AI 代理的 MCP 服务器 + Telegram 警报",
+    "en": "AI analytic desk + Hybrid terminal for tokenized stocks, RWA, IPOs and crypto. MCP server for AI agents + Telegram alerts",
+    "from": "description",
+    "at": "2026-12-27T12:48:32.059Z"
   }
 }
