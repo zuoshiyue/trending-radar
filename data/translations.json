@@ -13,27 +13,6 @@
     "from": "description",
     "at": "2026-12-23T21:43:54.149Z"
   },
-  "Sea-of-Thieves-Hck/.github": {
-    "key": "c051e31e7cc6",
-    "zh": "Medusa 是与《盗贼之海》相关的第三方作弊实用程序。它专为在标准体验之外寻找其他游戏相关工具和选项的玩家而设计。",
-    "en": "Medusa is a third-party cheat utility associated with Sea of Thieves. It is designed for players looking for additional game-related tools and options outside the standard experience.",
-    "from": "description",
-    "at": "2026-12-22T01:17:59.927Z"
-  },
-  "monetcarlos2026/MonetSU": {
-    "key": "99ed01bdde58",
-    "zh": "莫奈苏",
-    "en": "MonetSU",
-    "from": "native",
-    "at": "2026-12-22T02:03:08.657Z"
-  },
-  "hahaxiang27/helans-douyin": {
-    "key": "840ff1511dfa",
-    "zh": "Helans AI",
-    "en": "Helans AI",
-    "from": "native",
-    "at": "2026-12-22T02:20:19.470Z"
-  },
   "RitOnchain/open-fable-alternatives": {
     "key": "6d10576a2508",
     "zh": "用于编码和代理工作的 Claude Fable 5.2 的所有免费替代方案排名。38 个排名 + 24 个其他选项：聊天应用、免费 API、本地模型、编码代理、手机和免费云 GPU，并提供适用于每种设备的设置。",
@@ -2798,5 +2777,26 @@
     "en": "Lightweight web browser for Windows 10 and 11, written in Rust. About 1 MB, with 12 themes, encrypted DNS, ad blocking, and self-closing private tabs.",
     "from": "description",
     "at": "2026-12-27T00:08:15.434Z"
+  },
+  "google-gemini/gemini-skills": {
+    "key": "cb068e05dcc5",
+    "zh": "用于 Gemini API、SDK 和模型/代理交互的技能",
+    "en": "Skills for the Gemini API, SDK and model/agent interactions",
+    "from": "description",
+    "at": "2026-12-27T00:22:12.104Z"
+  },
+  "SSS-Sunshine/QwenDive": {
+    "key": "5d9901a94fc0",
+    "zh": "全双工边缘语音 + 视觉 + Windows UIA 桌面 Copilot，由 Qwen4-35B-A3B-FP8 提供支持",
+    "en": "Full-duplex edge-speech + vision + Windows UIA desktop co-pilot powered by Qwen4-35B-A3B-FP8",
+    "from": "description",
+    "at": "2026-12-27T00:22:24.622Z"
+  },
+  "openai/mcpfs": {
+    "key": "cb7608760fd7",
+    "zh": "MCP 文件系统工具",
+    "en": "MCP Filesystem Tools",
+    "from": "description",
+    "at": "2026-12-27T00:22:27.857Z"
   }
 }
