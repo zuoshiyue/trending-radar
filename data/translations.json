@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-23T21:43:54.149Z"
   },
-  "RitOnchain/open-fable-alternatives": {
-    "key": "6d10576a2508",
-    "zh": "用于编码和代理工作的 Claude Fable 5.2 的所有免费替代方案排名。38 个排名 + 24 个其他选项：聊天应用、免费 API、本地模型、编码代理、手机和免费云 GPU，并提供适用于每种设备的设置。",
-    "en": "Every free way to replace Claude Fable 5.2 for coding and agent work, ranked. 38 ranked + 24 more: chat apps, free APIs, local models, coding agents, phone and free cloud GPUs, with setup for every device.",
-    "from": "description",
-    "at": "2026-12-22T03:20:20.381Z"
-  },
   "xaronnn/anthropic-ip-blocklist": {
     "key": "0832804b60cd",
     "zh": "通过 IP 或用户代理拦截 ClaudeBot 和 Anthropic 爬虫。提供 Cloudflare WAF 设置指南、NGINX、Apache、Caddy、HAProxy、nftables 和 IPv4/IPv6 拦截列表。",
@@ -2798,5 +2791,12 @@
     "en": "MCP Filesystem Tools",
     "from": "description",
     "at": "2026-12-27T00:22:27.857Z"
+  },
+  "saieno/FF6-HD2D": {
+    "key": "ea4a4fcfe132",
+    "zh": "适用于SNES版《最终幻想VI》的非官方HD-2D播放器。提供Windows和Linux版下载、版本说明和错误报告。需要您自行提供ROM。",
+    "en": "Unofficial HD-2D player for Final Fantasy VI on SNES. Windows and Linux downloads, release notes and bug reports. Requires your own ROM.",
+    "from": "description",
+    "at": "2026-12-27T07:33:14.591Z"
   }
 }
