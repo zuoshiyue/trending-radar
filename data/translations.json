@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "clipy-recorder/clipy": {
-    "key": "1cef9ae38cd1",
-    "zh": "开源、AI原生屏幕录像机。录制您的屏幕和谈话；Claude Code、Codex 和 Cursor 等 AI 代理获取文字记录、关键时刻和屏幕截图。",
-    "en": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
-    "from": "description",
-    "at": "2026-12-22T10:35:58.608Z"
-  },
   "erlansandi76/AI-Futa-Manhwa-Generator": {
     "key": "6307046fa6e9",
     "zh": "未经审查的 AI futa 和 manhwa 角色生成器：动漫或网络漫画风格的跨性别和 futa 风格成人角色，带有聊天、图片和短视频。仅限 18+。尝试一下：https://dchai.in/g/github.com/tn",
@@ -2798,5 +2791,12 @@
     "en": "Find dependency-update combinations that break your tests in reproducible clean Python environments.",
     "from": "description",
     "at": "2026-12-27T20:57:05.120Z"
+  },
+  "ashhart/Orbit": {
+    "key": "bcda3b9de7b0",
+    "zh": "用于管理您车队的iOS应用。",
+    "en": "iOS app for controlling your fleet.",
+    "from": "description",
+    "at": "2026-12-27T21:12:03.443Z"
   }
 }
