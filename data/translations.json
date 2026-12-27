@@ -13,33 +13,12 @@
     "from": "description",
     "at": "2026-12-23T21:43:54.149Z"
   },
-  "earendil-works/pi": {
-    "key": "62a640462d7c",
-    "zh": "AI代理工具包：统一LLM API、代理循环、TUI、编码代理CLI",
-    "en": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-    "from": "description",
-    "at": "2026-12-22T10:20:40.694Z"
-  },
   "Jakubantalik/transitions.dev": {
     "key": "9c38889ff8d6",
     "zh": "UI 动画工具、包含 66 种精心设计的转场效果的库，以及适合您工作流程的技能。",
     "en": "UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.",
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
-  },
-  "vitejs/vite": {
-    "key": "2578769bfc91",
-    "zh": "下一代前端工具。速度很快！",
-    "en": "Next generation frontend tooling. It's fast!",
-    "from": "description",
-    "at": "2026-12-22T10:20:42.015Z"
-  },
-  "hacksider/Deep-Live-Cam": {
-    "key": "00397f9842d1",
-    "zh": "仅使用单个图像进行实时换脸和一键视频深度换脸",
-    "en": "real time face swap and one-click video deepfake with only a single image",
-    "from": "description",
-    "at": "2026-12-22T10:20:43.049Z"
   },
   "danieldaeschle/rusty-teams": {
     "key": "f3b9e6d88dac",
@@ -2798,5 +2777,26 @@
     "en": "Agent skill that makes what you already have measurably better.",
     "from": "description",
     "at": "2026-12-27T16:04:14.552Z"
+  },
+  "DiameterGiraffe/anime-vanguard-auto-farm": {
+    "key": "40493d76bd22",
+    "zh": "Anime Vanguard 自动刷图脚本 2026 — 无需密钥的 Roblox 脚本，可使用可配置的循环、宏支持和 AFK 稳定性自动刷 Anime Vanguard 任务、战利品和货币。页面更新日期：2026 年 12 月 27 日。",
+    "en": "Anime Vanguard Auto Farm Script 2026 — Keyless Roblox script that auto farms Anime Vanguard quests, loot and currency with configurable loops, macro support and AFK stability. Page updated 27 December 2026.",
+    "from": "description",
+    "at": "2026-12-27T17:26:32.094Z"
+  },
+  "Peakveimagine/stealth-x-auto-farm": {
+    "key": "61caee414fde",
+    "zh": "Stealth X Auto Farm 2026 — 基于 Rust 的隐身浏览器自动化工具，可使用无界面配置文件运行免手动操作的自动刷级会话，并规避机器人检测。页面更新日期：2026 年 12 月 27 日。",
+    "en": "Stealth X Auto Farm 2026 — Rust-based stealth browser automation that runs hands-free auto farm sessions with headless profiles and bot detection evasion. Page updated 27 December 2026.",
+    "from": "description",
+    "at": "2026-12-27T17:26:35.058Z"
+  },
+  "canaone-ca/canada-one": {
+    "key": "479bad36a092",
+    "zh": "探索九款适用于加拿大生活的迷你应用程序，提供有关公共交通、天气和本地服务的英语和俄语指南。",
+    "en": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
+    "from": "description",
+    "at": "2026-12-27T17:26:38.344Z"
   }
 }
