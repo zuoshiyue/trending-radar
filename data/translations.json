@@ -20,20 +20,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "danieldaeschle/rusty-teams": {
-    "key": "f3b9e6d88dac",
-    "zh": "快速、原生的 Microsoft Teams 聊天客户端。",
-    "en": "A fast, native Microsoft Teams chat client.",
-    "from": "description",
-    "at": "2026-12-22T10:20:44.145Z"
-  },
-  "commaai/openpilot": {
-    "key": "905d03523eeb",
-    "zh": "openpilot 是一个机器人操作系统。目前，它升级了 300 多辆支持的汽车上的驾驶员辅助系统。",
-    "en": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-    "from": "description",
-    "at": "2026-12-22T10:20:46.142Z"
-  },
   "heygen-com/hyperframes": {
     "key": "b4b508bc3cb0",
     "zh": "开源 AI 视频编辑器：编辑您的素材，使用 Claude Code、Codex 或 HyperFrames Studio 应用程序创建和重新制作任何视频。编写 HTML、渲染 MP4。由 HeyGen 提供。",
@@ -2798,5 +2784,19 @@
     "en": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
     "from": "description",
     "at": "2026-12-27T17:26:38.344Z"
+  },
+  "yushui2022/Moltskin-Browser": {
+    "key": "ab39bf5613fa",
+    "zh": "基于已修补的Chromium构建的开源反检测指纹浏览器——为AI代理（Claude、GPT/Codex、Antigravity和MCP）提供隔离的配置文件、代理和本地运行时。",
+    "en": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+    "from": "description",
+    "at": "2026-12-27T17:41:19.625Z"
+  },
+  "hacksider/Deep-Live-Cam": {
+    "key": "00397f9842d1",
+    "zh": "实时换脸，只需一张照片即可一键生成视频换脸",
+    "en": "real time face swap and one-click video deepfake with only a single image",
+    "from": "description",
+    "at": "2026-12-27T17:41:25.671Z"
   }
 }
