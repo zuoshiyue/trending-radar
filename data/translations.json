@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "erlansandi76/AI-Futa-Manhwa-Generator": {
-    "key": "6307046fa6e9",
-    "zh": "未经审查的 AI futa 和 manhwa 角色生成器：动漫或网络漫画风格的跨性别和 futa 风格成人角色，带有聊天、图片和短视频。仅限 18+。尝试一下：https://dchai.in/g/github.com/tn",
-    "en": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn",
-    "from": "description",
-    "at": "2026-12-22T10:51:01.447Z"
-  },
   "e2sy/arcode-opensource": {
     "key": "07755cc39062",
     "zh": "Arcode桌面工作区 - 无门开源版本。无需许可证密钥，无需激活，无需试用。",
@@ -2798,5 +2791,12 @@
     "en": "iOS app for controlling your fleet.",
     "from": "description",
     "at": "2026-12-27T21:12:03.443Z"
+  },
+  "alesha-pro/Tundra": {
+    "key": "c0b519a809ae",
+    "zh": "安培首款 LLM 推理引擎。",
+    "en": "Ampere-first LLM inference engine.",
+    "from": "description",
+    "at": "2026-12-27T23:11:59.236Z"
   }
 }
