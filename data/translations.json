@@ -1,10 +1,10 @@
 {
   "sickn33/agentic-awesome-skills": {
-    "key": "db87ad0c7d60",
-    "zh": "3978+ 项可重复使用的人工智能代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增了本地目录发现、代理自有选择和计划预览功能。CLI、MCP 和插件。",
-    "en": "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "key": "561afe34c5c7",
+    "zh": "4,009 多项可重复使用的 AI 代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增了本地目录发现、代理自有选择和计划预览功能。CLI、MCP 和插件。",
+    "en": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
     "from": "description",
-    "at": "2026-12-26T19:02:41.688Z"
+    "at": "2026-12-27T22:30:54.445Z"
   },
   "horizon-rust/horizon": {
     "key": "99ae09384353",

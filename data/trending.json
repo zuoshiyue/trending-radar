@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T22:26:37.400Z",
+  "generatedAt": "2026-12-27T22:30:46.319Z",
   "source": "https://github.com/trending",
   "windows": {
     "daily": [
@@ -11,7 +11,7 @@
         "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 20934,
+        "stars": 20937,
         "forks": 2828,
         "periodStars": 1578,
         "topics": [
@@ -47,7 +47,7 @@
         "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 8890,
+        "stars": 8891,
         "forks": 820,
         "periodStars": 770,
         "topics": [
@@ -83,7 +83,7 @@
         "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 126549,
+        "stars": 126552,
         "forks": 11463,
         "periodStars": 1925,
         "topics": [
@@ -127,7 +127,7 @@
         "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 7976,
+        "stars": 7977,
         "forks": 1150,
         "periodStars": 679,
         "topics": [
@@ -174,7 +174,7 @@
         "description": "Google's Operations Research tools:",
         "language": "C++",
         "languageColor": "#f34b7d",
-        "stars": 15913,
+        "stars": 15914,
         "forks": 2744,
         "periodStars": 645,
         "topics": [
@@ -206,7 +206,7 @@
         "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 87096,
+        "stars": 87097,
         "forks": 7101,
         "periodStars": 962,
         "topics": [
@@ -249,7 +249,7 @@
         "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "stars": 11254,
+        "stars": 11255,
         "forks": 692,
         "periodStars": 505,
         "topics": [],
@@ -275,7 +275,7 @@
         "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 116247,
+        "stars": 116249,
         "forks": 14111,
         "periodStars": 249,
         "topics": [],
@@ -301,7 +301,7 @@
         "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 1103,
+        "stars": 1106,
         "forks": 222,
         "periodStars": 227,
         "topics": [
@@ -336,7 +336,7 @@
         "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "stars": 14283,
+        "stars": 14288,
         "forks": 1464,
         "periodStars": 1465,
         "topics": [
@@ -396,7 +396,7 @@
         "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 1660,
+        "stars": 1662,
         "forks": 242,
         "periodStars": 46,
         "topics": [
@@ -433,7 +433,7 @@
         "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 8035,
+        "stars": 8036,
         "forks": 831,
         "periodStars": 208,
         "topics": [
@@ -469,8 +469,8 @@
         "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 10550,
-        "forks": 975,
+        "stars": 10553,
+        "forks": 977,
         "periodStars": 7764,
         "topics": [
           "3dmm",
@@ -568,7 +568,7 @@
         "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 20934,
+        "stars": 20937,
         "forks": 2828,
         "periodStars": 1578,
         "topics": [
@@ -696,13 +696,60 @@
       },
       {
         "rank": 8,
+        "fullName": "sickn33/agentic-awesome-skills",
+        "owner": "sickn33",
+        "name": "agentic-awesome-skills",
+        "description": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "stars": 55423,
+        "forks": 7943,
+        "periodStars": 3392,
+        "topics": [
+          "agent-skills",
+          "agentic-skills",
+          "ai-agent-skills",
+          "ai-agents",
+          "ai-coding",
+          "ai-workflows",
+          "antigravity",
+          "antigravity-skills",
+          "claude-code",
+          "claude-code-skills",
+          "codex-cli",
+          "codex-skills",
+          "cursor",
+          "cursor-skills",
+          "developer-tools",
+          "gemini-cli",
+          "gemini-skills",
+          "kiro",
+          "mcp",
+          "skill-library"
+        ],
+        "license": "MIT",
+        "homepage": "https://aaskills.tech/",
+        "defaultBranch": "main",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/184072420?v=4",
+        "openIssues": 5,
+        "watchers": 305,
+        "pushedAt": "2026-12-27T22:24:52Z",
+        "createdAt": "2026-01-14T17:48:09Z",
+        "htmlUrl": "https://github.com/sickn33/agentic-awesome-skills",
+        "readme": "# Agentic Awesome Skills | AI Skills & AAS Core\n\n<a href=\"https://www.star-history.com/sickn33/agentic-awesome-skills\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.star-history.com/badge?repo=sickn33/agentic-awesome-skills&amp;type=rank&amp;theme=dark\" /><source media=\"(prefers-color-scheme: light)\" srcset=\"https://api.star-history.com/badge?repo=sickn33/agentic-awesome-skills&amp;type=rank\" /><img width=\"32.25%\" alt=\"Agentic Awesome Skills global rank on Star History\" src=\"https://api.star-history.com/badge?repo=sickn33/agentic-awesome-skills&amp;type=rank\" /></picture></a>&#8201;<a href=\"assets/trending-global-2026-12-21.png\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/trending-global-dark.svg\" /><img width=\"32.25%\" alt=\"GitHub Trending daily, Global Peak #1 on December 21, 2026\" src=\"assets/trending-global-light.svg\" /></picture></a>&#8201;<a href=\"assets/trending-python-2026-12-21.png\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/trending-python-dark.svg\" /><img width=\"32.25%\" alt=\"GitHub Trending daily, Python Peak #1 on December 21, 2026\" src=\"assets/trending-python-light.svg\" /></picture></a><br>\n<a href=\"https://github.com/topics/skill-library?o=desc&amp;s=stars\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/topic-dark.svg\" /><img width=\"32.25%\" alt=\"GITHUB TOPIC: Skill Library #1\" src=\"assets/topic-light.svg\" /></picture></a>&#8201;<a href=\"https://github.com/sickn33/agentic-awesome-skills/blob/main/docs/research/README.md#academic-references\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/research-dark.svg\" /><img width=\"32.25%\" alt=\"Academic Research\" src=\"assets/research-light.svg\" /></picture></a>&#8201;<a href=\"https://github.com/sickn33/agentic-awesome-skills/graphs/contributors\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/community-dark.svg\" /><img width=\"32.25%\" alt=\"COMMUNITY: 780+ Contributors\" src=\"assets/community-light.svg\" /></picture></a>\n",
+        "descriptionZh": "4,009 多项可重复使用的 AI 代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增了本地目录发现、代理自有选择和计划预览功能。CLI、MCP 和插件。",
+        "descriptionEn": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+        "descriptionZhFrom": "description"
+      },
+      {
+        "rank": 9,
         "fullName": "HKUDS/Vibe-Trading",
         "owner": "HKUDS",
         "name": "Vibe-Trading",
         "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 44278,
+        "stars": 44282,
         "forks": 6941,
         "periodStars": 3586,
         "topics": [
@@ -732,7 +779,7 @@
         "descriptionZhFrom": "description"
       },
       {
-        "rank": 9,
+        "rank": 10,
         "fullName": "mlflow/mlflow",
         "owner": "mlflow",
         "name": "mlflow",
@@ -779,14 +826,14 @@
         "descriptionZhFrom": "description"
       },
       {
-        "rank": 10,
+        "rank": 11,
         "fullName": "hacksider/Deep-Live-Cam",
         "owner": "hacksider",
         "name": "Deep-Live-Cam",
         "description": "real time face swap and one-click video deepfake with only a single image",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 102637,
+        "stars": 102638,
         "forks": 14906,
         "periodStars": 2782,
         "topics": [
@@ -824,14 +871,14 @@
         "descriptionZhFrom": "description"
       },
       {
-        "rank": 11,
+        "rank": 12,
         "fullName": "NVIDIA/garak",
         "owner": "NVIDIA",
         "name": "garak",
         "description": "the LLM vulnerability scanner",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 13480,
+        "stars": 13481,
         "forks": 1970,
         "periodStars": 2811,
         "topics": [
@@ -856,7 +903,7 @@
         "descriptionZhFrom": "description"
       },
       {
-        "rank": 12,
+        "rank": 13,
         "fullName": "immich-app/immich",
         "owner": "immich-app",
         "name": "immich",
@@ -899,14 +946,14 @@
         "descriptionZhFrom": "description"
       },
       {
-        "rank": 13,
+        "rank": 14,
         "fullName": "Ray-lea/Argus",
         "owner": "Ray-lea",
         "name": "Argus",
         "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
         "language": "Rust",
         "languageColor": "#dea584",
-        "stars": 39866,
+        "stars": 39872,
         "forks": 1294,
         "periodStars": 11333,
         "topics": [
@@ -933,7 +980,7 @@
         "descriptionZhFrom": "native"
       },
       {
-        "rank": 14,
+        "rank": 15,
         "fullName": "Jakubantalik/transitions.dev",
         "owner": "Jakubantalik",
         "name": "transitions.dev",
@@ -978,7 +1025,7 @@
         "language": "Go",
         "languageColor": "#00ADD8",
         "stars": 54966,
-        "forks": 19684,
+        "forks": 19685,
         "periodStars": 32184,
         "topics": [
           "ai",
@@ -1008,7 +1055,7 @@
         "avatarUrl": "https://avatars.githubusercontent.com/u/130491490?v=4",
         "openIssues": 298,
         "watchers": 321,
-        "pushedAt": "2026-12-27T22:24:07Z",
+        "pushedAt": "2026-12-27T22:27:57Z",
         "createdAt": "2026-10-08T21:14:39Z",
         "htmlUrl": "https://github.com/BaaRai/ARTEX",
         "readme": "<div align=\"center\">\n\n<img src=\"web/public/logo.svg\" width=\"84\" alt=\"ARTEX logo\" />\n\n# ARTEX\n\n**Autonomous penetration testing that keeps its receipts.**\n\nSelf-hosted multi-agent offensive security. A planner explores, workers run real tools,\nand every finding stays bound to the assets and HTTP traffic that prove it.\n\n[![Release](https://badgen.net/github/release/BaaRai/ARTEX?label=release&color=6b34db)](https://github.com/BaaRai/ARTEX/releases)\n[![Downloads](https://img.shields.io/github/downloads/BaaRai/ARTEX/total?color=6b34db)](https://github.com/BaaRai/ARTEX/releases)\n[![License](https://img.shields.io/github/license/BaaRai/ARTEX?color=6b34db)](LICENSE)\n[![X](web/public/x-badge.svg)](https://x.com/racem_m3lm)\n[![CI](https://github.com/BaaRai/ARTEX/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/BaaRai/ARTEX/actions/workflows/ci.yml)\n[![Go](https://img.shields.io/github/go-mod/go-version/BaaRai/ARTEX?color=6b34db)](go.mod)\n[![Discord](https://img.shields.io/badge/Discord-join%20the%20server-5865F2?logo=discord&logoColor=white)](https://discord.gg/VKyvMTcgXh)\n\n[Quick start](#quick-start) · [Install guide](INSTALL.md) · [Screenshots](#screenshots) · [How it works](#how-it-works) · [Installation](#installation) · [Configuration](#configuration) · [Security](SECURITY.md)\n\n[![Join us on Discord](https://img.shields.io/badge/JOIN%20US%20ON-DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/VKyvMTcgXh) [![Follow me on X](web/public/x-badge-big.svg)](https://x.com/racem_m3lm)\n\n</div>\n\n---\n\nARTEX is a self-hosted, LLM-driven penetration testing platform. It is not a chat wrapper around\na scanner: a planner splits a goal into intents, workers execute them with real tools, and the\nresults are written back into **two linked graphs**: one for what you know about the target, one\nfor how the test is progressing. Every finding can carry the captured request and response that\njustify it, and every autonomous action passes through scope rules, approval gates and budgets.\n\n- **It explores, it doesn't chat.** Goal decomposition, intent dispatch, worker execution and\n  write-back form a closed loop that keeps advancing until the goal is proven.\n- **Two graphs, one audit trail.** The shared asset graph says *what exists*; the per-task\n  exploration graph says *what was tried, what it produced, and why*. Anchors link the two.\n- **Findings with evidence.** A recording MITM proxy and a browser extension capture real traffic;\n  findings, evidence quotes and retests are tied to the exact request/response.\n- **Autonomy with brakes.** Human-in-the-loop approvals, argv-prefix rules, scope/deny gates,\n  token and turn budgets, a target noise governor, and prompt-injection framing on tool output.\n- **Self-hosted and model-agnostic.** One Go binary with the Next.js UI embedded, PostgreSQL,\n  your own Anthropic/OpenAI-compatible endpoint, or a local Ollama.\n\n---\n",
@@ -1024,8 +1071,8 @@
         "description": "Local inference engine optimized for NVIDIA Blackwell",
         "language": "C++",
         "languageColor": "#f34b7d",
-        "stars": 10465,
-        "forks": 1809,
+        "stars": 10466,
+        "forks": 1810,
         "periodStars": 8035,
         "topics": [
           "blackwell",
@@ -1039,7 +1086,7 @@
         "homepage": "https://basaltllm.com",
         "defaultBranch": "main",
         "avatarUrl": "https://avatars.githubusercontent.com/u/778141?v=4",
-        "openIssues": 524,
+        "openIssues": 525,
         "watchers": 39,
         "pushedAt": "2026-12-27T21:42:29Z",
         "createdAt": "2026-10-06T22:17:02Z",
@@ -1138,7 +1185,7 @@
         "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 216943,
+        "stars": 216946,
         "forks": 14171,
         "periodStars": 76151,
         "topics": [
@@ -1167,9 +1214,9 @@
         "homepage": "https://orca.dev",
         "defaultBranch": "main",
         "avatarUrl": "https://avatars.githubusercontent.com/u/127256420?v=4",
-        "openIssues": 14393,
+        "openIssues": 14383,
         "watchers": 239,
-        "pushedAt": "2026-12-27T22:25:51Z",
+        "pushedAt": "2026-12-27T22:29:56Z",
         "createdAt": "2026-03-17T03:28:57Z",
         "htmlUrl": "https://github.com/stablyai/orca",
         "readme": "<h1 align=\"center\">\n  <a href=\"https://orca.dev\"><img src=\"resources/build/icon.png\" alt=\"Orca\" width=\"64\" valign=\"middle\" /></a> Orca\n</h1>\n\n<p align=\"center\">\n  <a href=\"https://github.com/stablyai/orca\"><img src=\"https://img.shields.io/github/stars/stablyai/orca?style=flat&amp;label=%E2%98%85&amp;color=08C\" alt=\"GitHub stars\" /></a>\n  <a href=\"https://github.com/stablyai/orca/releases\"><img src=\"docs/assets/readme-downloads.svg\" alt=\"Total downloads across all releases\" /></a>\n  <img src=\"https://img.shields.io/badge/license-MIT-08C?style=flat\" alt=\"License: MIT\" />\n  <a href=\"https://discord.gg/fzjDKHxv8Q\"><img src=\"https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=white\" alt=\"Join the Orca Discord\" /></a>\n  <a href=\"https://x.com/orca_build\"><img src=\"https://img.shields.io/badge/X-000000?logo=x&logoColor=white\" alt=\"Follow Orca on X\" /></a>\n  <img src=\"https://img.shields.io/badge/macOS%20%7C%20Windows%20%7C%20Linux-4493F8?style=flat-square\" alt=\"Supported platforms: macOS, Windows, and Linux\" />\n</p>\n\n<p align=\"center\">\n  <sub><a href=\"docs/readme/README.zh-CN.md\">中文</a> · <a href=\"docs/readme/README.ja.md\">日本語</a> · <a href=\"docs/readme/README.ko.md\">한국어</a> · <a href=\"docs/readme/README.es.md\">Español</a> · <a href=\"docs/readme/README.fr.md\">Français</a> · <a href=\"docs/readme/README.pt.md\">Português</a> · <a href=\"docs/readme/README.tr.md\">Türkçe</a> · <a href=\"docs/readme/README.ru.md\">Русский</a> · <a href=\"docs/readme/README.uk.md\">Українська</a></sub>\n</p>\n\n<h2 align=\"center\">Bots inside of your ADE</h2>\n\n<p align=\"center\">\n  Open source. Bring your own everything: your Claude Code or Codex, your local or remote machines, your tools. Ask from Slack or your phone. When it needs you, it's one tab away.\n</p>\n\n<h3 align=\"center\"><a href=\"https://orca.dev/download\"><ins>Download Orca</ins></a> &nbsp;·&nbsp; <a href=\"https://orca.dev/bots\"><ins>Explore bots →</ins></a></h3>\n\n<p align=\"center\">\n  <img src=\"docs/assets/readme-hero.jpg\" alt=\"Orca desktop app with bots, an agent chat, a diff and its changed files, and the Orca mobile app in front showing the same fix in a bot chat\" width=\"960\" />\n</p>\n\n## Features\n\n<table>\n<tr>\n<td width=\"50%\" valign=\"middle\">\n\n### Orca Bots\n\nAsk a bot in Slack, Linear, or GitHub to fix a bug, and come back to a tested pull request. It runs on your own Claude Code or Codex. Open its work in Orca to review it or step in.\n\n[Overview](https://orca.dev/bots) · [Security](https://orca.dev/docs/bots/security) · [Docs →](https://orca.dev/docs/bots)\n\n</td>\n<td width=\"50%\">\n  <a href=\"https://orca.dev/bots\"><picture><source srcset=\"docs/assets/readme-features/bots.webp\" type=\"image/webp\"><img src=\"docs/assets/readme-features/bots.poster.jpg\" alt=\"A bot in Orca that fixed a checkout bug with two workers, linked the pull request, and is waiting on a question under Needs you\" width=\"100%\" /></picture></a>\n</td>\n</tr>\n<tr>\n<td width=\"50%\" valign=\"middle\">\n\n### Chat or Terminal\n",
@@ -1211,7 +1258,7 @@
         "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
         "language": "",
         "languageColor": "",
-        "stars": 147248,
+        "stars": 147251,
         "forks": 15675,
         "periodStars": 17967,
         "topics": [
@@ -1277,7 +1324,7 @@
         "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "stars": 44852,
+        "stars": 44853,
         "forks": 2957,
         "periodStars": 10371,
         "topics": [
@@ -1350,7 +1397,7 @@
         "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
         "language": "Dart",
         "languageColor": "#00B4AB",
-        "stars": 81714,
+        "stars": 81716,
         "forks": 3401,
         "periodStars": 48794,
         "topics": [
@@ -1388,7 +1435,7 @@
         "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 88121,
+        "stars": 88122,
         "forks": 7830,
         "periodStars": 12685,
         "topics": [
@@ -1671,9 +1718,9 @@
         "description": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 55422,
+        "stars": 55423,
         "forks": 7943,
-        "periodStars": 4962,
+        "periodStars": 3392,
         "topics": [
           "agent-skills",
           "agentic-skills",
@@ -1706,7 +1753,7 @@
         "createdAt": "2026-01-14T17:48:09Z",
         "htmlUrl": "https://github.com/sickn33/agentic-awesome-skills",
         "readme": "# Agentic Awesome Skills | AI Skills & AAS Core\n\n<a href=\"https://www.star-history.com/sickn33/agentic-awesome-skills\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.star-history.com/badge?repo=sickn33/agentic-awesome-skills&amp;type=rank&amp;theme=dark\" /><source media=\"(prefers-color-scheme: light)\" srcset=\"https://api.star-history.com/badge?repo=sickn33/agentic-awesome-skills&amp;type=rank\" /><img width=\"32.25%\" alt=\"Agentic Awesome Skills global rank on Star History\" src=\"https://api.star-history.com/badge?repo=sickn33/agentic-awesome-skills&amp;type=rank\" /></picture></a>&#8201;<a href=\"assets/trending-global-2026-12-21.png\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/trending-global-dark.svg\" /><img width=\"32.25%\" alt=\"GitHub Trending daily, Global Peak #1 on December 21, 2026\" src=\"assets/trending-global-light.svg\" /></picture></a>&#8201;<a href=\"assets/trending-python-2026-12-21.png\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/trending-python-dark.svg\" /><img width=\"32.25%\" alt=\"GitHub Trending daily, Python Peak #1 on December 21, 2026\" src=\"assets/trending-python-light.svg\" /></picture></a><br>\n<a href=\"https://github.com/topics/skill-library?o=desc&amp;s=stars\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/topic-dark.svg\" /><img width=\"32.25%\" alt=\"GITHUB TOPIC: Skill Library #1\" src=\"assets/topic-light.svg\" /></picture></a>&#8201;<a href=\"https://github.com/sickn33/agentic-awesome-skills/blob/main/docs/research/README.md#academic-references\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/research-dark.svg\" /><img width=\"32.25%\" alt=\"Academic Research\" src=\"assets/research-light.svg\" /></picture></a>&#8201;<a href=\"https://github.com/sickn33/agentic-awesome-skills/graphs/contributors\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/community-dark.svg\" /><img width=\"32.25%\" alt=\"COMMUNITY: 780+ Contributors\" src=\"assets/community-light.svg\" /></picture></a>\n",
-        "descriptionZh": "",
+        "descriptionZh": "4,009 多项可重复使用的 AI 代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增了本地目录发现、代理自有选择和计划预览功能。CLI、MCP 和插件。",
         "descriptionEn": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
         "descriptionZhFrom": "description"
       },
@@ -1781,6 +1828,11 @@
     ]
   },
   "translations": {
+    "sickn33/agentic-awesome-skills": {
+      "zh": "4,009 多项可重复使用的 AI 代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增了本地目录发现、代理自有选择和计划预览功能。CLI、MCP 和插件。",
+      "en": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "from": "description"
+    },
     "ashhart/Orbit": {
       "zh": "用于管理您车队的iOS应用。",
       "en": "iOS app for controlling your fleet.",
@@ -2089,11 +2141,6 @@
     "davidfowl/wirelab": {
       "zh": "最安全、性能最高的 HTTP 服务器和客户端。",
       "en": "The most secure and performant http server and client.",
-      "from": "description"
-    },
-    "sickn33/agentic-awesome-skills": {
-      "zh": "3978+ 项可重复使用的人工智能代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增了本地目录发现、代理自有选择和计划预览功能。CLI、MCP 和插件。",
-      "en": "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "from": "description"
     },
     "andrewtdiz/anime-pilot": {
@@ -3782,5 +3829,5 @@
       "from": "description"
     }
   },
-  "translatedAt": "2026-12-27T22:27:01.822Z"
+  "translatedAt": "2026-12-27T22:31:09.786Z"
 }
