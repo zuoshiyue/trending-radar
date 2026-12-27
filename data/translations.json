@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "arkanapatrick/AI-Waifu-Generator": {
-    "key": "10fd22462a34",
-    "zh": "AI waifu生成器：创建一个会聊天、记住你并发送图片的动漫女朋友（或丈夫）。不是流媒体网站或API，不需要代码。18+。免费开始：https://dchai.in/g/github.com/ss",
-    "en": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
-    "from": "description",
-    "at": "2026-12-22T10:35:56.890Z"
-  },
   "soci-art/3uFPSync-iOS": {
     "key": "21c19cfd357f",
     "zh": "上游 3uFPSync 端口，支持本机加密 IPA + 3uTools c1f2 双通道安装、设备上无线配对和内置环回。",
@@ -2798,5 +2791,12 @@
     "en": "CS2 Wallhack + Aimbot Modmenu is a term commonly used to describe third-party cheat software designed to provide unfair gameplay advantages in Counter-Strike 2.",
     "from": "description",
     "at": "2026-12-27T19:41:51.692Z"
+  },
+  "Fortnite-ModMenu-Download/.github": {
+    "key": "059708e8e4d3",
+    "zh": "Fortnite Cheat 是一个通用术语，用于描述旨在修改或影响 Fortnite 中标准游戏体验的第三方软件。",
+    "en": "Fortnite Cheat is a general term used to describe third-party software designed to modify or influence the standard gameplay experience in Fortnite.",
+    "from": "description",
+    "at": "2026-12-27T19:56:51.215Z"
   }
 }
