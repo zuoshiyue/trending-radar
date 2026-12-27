@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-23T21:43:54.149Z"
   },
-  "musadosmeme/Project-Genesis": {
-    "key": "ce1741216638",
-    "zh": "为 GPT-Ada 建造的人工生命实验室：模型编写物理定律，进化完成剩下的工作。具有可遗传 DNA 和可进化神经大脑的数字生物会狩猎、学习并学会逃跑。",
-    "en": "Artificial-life lab built for GPT-Ada: the model writes the laws of physics, evolution does the rest. Digital organisms with heritable DNA and evolvable neural brains hunt, school and learn to flee.",
-    "from": "description",
-    "at": "2026-12-22T09:50:46.288Z"
-  },
   "NVIDIA/NOCA": {
     "key": "8ed4473aeef0",
     "zh": "NVIDIA 开放计算机代理 (NOCA)：计算机使用代理和 CLI，用于隔离目标计算机上的桌面、浏览器和终端工作流程。",
@@ -2798,5 +2791,12 @@
     "en": "AI analytic desk + Hybrid terminal for tokenized stocks, RWA, IPOs and crypto. MCP server for AI agents + Telegram alerts",
     "from": "description",
     "at": "2026-12-27T12:48:32.059Z"
+  },
+  "Mail-0/BloodUI": {
+    "key": "6dbd0a4af75d",
+    "zh": "GPUI 在 Bloodlang 中以完全奇偶性复制",
+    "en": "GPUI replicated in Bloodlang with full parity",
+    "from": "description",
+    "at": "2026-12-27T13:03:37.723Z"
   }
 }
