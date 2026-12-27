@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "heygen-com/hyperframes": {
-    "key": "b4b508bc3cb0",
-    "zh": "开源 AI 视频编辑器：编辑您的素材，使用 Claude Code、Codex 或 HyperFrames Studio 应用程序创建和重新制作任何视频。编写 HTML、渲染 MP4。由 HeyGen 提供。",
-    "en": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
-    "from": "description",
-    "at": "2026-12-22T10:20:50.554Z"
-  },
   "RidgeRepairTram/Lossless-Scaling-2026": {
     "key": "caa855178e83",
     "zh": "无损缩放是一款多功能应用程序，可在不损失质量的情况下调整图像和视频的大小，支持多种格式和算法，同时确保跨平台的任何分辨率的清晰度",
@@ -2798,5 +2791,12 @@
     "en": "real time face swap and one-click video deepfake with only a single image",
     "from": "description",
     "at": "2026-12-27T17:41:25.671Z"
+  },
+  "paipiange2/ai-minigame-publisher": {
+    "key": "7270d2bb1d0b",
+    "zh": "一键多平台AI小游戏发布代理技能覆盖13个平台（抖音、哔哩哔哩玩具、TapTap、小红书、YouTube Playables、Roblox等）",
+    "en": "One-click multi-platform AI mini-game publisher Agent Skill covering 13 platforms (Douyin, Bilibili Toy, TapTap, Xiaohongshu, YouTube Playables, Roblox, etc.)",
+    "from": "description",
+    "at": "2026-12-27T18:11:36.807Z"
   }
 }
