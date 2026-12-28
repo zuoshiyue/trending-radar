@@ -20,27 +20,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "Rayuifortress/Stardrop-Enhanced": {
-    "key": "ecd08aba6d70",
-    "zh": "非官方Windows分支。一款适用于Stardew Valley的Windows版存档规划工具，提供针对特定农场的模组说明、多人合作模式对比以及面向SMAPI玩家的可逆季节性更新。",
-    "en": "Unofficial Windows fork. A Windows profile planner for Stardew Valley with farm-specific mod notes, co-op comparisons and reversible seasonal updates for SMAPI players.",
-    "from": "description",
-    "at": "2026-12-23T01:35:24.059Z"
-  },
-  "RealmObelisk/AQUA-Studio": {
-    "key": "666ccec80e1a",
-    "zh": "非官方 Windows 分支。一个适用于 Equalizer APO 的 Windows 参数化均衡器工作区，带有成对预设、差异曲线和特定于设备的聆听说明。",
-    "en": "Unofficial Windows fork. A Windows parametric EQ workspace for Equalizer APO with paired presets, a difference curve and device-specific listening notes.",
-    "from": "description",
-    "at": "2026-12-23T01:35:26.694Z"
-  },
-  "RapidLordVestibule/SatisfactoryModManager-Foundry": {
-    "key": "c0f7b8b3de2e",
-    "zh": "非官方Windows分支。一款适用于《Satisfactory》的Windows版模组规划工具，提供依赖关系影响图、工厂备注以及维护窗口前的客户端与服务器版本检查功能。",
-    "en": "Unofficial Windows fork. A Windows mod planner for Satisfactory with dependency impact maps, factory notes and client-to-server version checks before a maintenance window.",
-    "from": "description",
-    "at": "2026-12-23T01:35:29.496Z"
-  },
   "anomalyco/blood": {
     "key": "f25facb56a48",
     "zh": "一种快得离谱的语言，可用于构建任何东西。",
@@ -2798,5 +2777,26 @@
     "en": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
     "from": "description",
     "at": "2026-12-28T10:07:33.453Z"
+  },
+  "thisnick/agent-wechat": {
+    "key": "3eda1e6ef940",
+    "zh": "适用于桌面、CLI、API 和 AI 代理的开源微信客户端替代方案（OpenClaw）",
+    "en": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw)",
+    "from": "native",
+    "at": "2026-12-28T10:37:22.112Z"
+  },
+  "BitterSecurity/Decepticon": {
+    "key": "67acb3c9faed",
+    "zh": "用于红队的自主黑客代理",
+    "en": "Autonomous Hacking Agent for Red Team",
+    "from": "description",
+    "at": "2026-12-28T10:37:24.916Z"
+  },
+  "nextlevelbuilder/ui-ux-pro-max-skill": {
+    "key": "dae76f0b28cd",
+    "zh": "一种 AI 技能，为跨多个平台构建专业的 UI/UX 提供设计智能。",
+    "en": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "from": "description",
+    "at": "2026-12-28T10:37:32.006Z"
   }
 }
