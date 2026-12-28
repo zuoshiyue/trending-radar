@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "MiG-NJU/MiniSkydive": {
-    "key": "a3c68a777d56",
-    "zh": "✨✨MiniSkydive：探索用于实时计算机使用和交互的开源全双工代理",
-    "en": "✨✨MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
-    "from": "description",
-    "at": "2026-12-23T06:37:24.337Z"
-  },
   "context-dot-dev/slopsans": {
     "key": "418d59ae2d3b",
     "zh": "一款 OpenType 字体，在您输入时将 AI 陈词滥调加下划线。请在您的浏览器中本地试用。",
@@ -2798,5 +2791,12 @@
     "en": "GPL-3.0-only",
     "from": "native",
     "at": "2026-12-28T15:22:59.114Z"
+  },
+  "21ar/open-ui": {
+    "key": "040e645c184f",
+    "zh": "精心策划的真实世界UI交互、动效模式和设计指南合集，面向设计师和开发者。",
+    "en": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+    "from": "description",
+    "at": "2026-12-28T15:38:00.650Z"
   }
 }
