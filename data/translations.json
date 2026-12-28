@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "OnlyTerp/TerpPilot": {
-    "key": "c9298ce9df9a",
-    "zh": "与您的电脑对话。剩下的交给它。开源语音助手，与您一起使用您的 Windows 应用。",
-    "en": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
-    "from": "description",
-    "at": "2026-12-23T03:04:53.481Z"
-  },
   "21ar/open-ui": {
     "key": "040e645c184f",
     "zh": "精心策划的真实世界UI交互、动效模式和设计指南合集，面向设计师和开发者。",
@@ -2798,5 +2791,12 @@
     "en": "Powerful, free utility designed for enhancing your experience across popular titles on multiple platforms.",
     "from": "description",
     "at": "2026-12-28T12:37:21.409Z"
+  },
+  "anomalyco/blood": {
+    "key": "f25facb56a48",
+    "zh": "一种快得离谱的语言，可用于构建任何东西。",
+    "en": "A stupidly fast language for building anything.",
+    "from": "description",
+    "at": "2026-12-28T12:52:40.170Z"
   }
 }
