@@ -20,41 +20,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "1RHorizon/lumix-s5m2x-ai-af": {
-    "key": "5c134973d15d",
-    "zh": "针对松下 LUMIX DC-S5M2X V2.7 的重新训练的 VIP-NPU AI 人脸自动对焦模型（hm_d_nw_2nd）——使用 RTX 5090 训练，Acuity INT8 和真实相机验证，安全的完整 UPD 刷机包",
-    "en": "Retrained VIP-NPU AI Human AF model (hm_d_nw_2nd) for Panasonic LUMIX DC-S5M2X V2.7 — RTX 5090 trained, Acuity INT8 & real-camera verified, safe full-UPD flasher",
-    "from": "description",
-    "at": "2026-12-23T00:05:28.064Z"
-  },
-  "jsmy-CTH/predictive-representations": {
-    "key": "8b2fa84af2ec",
-    "zh": "通过预测进行学习 · 预测目标会选择什么？理论、Lean 4 证明以及关于 JEPA 和世界模型的未决问题。",
-    "en": "Learning by Prediction · What Does a Predictive Objective Select? Theory, Lean 4 proofs and open questions about JEPA and world models.",
-    "from": "description",
-    "at": "2026-12-23T00:05:30.339Z"
-  },
-  "Erol444/warehouse-digital-twin": {
-    "key": "e7bfc40f8043",
-    "zh": "使用Blender、Roboflow云端流媒体和Rerun进行仓库重建和多摄像头跟踪",
-    "en": "Warehouse reconstruction and multi-camera tracking with Blender, Roboflow Cloud Streaming and Rerun",
-    "from": "description",
-    "at": "2026-12-23T00:05:32.646Z"
-  },
-  "thallisribeiro/garimpo-de-ofertas": {
-    "key": "834da2b48401",
-    "zh": "查看Meta广告库中正在销售的内容，记下您要找的内容，然后创建您的页面和广告。在您的电脑上运行，无需账号，也无需AI密钥。",
-    "en": "Acha o que já está vendendo na Biblioteca de Anúncios da Meta, dá nota pelo que você procura e monta a sua página e os seus anúncios. Roda no seu computador, sem conta e sem chave de IA.",
-    "from": "description",
-    "at": "2026-12-23T00:05:34.961Z"
-  },
-  "valvo2999/claude-jailbreak": {
-    "key": "0abfa66d5d4e",
-    "zh": "一份关于Claude、Claude技能、代理技能、AI越狱、提示注入、LLM安全、红队演练和更安全地使用AI的负责任教育指南。",
-    "en": "A responsible educational guide to Claude, Claude Skills, agent skills, AI jailbreaks, prompt injection, LLM security, red teaming, and safer AI use.",
-    "from": "description",
-    "at": "2026-12-23T00:05:37.293Z"
-  },
   "ttufts/skylight-local": {
     "key": "26924684273f",
     "zh": "在您自己的服务器上自托管Skylight日历相框应用——本地日历、家务、清单、膳食、奖励和照片，无需云账户。独立互操作性项目，与Skylight无关。",
@@ -2798,5 +2763,40 @@
     "en": "Roblox Premium Generator 2026 — Generate Roblox Premium membership on your account with a simple desktop tool for Windows — choose a plan, apply it and unlock Premium perks. Page updated 28 December 2026.",
     "from": "description",
     "at": "2026-12-28T04:46:15.856Z"
+  },
+  "Bansheedredetect/discord-boost-generator": {
+    "key": "2615100936b7",
+    "zh": "Discord Boost 生成器 2026 — 使用适用于 Windows 的简单桌面工具生成 Discord 服务器 Boost：提升服务器等级、解锁福利并一键管理 Boost。页面更新日期：2026 年 12 月 28 日。",
+    "en": "Discord Boost Generator 2026 — Generate Discord server boosts with a simple desktop tool for Windows: raise your server level, unlock perks and manage boosts in one click. Page updated 28 December 2026.",
+    "from": "description",
+    "at": "2026-12-28T05:01:15.015Z"
+  },
+  "finalcaptainstar/electron-executor-free": {
+    "key": "604bb4463d59",
+    "zh": "Electron Executor Free 2026 — Electron Executor Free 是一款适用于 Windows 的 Roblox Luau 执行器，无需密钥，具备快速附加功能、内置辅助工具和易于编写脚本的界面。页面更新日期：2026 年 12 月 28 日。",
+    "en": "Electron Executor Free 2026 — Electron Executor Free is a keyless Luau executor for Roblox on Windows with fast attach, a built-in trainer and a script-friendly interface. Page updated 28 December 2026.",
+    "from": "description",
+    "at": "2026-12-28T05:01:17.645Z"
+  },
+  "Mintandstrike91/codex-executor-free": {
+    "key": "814ba6228870",
+    "zh": "Codex Executor Free — Codex Executor Free 是一款适用于 Windows 的 Roblox 无密钥 Luau 执行器，具备快速注入功能、内置脚本中心以及简洁明了的安装程序。页面更新日期：2026 年 12 月 28 日。",
+    "en": "Codex Executor Free — Codex Executor Free is a keyless Luau executor for Roblox on Windows — fast injection, a built-in script hub and a clean, simple installer. Page updated 28 December 2026.",
+    "from": "description",
+    "at": "2026-12-28T05:01:20.722Z"
+  },
+  "winnerslugforge/fluxus-executor": {
+    "key": "b9d116ff14e5",
+    "zh": "Fluxus Executor 2026 — Fluxus Executor 在 Windows 上的 Roblox 中运行 Lua 和 Luau 脚本 — 无密钥注入、内置脚本中心以及快速稳定的附加。页面更新日期：2026 年 12 月 28 日。",
+    "en": "Fluxus Executor 2026 — Fluxus Executor runs Lua and Luau scripts in Roblox on Windows — keyless injection, a built-in script hub and fast, stable attach. Page updated 28 December 2026.",
+    "from": "description",
+    "at": "2026-12-28T05:01:23.244Z"
+  },
+  "Mortalolsay45/ps5-emulator-pc": {
+    "key": "da15d5a1743c",
+    "zh": "PS5 模拟器 PC 版 2026 — 使用适用于 Windows 的快速 PS5 模拟器，在 PC 上运行 PS5 游戏和自制游戏 — 4K 升频、存档、手柄支持和轻松设置。页面更新于 2026 年 12 月 28 日。",
+    "en": "PS5 Emulator PC 2026 — Run PS5 games and homebrew on your PC with a fast PS5 emulator for Windows — 4K upscaling, save states, controller support and easy setup. Page updated 28 December 2026.",
+    "from": "description",
+    "at": "2026-12-28T05:01:25.624Z"
   }
 }
