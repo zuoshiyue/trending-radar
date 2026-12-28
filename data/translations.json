@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "matthewthedude/rallybench": {
-    "key": "01e8942b0e5d",
-    "zh": "一款在浏览器中运行的拉力赛赛段游戏：WebGPU、自有渲染器和物理引擎，无游戏引擎。由Claude Opus制作，Matthew Abides指导。",
-    "en": "One rally stage in your browser: WebGPU, own renderer and physics, no game engine. Made by Claude Opus, directed by Matthew Abides",
-    "from": "description",
-    "at": "2026-12-23T00:05:13.574Z"
-  },
   "ZackO2o/WenFeng": {
     "key": "91c2e7c68159",
     "zh": "WenFeng v1.0.0 — 非量化、零Crate纯Rust + Blackwell sm_121a推理引擎，适用于4x NVIDIA DGX Spark (GB10)：20,082 tok/s无损256K预填充 · 156.9/192.2 tok/s C=1 · 1,381 tok/s C=32 · 99.7% 0拷贝1M LoRA SWA-Fork",
@@ -2798,5 +2791,12 @@
     "en": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
     "from": "description",
     "at": "2026-12-28T00:15:40.876Z"
+  },
+  "AlbionDevTeam/albion-security-disclosure": {
+    "key": "3a8e9ee2d10d",
+    "zh": "《Albion Online》安全漏洞报告指南，包括负责任的披露、技术文档、人工智能辅助研究透明度和提交要求。",
+    "en": "Security vulnerability reporting guidelines for Albion Online, including responsible disclosure, technical documentation, AI-assisted research transparency and submission requirements.",
+    "from": "description",
+    "at": "2026-12-28T00:30:27.336Z"
   }
 }
