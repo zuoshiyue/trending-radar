@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "stefaniaeth2/uncensored-ai-photo-video-generator": {
-    "key": "1c18c36bb221",
-    "zh": "用于免费生成图像和视频的最佳人工智能。逼真的效果、快速的生成速度，已有数百万人每天使用：https://aicompaniondesk.com",
-    "en": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
-    "from": "description",
-    "at": "2026-12-23T00:20:08.005Z"
-  },
   "RadianPenguinBewitch/CyberCAT-SimpleGUI-Afterglow": {
     "key": "acd6b01df8f4",
     "zh": "非官方Windows分支。一款适用于《赛博朋克2077》的Windows存档编辑器，具备分支工作副本、字段级比较和库存变更选择性审核功能。",
@@ -2798,5 +2791,12 @@
     "en": "Krnl Executor Keyless 2026 — Krnl Executor Keyless runs Roblox Luau scripts without key grinding on Windows — fast injection, a built-in script hub and a simple setup. Page updated 28 December 2026.",
     "from": "description",
     "at": "2026-12-28T05:45:43.015Z"
+  },
+  "mrnote-ai/MRNote": {
+    "key": "4e49c7483ea9",
+    "zh": "除了 Notion、Miro 和 Microsoft Office 之外，还有更多选择。MRNote 是新一代 AI 工作空间，将写作、绘图、规划以及 Word、Excel、PowerPoint 和 PDF 的真实编辑功能融为一体。MRNote 基于开源编辑器构建，支持协作且开箱即用。MRNote 源自 MR Office（在 GitHub 上获得 5000 多颗星）。",
+    "en": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
+    "from": "description",
+    "at": "2026-12-28T06:00:41.571Z"
   }
 }
