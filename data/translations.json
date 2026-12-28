@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "RadianPenguinBewitch/CyberCAT-SimpleGUI-Afterglow": {
-    "key": "acd6b01df8f4",
-    "zh": "非官方Windows分支。一款适用于《赛博朋克2077》的Windows存档编辑器，具备分支工作副本、字段级比较和库存变更选择性审核功能。",
-    "en": "Unofficial Windows fork. A Windows save editor for Cyberpunk 2077 with branching work copies, field-level comparisons and selective review of inventory changes.",
-    "from": "description",
-    "at": "2026-12-23T01:35:15.263Z"
-  },
   "RamCarrierHelix/Lumafly-Lantern": {
     "key": "d6d07152a8b7",
     "zh": "非官方 Windows 版本。一款适用于《空洞骑士》的 Windows 模组包伴侣，提供练习路线、离线就绪性检查以及在模组集之间切换的返回计划。",
@@ -2798,5 +2791,12 @@
     "en": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
     "from": "description",
     "at": "2026-12-28T06:00:41.571Z"
+  },
+  "NVlabs/nanolize": {
+    "key": "af1efbb196c3",
+    "zh": "开始使用nano。坚持使用nano。Nano代码转视频。https://discord.com/invite/dfVuTAB4GD",
+    "en": "Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD",
+    "from": "description",
+    "at": "2026-12-28T07:07:09.620Z"
   }
 }
