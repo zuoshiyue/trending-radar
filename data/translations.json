@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "Taichu-AI/ZDTaichu5.1-4B": {
-    "key": "2e3f6c3fe272",
-    "zh": "ZDTaichu5.1-4B：一种用于理解物理世界和长时程具身动作的多模态基础模型",
-    "en": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
-    "from": "description",
-    "at": "2026-12-23T09:07:44.258Z"
-  },
   "leofrichudde/DevNest": {
     "key": "155f63b1df90",
     "zh": "用于本地项目、npm 服务、Git 和 GitHub 的 Windows 工作区。使用 Rust、Tauri 和 React 构建。",
@@ -2798,5 +2791,12 @@
     "en": "Inference code for MAGI-2, an open-weight audio-video generation model (T2V, I2V, R2V)",
     "from": "description",
     "at": "2026-12-28T17:37:29.013Z"
+  },
+  "kathaleenprahm/Sentinel-edr-lite": {
+    "key": "78d2bf0446f4",
+    "zh": "适用于Windows的轻量级行为端点检测与响应（EDR）代理，可实时监控可疑进程执行、LOLBin和编码的PowerShell攻击。",
+    "en": "Lightweight behavioral Endpoint Detection & Response (EDR) agent for Windows that monitors suspicious process execution, LOLBins, and encoded PowerShell attacks in real time.",
+    "from": "description",
+    "at": "2026-12-28T18:07:35.178Z"
   }
 }
