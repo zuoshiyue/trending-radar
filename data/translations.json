@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "Fierceman26/PhyHarness": {
-    "key": "c1959318e21a",
-    "zh": "一种求解器无关的确定性多智能体线束，用于无线和多物理场硬件工程。",
-    "en": "A Solver-Agnostic, Deterministic Multi-Agent Harness for Wireless & Multi-Physics Hardware Engineering.",
-    "from": "description",
-    "at": "2026-12-23T00:05:18.598Z"
-  },
   "HoarderSam/ChiplessLRS": {
     "key": "26e1724f39f5",
     "zh": "不带射频芯片的 ExpressLRS 接收机",
@@ -2798,5 +2791,12 @@
     "en": "Fortnite Hack Galaxy Swapper — external ESP, aimbot, skin swapper, spinbot. UE5 external, all skins unlocked, building tools. Free download.",
     "from": "description",
     "at": "2026-12-28T01:00:29.542Z"
+  },
+  "SentinelSwordsmith72/atom-editor-plugins-manager": {
+    "key": "3617a1389b4c",
+    "zh": "Atom 编辑器插件管理器（基于 apm CLI 和设置 UI 构建）用于处理 Atom 文本编辑器的软件包和主题的安装、更新、禁用和移除。维护旧版设置的开发者使用它来管理社区扩展、检查配置以及审核本地 .atom/packages 目录。",
+    "en": "Atom Editor Plugins Manager (built around the apm CLI and Settings UI) handles installing, updating, disabling, and removing packages and themes for the Atom text editor. Developers maintaining legacy setups use it to manage community extensions, inspect configs, and audit local .atom/packages directories.",
+    "from": "description",
+    "at": "2026-12-28T01:45:40.380Z"
   }
 }
