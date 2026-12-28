@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "mrnote-ai/MRNote": {
-    "key": "4e49c7483ea9",
-    "zh": "除了 Notion、Miro 和 Microsoft Office 之外，还有更多选择。MRNote 是新一代 AI 工作空间，将写作、绘图、规划以及 Word、Excel、PowerPoint 和 PDF 的真实编辑功能融为一体。MRNote 基于开源编辑器构建，支持协作且开箱即用。MRNote 源自 MR Office（在 GitHub 上获得 5000 多颗星）。",
-    "en": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
-    "from": "description",
-    "at": "2026-12-23T00:05:49.841Z"
-  },
   "stefaniaeth2/uncensored-ai-photo-video-generator": {
     "key": "1c18c36bb221",
     "zh": "用于免费生成图像和视频的最佳人工智能。逼真的效果、快速的生成速度，已有数百万人每天使用：https://aicompaniondesk.com",
@@ -2798,5 +2791,12 @@
     "en": "Volatility Executor — Volatility Executor is a keyless Luau executor for Roblox on Windows — fast injection, a built-in script hub and a simple installer. Page updated 28 December 2026.",
     "from": "description",
     "at": "2026-12-28T05:30:38.989Z"
+  },
+  "MillipedeOutlet/krnl-executor-keyless": {
+    "key": "60d51a1141b3",
+    "zh": "Krnl Executor Keyless 2026 — Krnl Executor Keyless 是一款在 Windows 上运行 Roblox Luau 脚本的工具，无需密钥破解 — 注入速度快，内置脚本中心，设置简单。页面更新于 2026 年 12 月 28 日。",
+    "en": "Krnl Executor Keyless 2026 — Krnl Executor Keyless runs Roblox Luau scripts without key grinding on Windows — fast injection, a built-in script hub and a simple setup. Page updated 28 December 2026.",
+    "from": "description",
+    "at": "2026-12-28T05:45:43.015Z"
   }
 }
