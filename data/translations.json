@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "RamCarrierHelix/Lumafly-Lantern": {
-    "key": "d6d07152a8b7",
-    "zh": "非官方 Windows 版本。一款适用于《空洞骑士》的 Windows 模组包伴侣，提供练习路线、离线就绪性检查以及在模组集之间切换的返回计划。",
-    "en": "Unofficial Windows fork. A Windows modpack companion for Hollow Knight with practice routes, offline readiness checks and a return plan for switching between mod sets.",
-    "from": "description",
-    "at": "2026-12-23T01:35:18.282Z"
-  },
   "Radianceunderspade/Converseen-Prism": {
     "key": "757d258611da",
     "zh": "非官方 Windows 分支。一种 Windows 批处理图像工作流，具有多尺寸导出方案、缩略图校样以及针对网页和打印交付件的文件名冲突检查功能。",
@@ -2798,5 +2791,12 @@
     "en": "Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD",
     "from": "description",
     "at": "2026-12-28T07:07:09.620Z"
+  },
+  "Grindthestack/Roblox-Performance-Booster": {
+    "key": "20101cbc5b72",
+    "zh": "一款轻量级、零注入的 Windows 实用程序，旨在最大限度地提高帧速率、简化 FastFlags 配置、消除微卡顿以及管理多实例 Roblox 会话。",
+    "en": "A lightweight, zero-injection Windows utility engineered to maximize frame rates, streamline FastFlags configuration, eliminate micro-stutters, and manage multi-instance Roblox sessions.",
+    "from": "description",
+    "at": "2026-12-28T08:52:21.041Z"
   }
 }
