@@ -20,20 +20,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "houlong-xiong/Harmonic-Reasoning": {
-    "key": "f46aef44d724",
-    "zh": "像Gen0这样的谐波推理，使机器人策略具有反应性",
-    "en": "harmonic reasoning like Gen0，，make robot policy reactive",
-    "from": "description",
-    "at": "2026-12-23T08:07:35.300Z"
-  },
-  "Xin200203/EmbodiedDINO": {
-    "key": "5b1d609cba11",
-    "zh": "EmbodiedDINO：使用密集视觉表示稳定在线 3D 实例分割（AAAI-27）",
-    "en": "EmbodiedDINO: Stabilizing Online 3D Instance Segmentation with Dense Visual Representations (AAAI-27)",
-    "from": "description",
-    "at": "2026-12-23T08:07:38.411Z"
-  },
   "Taichu-AI/ZDTaichu5.1-4B": {
     "key": "2e3f6c3fe272",
     "zh": "ZDTaichu5.1-4B：一种用于理解物理世界和长时程具身动作的多模态基础模型",
@@ -2798,5 +2784,19 @@
     "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
     "from": "description",
     "at": "2026-12-28T16:23:03.486Z"
+  },
+  "kathaleenprahm/Disk-sentinel-cli": {
+    "key": "3085f1895b03",
+    "zh": "轻量级跨平台 CLI 磁盘健康和 S.M.A.R.T. 哨兵，可监测 SSD/NVMe 磨损程度、温度异常并预测驱动器故障。",
+    "en": "Lightweight cross-platform CLI disk health & S.M.A.R.T. sentinel that monitors SSD/NVMe wear levels, temperature anomalies, and predicts drive failure.",
+    "from": "description",
+    "at": "2026-12-28T17:37:26.150Z"
+  },
+  "SandAI-org/MAGI-2": {
+    "key": "d9dec94f8a41",
+    "zh": "MAGI-2 的推理代码，这是一种开放权重音视频生成模型（T2V、I2V、R2V）",
+    "en": "Inference code for MAGI-2, an open-weight audio-video generation model (T2V, I2V, R2V)",
+    "from": "description",
+    "at": "2026-12-28T17:37:29.013Z"
   }
 }
