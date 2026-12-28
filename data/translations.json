@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "yushu-ing/MacOverseas": {
-    "key": "5796c3ba458e",
-    "zh": "深思·GPT",
-    "en": "DeepSeek · GPT",
-    "from": "native",
-    "at": "2026-12-23T10:07:49.391Z"
-  },
   "zhosix/ldprobe": {
     "key": "48dc9be2d8d8",
     "zh": "iOS 26.4+/27 上无环回 VPN、无 Wi-Fi 的设备上锁定访问 — 研究报告和诊断 PoC。",
@@ -2798,5 +2791,12 @@
     "en": "Privacy-first, 100% offline desktop grammar, spelling, and style checker CLI — a zero-cloud alternative to Grammarly Desktop.",
     "from": "description",
     "at": "2026-12-28T18:22:37.555Z"
+  },
+  "deaconblue5/GunRun": {
+    "key": "3e5b3805f520",
+    "zh": "将《合金弹头》系列游戏重新编译为原生PC程序的粉丝项目，在一个启动器中提供宽屏、60帧、HDR和训练工具。不包含ROM。",
+    "en": "Fan project that recompiles the Metal Slug games into native PC programs, with widescreen, 60fps, HDR and training tools in one launcher. No ROMs included.",
+    "from": "description",
+    "at": "2026-12-28T20:37:58.251Z"
   }
 }
