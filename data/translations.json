@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "Xin200203/UMI-GT": {
-    "key": "4e6f7cad9526",
-    "zh": "UMI-GT：基于惯性参考的视觉几何，用于从手持示范中获取度量式末端执行器轨迹",
-    "en": "UMI-GT: Inertially Grounded Visual Geometry for Metric End-Effector Trajectories from Handheld Demonstrations",
-    "from": "description",
-    "at": "2026-12-23T08:07:32.694Z"
-  },
   "houlong-xiong/Harmonic-Reasoning": {
     "key": "f46aef44d724",
     "zh": "像Gen0这样的谐波推理，使机器人策略具有反应性",
@@ -2798,5 +2791,12 @@
     "en": "See what is wrong with your network, from a PCAP. More than 300 signatures for troubleshooting and DFIR, root cause, investigation graph, world map of the traffic, asset inventory, incident timeline, topology and before/after comparison. Runs entirely in your browser.",
     "from": "description",
     "at": "2026-12-28T16:08:02.189Z"
+  },
+  "Lavenderbytreat/Lossless-Scaling-Desktop": {
+    "key": "caa855178e83",
+    "zh": "Lossless Scaling是一款多功能应用程序，可无损地调整图像和视频大小，支持多种格式和算法，同时确保在各种平台上以任何分辨率呈现清晰画质。",
+    "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+    "from": "description",
+    "at": "2026-12-28T16:23:03.486Z"
   }
 }
