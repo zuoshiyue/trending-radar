@@ -20,27 +20,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "HoarderSam/ChiplessLRS": {
-    "key": "26e1724f39f5",
-    "zh": "不带射频芯片的 ExpressLRS 接收机",
-    "en": "An ExpressLRS receiver with no radio chip",
-    "from": "description",
-    "at": "2026-12-23T00:05:20.792Z"
-  },
-  "slavicNoCheater2/ROB-RUN-2026": {
-    "key": "22108f4a3c4a",
-    "zh": "ROB RUN 作弊器 2026 — 瞄准辅助、透视、穿墙、触发辅助、无后坐力、HWID 欺骗。EasyAntiCheat 绕过。外部。未被检测到。2026 年 12 月 22 日可用。",
-    "en": "ROB RUN Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, No Recoil, HWID Spoofer. EasyAntiCheat Bypass. External. Undetected. Working 22 December 2026.",
-    "from": "description",
-    "at": "2026-12-23T00:05:23.312Z"
-  },
-  "arthcc/agente-de-vagas": {
-    "key": "380238982088",
-    "zh": "用葡萄牙语编写的提示词技能，让您的AI为您搜索职位并投递简历。适用于Muse、Claude等平台。",
-    "en": "Prompt e skill em português para sua IA buscar vagas e se candidatar por você. Funciona no Muse, Claude e outras.",
-    "from": "description",
-    "at": "2026-12-23T00:05:25.576Z"
-  },
   "1RHorizon/lumix-s5m2x-ai-af": {
     "key": "5c134973d15d",
     "zh": "针对松下 LUMIX DC-S5M2X V2.7 的重新训练的 VIP-NPU AI 人脸自动对焦模型（hm_d_nw_2nd）——使用 RTX 5090 训练，Acuity INT8 和真实相机验证，安全的完整 UPD 刷机包",
@@ -2798,5 +2777,26 @@
     "en": "Atom Editor Plugins Manager (built around the apm CLI and Settings UI) handles installing, updating, disabling, and removing packages and themes for the Atom text editor. Developers maintaining legacy setups use it to manage community extensions, inspect configs, and audit local .atom/packages directories.",
     "from": "description",
     "at": "2026-12-28T01:45:40.380Z"
+  },
+  "Talonatpropagate/rust-cheat-free": {
+    "key": "7ad4d2c429da",
+    "zh": "2026 年免费《腐蚀》作弊器——适用于 Windows 的免费《腐蚀》作弊器，具备透视、瞄准辅助、穿墙和简洁的叠加显示功能——已针对最新《腐蚀》版本更新。页面更新日期：2026 年 12 月 28 日。",
+    "en": "Rust Cheat Free 2026 — Free Rust cheat for Windows with ESP, aimbot, wallhack and a clean overlay — updated for the latest Rust builds. Page updated 28 December 2026.",
+    "from": "description",
+    "at": "2026-12-28T04:46:10.254Z"
+  },
+  "SwarmViceroyRoof/fortnite-skin-unlocker": {
+    "key": "4e62a95022b3",
+    "zh": "《堡垒之夜》皮肤解锁器 2026 — 使用轻量级皮肤解锁器在 PC 上解锁《堡垒之夜》装饰皮肤：浏览服装、背饰和镐，然后在游戏中应用您最喜爱的外观。页面更新于 2026 年 12 月 28 日。",
+    "en": "Fortnite Skin Unlocker 2026 — Unlock Fortnite cosmetic skins on PC with a lightweight skin unlocker: browse outfits, back blings and pickaxes, then apply your favourite look in game. Page updated 28 December 2026.",
+    "from": "description",
+    "at": "2026-12-28T04:46:13.187Z"
+  },
+  "CementAssemblySecret/roblox-premium-generator": {
+    "key": "6c24d63665f5",
+    "zh": "Roblox Premium 生成器 2026 — 使用适用于 Windows 的简单桌面工具，在您的账户中生成 Roblox Premium 会籍 — 选择套餐，应用并解锁 Premium 特权。页面更新于 2026 年 12 月 28 日。",
+    "en": "Roblox Premium Generator 2026 — Generate Roblox Premium membership on your account with a simple desktop tool for Windows — choose a plan, apply it and unlock Premium perks. Page updated 28 December 2026.",
+    "from": "description",
+    "at": "2026-12-28T04:46:15.856Z"
   }
 }
