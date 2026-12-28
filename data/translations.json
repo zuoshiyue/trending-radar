@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "context-dot-dev/slopsans": {
-    "key": "418d59ae2d3b",
-    "zh": "一款 OpenType 字体，在您输入时将 AI 陈词滥调加下划线。请在您的浏览器中本地试用。",
-    "en": "An OpenType font that underlines AI clichés as you type. Try it locally in your browser.",
-    "from": "description",
-    "at": "2026-12-23T07:37:24.482Z"
-  },
   "Xin200203/UMI-GT": {
     "key": "4e6f7cad9526",
     "zh": "UMI-GT：基于惯性参考的视觉几何，用于从手持示范中获取度量式末端执行器轨迹",
@@ -2798,5 +2791,12 @@
     "en": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
     "from": "description",
     "at": "2026-12-28T15:38:00.650Z"
+  },
+  "devzeroo/PacketTriage": {
+    "key": "4eb7ec7283de",
+    "zh": "通过 PCAP 查看您的网络存在哪些问题。提供 300 多种用于故障排除和 DFIR 的特征码、根本原因、调查图、流量世界地图、资产清单、事件时间线、拓扑结构以及前后对比。完全在您的浏览器中运行。",
+    "en": "See what is wrong with your network, from a PCAP. More than 300 signatures for troubleshooting and DFIR, root cause, investigation graph, world map of the traffic, asset inventory, incident timeline, topology and before/after comparison. Runs entirely in your browser.",
+    "from": "description",
+    "at": "2026-12-28T16:08:02.189Z"
   }
 }
