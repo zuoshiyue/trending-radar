@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "zhosix/ldprobe": {
-    "key": "48dc9be2d8d8",
-    "zh": "iOS 26.4+/27 上无环回 VPN、无 Wi-Fi 的设备上锁定访问 — 研究报告和诊断 PoC。",
-    "en": "Loopback-VPN-free, Wi-Fi-free on-device lockdownd access on iOS 26.4+/27 — research note and diagnostic PoC.",
-    "from": "description",
-    "at": "2026-12-23T11:07:59.208Z"
-  },
   "charles-grove/grove": {
     "key": "c0c80df7709e",
     "zh": "日常人工智能工具可以从更正中学习，收据密封在 Robinhood 链上。",
@@ -2798,5 +2791,12 @@
     "en": "Fan project that recompiles the Metal Slug games into native PC programs, with widescreen, 60fps, HDR and training tools in one launcher. No ROMs included.",
     "from": "description",
     "at": "2026-12-28T20:37:58.251Z"
+  },
+  "every-app/openhawk": {
+    "key": "0fdbaf8296db",
+    "zh": "这款 PostHog 替代产品便宜 10 倍，自托管简单 10 倍，并且 100% 开源。",
+    "en": "The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.",
+    "from": "description",
+    "at": "2026-12-28T22:31:54.399Z"
   }
 }
