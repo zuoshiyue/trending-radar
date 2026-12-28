@@ -20,27 +20,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "ttufts/skylight-local": {
-    "key": "26924684273f",
-    "zh": "在您自己的服务器上自托管Skylight日历相框应用——本地日历、家务、清单、膳食、奖励和照片，无需云账户。独立互操作性项目，与Skylight无关。",
-    "en": "Self-host the Skylight Calendar frame app against your own server — local calendar, chores, lists, meals, rewards, and photos, with no cloud account. Independent interoperability project, not affiliated with Skylight.",
-    "from": "description",
-    "at": "2026-12-23T00:05:39.717Z"
-  },
-  "fundotinc/joyride": {
-    "key": "fb1e5569da46",
-    "zh": "适用于原生安卓系统的 Skydive 前台原型",
-    "en": "Skydive foreground prototype for stock Android",
-    "from": "description",
-    "at": "2026-12-23T00:05:42.443Z"
-  },
-  "openai/jillclimb": {
-    "key": "1fc10f678137",
-    "zh": "使用 100% 安全的 Rust 编写的实验性 JavaScript 引擎，不含外部依赖项。支持版本化状态快照。",
-    "en": "Experimental JavaScript engine written in 100% safe Rust without external dependencies. Supports versioned state snapshots.",
-    "from": "description",
-    "at": "2026-12-23T00:05:44.757Z"
-  },
   "jd-opensource/AnyDive": {
     "key": "b71640330991",
     "zh": "Joy Future Academy 打造的统一“万用代理”（AUA）框架，用于对计算机、手机和机器人进行实时、可中断的语音控制。",
@@ -1099,11 +1078,11 @@
     "at": "2026-12-24T14:21:44.647Z"
   },
   "Thysrael/Horizon": {
-    "key": "8b27a5d60c9e",
-    "zh": "📡 您自己的人工智能新闻雷达。生成英文和中文的每日简报。",
-    "en": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese.",
+    "key": "070281867dd1",
+    "zh": "📡 您的个人人工智能新闻雷达。少些噪音，多些信号。",
+    "en": "📡 Your personal AI news radar. Less noise, more signal.",
     "from": "native",
-    "at": "2026-12-24T14:36:31.831Z"
+    "at": "2026-12-28T05:15:14.769Z"
   },
   "codecrafters-io/build-your-own-x": {
     "key": "f291e7252742",
@@ -2798,5 +2777,26 @@
     "en": "PS5 Emulator PC 2026 — Run PS5 games and homebrew on your PC with a fast PS5 emulator for Windows — 4K upscaling, save states, controller support and easy setup. Page updated 28 December 2026.",
     "from": "description",
     "at": "2026-12-28T05:01:25.624Z"
+  },
+  "Wishenintrigue/cursor-pro-unlocker": {
+    "key": "ea955707965d",
+    "zh": "Cursor Pro Unlocker 2026 — Cursor Pro Unlocker 可重置 Windows 上的 Cursor Pro 试用版，让您继续免费使用这款 AI 代码编辑器的 Pro 版功能。页面更新日期：2026 年 12 月 28 日。",
+    "en": "Cursor Pro Unlocker 2026 — Cursor Pro Unlocker resets the Cursor Pro trial on Windows so you can keep using the AI code editor's Pro features for free. Page updated 28 December 2026.",
+    "from": "description",
+    "at": "2026-12-28T05:15:36.933Z"
+  },
+  "Perspectivemubrace/trigon-executor-key": {
+    "key": "6920cf6df32e",
+    "zh": "Trigon Executor Key — Trigon Executor Key 是一款 Roblox Luau 执行器，其密钥系统已为您处理妥当。获取密钥，在 Windows 上注入，然后从内置中心运行脚本。页面更新于 2026 年 12 月 28 日。",
+    "en": "Trigon Executor Key — Trigon Executor Key is a Roblox Luau executor with its key system handled for you — get the key, inject on Windows and run scripts from the built-in hub. Page updated 28 December 2026.",
+    "from": "description",
+    "at": "2026-12-28T05:15:39.739Z"
+  },
+  "Rubylodistinguish/hydrogen-executor-free": {
+    "key": "c2d5859db4b1",
+    "zh": "Hydrogen Executor Free — Hydrogen Executor Free 是一款适用于 Windows 的 Roblox 无密钥 Luau 执行器，具有快速注入功能、内置脚本中心和轻量级运行时。页面更新日期：2026 年 12 月 28 日。",
+    "en": "Hydrogen Executor Free — Hydrogen Executor Free is a keyless Luau executor for Roblox on Windows with fast injection, a built-in script hub and a lightweight runtime. Page updated 28 December 2026.",
+    "from": "description",
+    "at": "2026-12-28T05:15:42.060Z"
   }
 }
