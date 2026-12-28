@@ -20,34 +20,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "21ar/open-ui": {
-    "key": "040e645c184f",
-    "zh": "精心策划的真实世界UI交互、动效模式和设计指南合集，面向设计师和开发者。",
-    "en": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
-    "from": "description",
-    "at": "2026-12-23T03:34:55.435Z"
-  },
-  "IwannaYuJie/dorobot": {
-    "key": "8f89622bd40c",
-    "zh": "DoroBot — 开源AI代理工作空间和多机器人协作平台",
-    "en": "DoroBot — Open-source AI agent workspace and multi-bot collaboration platform",
-    "from": "description",
-    "at": "2026-12-23T03:49:58.112Z"
-  },
-  "huami1314/mloc": {
-    "key": "37278c524626",
-    "zh": "通过 CVE-2026-114015 gs-loc MITM 进行设备位置欺骗。基于 wloc-ios。",
-    "en": "Device location spoofing via the CVE-2026-114015 gs-loc MITM. Based on wloc-ios.",
-    "from": "description",
-    "at": "2026-12-23T04:05:02.753Z"
-  },
-  "quanliew28/baremetal.llm": {
-    "key": "21bf4b891fb6",
-    "zh": "我们删除了操作系统，手机仍然运行 LLM。🔥 没有 Linux。没有 Android。只是一个 Rust 内核，可以将 POCO F3 直接启动到 Qwen3.5。也可以在 QEMU 中运行，作为 Android 应用程序并在您的计算机上运行。",
-    "en": "We deleted the operating system and the phone still runs an LLM. 🔥 No Linux. No Android. Just a Rust kernel that boots a POCO F3 straight into Qwen3.5. Also runs in QEMU, as an Android app and on your computer.",
-    "from": "description",
-    "at": "2026-12-23T05:20:11.260Z"
-  },
   "MiG-NJU/MiniSkydive": {
     "key": "a3c68a777d56",
     "zh": "✨✨MiniSkydive：探索用于实时计算机使用和交互的开源全双工代理",
@@ -2798,5 +2770,33 @@
     "en": "A stupidly fast language for building anything.",
     "from": "description",
     "at": "2026-12-28T12:52:40.170Z"
+  },
+  "farrashaykar/not-just-x": {
+    "key": "f11d7620ace4",
+    "zh": "适用于各种媒介的防生硬和人性化技能，提供英语、印尼语和普通话（测试版）版本。可检测机器生成的习惯，保留事实和语气。无需前沿模型。",
+    "en": "Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voice. No frontier model required.",
+    "from": "description",
+    "at": "2026-12-28T15:22:50.860Z"
+  },
+  "Itskorrah/system-lens": {
+    "key": "8d77e11f1cd8",
+    "zh": "了解、控制和优化您的 Windows PC。这是一款免费的开源本地优先桌面应用程序，它会解释所发现的内容，并在实施更改之前显示每项更改。",
+    "en": "Understand, control and optimise your Windows PC. A free, open-source, local-first desktop app that explains what it finds and shows every change before making it.",
+    "from": "description",
+    "at": "2026-12-28T15:22:54.185Z"
+  },
+  "NarYuki/Droidmony": {
+    "key": "dfb2ab01401e",
+    "zh": "HarmonyOS 作为 arm64 Android 手机上的普通应用：无虚拟机，无需 Root",
+    "en": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+    "from": "description",
+    "at": "2026-12-28T15:22:56.771Z"
+  },
+  "Deepsleep114/prism-glow": {
+    "key": "b4a367b97257",
+    "zh": "仅 GPL-3.0",
+    "en": "GPL-3.0-only",
+    "from": "native",
+    "at": "2026-12-28T15:22:59.114Z"
   }
 }
