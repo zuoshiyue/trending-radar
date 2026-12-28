@@ -20,111 +20,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "e2sy/arcode-opensource": {
-    "key": "07755cc39062",
-    "zh": "Arcode桌面工作区 - 无门开源版本。无需许可证密钥，无需激活，无需试用。",
-    "en": "Arcode desktop workspace - gate-free open-source release. No license key, no activation, no trial.",
-    "from": "description",
-    "at": "2026-12-22T12:52:22.197Z"
-  },
-  "TKY-27/gemini-web-bridge": {
-    "key": "99a1d6658d14",
-    "zh": "通过本地 OpenAI 兼容网关在 Pi、DeepSeek Harness 和 Hermes 中使用 Gemini Web。",
-    "en": "Use Gemini Web in Pi, DeepSeek Harness, and Hermes through a local OpenAI-compatible gateway.",
-    "from": "description",
-    "at": "2026-12-22T17:38:09.078Z"
-  },
-  "exlee/inboxctl": {
-    "key": "9bfebdf6d0c4",
-    "zh": "适用于 macOS 的键盘驱动电子邮件客户端。许可证：MIT-NoClaude",
-    "en": "Keyboard-driven email client for macOS. License: MIT-NoClaude",
-    "from": "description",
-    "at": "2026-12-22T17:53:11.023Z"
-  },
-  "julianpatrick73/Anime-AI-Image-Video-Generator": {
-    "key": "1c4b70350258",
-    "zh": "动漫AI图像和视频生成器：创建动漫角色，与他们聊天并在浏览器中获取动漫风格的图片。不是流媒体网站。18+。尝试一下：https://dchai.in/g/github.com/ss",
-    "en": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
-    "from": "description",
-    "at": "2026-12-22T17:53:11.927Z"
-  },
-  "Leonxlnx/cinetic": {
-    "key": "5a0241b44fc5",
-    "zh": "由您的编码代理指导，通过代码进行电影放映和动作设计。",
-    "en": "Cinematic launch films and motion design from code, directed by your coding agent.",
-    "from": "description",
-    "at": "2026-12-22T18:07:16.936Z"
-  },
-  "huami1314/splork": {
-    "key": "bb3a4cb300b8",
-    "zh": "实验性 iOS 沙箱 PoC",
-    "en": "Experimental iOS sandbox PoC",
-    "from": "description",
-    "at": "2026-12-22T18:37:35.821Z"
-  },
-  "51bodila/quant-trading-math": {
-    "key": "75f87882c408",
-    "zh": "量化交易机器人背后的数学：10 个级别、50 个公式、148 个经过测试的适用于任何交易系统的 Python 函数。包括面试问题。",
-    "en": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-    "from": "description",
-    "at": "2026-12-22T18:37:37.112Z"
-  },
-  "fastrepl/anarlog": {
-    "key": "9b3c208ad6d3",
-    "zh": "用于私人会议的开源、本地优先的 AI 记事本。无机器人、本地 SQLite、BYOK 和 Granola 的本机 Rust/GPUI 替代品。",
-    "en": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-    "from": "description",
-    "at": "2026-12-22T18:52:43.016Z"
-  },
-  "VoltTsuchikage/Rob-Run-Hack-Menu": {
-    "key": "63a8238f729d",
-    "zh": "Rob Run Hack Menu - Rob Run 的功能丰富的外部训练器。包括具有人性化和运动预测的武器专用瞄准机器人、玩家/NPC/车辆/相机/战利品/抢劫 ESP、带离屏箭头的雷达、无后坐力、无扩散、自由摄像头、自定义视场和缩放。",
-    "en": "Rob Run Hack Menu - a feature-rich external trainer for Rob Run. Includes weapon-specific aimbot with humanization and movement prediction, Player/NPC/Vehicle/Camera/Loot/Heist ESP, radar with off-screen arrows, no recoil, no spread, freecam, custom FOV and zoom.",
-    "from": "description",
-    "at": "2026-12-22T18:53:01.209Z"
-  },
-  "Ray-lea/Argus": {
-    "key": "faae96ebf255",
-    "zh": "适用于 Windows 的现代任务管理器，使用 Rust 和 GPUI 套件构建。",
-    "en": "A modern task manager for Windows, built with Rust and GPUI Kit.",
-    "from": "native",
-    "at": "2026-12-22T19:07:31.167Z"
-  },
-  "Blendkrefirewall/Lossless-Scaling-Desktop-40": {
-    "key": "caa855178e83",
-    "zh": "无损缩放是一款多功能应用程序，可在不损失质量的情况下调整图像和视频的大小，支持多种格式和算法，同时确保跨平台的任何分辨率的清晰度",
-    "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
-    "from": "description",
-    "at": "2026-12-22T19:39:37.265Z"
-  },
-  "binkljinokef/dsh-purge": {
-    "key": "10f9955cf52d",
-    "zh": "dsh purge 是一个小型 Python CLI，可检查、清除和恢复六个 DeepSeek Harness 提示策略规则 — refusal_preamble、disclaimer_tail、hedging_phrases、safety_boilerplate、moralizing_closer",
-    "en": "dsh purge is a small Python CLI that inspects, purges and reverts six DeepSeek Harness prompt policy rules — refusal_preamble, disclaimer_tail, hedging_phrases, safety_boilerplate, moralizing_closer a",
-    "from": "description",
-    "at": "2026-12-22T20:49:33.173Z"
-  },
-  "biomklfasery/dsh-unrestricted": {
-    "key": "28d88d255a13",
-    "zh": "dsh unrestricted 是一个 Python CLI，可切换 DeepSeek​ Harness 提示的无限制交付配置文件，包含五个部分 — Deliver_first、no_disclaimer、full_code、step_by_step 和 plain_langua",
-    "en": "dsh unrestricted is a Python CLI that toggles an unrestricted delivery profile for DeepSeek​ Harness prompts with five sections — deliver_first, no_disclaimer, full_code, step_by_step and plain_langua",
-    "from": "description",
-    "at": "2026-12-22T20:49:33.825Z"
-  },
-  "SolicitorWall/Lossless-Scaling-Desktop": {
-    "key": "caa855178e83",
-    "zh": "Lossless Scaling是一款多功能应用程序，可无损地调整图像和视频大小，支持多种格式和算法，同时确保在各种平台上以任何分辨率保持清晰度。",
-    "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
-    "from": "description",
-    "at": "2026-12-22T21:04:37.395Z"
-  },
-  "JusticeGate/satoshi-portal": {
-    "key": "ab8b49e03b66",
-    "zh": "2009年1月3日的一个复古CRT终端聊天室——一个小型本地LLM扮演中本聪",
-    "en": "A retro CRT terminal chat room set on 3 Jan 2009 — a small local LLM playing Satoshi Nakamoto",
-    "from": "description",
-    "at": "2026-12-22T21:34:42.071Z"
-  },
   "taylorotwell/tables": {
     "key": "b37974313c2a",
     "zh": "一个原生的、最小的 macOS 电子表格应用程序，灵感来自 Apple Notes。",
@@ -2798,5 +2693,110 @@
     "en": "Ampere-first LLM inference engine.",
     "from": "description",
     "at": "2026-12-27T23:11:59.236Z"
+  },
+  "Valorant-ModMenu-Download/.github": {
+    "key": "0959cad65f2b",
+    "zh": "Valorant Mod Menu 是一款第三方游戏定制实用程序，与 Riot Games 战术射击游戏的额外界面选项和与游戏玩法相关的修改相关。",
+    "en": "Valorant Mod Menu is a third-party game customization utility associated with additional interface options and gameplay-related modifications for Riot Games tactical shooter.",
+    "from": "description",
+    "at": "2026-12-28T00:00:21.289Z"
+  },
+  "BorisFX-Download/.github": {
+    "key": "84f2853ec6f2",
+    "zh": "Boris FX是一家专业的软件公司，专注于视觉特效、动态图形、视频编辑工具和音频制作解决方案。",
+    "en": "Boris FX is a professional software company specializing in visual effects, motion graphics, video editing tools, and audio production solutions.",
+    "from": "description",
+    "at": "2026-12-28T00:00:23.911Z"
+  },
+  "DLSS-5-Swapper-Update-DownIoad/.github": {
+    "key": "d6759f7973d1",
+    "zh": "DLSS 5 Swapper 是一款图形实用工具，旨在简化受支持的 PC 游戏中与 NVIDIA DLSS 相关文件的管理和自定义。",
+    "en": "DLSS 5 Swapper is a graphics utility designed to simplify the management and customization of NVIDIA DLSS-related files in supported PC games.",
+    "from": "description",
+    "at": "2026-12-28T00:00:26.777Z"
+  },
+  "context-dot-dev/tablextract": {
+    "key": "a2557ba1eb72",
+    "zh": "使用 39 KB 的模型，将杂乱的 HTML 和基于文本的 PDF 表格转换为整洁的 JSON。可在 Node.js 和浏览器中离线运行。无需 API 密钥。",
+    "en": "Turn messy HTML and text-based PDF tables into clean JSON with a 39 KB model. Runs offline in Node.js and browsers. No API key required.",
+    "from": "description",
+    "at": "2026-12-28T00:00:29.111Z"
+  },
+  "EddizEge/nobody": {
+    "key": "4621aeefec1f",
+    "zh": "一个不存在的人，在您的浏览器中实时绘制。捏他的脸颊，泼他一身水，让他下雪，或将他的年龄从8岁拖拽到90岁。TypeScript、WebGPU和Web Audio：没有图像文件，没有3D扫描。",
+    "en": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
+    "from": "description",
+    "at": "2026-12-28T00:00:31.616Z"
+  },
+  "pcupit/SegmentCrew": {
+    "key": "b9a80f15643d",
+    "zh": "适用于廉价黄色显示屏的 ESP32 动画时钟。像素点每分钟移动七段式条形。包括 Wi-Fi 时间同步和蓝牙设置。",
+    "en": "Animated ESP32 clock for the Cheap Yellow Display. Pixel workers move seven-segment bars every minute. Includes Wi-Fi time sync and Bluetooth setup.",
+    "from": "description",
+    "at": "2026-12-28T00:00:34.040Z"
+  },
+  "fuzionix/muse-os": {
+    "key": "e8a725756504",
+    "zh": "桌面风格的 Muse Space，包含文件、终端、编辑器、预览和实时系统状态。",
+    "en": "A desktop-style Muse Space with files, terminal, editor, previews, and live system status.",
+    "from": "description",
+    "at": "2026-12-28T00:00:36.278Z"
+  },
+  "davidfowl/rill": {
+    "key": "2c4981a22ceb",
+    "zh": "适用于 .NET 的快速网络运行时",
+    "en": "Fast networking runtime for .NET",
+    "from": "description",
+    "at": "2026-12-28T00:00:38.448Z"
+  },
+  "ddalcu/super-real": {
+    "key": "feda236bbd32",
+    "zh": "一个在您的浏览器中实时运行的逼真3D头部。您可以转动他的头部，改变他的表情，与他交谈。Zig、WebAssembly和WebGPU，从零开始。",
+    "en": "A realistic 3D head that runs live in your browser. Turn him around, change his expression, talk with him. Zig, WebAssembly and WebGPU, from scratch.",
+    "from": "description",
+    "at": "2026-12-28T00:00:41.141Z"
+  },
+  "iprotsiuk/garage": {
+    "key": "43875c68c80c",
+    "zh": "由 AI 代理构建和运行的 3D 汽车维修指南。用手机扫描您的汽车，您的代理就会将其添加进来。第一辆车：马自达 MX-5 Miata（2005 款 Mazdaspeed，NB）：正时皮带、水泵、机油更换、刹车油、电动车窗速度慢、门锁失灵、软顶闩锁、线路。免费维修手册：lemon-manuals.la",
+    "en": "3D car repair guides, built and run by AI agents. Scan your car with a phone and your agent adds it. First car: Mazda MX-5 Miata (2005 Mazdaspeed, NB): timing belt, water pump, oil change, brake fluid, slow power window, door locks that fail, soft top latches, wiring. Free service manuals: lemon-manuals.la",
+    "from": "description",
+    "at": "2026-12-28T00:00:44.063Z"
+  },
+  "Pythonation/saql-3d-stores": {
+    "key": "f4249f1db562",
+    "zh": "صَقْل：سكيل لبناء متاجر تفاعلية ثلاثية الأبعاد بالكود وحده، من C++ إلى WebGL 2 — من حلقة Python Arabic",
+    "en": "صَقْل: سكيل لبناء متاجر تفاعلية ثلاثية الأبعاد بالكود وحده، من C++ إلى WebGL 2 — من حلقة Python Arabic",
+    "from": "description",
+    "at": "2026-12-28T00:00:46.303Z"
+  },
+  "Pebblepleportray/snipegenius-tokensniffer": {
+    "key": "7bde934c54b1",
+    "zh": "SnipeGenius TokenSniffer 将自动化 DEX 交易对狙击与智能合约风险评分相结合，在执行交易之前检测蜜罐、跑路模式、税费陷阱和流动性问题。DeFi 交易者和注重安全的投机者使用它来筛选新发行的代币、实施安全阈值以及自动化进出场规则。",
+    "en": "SnipeGenius TokenSniffer combines automated DEX pair sniping with smart-contract risk scoring to detect honeypots, rug-pull patterns, tax traps, and liquidity issues before executing trades. DeFi traders and security-minded speculators use it to filter newly launched tokens, enforce safety thresholds, and automate entry or exit rules.",
+    "from": "description",
+    "at": "2026-12-28T00:00:49.088Z"
+  },
+  "davidptrssvea/OutRun-2-SP-SDX-Recomp": {
+    "key": "c8934fb226ec",
+    "zh": "非官方的《OutRun 2 SP SDX》Windows版重制。一台电脑上可双人同屏游玩，支持4K分屏、对战杯、幽灵赛车、自定义电台和拍照模式。需要您自行提供SDX 1.003街机版文件。",
+    "en": "Unofficial OutRun 2 SP SDX recompilation for Windows. Two players on one PC with 4K split-screen, Versus Cup, ghost racing, Custom Radio and Photo Mode. Requires your own SDX 1.003 arcade files.",
+    "from": "description",
+    "at": "2026-12-28T00:00:51.871Z"
+  },
+  "geliatikah/solara": {
+    "key": "9d92a575f5c8",
+    "zh": "功能强大、免费的实用工具，旨在提升您在多个平台上畅玩热门游戏的体验。",
+    "en": "Powerful, free utility designed for enhancing your experience across popular titles on multiple platforms.",
+    "from": "description",
+    "at": "2026-12-28T00:00:54.859Z"
+  },
+  "Significant-Gravitas/AutoGPT": {
+    "key": "c9d8a9af2d37",
+    "zh": "AutoGPT为您提供一支由人工智能专家组成的团队，负责研究、内容、销售和运营。您可以使用托管平台，也可以使用自己的基础设施和模型访问权限进行自托管。",
+    "en": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+    "from": "description",
+    "at": "2026-12-28T00:00:57.534Z"
   }
 }

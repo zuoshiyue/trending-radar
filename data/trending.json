@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T23:44:58.379Z",
+  "generatedAt": "2026-12-27T23:59:59.409Z",
   "source": "https://github.com/trending",
   "windows": {
     "daily": [
@@ -11,8 +11,8 @@
         "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 20981,
-        "forks": 2828,
+        "stars": 20994,
+        "forks": 2830,
         "periodStars": 1578,
         "topics": [
           "aggregator",
@@ -29,7 +29,7 @@
         "homepage": "https://www.horizon1123.top",
         "defaultBranch": "main",
         "avatarUrl": "https://avatars.githubusercontent.com/u/72613958?v=4",
-        "openIssues": 17,
+        "openIssues": 18,
         "watchers": 64,
         "pushedAt": "2026-12-27T16:09:11Z",
         "createdAt": "2026-02-20T08:22:45Z",
@@ -47,8 +47,8 @@
         "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 8930,
-        "forks": 821,
+        "stars": 8947,
+        "forks": 822,
         "periodStars": 770,
         "topics": [
           "agent-skills",
@@ -83,8 +83,8 @@
         "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 126624,
-        "forks": 11472,
+        "stars": 126639,
+        "forks": 11475,
         "periodStars": 1925,
         "topics": [
           "agent-infrastructure",
@@ -127,7 +127,7 @@
         "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 8021,
+        "stars": 8031,
         "forks": 1151,
         "periodStars": 679,
         "topics": [
@@ -174,7 +174,7 @@
         "description": "Google's Operations Research tools:",
         "language": "C++",
         "languageColor": "#f34b7d",
-        "stars": 15939,
+        "stars": 15942,
         "forks": 2747,
         "periodStars": 645,
         "topics": [
@@ -206,8 +206,8 @@
         "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 87135,
-        "forks": 7103,
+        "stars": 87146,
+        "forks": 7104,
         "periodStars": 962,
         "topics": [
           "ai4science",
@@ -231,7 +231,7 @@
         "homepage": "https://opendatalab.github.io/MinerU/",
         "defaultBranch": "master",
         "avatarUrl": "https://avatars.githubusercontent.com/u/97503431?v=4",
-        "openIssues": 15,
+        "openIssues": 16,
         "watchers": 285,
         "pushedAt": "2026-12-27T21:19:29Z",
         "createdAt": "2024-02-29T08:52:34Z",
@@ -249,7 +249,7 @@
         "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "stars": 11284,
+        "stars": 11290,
         "forks": 695,
         "periodStars": 505,
         "topics": [],
@@ -275,7 +275,7 @@
         "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 116269,
+        "stars": 116275,
         "forks": 14112,
         "periodStars": 249,
         "topics": [],
@@ -301,8 +301,8 @@
         "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 1133,
-        "forks": 224,
+        "stars": 1140,
+        "forks": 225,
         "periodStars": 227,
         "topics": [
           "ai-agent",
@@ -336,8 +336,8 @@
         "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "stars": 14382,
-        "forks": 1470,
+        "stars": 14407,
+        "forks": 1471,
         "periodStars": 1465,
         "topics": [
           "adobe",
@@ -353,7 +353,7 @@
         "defaultBranch": "main",
         "avatarUrl": "https://avatars.githubusercontent.com/u/103972607?v=4",
         "openIssues": 89,
-        "watchers": 140,
+        "watchers": 141,
         "pushedAt": "2026-12-18T00:54:12Z",
         "createdAt": "2026-10-13T16:18:22Z",
         "htmlUrl": "https://github.com/HeyPuter/everything",
@@ -370,7 +370,7 @@
         "description": "Web UI for the pi coding agent",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 9510,
+        "stars": 9511,
         "forks": 1444,
         "periodStars": 196,
         "topics": [],
@@ -396,7 +396,7 @@
         "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 1701,
+        "stars": 1714,
         "forks": 246,
         "periodStars": 46,
         "topics": [
@@ -433,7 +433,7 @@
         "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 8063,
+        "stars": 8066,
         "forks": 832,
         "periodStars": 208,
         "topics": [
@@ -469,7 +469,7 @@
         "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 10572,
+        "stars": 10576,
         "forks": 979,
         "periodStars": 7764,
         "topics": [
@@ -500,8 +500,8 @@
         "description": "The #1 Open Source Pentest Harness",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 6211,
-        "forks": 937,
+        "stars": 6214,
+        "forks": 938,
         "periodStars": 3738,
         "topics": [
           "agents",
@@ -535,7 +535,7 @@
         "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 14350,
+        "stars": 14355,
         "forks": 906,
         "periodStars": 8807,
         "topics": [
@@ -568,8 +568,8 @@
         "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 20981,
-        "forks": 2828,
+        "stars": 20994,
+        "forks": 2830,
         "periodStars": 1578,
         "topics": [
           "aggregator",
@@ -586,7 +586,7 @@
         "homepage": "https://www.horizon1123.top",
         "defaultBranch": "main",
         "avatarUrl": "https://avatars.githubusercontent.com/u/72613958?v=4",
-        "openIssues": 17,
+        "openIssues": 18,
         "watchers": 64,
         "pushedAt": "2026-12-27T16:09:11Z",
         "createdAt": "2026-02-20T08:22:45Z",
@@ -604,7 +604,7 @@
         "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
         "language": "C++",
         "languageColor": "#f34b7d",
-        "stars": 12959,
+        "stars": 12960,
         "forks": 1357,
         "periodStars": 2021,
         "topics": [
@@ -636,7 +636,7 @@
         "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 13881,
+        "stars": 13888,
         "forks": 1279,
         "periodStars": 6164,
         "topics": [],
@@ -662,7 +662,7 @@
         "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
         "language": "Rust",
         "languageColor": "#dea584",
-        "stars": 14892,
+        "stars": 14896,
         "forks": 1086,
         "periodStars": 3827,
         "topics": [
@@ -684,9 +684,9 @@
         "homepage": "https://anarlog.so",
         "defaultBranch": "main",
         "avatarUrl": "https://avatars.githubusercontent.com/u/142983232?v=4",
-        "openIssues": 35,
+        "openIssues": 38,
         "watchers": 44,
-        "pushedAt": "2026-12-27T23:31:52Z",
+        "pushedAt": "2026-12-27T23:53:56Z",
         "createdAt": "2024-12-09T02:51:21Z",
         "htmlUrl": "https://github.com/fastrepl/anarlog",
         "readme": "<div align=\"center\">\n\n<img width=\"110\" src=\"apps/desktop/packaging/icons/stable/128x128@2x.png\" alt=\"anarlog icon\" />\n\n<h1>anarlog</h1>\n\n<p><b>The local-first, open-source AI notepad for meetings.</b></p>\n\n<p>\n    <a href=\"https://anarlog.so\">Website</a>\n    &nbsp;•&nbsp;\n    <a href=\"https://anarlog.so/download\">Download</a>\n    &nbsp;•&nbsp;\n    <a href=\"https://docs.anarlog.so\">Docs</a>\n    &nbsp;•&nbsp;\n    <a href=\"https://anarlog.so/eu\">EU &amp; GDPR</a>\n    &nbsp;•&nbsp;\n    <a href=\"https://anarlog.so/security\">Security</a>\n    &nbsp;•&nbsp;\n    <a href=\"https://anarlog.so/discord\">Discord</a>\n    &nbsp;•&nbsp;\n    <a href=\"https://www.reddit.com/r/anarlog/\">r/anarlog</a>\n    &nbsp;•&nbsp;\n    <a href=\"https://x.com/anarlogapp\">@anarlogapp</a>\n  </p>\n\n<p>\n    <a href=\"https://github.com/fastrepl/anarlog\"><img src=\"https://img.shields.io/github/stars/fastrepl/anarlog?style=flat&color=ffe09d\" alt=\"GitHub stars\" /></a>\n    <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-MIT-black\" alt=\"MIT license\" /></a>\n    <a href=\"https://anarlog.so/discord\"><img src=\"https://img.shields.io/badge/Discord-join-5865F2?logo=discord&logoColor=white\" alt=\"Discord\" /></a>\n  </p>\n\n<img width=\"100%\" src=\"assets/readme/anarlog-2.0-demo.gif\" alt=\"Anarlog demo: a sample meeting agenda, live transcript, and summary. The team will launch the beta Friday. Mina will send invites by noon.\" />\n\n</div>\n\n<br />\n\nOn macOS 15 or later:\n\n```bash\nbrew install --cask anarlog\n```\n\nOn Windows 10 or 11, x64 (beta), in PowerShell:\n\n```powershell\nwinget install --id Microsoft.VCRedist.2015+.x64 --exact --source winget\nwinget install --id XPDLN196NKSW10 --source msstore\n```\n\nThe first command adds the Microsoft Visual C++ runtime that anarlog needs. The second installs anarlog from Microsoft Store.\n\nOn Linux (beta), copy the commands for [Debian and Ubuntu](#apt-repository-debian-and-ubuntu), [Arch Linux](#arch-linux), or [another distribution](#other-linux-distributions).\n\nWindows and Linux builds (beta) and the macOS DMG are on [anarlog.so/download](https://anarlog.so/download). Every option is under [Install](#install).\n\nanarlog is an open-source alternative to Granola. It takes notes in your meetings without sending a bot to join the call: it listens to your device audio, can transcribe on your machine, and keeps your notes in a local SQLite database.\n\nIf anarlog fits how you work, [star the repository](https://github.com/fastrepl/anarlog). It helps other people find it.\n\n<a id=\"get-started\"></a>\n\n## Install\n\n| Platform                                            | How to install                                                                                                                                    | Status |\n| --------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- | ------ |",
@@ -702,7 +702,7 @@
         "description": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 55438,
+        "stars": 55441,
         "forks": 7943,
         "periodStars": 3392,
         "topics": [
@@ -786,7 +786,7 @@
         "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 30628,
+        "stars": 30629,
         "forks": 6866,
         "periodStars": 1207,
         "topics": [
@@ -833,8 +833,8 @@
         "description": "real time face swap and one-click video deepfake with only a single image",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 102647,
-        "forks": 14907,
+        "stars": 102648,
+        "forks": 14908,
         "periodStars": 2782,
         "topics": [
           "ai",
@@ -878,7 +878,7 @@
         "description": "the LLM vulnerability scanner",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 13488,
+        "stars": 13489,
         "forks": 1970,
         "periodStars": 2811,
         "topics": [
@@ -953,7 +953,7 @@
         "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
         "language": "Rust",
         "languageColor": "#dea584",
-        "stars": 39908,
+        "stars": 39915,
         "forks": 1295,
         "periodStars": 11333,
         "topics": [
@@ -987,7 +987,7 @@
         "description": "UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.",
         "language": "HTML",
         "languageColor": "#e34c26",
-        "stars": 8362,
+        "stars": 8365,
         "forks": 394,
         "periodStars": 1165,
         "topics": [
@@ -1024,8 +1024,8 @@
         "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
         "language": "Go",
         "languageColor": "#00ADD8",
-        "stars": 55004,
-        "forks": 19699,
+        "stars": 55020,
+        "forks": 19703,
         "periodStars": 32184,
         "topics": [
           "ai",
@@ -1053,9 +1053,9 @@
         "homepage": "",
         "defaultBranch": "main",
         "avatarUrl": "https://avatars.githubusercontent.com/u/130491490?v=4",
-        "openIssues": 297,
+        "openIssues": 295,
         "watchers": 321,
-        "pushedAt": "2026-12-27T23:26:40Z",
+        "pushedAt": "2026-12-27T23:54:33Z",
         "createdAt": "2026-10-08T21:14:39Z",
         "htmlUrl": "https://github.com/BaaRai/ARTEX",
         "readme": "<div align=\"center\">\n\n<img src=\"web/public/logo.svg\" width=\"84\" alt=\"ARTEX logo\" />\n\n# ARTEX\n\n**Autonomous penetration testing that keeps its receipts.**\n\nSelf-hosted multi-agent offensive security. A planner explores, workers run real tools,\nand every finding stays bound to the assets and HTTP traffic that prove it.\n\n[![Release](https://badgen.net/github/release/BaaRai/ARTEX?label=release&color=6b34db)](https://github.com/BaaRai/ARTEX/releases)\n[![Downloads](https://img.shields.io/github/downloads/BaaRai/ARTEX/total?color=6b34db)](https://github.com/BaaRai/ARTEX/releases)\n[![License](https://img.shields.io/github/license/BaaRai/ARTEX?color=6b34db)](LICENSE)\n[![X](web/public/x-badge.svg)](https://x.com/racem_m3lm)\n[![CI](https://github.com/BaaRai/ARTEX/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/BaaRai/ARTEX/actions/workflows/ci.yml)\n[![Go](https://img.shields.io/github/go-mod/go-version/BaaRai/ARTEX?color=6b34db)](go.mod)\n[![Discord](https://img.shields.io/badge/Discord-join%20the%20server-5865F2?logo=discord&logoColor=white)](https://discord.gg/VKyvMTcgXh)\n\n[Quick start](#quick-start) · [Install guide](INSTALL.md) · [Screenshots](#screenshots) · [How it works](#how-it-works) · [Installation](#installation) · [Configuration](#configuration) · [Security](SECURITY.md)\n\n[![Join us on Discord](https://img.shields.io/badge/JOIN%20US%20ON-DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/VKyvMTcgXh) [![Follow me on X](web/public/x-badge-big.svg)](https://x.com/racem_m3lm)\n\n</div>\n\n---\n\nARTEX is a self-hosted, LLM-driven penetration testing platform. It is not a chat wrapper around\na scanner: a planner splits a goal into intents, workers execute them with real tools, and the\nresults are written back into **two linked graphs**: one for what you know about the target, one\nfor how the test is progressing. Every finding can carry the captured request and response that\njustify it, and every autonomous action passes through scope rules, approval gates and budgets.\n\n- **It explores, it doesn't chat.** Goal decomposition, intent dispatch, worker execution and\n  write-back form a closed loop that keeps advancing until the goal is proven.\n- **Two graphs, one audit trail.** The shared asset graph says *what exists*; the per-task\n  exploration graph says *what was tried, what it produced, and why*. Anchors link the two.\n- **Findings with evidence.** A recording MITM proxy and a browser extension capture real traffic;\n  findings, evidence quotes and retests are tied to the exact request/response.\n- **Autonomy with brakes.** Human-in-the-loop approvals, argv-prefix rules, scope/deny gates,\n  token and turn budgets, a target noise governor, and prompt-injection framing on tool output.\n- **Self-hosted and model-agnostic.** One Go binary with the Next.js UI embedded, PostgreSQL,\n  your own Anthropic/OpenAI-compatible endpoint, or a local Ollama.\n\n---\n",
@@ -1071,7 +1071,7 @@
         "description": "Local inference engine optimized for NVIDIA Blackwell",
         "language": "C++",
         "languageColor": "#f34b7d",
-        "stars": 10473,
+        "stars": 10476,
         "forks": 1812,
         "periodStars": 8035,
         "topics": [
@@ -1086,9 +1086,9 @@
         "homepage": "https://basaltllm.com",
         "defaultBranch": "main",
         "avatarUrl": "https://avatars.githubusercontent.com/u/778141?v=4",
-        "openIssues": 530,
+        "openIssues": 531,
         "watchers": 39,
-        "pushedAt": "2026-12-27T23:40:14Z",
+        "pushedAt": "2026-12-27T23:57:14Z",
         "createdAt": "2026-10-06T22:17:02Z",
         "htmlUrl": "https://github.com/jesdga95/basalt",
         "readme": "<p align=\"center\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/basalt-lockup-dark.png\"><img src=\"assets/basalt-lockup-light.png\" alt=\"Basalt\" width=\"480\"></picture></p>\n\nBasalt is a local inference engine for large language models: **Qwen3.8-Flash-Next**, **DeepSeek-V4.1-Flash**, **Qwen3.8-27B**, **Qwen4-35B-A3B**, **Qwen3.6-35B-A3B** (opt-in), **Hy4.1-flash**, **Hy4-flash**, **Inkling 2 Mini**, **ERNIE-5.5-Flash**, **Gemma 4**, **GLM-5.3-Flash**, **Mistral 5 Nano** and **Muse Glimmer 1.5**. It runs\non an NVIDIA Blackwell GPU (sm_120) on Linux and Windows x64, and on the integrated Blackwell of the DGX Spark and the RTX Spark\n(Arm64, sm_121), with what does not fit in VRAM\n(the experts of a mixture-of-experts model) in system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: [basaltllm.com](https://basaltllm.com).\n\n<p align=\"center\"><img src=\"docs/img/frontend.webp\" alt=\"The Basalt web UI while a reply streams\" width=\"720\"></p>\n\n**Help wanted:** spare Blackwell compute for testing? See [Contributing](CONTRIBUTING.md#other-ways-to-help).\n\nQuestions, help or just hanging out: join the [Discord](https://discord.gg/HMakYWw9G6).\n\n<p align=\"center\">\n  <a href=\"https://github.com/sponsors/jesdga95\"><img src=\"assets/donate/github.svg\" height=\"44\" alt=\"Sponsor on GitHub\"></a>\n  <a href=\"https://ko-fi.com/jesdga\"><img src=\"assets/donate/kofi.svg\" height=\"44\" alt=\"Support on Ko-fi\"></a>\n  <a href=\"https://paypal.me/jesdga\"><img src=\"assets/donate/paypal.svg\" height=\"44\" alt=\"Donate on PayPal\"></a>\n</p>\n\nInstalling a release for the first time? Follow the [step-by-step installation guide](docs/install.md).\n\n## Requirements\n\n- Linux x86-64 with AVX2, or Windows 10 1903+ x64, with an NVIDIA Blackwell GPU (compute capability 12.0) ([platforms](docs/platforms.md)).\n- Or a DGX Spark or another GB10 machine: Linux Arm64 with its integrated Blackwell GPU (12.1) ([Arm64](docs/arm64.md)).\n- Or an RTX Spark laptop: Windows on Arm with the N1X's integrated Blackwell GPU (12.1) and CUDA 13.4+ ([Arm64](docs/arm64.md#windows-on-arm)).\n- Use an R580 or newer NVIDIA driver on x64 and Linux Arm64. Windows Arm64 needs R616 or newer. See [driver and library requirements](docs/platforms.md#release-archives).\n- Native installs need CUDA 13 cuBLAS at runtime. Source builds need the CUDA 13 toolkit, CMake 3.30+ for presets or 3.24+ for [manual configuration](docs/building.md), and GCC 13+ on Linux or MSVC 19.44+ on Windows. The presets use Ninja on Linux and Visual Studio 2022+ with the C++ workload on Windows.\n- Check [memory sizing](docs/metrics.md) and [GPU placement](docs/configuration/gpus.md) before downloading a pack. With `-DPEER_ADA=ON` or `-DPEER_AMPERE=ON`, [supported older cards](docs/configuration/gpus.md#an-older-peer-card) can handle experts for selected models. The main GPU must be Blackwell.",
@@ -1104,7 +1104,7 @@
         "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 27449,
+        "stars": 27450,
         "forks": 2588,
         "periodStars": 8146,
         "topics": [
@@ -1152,7 +1152,7 @@
         "language": "Python",
         "languageColor": "#3572A5",
         "stars": 50110,
-        "forks": 11454,
+        "forks": 11455,
         "periodStars": 6959,
         "topics": [
           "abliteration",
@@ -1185,7 +1185,7 @@
         "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 217003,
+        "stars": 217012,
         "forks": 14172,
         "periodStars": 76151,
         "topics": [
@@ -1214,9 +1214,9 @@
         "homepage": "https://orca.dev",
         "defaultBranch": "main",
         "avatarUrl": "https://avatars.githubusercontent.com/u/127256420?v=4",
-        "openIssues": 14428,
+        "openIssues": 14422,
         "watchers": 239,
-        "pushedAt": "2026-12-27T23:44:13Z",
+        "pushedAt": "2026-12-27T23:59:27Z",
         "createdAt": "2026-03-17T03:28:57Z",
         "htmlUrl": "https://github.com/stablyai/orca",
         "readme": "<h1 align=\"center\">\n  <a href=\"https://orca.dev\"><img src=\"resources/build/icon.png\" alt=\"Orca\" width=\"64\" valign=\"middle\" /></a> Orca\n</h1>\n\n<p align=\"center\">\n  <a href=\"https://github.com/stablyai/orca\"><img src=\"https://img.shields.io/github/stars/stablyai/orca?style=flat&amp;label=%E2%98%85&amp;color=08C\" alt=\"GitHub stars\" /></a>\n  <a href=\"https://github.com/stablyai/orca/releases\"><img src=\"docs/assets/readme-downloads.svg\" alt=\"Total downloads across all releases\" /></a>\n  <img src=\"https://img.shields.io/badge/license-MIT-08C?style=flat\" alt=\"License: MIT\" />\n  <a href=\"https://discord.gg/fzjDKHxv8Q\"><img src=\"https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=white\" alt=\"Join the Orca Discord\" /></a>\n  <a href=\"https://x.com/orca_build\"><img src=\"https://img.shields.io/badge/X-000000?logo=x&logoColor=white\" alt=\"Follow Orca on X\" /></a>\n  <img src=\"https://img.shields.io/badge/macOS%20%7C%20Windows%20%7C%20Linux-4493F8?style=flat-square\" alt=\"Supported platforms: macOS, Windows, and Linux\" />\n</p>\n\n<p align=\"center\">\n  <sub><a href=\"docs/readme/README.zh-CN.md\">中文</a> · <a href=\"docs/readme/README.ja.md\">日本語</a> · <a href=\"docs/readme/README.ko.md\">한국어</a> · <a href=\"docs/readme/README.es.md\">Español</a> · <a href=\"docs/readme/README.fr.md\">Français</a> · <a href=\"docs/readme/README.pt.md\">Português</a> · <a href=\"docs/readme/README.tr.md\">Türkçe</a> · <a href=\"docs/readme/README.ru.md\">Русский</a> · <a href=\"docs/readme/README.uk.md\">Українська</a></sub>\n</p>\n\n<h2 align=\"center\">Bots inside of your ADE</h2>\n\n<p align=\"center\">\n  Open source. Bring your own everything: your Claude Code or Codex, your local or remote machines, your tools. Ask from Slack or your phone. When it needs you, it's one tab away.\n</p>\n\n<h3 align=\"center\"><a href=\"https://orca.dev/download\"><ins>Download Orca</ins></a> &nbsp;·&nbsp; <a href=\"https://orca.dev/bots\"><ins>Explore bots →</ins></a></h3>\n\n<p align=\"center\">\n  <img src=\"docs/assets/readme-hero.jpg\" alt=\"Orca desktop app with bots, an agent chat, a diff and its changed files, and the Orca mobile app in front showing the same fix in a bot chat\" width=\"960\" />\n</p>\n\n## Features\n\n<table>\n<tr>\n<td width=\"50%\" valign=\"middle\">\n\n### Orca Bots\n\nAsk a bot in Slack, Linear, or GitHub to fix a bug, and come back to a tested pull request. It runs on your own Claude Code or Codex. Open its work in Orca to review it or step in.\n\n[Overview](https://orca.dev/bots) · [Security](https://orca.dev/docs/bots/security) · [Docs →](https://orca.dev/docs/bots)\n\n</td>\n<td width=\"50%\">\n  <a href=\"https://orca.dev/bots\"><picture><source srcset=\"docs/assets/readme-features/bots.webp\" type=\"image/webp\"><img src=\"docs/assets/readme-features/bots.poster.jpg\" alt=\"A bot in Orca that fixed a checkout bug with two workers, linked the pull request, and is waiting on a question under Needs you\" width=\"100%\" /></picture></a>\n</td>\n</tr>\n<tr>\n<td width=\"50%\" valign=\"middle\">\n\n### Chat or Terminal\n",
@@ -1232,7 +1232,7 @@
         "description": "OpenAI Plugins",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "stars": 13352,
+        "stars": 13354,
         "forks": 1547,
         "periodStars": 4980,
         "topics": [],
@@ -1258,7 +1258,7 @@
         "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
         "language": "",
         "languageColor": "",
-        "stars": 147273,
+        "stars": 147279,
         "forks": 15678,
         "periodStars": 17967,
         "topics": [
@@ -1294,8 +1294,8 @@
         "description": "Skills for the Gemini API, SDK and model/agent interactions",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 8415,
-        "forks": 826,
+        "stars": 8416,
+        "forks": 825,
         "periodStars": 3548,
         "topics": [
           "gemini",
@@ -1324,7 +1324,7 @@
         "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "stars": 44857,
+        "stars": 44858,
         "forks": 2957,
         "periodStars": 10371,
         "topics": [
@@ -1397,8 +1397,8 @@
         "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
         "language": "Dart",
         "languageColor": "#00B4AB",
-        "stars": 81752,
-        "forks": 3402,
+        "stars": 81758,
+        "forks": 3404,
         "periodStars": 48794,
         "topics": [
           "ai-agent",
@@ -1435,7 +1435,7 @@
         "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 88131,
+        "stars": 88135,
         "forks": 7831,
         "periodStars": 12685,
         "topics": [
@@ -1482,7 +1482,7 @@
         "description": "The Open Standard for Generative UI",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 27345,
+        "stars": 27349,
         "forks": 1780,
         "periodStars": 10996,
         "topics": [
@@ -1519,7 +1519,7 @@
         "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
         "language": "Shell",
         "languageColor": "#89e051",
-        "stars": 4290,
+        "stars": 4292,
         "forks": 415,
         "periodStars": 1270,
         "topics": [
@@ -1565,7 +1565,7 @@
         "description": "Cursor plugin specification and official plugins",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 28087,
+        "stars": 28088,
         "forks": 3074,
         "periodStars": 8366,
         "topics": [],
@@ -1591,7 +1591,7 @@
         "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 85462,
+        "stars": 85463,
         "forks": 8030,
         "periodStars": 5253,
         "topics": [
@@ -1620,9 +1620,9 @@
         "homepage": "https://unsloth.ai",
         "defaultBranch": "main",
         "avatarUrl": "https://avatars.githubusercontent.com/u/150920049?v=4",
-        "openIssues": 1143,
-        "watchers": 401,
-        "pushedAt": "2026-12-27T23:43:55Z",
+        "openIssues": 1138,
+        "watchers": 402,
+        "pushedAt": "2026-12-27T23:58:19Z",
         "createdAt": "2023-11-29T16:50:09Z",
         "htmlUrl": "https://github.com/unslothai/unsloth",
         "readme": "<h1 align=\"center\" style=\"margin:0;\">\n  <a href=\"https://unsloth.ai/docs#gh-light-mode-only\"><img alt=\"Unsloth logo\" src=\"https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth%20logo%20black%20text.png\" height=\"76\" style=\"max-width:100%;\"></a>\n  <a href=\"https://unsloth.ai/docs#gh-dark-mode-only\"><img alt=\"Unsloth logo\" src=\"https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth%20logo%20white%20text.png\" height=\"76\" style=\"max-width:100%;\"></a>\n</h1>\n<h3 align=\"center\" style=\"margin: 0; margin-top: 0;\">\nUnsloth is the first desktop app to run and train models.\n</h3>\n\n<p align=\"center\">\n  <a href=\"#-features\">Features</a> •\n  <a href=\"#-get-started\">Quickstart</a> •\n  <a href=\"#-free-notebooks\">Notebooks</a> •\n  <a href=\"https://unsloth.ai/docs\">Documentation</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://unsloth.ai/docs/desktop\">\n    <img height=\"400\" alt=\"unsloth desktop\" src=\"https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth-desktop-qwen4.png\" />\n  </a>\n</p>\n\n## ⚡ Get started\nDownload the native Unsloth Desktop app for your operating system:\n<table>\n  <tr>\n    <td><b>Platform</b></td>\n    <td><b>Link</b></td>\n  </tr>\n  <tr>\n    <td><b>Windows (x64 and ARM64)</b></td>\n    <td><a href='https://github.com/unslothai/unsloth/releases/latest/download/Unsloth-Desktop-Windows.exe'>Download</a></td>\n  </tr>\n  <tr>\n    <td><b>macOS</b></td>\n    <td><a href='https://github.com/unslothai/unsloth/releases/latest/download/Unsloth-Desktop-MacOS.dmg'>Download</a></td>\n  </tr>\n  <tr>\n    <td><b>Linux / Ubuntu (deb)</b></td>\n    <td><a href='https://github.com/unslothai/unsloth/releases/latest/download/Unsloth-Desktop-Ubuntu.deb'>Download</a></td>\n  </tr>\n  <tr>\n    <td><b>Linux / Ubuntu (ARM64) (deb)</b></td>\n    <td><a href='https://github.com/unslothai/unsloth/releases/latest/download/Unsloth-Desktop-Ubuntu-ARM64.deb'>Download</a></td>\n  </tr>\n  <tr>\n    <td><b>Linux (AppImage)</b></td>\n    <td><a href='https://github.com/unslothai/unsloth/releases/latest/download/Unsloth-Desktop-Linux.AppImage'>Download</a></td>\n  </tr>\n</table>\n\nDownload from [Unsloth](https://unsloth.ai/download) or [GitHub Releases](https://github.com/unslothai/unsloth/releases).\n\nOr if you prefer to install manually:\n\n#### macOS, Linux, WSL:\n```bash\ncurl -fsSL https://unsloth.ai/install.sh | sh\n```\n\n#### Windows:\n```powershell\nirm https://unsloth.ai/install.ps1 | iex\n```\n#### Docker:\n\nThe [Unsloth Docker image](https://hub.docker.com/r/unsloth/unsloth) `unsloth/unsloth` is available on Docker. [Read guide.](https://unsloth.ai/docs/get-started/install/docker)\n\n#### Homebrew:\n```bash\nbrew install --cask unsloth\n```\n\n#### Winget (Windows):\n```powershell\nwinget install --id UnslothAI.Unsloth -e\n```\nIf endpoint protection blocks `irm ... | iex` on a managed PC, use winget.\n\n#### Community:\n\n- [Discord](https://discord.gg/unsloth)\n- [𝕏 (Twitter)](https://x.com/UnslothAI)\n- [Reddit](https://reddit.com/r/unsloth)\n\n## ⭐ Features",
@@ -1638,7 +1638,7 @@
         "description": "from vibe coding to agentic engineering - practice makes claude perfect",
         "language": "HTML",
         "languageColor": "#e34c26",
-        "stars": 76426,
+        "stars": 76428,
         "forks": 7371,
         "periodStars": 6823,
         "topics": [
@@ -1718,7 +1718,7 @@
         "description": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 55438,
+        "stars": 55441,
         "forks": 7943,
         "periodStars": 3392,
         "topics": [
@@ -1765,7 +1765,7 @@
         "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 21064,
+        "stars": 21065,
         "forks": 3040,
         "periodStars": 2001,
         "topics": [
@@ -1794,7 +1794,7 @@
         "description": "JavaScript 3D Library.",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "stars": 123033,
+        "stars": 123037,
         "forks": 37564,
         "periodStars": 3514,
         "topics": [
@@ -1828,6 +1828,81 @@
     ]
   },
   "translations": {
+    "Significant-Gravitas/AutoGPT": {
+      "zh": "AutoGPT为您提供一支由人工智能专家组成的团队，负责研究、内容、销售和运营。您可以使用托管平台，也可以使用自己的基础设施和模型访问权限进行自托管。",
+      "en": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+      "from": "description"
+    },
+    "geliatikah/solara": {
+      "zh": "功能强大、免费的实用工具，旨在提升您在多个平台上畅玩热门游戏的体验。",
+      "en": "Powerful, free utility designed for enhancing your experience across popular titles on multiple platforms.",
+      "from": "description"
+    },
+    "davidptrssvea/OutRun-2-SP-SDX-Recomp": {
+      "zh": "非官方的《OutRun 2 SP SDX》Windows版重制。一台电脑上可双人同屏游玩，支持4K分屏、对战杯、幽灵赛车、自定义电台和拍照模式。需要您自行提供SDX 1.003街机版文件。",
+      "en": "Unofficial OutRun 2 SP SDX recompilation for Windows. Two players on one PC with 4K split-screen, Versus Cup, ghost racing, Custom Radio and Photo Mode. Requires your own SDX 1.003 arcade files.",
+      "from": "description"
+    },
+    "Pebblepleportray/snipegenius-tokensniffer": {
+      "zh": "SnipeGenius TokenSniffer 将自动化 DEX 交易对狙击与智能合约风险评分相结合，在执行交易之前检测蜜罐、跑路模式、税费陷阱和流动性问题。DeFi 交易者和注重安全的投机者使用它来筛选新发行的代币、实施安全阈值以及自动化进出场规则。",
+      "en": "SnipeGenius TokenSniffer combines automated DEX pair sniping with smart-contract risk scoring to detect honeypots, rug-pull patterns, tax traps, and liquidity issues before executing trades. DeFi traders and security-minded speculators use it to filter newly launched tokens, enforce safety thresholds, and automate entry or exit rules.",
+      "from": "description"
+    },
+    "Pythonation/saql-3d-stores": {
+      "zh": "صَقْل：سكيل لبناء متاجر تفاعلية ثلاثية الأبعاد بالكود وحده، من C++ إلى WebGL 2 — من حلقة Python Arabic",
+      "en": "صَقْل: سكيل لبناء متاجر تفاعلية ثلاثية الأبعاد بالكود وحده، من C++ إلى WebGL 2 — من حلقة Python Arabic",
+      "from": "description"
+    },
+    "iprotsiuk/garage": {
+      "zh": "由 AI 代理构建和运行的 3D 汽车维修指南。用手机扫描您的汽车，您的代理就会将其添加进来。第一辆车：马自达 MX-5 Miata（2005 款 Mazdaspeed，NB）：正时皮带、水泵、机油更换、刹车油、电动车窗速度慢、门锁失灵、软顶闩锁、线路。免费维修手册：lemon-manuals.la",
+      "en": "3D car repair guides, built and run by AI agents. Scan your car with a phone and your agent adds it. First car: Mazda MX-5 Miata (2005 Mazdaspeed, NB): timing belt, water pump, oil change, brake fluid, slow power window, door locks that fail, soft top latches, wiring. Free service manuals: lemon-manuals.la",
+      "from": "description"
+    },
+    "ddalcu/super-real": {
+      "zh": "一个在您的浏览器中实时运行的逼真3D头部。您可以转动他的头部，改变他的表情，与他交谈。Zig、WebAssembly和WebGPU，从零开始。",
+      "en": "A realistic 3D head that runs live in your browser. Turn him around, change his expression, talk with him. Zig, WebAssembly and WebGPU, from scratch.",
+      "from": "description"
+    },
+    "davidfowl/rill": {
+      "zh": "适用于 .NET 的快速网络运行时",
+      "en": "Fast networking runtime for .NET",
+      "from": "description"
+    },
+    "fuzionix/muse-os": {
+      "zh": "桌面风格的 Muse Space，包含文件、终端、编辑器、预览和实时系统状态。",
+      "en": "A desktop-style Muse Space with files, terminal, editor, previews, and live system status.",
+      "from": "description"
+    },
+    "pcupit/SegmentCrew": {
+      "zh": "适用于廉价黄色显示屏的 ESP32 动画时钟。像素点每分钟移动七段式条形。包括 Wi-Fi 时间同步和蓝牙设置。",
+      "en": "Animated ESP32 clock for the Cheap Yellow Display. Pixel workers move seven-segment bars every minute. Includes Wi-Fi time sync and Bluetooth setup.",
+      "from": "description"
+    },
+    "EddizEge/nobody": {
+      "zh": "一个不存在的人，在您的浏览器中实时绘制。捏他的脸颊，泼他一身水，让他下雪，或将他的年龄从8岁拖拽到90岁。TypeScript、WebGPU和Web Audio：没有图像文件，没有3D扫描。",
+      "en": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
+      "from": "description"
+    },
+    "context-dot-dev/tablextract": {
+      "zh": "使用 39 KB 的模型，将杂乱的 HTML 和基于文本的 PDF 表格转换为整洁的 JSON。可在 Node.js 和浏览器中离线运行。无需 API 密钥。",
+      "en": "Turn messy HTML and text-based PDF tables into clean JSON with a 39 KB model. Runs offline in Node.js and browsers. No API key required.",
+      "from": "description"
+    },
+    "DLSS-5-Swapper-Update-DownIoad/.github": {
+      "zh": "DLSS 5 Swapper 是一款图形实用工具，旨在简化受支持的 PC 游戏中与 NVIDIA DLSS 相关文件的管理和自定义。",
+      "en": "DLSS 5 Swapper is a graphics utility designed to simplify the management and customization of NVIDIA DLSS-related files in supported PC games.",
+      "from": "description"
+    },
+    "BorisFX-Download/.github": {
+      "zh": "Boris FX是一家专业的软件公司，专注于视觉特效、动态图形、视频编辑工具和音频制作解决方案。",
+      "en": "Boris FX is a professional software company specializing in visual effects, motion graphics, video editing tools, and audio production solutions.",
+      "from": "description"
+    },
+    "Valorant-ModMenu-Download/.github": {
+      "zh": "Valorant Mod Menu 是一款第三方游戏定制实用程序，与 Riot Games 战术射击游戏的额外界面选项和与游戏玩法相关的修改相关。",
+      "en": "Valorant Mod Menu is a third-party game customization utility associated with additional interface options and gameplay-related modifications for Riot Games tactical shooter.",
+      "from": "description"
+    },
     "alesha-pro/Tundra": {
       "zh": "安培首款 LLM 推理引擎。",
       "en": "Ampere-first LLM inference engine.",
@@ -3752,82 +3827,7 @@
       "zh": "一个原生的、最小的 macOS 电子表格应用程序，灵感来自 Apple Notes。",
       "en": "A native, minimal macOS spreadsheet app, inspired by Apple Notes.",
       "from": "description"
-    },
-    "JusticeGate/satoshi-portal": {
-      "zh": "2009年1月3日的一个复古CRT终端聊天室——一个小型本地LLM扮演中本聪",
-      "en": "A retro CRT terminal chat room set on 3 Jan 2009 — a small local LLM playing Satoshi Nakamoto",
-      "from": "description"
-    },
-    "SolicitorWall/Lossless-Scaling-Desktop": {
-      "zh": "Lossless Scaling是一款多功能应用程序，可无损地调整图像和视频大小，支持多种格式和算法，同时确保在各种平台上以任何分辨率保持清晰度。",
-      "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
-      "from": "description"
-    },
-    "biomklfasery/dsh-unrestricted": {
-      "zh": "dsh unrestricted 是一个 Python CLI，可切换 DeepSeek​ Harness 提示的无限制交付配置文件，包含五个部分 — Deliver_first、no_disclaimer、full_code、step_by_step 和 plain_langua",
-      "en": "dsh unrestricted is a Python CLI that toggles an unrestricted delivery profile for DeepSeek​ Harness prompts with five sections — deliver_first, no_disclaimer, full_code, step_by_step and plain_langua",
-      "from": "description"
-    },
-    "binkljinokef/dsh-purge": {
-      "zh": "dsh purge 是一个小型 Python CLI，可检查、清除和恢复六个 DeepSeek Harness 提示策略规则 — refusal_preamble、disclaimer_tail、hedging_phrases、safety_boilerplate、moralizing_closer",
-      "en": "dsh purge is a small Python CLI that inspects, purges and reverts six DeepSeek Harness prompt policy rules — refusal_preamble, disclaimer_tail, hedging_phrases, safety_boilerplate, moralizing_closer a",
-      "from": "description"
-    },
-    "Blendkrefirewall/Lossless-Scaling-Desktop-40": {
-      "zh": "无损缩放是一款多功能应用程序，可在不损失质量的情况下调整图像和视频的大小，支持多种格式和算法，同时确保跨平台的任何分辨率的清晰度",
-      "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
-      "from": "description"
-    },
-    "Ray-lea/Argus": {
-      "zh": "适用于 Windows 的现代任务管理器，使用 Rust 和 GPUI 套件构建。",
-      "en": "A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "from": "native"
-    },
-    "VoltTsuchikage/Rob-Run-Hack-Menu": {
-      "zh": "Rob Run Hack Menu - Rob Run 的功能丰富的外部训练器。包括具有人性化和运动预测的武器专用瞄准机器人、玩家/NPC/车辆/相机/战利品/抢劫 ESP、带离屏箭头的雷达、无后坐力、无扩散、自由摄像头、自定义视场和缩放。",
-      "en": "Rob Run Hack Menu - a feature-rich external trainer for Rob Run. Includes weapon-specific aimbot with humanization and movement prediction, Player/NPC/Vehicle/Camera/Loot/Heist ESP, radar with off-screen arrows, no recoil, no spread, freecam, custom FOV and zoom.",
-      "from": "description"
-    },
-    "fastrepl/anarlog": {
-      "zh": "用于私人会议的开源、本地优先的 AI 记事本。无机器人、本地 SQLite、BYOK 和 Granola 的本机 Rust/GPUI 替代品。",
-      "en": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "from": "description"
-    },
-    "51bodila/quant-trading-math": {
-      "zh": "量化交易机器人背后的数学：10 个级别、50 个公式、148 个经过测试的适用于任何交易系统的 Python 函数。包括面试问题。",
-      "en": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-      "from": "description"
-    },
-    "huami1314/splork": {
-      "zh": "实验性 iOS 沙箱 PoC",
-      "en": "Experimental iOS sandbox PoC",
-      "from": "description"
-    },
-    "Leonxlnx/cinetic": {
-      "zh": "由您的编码代理指导，通过代码进行电影放映和动作设计。",
-      "en": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "from": "description"
-    },
-    "julianpatrick73/Anime-AI-Image-Video-Generator": {
-      "zh": "动漫AI图像和视频生成器：创建动漫角色，与他们聊天并在浏览器中获取动漫风格的图片。不是流媒体网站。18+。尝试一下：https://dchai.in/g/github.com/ss",
-      "en": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
-      "from": "description"
-    },
-    "exlee/inboxctl": {
-      "zh": "适用于 macOS 的键盘驱动电子邮件客户端。许可证：MIT-NoClaude",
-      "en": "Keyboard-driven email client for macOS. License: MIT-NoClaude",
-      "from": "description"
-    },
-    "TKY-27/gemini-web-bridge": {
-      "zh": "通过本地 OpenAI 兼容网关在 Pi、DeepSeek Harness 和 Hermes 中使用 Gemini Web。",
-      "en": "Use Gemini Web in Pi, DeepSeek Harness, and Hermes through a local OpenAI-compatible gateway.",
-      "from": "description"
-    },
-    "e2sy/arcode-opensource": {
-      "zh": "Arcode桌面工作区 - 无门开源版本。无需许可证密钥，无需激活，无需试用。",
-      "en": "Arcode desktop workspace - gate-free open-source release. No license key, no activation, no trial.",
-      "from": "description"
     }
   },
-  "translatedAt": "2026-12-27T23:45:18.192Z"
+  "translatedAt": "2026-12-28T00:00:57.663Z"
 }
