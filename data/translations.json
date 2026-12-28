@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "Radianceunderspade/Converseen-Prism": {
-    "key": "757d258611da",
-    "zh": "非官方 Windows 分支。一种 Windows 批处理图像工作流，具有多尺寸导出方案、缩略图校样以及针对网页和打印交付件的文件名冲突检查功能。",
-    "en": "Unofficial Windows fork. A Windows batch image workflow with multi-size export recipes, contact-sheet proofs and filename collision checks for web and print deliverables.",
-    "from": "description",
-    "at": "2026-12-23T01:35:21.264Z"
-  },
   "Rayuifortress/Stardrop-Enhanced": {
     "key": "ecd08aba6d70",
     "zh": "非官方Windows分支。一款适用于Stardew Valley的Windows版存档规划工具，提供针对特定农场的模组说明、多人合作模式对比以及面向SMAPI玩家的可逆季节性更新。",
@@ -2798,5 +2791,12 @@
     "en": "A lightweight, zero-injection Windows utility engineered to maximize frame rates, streamline FastFlags configuration, eliminate micro-stutters, and manage multi-instance Roblox sessions.",
     "from": "description",
     "at": "2026-12-28T08:52:21.041Z"
+  },
+  "zhinea/tinydroid": {
+    "key": "cee915c91c81",
+    "zh": "一款仅需 50 MB RAM 的完整 Android 模拟器。在 Windows、Linux 和浏览器上，无需虚拟机，即可在一个进程中运行 Android 11 应用。",
+    "en": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+    "from": "description",
+    "at": "2026-12-28T10:07:33.453Z"
   }
 }
