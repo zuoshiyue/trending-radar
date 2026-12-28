@@ -20,48 +20,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "taylorotwell/tables": {
-    "key": "b37974313c2a",
-    "zh": "一个原生的、最小的 macOS 电子表格应用程序，灵感来自 Apple Notes。",
-    "en": "A native, minimal macOS spreadsheet app, inspired by Apple Notes.",
-    "from": "description",
-    "at": "2026-12-22T23:19:58.783Z"
-  },
-  "Zambrini/squirrel-view-opus-5-6": {
-    "key": "613e858aeeaa",
-    "zh": "《松鼠视角》，作者：Claude Opus 5.6。一部使用Python和Blender Cycles制作的30秒程序化影片，包含合成音效。",
-    "en": "Squirrel View by Claude Opus 5.6. A procedural 30-second film built with Python and Blender Cycles, including synthesized sound.",
-    "from": "description",
-    "at": "2026-12-23T00:04:59.355Z"
-  },
-  "aktor-lab/weight-xray": {
-    "key": "c3548bd1e872",
-    "zh": "在开放权重大语言模型中查找并安全删除死神经元，而无需下载完整分片（麻省理工学院、Aktor Lab）",
-    "en": "Find and safely delete dead neurons in open-weight LLMs without downloading full shards (MIT, Aktor Lab)",
-    "from": "description",
-    "at": "2026-12-23T00:05:02.208Z"
-  },
-  "wShimp/Perpetuity": {
-    "key": "457599412d90",
-    "zh": "《GTA VI》故事模式的Perpetuity 0.5.9 Alpha版。持久的对手、38个可占领的基地、帮派突袭、团伙管理和50个John Dog合同。",
-    "en": "Perpetuity 0.5.9 Alpha for GTA VI Story Mode. Persistent rivals, 38 capturable bases, gang raids, crew management and 50 John Dog contracts.",
-    "from": "description",
-    "at": "2026-12-23T00:05:05.214Z"
-  },
-  "Trenchyacrochet/RobRun-Hack-Menu": {
-    "key": "48593eebc57b",
-    "zh": "Rob Run 作弊器——针对 Rob Run 的更新版辅助工具，配备全套战斗和视野工具。瞄准辅助支持按武器配置的配置文件、视野圆圈、平滑度、人性化和移动预测。透视功能涵盖玩家、NPC、载具、摄像头、战利品和抢劫目标。额外功能：带屏外箭头的雷达、无后坐力、无弹着点散布、自由视角、自定义视野。",
-    "en": "Rob Run Cheats — updated trainer for Rob Run with a full combat and visibility toolkit. Aimbot supports per-weapon profiles, FOV circle, smoothness, humanization, and movement prediction. ESP covers players, NPCs, vehicles, cameras, loot, and heist objects. Extras: radar with off-screen arrows, no recoil, no spread, freecam, custom FOV.",
-    "from": "description",
-    "at": "2026-12-23T00:05:08.713Z"
-  },
-  "day50-dev/unrefuse": {
-    "key": "79bf7e03aaf4",
-    "zh": "Pi、Claude Code 和 OpenCode 插件，可在您遇到拒绝时自动切换，并提供可选的确认功能。",
-    "en": "Pi, Claude Code and OpenCode plugin that automates switching when you hit refusals, with an optional confirmation.",
-    "from": "description",
-    "at": "2026-12-23T00:05:10.972Z"
-  },
   "matthewthedude/rallybench": {
     "key": "01e8942b0e5d",
     "zh": "一款在浏览器中运行的拉力赛赛段游戏：WebGPU、自有渲染器和物理引擎，无游戏引擎。由Claude Opus制作，Matthew Abides指导。",
@@ -2798,5 +2756,47 @@
     "en": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
     "from": "description",
     "at": "2026-12-28T00:00:57.534Z"
+  },
+  "Leonxlnx/cinetic": {
+    "key": "5a0241b44fc5",
+    "zh": "由您的编码代理执导，从代码中衍生出电影级发布影片和动态设计。",
+    "en": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "from": "description",
+    "at": "2026-12-28T00:15:10.884Z"
+  },
+  "fastrepl/anarlog": {
+    "key": "9b3c208ad6d3",
+    "zh": "开源的本地优先 AI 记事本，适用于私人会议。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI，是 Granola 的替代品。",
+    "en": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+    "from": "description",
+    "at": "2026-12-28T00:15:14.354Z"
+  },
+  "Ray-lea/Argus": {
+    "key": "faae96ebf255",
+    "zh": "一款使用 Rust 和 GPUI Kit 构建的现代化 Windows 任务管理器。",
+    "en": "A modern task manager for Windows, built with Rust and GPUI Kit.",
+    "from": "native",
+    "at": "2026-12-28T00:15:18.776Z"
+  },
+  "awesamarth/bloodify": {
+    "key": "e5bca5efe374",
+    "zh": "Spotify，在Blood中从头开始重建。一款适用于Mac的7 MB播放器。非官方。",
+    "en": "Spotify, rebuilt from scratch in Blood. A 7 MB player for the Mac. Unofficial.",
+    "from": "description",
+    "at": "2026-12-28T00:15:35.081Z"
+  },
+  "binkljinokef/dsh-purge": {
+    "key": "10f9955cf52d",
+    "zh": "dsh purge 是一个小型 Python CLI，用于检查、清除和还原六条 DeepSeek Harness 提示词策略规则：refusal_preamble、disclaimer_tail、hedging_phrases、safety_boilerplate、moralizing_closer 和",
+    "en": "dsh purge is a small Python CLI that inspects, purges and reverts six DeepSeek Harness prompt policy rules — refusal_preamble, disclaimer_tail, hedging_phrases, safety_boilerplate, moralizing_closer a",
+    "from": "description",
+    "at": "2026-12-28T00:15:38.300Z"
+  },
+  "51bodila/quant-trading-math": {
+    "key": "75f87882c408",
+    "zh": "量化交易机器人背后的数学原理：10个级别、50个公式、148个经过测试的Python函数，适用于任何交易系统。包括面试问题。",
+    "en": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+    "from": "description",
+    "at": "2026-12-28T00:15:40.876Z"
   }
 }
