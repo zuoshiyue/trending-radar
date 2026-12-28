@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "anomalyco/blood": {
-    "key": "f25facb56a48",
-    "zh": "一种快得离谱的语言，可用于构建任何东西。",
-    "en": "A stupidly fast language for building anything.",
-    "from": "description",
-    "at": "2026-12-23T02:19:52.199Z"
-  },
   "OnlyTerp/TerpPilot": {
     "key": "c9298ce9df9a",
     "zh": "与您的电脑对话。剩下的交给它。开源语音助手，与您一起使用您的 Windows 应用。",
@@ -2798,5 +2791,12 @@
     "en": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
     "from": "description",
     "at": "2026-12-28T10:37:32.006Z"
+  },
+  "geliatikah/robrun": {
+    "key": "9d92a575f5c8",
+    "zh": "功能强大、免费的实用工具，旨在提升您在多个平台上畅玩热门游戏的体验。",
+    "en": "Powerful, free utility designed for enhancing your experience across popular titles on multiple platforms.",
+    "from": "description",
+    "at": "2026-12-28T12:37:21.409Z"
   }
 }
