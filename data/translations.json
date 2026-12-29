@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "dmlc/xgboost": {
-    "key": "07bb3345b270",
-    "zh": "可扩展、可移植和分布式梯度提升（GBDT、GBRT 或 GBM）库，适用于 Python、R、Java、Scala、C 等。可在单台机器、Hadoop、Spark、Dask、Flink 和 DataFlow 上运行。",
-    "en": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
-    "from": "description",
-    "at": "2026-12-23T23:28:37.937Z"
-  },
   "vllm-project/vllm": {
     "key": "f45524e19f95",
     "zh": "一款高吞吐量、内存效率高的推理和Serving引擎，适用于LLM",
@@ -2798,5 +2791,12 @@
     "en": "palm recognition, palmprint recognition, palmvein recognition, offline palm recognition, offline palmprint recognition, offline palmvein recognition",
     "from": "description",
     "at": "2026-12-29T07:28:22.397Z"
+  },
+  "ecooxai/nixbox": {
+    "key": "e3fa53405951",
+    "zh": "Arch Linux 桌面作为一款普通的安卓应用：无需 Root，无需虚拟机，在骁龙处理器上支持 GPU 加速。摄像头、麦克风和音频在 nixbox 中均可正常工作。",
+    "en": "Arch Linux desktop as an ordinary Android app: no root, no VM, GPU accelerated on Snapdragon. camera microphone audio all work in nixbox.",
+    "from": "description",
+    "at": "2026-12-29T08:28:30.521Z"
   }
 }
