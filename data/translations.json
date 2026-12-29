@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "Bndrwe/bob": {
-    "key": "fbcec96c2ee4",
-    "zh": "一款用于 AI 代理的 3D 建模、光照和渲染引擎。一个 1.16 MB 文件，无依赖项。",
-    "en": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
-    "from": "description",
-    "at": "2026-12-23T18:43:38.178Z"
-  },
   "ConnorAILaurent/PawMuse": {
     "key": "10ed24b3af0f",
     "zh": "适用于 macOS、Windows 和 Web 的动态 3D 桌面 AI 宠物",
@@ -2798,5 +2791,12 @@
     "en": "\"Vibe-Trading: Your Personal Trading Agent\"",
     "from": "description",
     "at": "2026-12-29T02:46:34.450Z"
+  },
+  "GuangYiDing/OPPO-Pad-Mini-macOS-Release": {
+    "key": "3076689fff05",
+    "zh": "OPPO Pad Mini（OPD2515，8.8 英寸 2.5K 144Hz OLED）上的原生 macOS 27.3，具有 iPadOS 级别的触摸用户体验、引导映像和双系统引导指南",
+    "en": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+    "from": "description",
+    "at": "2026-12-29T03:01:52.356Z"
   }
 }
