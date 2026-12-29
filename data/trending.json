@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T21:24:21.637Z",
+  "generatedAt": "2026-12-29T21:25:56.066Z",
   "source": "https://github.com/trending",
   "windows": {
     "daily": [
@@ -11,8 +11,8 @@
         "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 12844,
-        "forks": 1063,
+        "stars": 12846,
+        "forks": 1064,
         "periodStars": 2028,
         "topics": [
           "agent-skills",
@@ -47,7 +47,7 @@
         "description": "Autonomous Hacking Agent for Red Team",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 30158,
+        "stars": 30164,
         "forks": 5309,
         "periodStars": 2514,
         "topics": [
@@ -87,7 +87,7 @@
         "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 23670,
+        "stars": 23672,
         "forks": 3062,
         "periodStars": 1223,
         "topics": [
@@ -123,8 +123,8 @@
         "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
         "language": "Rust",
         "languageColor": "#dea584",
-        "stars": 5064,
-        "forks": 2105,
+        "stars": 5067,
+        "forks": 2106,
         "periodStars": 1875,
         "topics": [],
         "license": "MIT",
@@ -149,7 +149,7 @@
         "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 7613,
+        "stars": 7619,
         "forks": 587,
         "periodStars": 222,
         "topics": [
@@ -195,7 +195,7 @@
         "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
         "language": "Go",
         "languageColor": "#00ADD8",
-        "stars": 96604,
+        "stars": 96606,
         "forks": 11847,
         "periodStars": 273,
         "topics": [
@@ -238,8 +238,8 @@
         "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 130119,
-        "forks": 11682,
+        "stars": 130123,
+        "forks": 11683,
         "periodStars": 1682,
         "topics": [
           "agent-infrastructure",
@@ -282,7 +282,7 @@
         "description": "Skills for Real Engineers. Straight from my .agents directory.",
         "language": "Shell",
         "languageColor": "#89e051",
-        "stars": 360637,
+        "stars": 360643,
         "forks": 30522,
         "periodStars": 1073,
         "topics": [],
@@ -308,7 +308,7 @@
         "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
         "language": "Rust",
         "languageColor": "#dea584",
-        "stars": 132895,
+        "stars": 132900,
         "forks": 8144,
         "periodStars": 528,
         "topics": [
@@ -340,7 +340,7 @@
         "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "stars": 17258,
+        "stars": 17263,
         "forks": 1668,
         "periodStars": 865,
         "topics": [
@@ -374,8 +374,8 @@
         "description": "The agent that grows with you",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 277428,
-        "forks": 63812,
+        "stars": 277430,
+        "forks": 63813,
         "periodStars": 365,
         "topics": [
           "ai",
@@ -396,7 +396,7 @@
         "homepage": "https://hermesagent.com",
         "defaultBranch": "main",
         "avatarUrl": "https://avatars.githubusercontent.com/u/134168893?v=4",
-        "openIssues": 58345,
+        "openIssues": 58346,
         "watchers": 1044,
         "pushedAt": "2026-12-29T21:24:03Z",
         "createdAt": "2025-07-22T22:22:28Z",
@@ -416,7 +416,7 @@
         "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 23670,
+        "stars": 23672,
         "forks": 3062,
         "periodStars": 1223,
         "topics": [
@@ -504,8 +504,8 @@
         "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 12844,
-        "forks": 1063,
+        "stars": 12846,
+        "forks": 1064,
         "periodStars": 2028,
         "topics": [
           "agent-skills",
@@ -632,7 +632,7 @@
         "defaultBranch": "main",
         "avatarUrl": "https://avatars.githubusercontent.com/u/1342004?v=4",
         "openIssues": 85,
-        "watchers": 86,
+        "watchers": 87,
         "pushedAt": "2026-12-29T16:35:07Z",
         "createdAt": "2026-03-23T14:54:38Z",
         "htmlUrl": "https://github.com/google/GNM",
@@ -782,8 +782,8 @@
         "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 130119,
-        "forks": 11682,
+        "stars": 130123,
+        "forks": 11683,
         "periodStars": 1682,
         "topics": [
           "agent-infrastructure",
@@ -944,7 +944,7 @@
         "description": "Autonomous Hacking Agent for Red Team",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 30158,
+        "stars": 30164,
         "forks": 5309,
         "periodStars": 2514,
         "topics": [
@@ -1089,7 +1089,7 @@
         "description": "Autonomous Hacking Agent for Red Team",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 30158,
+        "stars": 30164,
         "forks": 5309,
         "periodStars": 2514,
         "topics": [
@@ -1264,9 +1264,9 @@
         "homepage": "https://orca.dev",
         "defaultBranch": "main",
         "avatarUrl": "https://avatars.githubusercontent.com/u/127256420?v=4",
-        "openIssues": 15551,
+        "openIssues": 15550,
         "watchers": 260,
-        "pushedAt": "2026-12-29T21:23:55Z",
+        "pushedAt": "2026-12-29T21:25:22Z",
         "createdAt": "2026-03-17T03:28:57Z",
         "htmlUrl": "https://github.com/stablyai/orca",
         "readme": "<h1 align=\"center\">\n  <a href=\"https://orca.dev\"><img src=\"resources/build/icon.png\" alt=\"Orca\" width=\"64\" valign=\"middle\" /></a> Orca\n</h1>\n\n<p align=\"center\">\n  <a href=\"https://github.com/stablyai/orca\"><img src=\"https://img.shields.io/github/stars/stablyai/orca?style=flat&amp;label=%E2%98%85&amp;color=08C\" alt=\"GitHub stars\" /></a>\n  <a href=\"https://github.com/stablyai/orca/releases\"><img src=\"docs/assets/readme-downloads.svg\" alt=\"Total downloads across all releases\" /></a>\n  <img src=\"https://img.shields.io/badge/license-MIT-08C?style=flat\" alt=\"License: MIT\" />\n  <a href=\"https://discord.gg/fzjDKHxv8Q\"><img src=\"https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=white\" alt=\"Join the Orca Discord\" /></a>\n  <a href=\"https://x.com/orca_build\"><img src=\"https://img.shields.io/badge/X-000000?logo=x&logoColor=white\" alt=\"Follow Orca on X\" /></a>\n  <img src=\"https://img.shields.io/badge/macOS%20%7C%20Windows%20%7C%20Linux-4493F8?style=flat-square\" alt=\"Supported platforms: macOS, Windows, and Linux\" />\n</p>\n\n<p align=\"center\">\n  <sub><a href=\"docs/readme/README.zh-CN.md\">中文</a> · <a href=\"docs/readme/README.ja.md\">日本語</a> · <a href=\"docs/readme/README.ko.md\">한국어</a> · <a href=\"docs/readme/README.es.md\">Español</a> · <a href=\"docs/readme/README.fr.md\">Français</a> · <a href=\"docs/readme/README.pt.md\">Português</a> · <a href=\"docs/readme/README.tr.md\">Türkçe</a> · <a href=\"docs/readme/README.ru.md\">Русский</a> · <a href=\"docs/readme/README.uk.md\">Українська</a></sub>\n</p>\n\n<h2 align=\"center\">Bots inside of your ADE</h2>\n\n<p align=\"center\">\n  Open source. Bring your own everything: your Claude Code or Codex, your local or remote machines, your tools. Ask from Slack or your phone. When it needs you, it's one tab away.\n</p>\n\n<h3 align=\"center\"><a href=\"https://orca.dev/download\"><ins>Download Orca</ins></a> &nbsp;·&nbsp; <a href=\"https://orca.dev/bots\"><ins>Explore bots →</ins></a></h3>\n\n<p align=\"center\">\n  <img src=\"docs/assets/readme-hero.jpg\" alt=\"Orca desktop app with bots, an agent chat, a diff and its changed files, and the Orca mobile app in front showing the same fix in a bot chat\" width=\"960\" />\n</p>\n\n## Features\n\n<table>\n<tr>\n<td width=\"50%\" valign=\"middle\">\n\n### Orca Bots\n\nAsk a bot in Slack, Linear, or GitHub to fix a bug, and come back to a tested pull request. It runs on your own Claude Code or Codex. Open its work in Orca to review it or step in.\n\n[Overview](https://orca.dev/bots) · [Security](https://orca.dev/docs/bots/security) · [Docs →](https://orca.dev/docs/bots)\n\n</td>\n<td width=\"50%\">\n  <a href=\"https://orca.dev/bots\"><picture><source srcset=\"docs/assets/readme-features/bots.webp\" type=\"image/webp\"><img src=\"docs/assets/readme-features/bots.poster.jpg\" alt=\"A bot in Orca that fixed a checkout bug with two workers, linked the pull request, and is waiting on a question under Needs you\" width=\"100%\" /></picture></a>\n</td>\n</tr>\n<tr>\n<td width=\"50%\" valign=\"middle\">\n\n### Chat or Terminal\n",
@@ -1566,7 +1566,7 @@
         "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 23670,
+        "stars": 23672,
         "forks": 3062,
         "periodStars": 1223,
         "topics": [
@@ -1861,9 +1861,9 @@
         "homepage": "https://unsloth.ai",
         "defaultBranch": "main",
         "avatarUrl": "https://avatars.githubusercontent.com/u/150920049?v=4",
-        "openIssues": 1139,
+        "openIssues": 1140,
         "watchers": 404,
-        "pushedAt": "2026-12-29T21:24:03Z",
+        "pushedAt": "2026-12-29T21:24:54Z",
         "createdAt": "2023-11-29T16:50:09Z",
         "htmlUrl": "https://github.com/unslothai/unsloth",
         "readme": "<h1 align=\"center\" style=\"margin:0;\">\n  <a href=\"https://unsloth.ai/docs#gh-light-mode-only\"><img alt=\"Unsloth logo\" src=\"https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth%20logo%20black%20text.png\" height=\"76\" style=\"max-width:100%;\"></a>\n  <a href=\"https://unsloth.ai/docs#gh-dark-mode-only\"><img alt=\"Unsloth logo\" src=\"https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth%20logo%20white%20text.png\" height=\"76\" style=\"max-width:100%;\"></a>\n</h1>\n<h3 align=\"center\" style=\"margin: 0; margin-top: 0;\">\nUnsloth is the first desktop app to run and train models.\n</h3>\n\n<p align=\"center\">\n  <a href=\"#-features\">Features</a> •\n  <a href=\"#-get-started\">Quickstart</a> •\n  <a href=\"#-free-notebooks\">Notebooks</a> •\n  <a href=\"https://unsloth.ai/docs\">Documentation</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://unsloth.ai/docs/desktop\">\n    <img height=\"400\" alt=\"unsloth desktop\" src=\"https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth-desktop-qwen4.png\" />\n  </a>\n</p>\n\n## ⚡ Get started\nDownload the native Unsloth Desktop app for your operating system:\n<table>\n  <tr>\n    <td><b>Platform</b></td>\n    <td><b>Link</b></td>\n  </tr>\n  <tr>\n    <td><b>Windows (x64 and ARM64)</b></td>\n    <td><a href='https://github.com/unslothai/unsloth/releases/latest/download/Unsloth-Desktop-Windows.exe'>Download</a></td>\n  </tr>\n  <tr>\n    <td><b>macOS</b></td>\n    <td><a href='https://github.com/unslothai/unsloth/releases/latest/download/Unsloth-Desktop-MacOS.dmg'>Download</a></td>\n  </tr>\n  <tr>\n    <td><b>Linux / Ubuntu (deb)</b></td>\n    <td><a href='https://github.com/unslothai/unsloth/releases/latest/download/Unsloth-Desktop-Ubuntu.deb'>Download</a></td>\n  </tr>\n  <tr>\n    <td><b>Linux / Ubuntu (ARM64) (deb)</b></td>\n    <td><a href='https://github.com/unslothai/unsloth/releases/latest/download/Unsloth-Desktop-Ubuntu-ARM64.deb'>Download</a></td>\n  </tr>\n  <tr>\n    <td><b>Linux (AppImage)</b></td>\n    <td><a href='https://github.com/unslothai/unsloth/releases/latest/download/Unsloth-Desktop-Linux.AppImage'>Download</a></td>\n  </tr>\n</table>\n\nDownload from [Unsloth](https://unsloth.ai/download) or [GitHub Releases](https://github.com/unslothai/unsloth/releases).\n\nOr if you prefer to install manually:\n\n#### macOS, Linux, WSL:\n```bash\ncurl -fsSL https://unsloth.ai/install.sh | sh\n```\n\n#### Windows:\n```powershell\nirm https://unsloth.ai/install.ps1 | iex\n```\n#### Docker:\n\nThe [Unsloth Docker image](https://hub.docker.com/r/unsloth/unsloth) `unsloth/unsloth` is available on Docker. [Read guide.](https://unsloth.ai/docs/get-started/install/docker)\n\n#### Homebrew:\n```bash\nbrew install --cask unsloth\n```\n\n#### Winget (Windows):\n```powershell\nwinget install --id UnslothAI.Unsloth -e\n```\nIf endpoint protection blocks `irm ... | iex` on a managed PC, use winget.\n\n#### Community:\n\n- [Discord](https://discord.gg/unsloth)\n- [𝕏 (Twitter)](https://x.com/UnslothAI)\n- [Reddit](https://reddit.com/r/unsloth)\n\n## ⭐ Features",
@@ -1926,8 +1926,8 @@
         "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 12844,
-        "forks": 1063,
+        "stars": 12846,
+        "forks": 1064,
         "periodStars": 2028,
         "topics": [
           "agent-skills",
@@ -3958,5 +3958,5 @@
       "from": "description"
     }
   },
-  "translatedAt": "2026-12-29T21:24:44.726Z"
+  "translatedAt": "2026-12-29T21:26:15.224Z"
 }
