@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "turkiyeninortasi/turkiye-ilce-merkezleri": {
-    "key": "830c08f8f7e9",
-    "zh": "土耳其 249 个区的地理中心坐标 — JSON、CSV、GeoJSON、API、小工具",
-    "en": "Türkiye 249 ilçesinin coğrafi merkez koordinatları — JSON, CSV, GeoJSON, API, Widget",
-    "from": "description",
-    "at": "2026-12-24T00:13:40.157Z"
-  },
   "Meenic/firing-order": {
     "key": "9e3afeb6d39e",
     "zh": "您可以在终端上驾驶的十九款火车头。每种声音都以C++实时模拟。",
@@ -2798,5 +2791,12 @@
     "en": "Spanner Code Graph empowers coding agents with enterprise codebase context.",
     "from": "description",
     "at": "2026-12-29T12:44:02.074Z"
+  },
+  "saadkamal/opensky": {
+    "key": "c2976050aec1",
+    "zh": "适用于 macOS、Windows 和 Linux 的 OpenAI Skydive 的最佳开源替代品。使用 ChatGPT 或 Gemini Live 通过语音或文本控制您的桌面，或使用 Ollama 和 Whisper 离线运行。",
+    "en": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+    "from": "description",
+    "at": "2026-12-29T12:52:09.676Z"
   }
 }
