@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "vllm-project/vllm": {
-    "key": "f45524e19f95",
-    "zh": "一款高吞吐量、内存效率高的推理和Serving引擎，适用于LLM",
-    "en": "A high-throughput and memory-efficient inference and serving engine for LLMs",
-    "from": "description",
-    "at": "2026-12-23T23:28:40.357Z"
-  },
   "electron/electron": {
     "key": "1c3dc574d50a",
     "zh": "使用 JavaScript、HTML 和 CSS 构建跨平台桌面应用程序",
@@ -2798,5 +2791,12 @@
     "en": "Arch Linux desktop as an ordinary Android app: no root, no VM, GPU accelerated on Snapdragon. camera microphone audio all work in nixbox.",
     "from": "description",
     "at": "2026-12-29T08:28:30.521Z"
+  },
+  "Stampdarouter/RobRun-Hack-Menu": {
+    "key": "2f288d5ee884",
+    "zh": "RobRun Hack 菜单：esp(wallhack)、speedhack、aimbot、godmode 等...",
+    "en": "RobRun Hack Menu: esp(wallhack), speedhack, aimbot, godmode and other...",
+    "from": "description",
+    "at": "2026-12-29T08:43:29.164Z"
   }
 }
