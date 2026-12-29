@@ -13,34 +13,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "gohugoio/hugo": {
-    "key": "7700478eedf8",
-    "zh": "全球最快的网站构建框架。",
-    "en": "The world’s fastest framework for building websites.",
-    "from": "description",
-    "at": "2026-12-23T23:28:50.184Z"
-  },
-  "mongodb/mongo": {
-    "key": "981cb941e5bd",
-    "zh": "MongoDB 数据库",
-    "en": "The MongoDB Database",
-    "from": "description",
-    "at": "2026-12-23T23:28:52.723Z"
-  },
-  "keycloak/keycloak": {
-    "key": "e12ded5f8a7c",
-    "zh": "面向现代应用程序和服务的开源身份与访问管理",
-    "en": "Open Source Identity and Access Management For Modern Applications and Services",
-    "from": "description",
-    "at": "2026-12-23T23:28:55.198Z"
-  },
-  "appwrite/appwrite": {
-    "key": "e59b14da3630",
-    "zh": "面向代理和开发人员的开源云。包括身份验证、数据库、存储、函数、消息传送、托管、实时、WAF 等。",
-    "en": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
-    "from": "description",
-    "at": "2026-12-23T23:28:58.434Z"
-  },
   "mrdoob/three.js": {
     "key": "90ba711c8239",
     "zh": "JavaScript 3D 库。",
@@ -2798,5 +2770,33 @@
     "en": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
     "from": "description",
     "at": "2026-12-29T10:13:53.959Z"
+  },
+  "shinyobjectz/raea": {
+    "key": "3cc881a6842e",
+    "zh": "Render Anything引擎：告诉您的AI要制作什么。视频、动态图形、3D和游戏，如React和TypeScript，在您自己的GPU上渲染。Rust + Bevy、macOS、Linux和Windows。",
+    "en": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+    "from": "description",
+    "at": "2026-12-29T10:29:22.394Z"
+  },
+  "infiniflow/ragflow": {
+    "key": "234057165570",
+    "zh": "RAGFlow 是一个原生于代理的数据库：一个检索增强生成 (RAG) 引擎，已发展成为上下文基础设施。",
+    "en": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+    "from": "description",
+    "at": "2026-12-29T10:29:25.254Z"
+  },
+  "pbakaus/impeccable": {
+    "key": "6883b31d3a08",
+    "zh": "适用于您的编码代理的设计术语。以“polish”（润色）和“bolder”（加粗）进行指导，以“critique”（点评）和“audit”（审核）进行审阅，在交付之前发现 AI 瑕疵。",
+    "en": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+    "from": "description",
+    "at": "2026-12-29T10:29:28.705Z"
+  },
+  "NVIDIA/NOCA": {
+    "key": "8ed4473aeef0",
+    "zh": "NVIDIA Open Computer Agent (NOCA)：一种计算机使用代理和 CLI，用于隔离目标机器上的桌面、浏览器和终端工作流。",
+    "en": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+    "from": "description",
+    "at": "2026-12-29T10:29:31.661Z"
   }
 }
