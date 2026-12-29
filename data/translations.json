@@ -13,20 +13,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "emberian/swarmholler": {
-    "key": "87cb1d1381cc",
-    "zh": "离线搜索 Anna’s Archive 以及其他书籍和论文目录。通过 BitTorrent 获取单个文件，或通过 DOI 查找开放存取 PDF。",
-    "en": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
-    "from": "description",
-    "at": "2026-12-23T23:43:50.460Z"
-  },
-  "RitOnchain/opentick": {
-    "key": "456d595542d4",
-    "zh": "开源的TradingView替代品，采用单个原生二进制文件，使用Anthropic的Rattle编写。130 KB的UI，约8 MB的RAM，0个依赖项。无需注册，无需API密钥。",
-    "en": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
-    "from": "description",
-    "at": "2026-12-23T23:43:53.211Z"
-  },
   "saadkamal/opensky": {
     "key": "c2976050aec1",
     "zh": "适用于 macOS、Windows 和 Linux 的 OpenAI Skydive 最佳开源替代品。使用 ChatGPT 或 Gemini Live 通过语音或文本控制您的桌面，或使用 Ollama 和 Whisper 离线运行。",
@@ -2798,5 +2784,19 @@
     "en": "The Open Standard for Generative UI",
     "from": "description",
     "at": "2026-12-29T12:14:00.083Z"
+  },
+  "AliSharjeell/BUADive": {
+    "key": "539adbf1fa28",
+    "zh": "使用 Rust 构建的超快计算机代理。在它工作时说话。在中途改变主意。",
+    "en": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
+    "from": "description",
+    "at": "2026-12-29T12:28:51.299Z"
+  },
+  "the-shop/mitnc": {
+    "key": "3442b0bd4c3d",
+    "zh": "MIT + 无采集许可（MITNC-1.1）：MIT 式宽松许可，不包括施加不对称 AI 研究限制或 VIP 门槛的受控群体",
+    "en": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
+    "from": "description",
+    "at": "2026-12-29T12:28:54.073Z"
   }
 }
