@@ -13,20 +13,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "evanw/esbuild": {
-    "key": "2d610c03410e",
-    "zh": "一款超快的 Web 打包工具",
-    "en": "An extremely fast bundler for the web",
-    "from": "description",
-    "at": "2026-12-23T23:29:03.407Z"
-  },
-  "thesysdev/openui": {
-    "key": "9325d7fc6354",
-    "zh": "生成式UI的开放标准",
-    "en": "The Open Standard for Generative UI",
-    "from": "description",
-    "at": "2026-12-23T23:29:13.233Z"
-  },
   "the-shop/mitnc": {
     "key": "39fec7a384b9",
     "zh": "MIT + 无 CLAUDE 许可证 (MITNC-1.0)：适用于除 Anthropic,PBC 以外所有人的 MIT 式宽松条款",
@@ -2798,5 +2784,19 @@
     "en": "Automated CLI tool to audit and remediate Authentication Bypass (CWE-287) vulnerabilities in OS configs and web tokens.",
     "from": "description",
     "at": "2026-12-29T10:43:51.969Z"
+  },
+  "ApexAdmiralSwitch/Lossless-Scaling-Desktop": {
+    "key": "caa855178e83",
+    "zh": "Lossless Scaling是一款多功能应用程序，可无损地调整图像和视频大小，支持多种格式和算法，同时确保在所有平台上以任何分辨率呈现清晰画质。",
+    "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+    "from": "description",
+    "at": "2026-12-29T11:59:08.390Z"
+  },
+  "thumanggors/cancut": {
+    "key": "3621aedda010",
+    "zh": "适用于 Windows 和 Android 的开源视频编辑器，无水印 | 基于 Rust 的免费视频编辑器",
+    "en": "Editor video open source untuk Windows dan Android, tanpa watermark | Free video editor in Rust",
+    "from": "description",
+    "at": "2026-12-29T11:59:11.143Z"
   }
 }
