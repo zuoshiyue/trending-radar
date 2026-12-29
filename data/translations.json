@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "atharvamhaske/viral-hook-launch": {
-    "key": "a8f6423507f0",
-    "zh": "Agent 技能：输入一个网站链接，输出一段 7 秒的病毒式传播风格的发布视频。读取您的徽标、颜色、字体和屏幕截图，使用 Remotion 渲染。",
-    "en": "Agent skill: one website link in, a 7 second viral-style launch video out. Reads your logo, colour, fonts and screenshots, renders with Remotion.",
-    "from": "description",
-    "at": "2026-12-24T00:13:52.245Z"
-  },
   "XiaoDuoYa/openblocks-ui": {
     "key": "4ddc5b91a9e2",
     "zh": "适用于聊天应用的流式传输、沙盒化交互式回答。浏览器扩展和开发者 SDK。",
@@ -2798,5 +2791,12 @@
     "en": "VMProtect devirtualizer: turns virtualized functions of x64 programs back into native code and writes a working exe. Tested on VMProtect 3.8.1.",
     "from": "description",
     "at": "2026-12-29T15:14:12.604Z"
+  },
+  "dodoflump/K3XPC": {
+    "key": "e83f71bde886",
+    "zh": "《杀戮地带 3》在 Windows 上本地运行，由您自己的游戏副本构建。不是模拟器：原始 PS3 代码被转换为 x86-64，带有 Vulkan 渲染器。完整战役、分屏合作和 BOTZONE、高达 4K、鼠标和键盘。没有在线多人游戏。不包含游戏文件。",
+    "en": "Killzone 3 running natively on Windows, built from your own copy of the game. Not an emulator: the original PS3 code is translated to x86-64, with a Vulkan renderer. Full campaign, split-screen co-op and BOTZONE, up to 4K, mouse and keyboard. No online multiplayer. Contains no game files.",
+    "from": "description",
+    "at": "2026-12-29T17:44:37.121Z"
   }
 }
