@@ -13,20 +13,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "eslint/eslint": {
-    "key": "7d4b2cce8d5e",
-    "zh": "查找并修复 JavaScript 代码中的问题。",
-    "en": "Find and fix problems in your JavaScript code.",
-    "from": "description",
-    "at": "2026-12-23T23:28:45.300Z"
-  },
-  "ruvnet/RuView": {
-    "key": "c8bed32c0fa1",
-    "zh": "π RuView 将商用 WiFi 信号转化为实时空间智能、生命体征监测和存在检测——所有这一切都不需要一个像素的视频。",
-    "en": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
-    "from": "description",
-    "at": "2026-12-23T23:28:47.800Z"
-  },
   "gohugoio/hugo": {
     "key": "7700478eedf8",
     "zh": "全球最快的网站构建框架。",
@@ -2798,5 +2784,19 @@
     "en": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
     "from": "description",
     "at": "2026-12-29T08:58:23.885Z"
+  },
+  "graphcastermode/Lossless-Scaling-Desktop": {
+    "key": "caa855178e83",
+    "zh": "Lossless Scaling是一款多功能应用程序，可无损地调整图像和视频大小，支持多种格式和算法，同时确保在各种平台上以任何分辨率呈现清晰画质。",
+    "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+    "from": "description",
+    "at": "2026-12-29T10:13:50.939Z"
+  },
+  "andrew-babo/gflow4ai": {
+    "key": "ffdb6e4b5cbc",
+    "zh": "GFlow for AI Agents — 一款免费的开源 Windows 工作室，让 Claude、ChatGPT、Cursor 或任何 MCP/REST 代理使用您自己的 Google Flow 账户创建图像和视频。",
+    "en": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+    "from": "description",
+    "at": "2026-12-29T10:13:53.959Z"
   }
 }
