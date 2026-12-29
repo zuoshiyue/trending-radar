@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "ConnorAILaurent/PawMuse": {
-    "key": "10ed24b3af0f",
-    "zh": "适用于 macOS、Windows 和 Web 的动态 3D 桌面 AI 宠物",
-    "en": "Live 3D Desktop AI Pet for macOS, Windows & Web",
-    "from": "native",
-    "at": "2026-12-23T19:58:45.869Z"
-  },
   "cihataykas/talktofit-3d-exercises": {
     "key": "6bd06004ccf5",
     "zh": "680个3D练习，以男性和女性身体为对象，提供网页版、iPhone版和Android版播放器。",
@@ -2798,5 +2791,12 @@
     "en": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
     "from": "description",
     "at": "2026-12-29T03:01:52.356Z"
+  },
+  "Bndrwe/bob": {
+    "key": "392e97e42615",
+    "zh": "一款适用于 AI 代理的 3D 建模、光照和渲染引擎。文件小巧，无依赖项。",
+    "en": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
+    "from": "description",
+    "at": "2026-12-29T03:05:07.126Z"
   }
 }
