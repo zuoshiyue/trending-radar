@@ -13,27 +13,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "solidjs/solid": {
-    "key": "6cd4480ac745",
-    "zh": "一个用于构建用户界面的声明式、高效且灵活的 JavaScript 库。",
-    "en": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
-    "from": "description",
-    "at": "2026-12-23T23:28:30.679Z"
-  },
-  "sveltejs/svelte": {
-    "key": "86d5f4a0124f",
-    "zh": "面向普通大众的网页开发",
-    "en": "web development for the rest of us",
-    "from": "description",
-    "at": "2026-12-23T23:28:33.074Z"
-  },
-  "golang/go": {
-    "key": "4f7180c3bdc1",
-    "zh": "Go 编程语言",
-    "en": "The Go programming language",
-    "from": "description",
-    "at": "2026-12-23T23:28:35.390Z"
-  },
   "dmlc/xgboost": {
     "key": "07bb3345b270",
     "zh": "可扩展、可移植和分布式梯度提升（GBDT、GBRT 或 GBM）库，适用于 Python、R、Java、Scala、C 等。可在单台机器、Hadoop、Spark、Dask、Flink 和 DataFlow 上运行。",
@@ -2798,5 +2777,26 @@
     "en": "Pi Roam plugin: projects with an orchestrator that splits work into threads",
     "from": "description",
     "at": "2026-12-29T07:17:24.209Z"
+  },
+  "mlflow/mlflow": {
+    "key": "1ef002b5827f",
+    "zh": "适用于代理、LLM 和 ML 模型的开源 AI 工程平台。MLflow 使各种规模的团队能够调试、评估、监控和优化生产质量的 AI 应用程序，同时控制成本并管理对模型和数据的访问。",
+    "en": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+    "from": "description",
+    "at": "2026-12-29T07:28:05.934Z"
+  },
+  "WindySha/WinDroid": {
+    "key": "7b22d2e6ba20",
+    "zh": "在 Android 上原生运行未经修改的 Windows 10 Mobile (ARM64)，在普通应用程序内。无需 root，无需虚拟机。",
+    "en": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine.",
+    "from": "description",
+    "at": "2026-12-29T07:28:20.829Z"
+  },
+  "MiniAiLive/PalmSDK-Android": {
+    "key": "86c7d0ffecc2",
+    "zh": "手掌识别,掌纹识别,掌静脉识别,离线掌纹识别,离线掌纹识别,离线掌静脉识别",
+    "en": "palm recognition, palmprint recognition, palmvein recognition, offline palm recognition, offline palmprint recognition, offline palmvein recognition",
+    "from": "description",
+    "at": "2026-12-29T07:28:22.397Z"
   }
 }
