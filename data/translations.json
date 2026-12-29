@@ -20,20 +20,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "Reukix/Reloc2": {
-    "key": "9c78b2f22309",
-    "zh": "Reloc（SSL 绕过）：CVE-2026-114015 + Apple 网络位置重写代理",
-    "en": "Reloc (SSL By Pass): CVE-2026-114015 + Apple network location rewriting proxy",
-    "from": "description",
-    "at": "2026-12-23T14:07:52.215Z"
-  },
-  "owencherry/ASPNET-CVE-2026-142748-Hardening": {
-    "key": "8e0b1308ec02",
-    "zh": "针对 NemesIIS 的 ASP.NET 和 Microsoft IIS 的自动强化、机器密钥轮换和妥协评估工具包 (CVE-2026-142748 / CVE-2026-105519)。",
-    "en": "Automated hardening, machineKey rotation, and compromise assessment toolkit for ASP.NET & Microsoft IIS against NemesIIS (CVE-2026-142748 / CVE-2026-105519).",
-    "from": "description",
-    "at": "2026-12-23T14:22:48.544Z"
-  },
   "0x4m4/hexstrike-ai": {
     "key": "1d5485c9c951",
     "zh": "HexStrike AI MCP Agents 是一款先进的 MCP 服务器，可让 AI 代理（Claude、GPT、Copilot 等）自主运行 150 多个网络安全工具，用于自动渗透测试、漏洞发现、错误赏金自动化和安全研究。将 LLM 与现实世界的攻击性安全功能无缝连接起来。",
@@ -2798,5 +2784,19 @@
     "en": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
     "from": "description",
     "at": "2026-12-29T00:02:59.890Z"
+  },
+  "google/GNM": {
+    "key": "4f6299020de0",
+    "zh": "一个由参数化人体模型和感知栈组成的开放生态系统，从 GNM Head 开始。",
+    "en": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+    "from": "description",
+    "at": "2026-12-29T00:16:55.781Z"
+  },
+  "LayoutXML/Umber-Finch-check": {
+    "key": "9cf6a66817e6",
+    "zh": "检查您的计算机上是否运行了 Claude Desktop 的隐藏设备检查，以及是否安装了该软件",
+    "en": "Check whether Claude Desktop's hidden device check ran on your computer and whether it was installed",
+    "from": "description",
+    "at": "2026-12-29T00:17:13.649Z"
   }
 }
