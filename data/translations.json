@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "Meenic/firing-order": {
-    "key": "9e3afeb6d39e",
-    "zh": "您可以在终端上驾驶的十九款火车头。每种声音都以C++实时模拟。",
-    "en": "Nineteen engines you can drive from your terminal. Every sound is simulated live in C++",
-    "from": "description",
-    "at": "2026-12-24T00:13:42.743Z"
-  },
   "welfordhq/welfordhq": {
     "key": "6079a250a6fb",
     "zh": "Welford 在 GitHub 上",
@@ -2798,5 +2791,12 @@
     "en": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
     "from": "description",
     "at": "2026-12-29T12:52:09.676Z"
+  },
+  "rileycx/better-microcopy": {
+    "key": "9a7a799b6da2",
+    "zh": "一项用于编写代码的技能，可帮助代理编写更清晰的按钮标签、对话框和错误消息。",
+    "en": "A skill for coding agents to write clearer button labels, dialogs, and error messages.",
+    "from": "description",
+    "at": "2026-12-29T12:58:53.146Z"
   }
 }
