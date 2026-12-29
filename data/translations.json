@@ -20,69 +20,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "charles-grove/grove": {
-    "key": "c0c80df7709e",
-    "zh": "日常人工智能工具可以从更正中学习，收据密封在 Robinhood 链上。",
-    "en": "Everyday AI tools that learn from corrections, with receipts sealed on Robinhood Chain.",
-    "from": "description",
-    "at": "2026-12-23T11:37:14.809Z"
-  },
-  "bandmovercottage78/cs2-fps-fix": {
-    "key": "1754f02f83ff",
-    "zh": "Windows 上《反恐精英 2》的免费、开源 FPS 修复：适合您 PC 的最佳 CS2 图形和启动设置，修复烟雾和关键时刻的卡顿，前后基准测试。一键恢复。",
-    "en": "Free, open-source FPS fix for Counter-Strike 2 on Windows: best CS2 graphics and launch settings for your PC, fixes stutter in smokes and clutch moments, benchmark before and after. One-click restore.",
-    "from": "description",
-    "at": "2026-12-23T12:07:26.154Z"
-  },
-  "owencherry/NemesIIS-Shield": {
-    "key": "b1da7e60efed",
-    "zh": "针对 Microsoft IIS/ASP.NET 中 NemesIIS 漏洞（CVE-2026-142748 和 CVE-2026-105519）的企业级审计、受损评估和自动化修复工具包",
-    "en": "Enterprise-grade audit, compromise assessment, and automated remediation toolkit for the NemesIIS vulnerability (CVE-2026-142748 & CVE-2026-105519) in Microsoft IIS /ASP.NET",
-    "from": "description",
-    "at": "2026-12-23T12:52:37.172Z"
-  },
-  "PycKamil/skyfall": {
-    "key": "321bf30dd275",
-    "zh": "一款由 Gemma 和 Apple Core AI 提供支持的本地优先 macOS 电脑使用代理。它能理解您的屏幕内容，并提出操作建议，而无需将数据发送到云端。",
-    "en": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
-    "from": "description",
-    "at": "2026-12-23T12:52:40.481Z"
-  },
-  "typhoonhealerfly/apex-fps-fix": {
-    "key": "3410cd7a6178",
-    "zh": "适用于 Windows 版《Apex 英雄》的免费开源帧率修复和设置优化工具：解除帧率上限，应用最适合您电脑的图形设置，修复战斗中的卡顿现象，并使用基准测试衡量效果。一键还原。",
-    "en": "Free, open-source FPS fix and settings optimizer for Apex Legends on Windows: removes the FPS cap, applies the best graphics settings for your PC, fixes stutters in fights and measures the result with a benchmark. One-click restore.",
-    "from": "description",
-    "at": "2026-12-23T13:07:40.765Z"
-  },
-  "Albert-Weasker/awesome-geo-benchmarks": {
-    "key": "920e3e6b10ba",
-    "zh": "开放式 GEO 和 AI 搜索可见性基准（34 个 SaaS/AI 品牌，ChatGPT 和 Perplexity 中有 6,694 个被引用网址）+ 10 个平台的 GEO 工具比较矩阵。",
-    "en": "Open GEO & AI Search Visibility benchmarks (34 SaaS/AI brands, 6,694 cited URLs across ChatGPT & Perplexity) + 10-platform GEO tool comparison matrix.",
-    "from": "description",
-    "at": "2026-12-23T13:22:42.341Z"
-  },
-  "ridgeboltpliers/voxshift": {
-    "key": "84edc9b04be4",
-    "zh": "适用于 Windows 的 AI 变声器，具有约 30 毫秒延迟的实时变声功能、10 分钟音频的本地语音克隆、250 多种免费语音、音效板热键以及适用于 Discord 和游戏的虚拟麦克风。",
-    "en": "AI voice changer for Windows with real-time voice conversion at ~30 ms latency, local voice cloning from 10 minutes of audio, 250+ free voices, soundboard hotkeys and a virtual microphone for Discord and games.",
-    "from": "description",
-    "at": "2026-12-23T13:37:43.605Z"
-  },
-  "owencherry/CVE-2026-142748-Defender": {
-    "key": "7a2626c819c8",
-    "zh": "针对 Microsoft IIS 和 ASP.NET 环境中的 NemesIIS（CVE-2026-142748 / CVE-2026-105519）的主动威胁检测、虚拟补丁和自动化防御工具包。",
-    "en": "Active threat detection, virtual patching, and automated defense toolkit for NemesIIS (CVE-2026-142748 / CVE-2026-105519) in Microsoft IIS & ASP.NET environments.",
-    "from": "description",
-    "at": "2026-12-23T13:52:44.284Z"
-  },
-  "google/GNM": {
-    "key": "4f6299020de0",
-    "zh": "一个由参数化人体模型和感知栈组成的开放生态系统，从 GNM Head 开始。",
-    "en": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-    "from": "description",
-    "at": "2026-12-23T14:07:30.007Z"
-  },
   "Reukix/Reloc2": {
     "key": "9c78b2f22309",
     "zh": "Reloc（SSL 绕过）：CVE-2026-114015 + Apple 网络位置重写代理",
@@ -2798,5 +2735,68 @@
     "en": "The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.",
     "from": "description",
     "at": "2026-12-28T22:31:54.399Z"
+  },
+  "laroping/smooth-desktop": {
+    "key": "b36923443b00",
+    "zh": "适用于 Windows 11 的流畅轻量级桌面：玻璃栏、开始菜单、快速搜索、文件资源管理器和任务管理器，统统集成在一个 Rust 可执行文件中。退出后，它就会消失。",
+    "en": "A smooth, light desktop for Windows 11: glass bar, Start, quick search, file explorer and task manager in one Rust exe. Quit, and it is gone.",
+    "from": "description",
+    "at": "2026-12-29T00:02:39.179Z"
+  },
+  "sgelas/tinydroid": {
+    "key": "cee915c91c81",
+    "zh": "一款仅需 50 MB 内存的完整 Android 模拟器。在 Windows、Linux 和浏览器上，无需虚拟机即可在一个进程中运行 Android 11 应用。",
+    "en": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+    "from": "description",
+    "at": "2026-12-29T00:02:42.028Z"
+  },
+  "XMihura/MihuraPDF-Android": {
+    "key": "8d6513e2ba80",
+    "zh": "MihuraPDF Android 版预览。有史以来最好的 PDF 阅读器。",
+    "en": "Preview de MihuraPDF para Android. El mejor lector de PDF de la historia.",
+    "from": "description",
+    "at": "2026-12-29T00:02:44.534Z"
+  },
+  "elsyegvirre/Priv-esc-auditor": {
+    "key": "0ab0472cd720",
+    "zh": "Windows 本地权限提升 (LPE) 审计工具和自动修复工具，可检测并修补未加引号的服务路径和不安全的服务权限。",
+    "en": "Windows local privilege escalation (LPE) auditor and auto-remediator that detects and patches Unquoted Service Paths and insecure service permissions.",
+    "from": "description",
+    "at": "2026-12-29T00:02:46.948Z"
+  },
+  "elsyegvirre/Clipboard-crypto-guard": {
+    "key": "f8d5f7a3bd8f",
+    "zh": "实时 Windows 剪贴板安全监视器，可检测并阻止加密剪贴板恶意软件和未经授权的剪贴板劫持。",
+    "en": "Real-time Windows clipboard security monitor that detects and blocks crypto-clipper malware and unauthorized clipboard hijacking.",
+    "from": "description",
+    "at": "2026-12-29T00:02:49.402Z"
+  },
+  "ilyasakin/bloodpdf": {
+    "key": "936c1bbe60a8",
+    "zh": "纯血统（大写：[]，0 不安全，0 Wasm 主机导入）HTML5+CSS3 到 PDF 1.7 引擎 — 0.9989 SSIM Chrome 159 1:1 对等，快 100 倍，SSRF 不可能",
+    "en": "Pure-Blood (caps: [], 0 unsafe, 0 Wasm host imports) HTML5+CSS3 to PDF 1.7 engine — 0.9989 SSIM Chrome 159 1:1 parity, 100x faster, SSRF-impossible",
+    "from": "description",
+    "at": "2026-12-29T00:02:51.913Z"
+  },
+  "context-dot-dev/slopsans": {
+    "key": "418d59ae2d3b",
+    "zh": "一款 OpenType 字体，在您输入时会为 AI 陈词滥调加下划线。请在您的浏览器中本地试用。",
+    "en": "An OpenType font that underlines AI clichés as you type. Try it locally in your browser.",
+    "from": "description",
+    "at": "2026-12-29T00:02:54.977Z"
+  },
+  "oy-ai/konyok": {
+    "key": "9143573206a5",
+    "zh": "适用于搭载 Apple 芯片的 Mac 的 Rust 本地 LLM 推理引擎。在 64 个并行请求下，速度比 llama.cpp 快 2 倍以上。兼容 OpenAI 的服务器、GGUF、连续批处理、MTP。",
+    "en": "Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, GGUF, continuous batching, MTP.",
+    "from": "description",
+    "at": "2026-12-29T00:02:57.380Z"
+  },
+  "flutter/flutter": {
+    "key": "eb946f214c16",
+    "zh": "Flutter让您轻松快速地为移动设备及其他平台构建精美的应用程序",
+    "en": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
+    "from": "description",
+    "at": "2026-12-29T00:02:59.890Z"
   }
 }
