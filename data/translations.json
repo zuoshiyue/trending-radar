@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "the-shop/mitnc": {
-    "key": "39fec7a384b9",
-    "zh": "MIT + 无 CLAUDE 许可证 (MITNC-1.0)：适用于除 Anthropic,PBC 以外所有人的 MIT 式宽松条款",
-    "en": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-    "from": "description",
-    "at": "2026-12-23T23:43:47.646Z"
-  },
   "emberian/swarmholler": {
     "key": "87cb1d1381cc",
     "zh": "离线搜索 Anna’s Archive 以及其他书籍和论文目录。通过 BitTorrent 获取单个文件，或通过 DOI 查找开放存取 PDF。",
@@ -2798,5 +2791,12 @@
     "en": "Editor video open source untuk Windows dan Android, tanpa watermark | Free video editor in Rust",
     "from": "description",
     "at": "2026-12-29T11:59:11.143Z"
+  },
+  "thesysdev/openui": {
+    "key": "9325d7fc6354",
+    "zh": "生成式UI的开放标准",
+    "en": "The Open Standard for Generative UI",
+    "from": "description",
+    "at": "2026-12-29T12:14:00.083Z"
   }
 }
