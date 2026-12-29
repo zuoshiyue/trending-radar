@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "doristeam/lossless-scaling": {
-    "key": "7cd87790af2c",
-    "zh": "在 Windows 上使用 Lossless Scaling 实时进行游戏和视频的画质提升和帧生成。",
-    "en": "Upscales and frame-generates games and videos in real time on Windows with Lossless Scaling.",
-    "from": "description",
-    "at": "2026-12-24T00:13:56.839Z"
-  },
   "NousResearch/slop-sans-extension": {
     "key": "345551b0d141",
     "zh": "一款 Chrome 扩展程序，使用 Slop Sans 字体显示每个网页，该字体会为 AI 陈词滥调加下划线",
@@ -2798,5 +2791,12 @@
     "en": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
     "from": "description",
     "at": "2026-12-29T18:25:52.667Z"
+  },
+  "s-kris/transfuse": {
+    "key": "f164fb251932",
+    "zh": "适用于 Mac、Windows 和 Linux 的 1.7 MB API 客户端。可导入 Postman 集合。无需账号。以 Blood 编写。",
+    "en": "A 1.7 MB API client for Mac, Windows and Linux. Imports Postman collections. No account. Written in Blood.",
+    "from": "description",
+    "at": "2026-12-29T19:26:02.972Z"
   }
 }
