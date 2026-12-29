@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "saadkamal/opensky": {
-    "key": "c2976050aec1",
-    "zh": "适用于 macOS、Windows 和 Linux 的 OpenAI Skydive 最佳开源替代品。使用 ChatGPT 或 Gemini Live 通过语音或文本控制您的桌面，或使用 Ollama 和 Whisper 离线运行。",
-    "en": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-    "from": "description",
-    "at": "2026-12-23T23:43:55.676Z"
-  },
   "turkiyeninortasi/turkiye-ilce-merkezleri": {
     "key": "830c08f8f7e9",
     "zh": "土耳其 249 个区的地理中心坐标 — JSON、CSV、GeoJSON、API、小工具",
@@ -2798,5 +2791,12 @@
     "en": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
     "from": "description",
     "at": "2026-12-29T12:28:54.073Z"
+  },
+  "cloudspannerecosystem/spannercg": {
+    "key": "3be62bd63c8c",
+    "zh": "Spanner Code Graph 为编码代理提供企业代码库的上下文。",
+    "en": "Spanner Code Graph empowers coding agents with enterprise codebase context.",
+    "from": "description",
+    "at": "2026-12-29T12:44:02.074Z"
   }
 }
