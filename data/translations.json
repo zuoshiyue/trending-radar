@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "mrdoob/three.js": {
-    "key": "90ba711c8239",
-    "zh": "JavaScript 3D 库。",
-    "en": "JavaScript 3D Library.",
-    "from": "description",
-    "at": "2026-12-23T23:29:00.933Z"
-  },
   "evanw/esbuild": {
     "key": "2d610c03410e",
     "zh": "一款超快的 Web 打包工具",
@@ -2798,5 +2791,12 @@
     "en": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
     "from": "description",
     "at": "2026-12-29T10:29:31.661Z"
+  },
+  "kathaleenprahm/auth-bypass-shield": {
+    "key": "a1c008960618",
+    "zh": "用于审核和修复操作系统配置和 Web 令牌中的身份验证绕过 (CWE-287) 漏洞的自动化 CLI 工具。",
+    "en": "Automated CLI tool to audit and remediate Authentication Bypass (CWE-287) vulnerabilities in OS configs and web tokens.",
+    "from": "description",
+    "at": "2026-12-29T10:43:51.969Z"
   }
 }
