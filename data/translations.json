@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "electron/electron": {
-    "key": "1c3dc574d50a",
-    "zh": "使用 JavaScript、HTML 和 CSS 构建跨平台桌面应用程序",
-    "en": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
-    "from": "description",
-    "at": "2026-12-23T23:28:42.935Z"
-  },
   "eslint/eslint": {
     "key": "7d4b2cce8d5e",
     "zh": "查找并修复 JavaScript 代码中的问题。",
@@ -2798,5 +2791,12 @@
     "en": "RobRun Hack Menu: esp(wallhack), speedhack, aimbot, godmode and other...",
     "from": "description",
     "at": "2026-12-29T08:43:29.164Z"
+  },
+  "EL4CTEO/blender-skills": {
+    "key": "887e015e9eee",
+    "zh": "专业 Blender 5.3 工作流程作为 Claude Code、Codex、Gemini CLI、Copilot 和 Cursor 的代理技能：建模、UV、PBR、烘焙、绑定、动画、导出和 QA。",
+    "en": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
+    "from": "description",
+    "at": "2026-12-29T08:58:23.885Z"
   }
 }
