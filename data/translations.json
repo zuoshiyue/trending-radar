@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "HKUDS/Vibe-Trading": {
-    "key": "b68c16100d01",
-    "zh": "“Vibe-Trading：您的私人交易代理”",
-    "en": "\"Vibe-Trading: Your Personal Trading Agent\"",
-    "from": "description",
-    "at": "2026-12-23T17:07:18.637Z"
-  },
   "southforemancrack/Lossless-Scaling-Desktop": {
     "key": "caa855178e83",
     "zh": "无损缩放是一款多功能应用程序，可在不损失质量的情况下调整图像和视频的大小，支持多种格式和算法，同时确保跨平台的任何分辨率的清晰度",
@@ -2798,5 +2791,12 @@
     "en": "Native Windows tool that adjusts MGSV local configuration files (frame pacing, thread priority, shader cache) to fix stutter. No DLL injection, no memory edits.",
     "from": "description",
     "at": "2026-12-29T02:23:16.231Z"
+  },
+  "erfanzar/inferrax": {
+    "key": "d079ce0b29c5",
+    "zh": "适用于 Apple Silicon 的独立 Rust + Metal 4.1 LLM 推理和Serving引擎——在约 23 GiB 的内存中运行 95B MoE 模型",
+    "en": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+    "from": "description",
+    "at": "2026-12-29T02:31:50.707Z"
   }
 }
