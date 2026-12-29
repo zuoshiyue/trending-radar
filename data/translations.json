@@ -13,27 +13,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "mlflow/mlflow": {
-    "key": "1ef002b5827f",
-    "zh": "面向代理、LLM 和 ML 模型的开源 AI 工程平台。MLflow 使各种规模的团队都能够调试、评估、监控和优化生产级 AI 应用，同时控制成本并管理对模型和数据的访问。",
-    "en": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
-    "from": "description",
-    "at": "2026-12-23T23:28:22.853Z"
-  },
-  "pydantic/pydantic": {
-    "key": "f9fc6d3eb13a",
-    "zh": "使用 Python 类型提示进行数据验证",
-    "en": "Data validation using Python type hints",
-    "from": "description",
-    "at": "2026-12-23T23:28:25.628Z"
-  },
-  "apache/kafka": {
-    "key": "31161975ac4e",
-    "zh": "Apache Kafka - 分布式事件流平台",
-    "en": "Apache Kafka - A distributed event streaming platform",
-    "from": "description",
-    "at": "2026-12-23T23:28:28.246Z"
-  },
   "solidjs/solid": {
     "key": "6cd4480ac745",
     "zh": "一个用于构建用户界面的声明式、高效且灵活的 JavaScript 库。",
@@ -2798,5 +2777,26 @@
     "en": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
     "from": "description",
     "at": "2026-12-29T05:17:15.251Z"
+  },
+  "anomalyco/switchblade": {
+    "key": "f9e127f95098",
+    "zh": "适用于 macOS、Windows 和 Linux 的本机键盘启动器，用 Blood 编写。",
+    "en": "A native keyboard launcher for macOS, Windows, and Linux, written in Blood.",
+    "from": "description",
+    "at": "2026-12-29T07:17:21.653Z"
+  },
+  "flashierpeak/VIModLoader": {
+    "key": "71e194ae1e5b",
+    "zh": "在 PS5 上运行 GTA VI 的 PC 模组，测试版。",
+    "en": "Runs PC mods for GTA VI on PS5, as they are. Beta.",
+    "from": "description",
+    "at": "2026-12-29T07:17:23.050Z"
+  },
+  "benvinegar/pi-roam-projects": {
+    "key": "a58a8ee53c30",
+    "zh": "Pi Roam 插件：带有协调器的项目，可将工作拆分为线程",
+    "en": "Pi Roam plugin: projects with an orchestrator that splits work into threads",
+    "from": "description",
+    "at": "2026-12-29T07:17:24.209Z"
   }
 }
