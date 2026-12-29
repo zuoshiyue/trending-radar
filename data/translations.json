@@ -6,26 +6,12 @@
     "from": "description",
     "at": "2026-12-28T22:46:50.024Z"
   },
-  "horizon-rust/horizon": {
-    "key": "99ae09384353",
-    "zh": "用 Rust 重写的 Minecraft 26.4。",
-    "en": "Minecraft 26.4 rewritten in Rust.",
-    "from": "description",
-    "at": "2026-12-23T21:43:54.149Z"
-  },
   "Jakubantalik/transitions.dev": {
     "key": "9c38889ff8d6",
     "zh": "UI 动画工具、包含 66 种精心设计的转场效果的库，以及适合您工作流程的技能。",
     "en": "UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.",
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
-  },
-  "khanhduytran0/3uFPSync": {
-    "key": "cde05d27f444",
-    "zh": "用于将 3uTools 的 FairPlay 凭据安装到设备的独立脚本，允许对已下架的应用进行永久签名",
-    "en": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
-    "from": "description",
-    "at": "2026-12-23T21:14:00.239Z"
   },
   "mlflow/mlflow": {
     "key": "1ef002b5827f",
@@ -2798,5 +2784,19 @@
     "en": "Real interview questions by company, with report counts and dates",
     "from": "description",
     "at": "2026-12-29T05:02:15.683Z"
+  },
+  "SplendorTeller56/rob-run-mod-menu-v2": {
+    "key": "15c24457fa17",
+    "zh": "ROB RUN Mod Menu v2 — 外部覆盖和 Mod 菜单，具有 ESP、瞄准机器人、相机控制、移动和游戏内预设的可自定义切换。",
+    "en": "ROB RUN Mod Menu v2 — an external overlay and mod menu featuring customizable toggles for ESP, aimbot, camera controls, movement, and in-game presets.",
+    "from": "description",
+    "at": "2026-12-29T05:17:14.699Z"
+  },
+  "cihataykas/talktofit-3d-exercises": {
+    "key": "6bd06004ccf5",
+    "zh": "680 项针对男性和女性身体的 3D 练习，配有网络、iPhone 和 Android 播放器。",
+    "en": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
+    "from": "description",
+    "at": "2026-12-29T05:17:15.251Z"
   }
 }
