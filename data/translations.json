@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "XiaoDuoYa/openblocks-ui": {
-    "key": "4ddc5b91a9e2",
-    "zh": "适用于聊天应用的流式传输、沙盒化交互式回答。浏览器扩展和开发者 SDK。",
-    "en": "Streaming, sandboxed interactive answers for chat applications. Browser extension and developer SDK.",
-    "from": "description",
-    "at": "2026-12-24T00:13:54.568Z"
-  },
   "doristeam/lossless-scaling": {
     "key": "7cd87790af2c",
     "zh": "在 Windows 上使用 Lossless Scaling 实时进行游戏和视频的画质提升和帧生成。",
@@ -2798,5 +2791,12 @@
     "en": "Killzone 3 running natively on Windows, built from your own copy of the game. Not an emulator: the original PS3 code is translated to x86-64, with a Vulkan renderer. Full campaign, split-screen co-op and BOTZONE, up to 4K, mouse and keyboard. No online multiplayer. Contains no game files.",
     "from": "description",
     "at": "2026-12-29T17:44:37.121Z"
+  },
+  "R44VC0RP/bleed": {
+    "key": "d18927711d33",
+    "zh": "一款浏览器中的设计工具。布局、照片编辑、实时着色器和代码都在一个画布上，适用于人类和智能体。免费，无需账号。",
+    "en": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+    "from": "description",
+    "at": "2026-12-29T18:25:52.667Z"
   }
 }
