@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "missuo/MitmCat": {
-    "key": "5b8cdf523167",
-    "zh": "一款精简的 iOS 网络扩展应用，内置 Go HTTP/HTTPS MITM 代理。",
-    "en": "A minimal iOS Network Extension app with an embedded Go HTTP/HTTPS MITM proxy.",
-    "from": "description",
-    "at": "2026-12-24T00:13:49.875Z"
-  },
   "atharvamhaske/viral-hook-launch": {
     "key": "a8f6423507f0",
     "zh": "Agent 技能：输入一个网站链接，输出一段 7 秒的病毒式传播风格的发布视频。读取您的徽标、颜色、字体和屏幕截图，使用 Remotion 渲染。",
@@ -2798,5 +2791,12 @@
     "en": "A tiny Chinese neural speech synthesizer: text to 24 kHz audio in pure Rust & GGUF",
     "from": "description",
     "at": "2026-12-29T14:44:07.255Z"
+  },
+  "w1lliam1338/devmp": {
+    "key": "63b43083b459",
+    "zh": "VMProtect devirtualizer：将 x64 程序的虚拟化功能转回本机代码并编写可工作的 exe。在 VMProtect 3.8.1 上测试。",
+    "en": "VMProtect devirtualizer: turns virtualized functions of x64 programs back into native code and writes a working exe. Tested on VMProtect 3.8.1.",
+    "from": "description",
+    "at": "2026-12-29T15:14:12.604Z"
   }
 }
