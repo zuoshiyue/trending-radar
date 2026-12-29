@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "welfordhq/welfordhq": {
-    "key": "6079a250a6fb",
-    "zh": "Welford 在 GitHub 上",
-    "en": "Welford on GitHub",
-    "from": "description",
-    "at": "2026-12-24T00:13:45.376Z"
-  },
   "zernio-dev/madison": {
     "key": "3200059426db",
     "zh": "Madison 是一款开源 AI 代理，可用于您的 Google 和 Meta 广告",
@@ -2798,5 +2791,12 @@
     "en": "A skill for coding agents to write clearer button labels, dialogs, and error messages.",
     "from": "description",
     "at": "2026-12-29T12:58:53.146Z"
+  },
+  "HHAKOBIAN/claudus": {
+    "key": "df8ae9e19502",
+    "zh": "了解 Claude Code 的作用并使用它更快地工作：适用于 Mac、Windows 和 Linux 的开源代码编辑器",
+    "en": "See what Claude Code does and work faster with it: an open-source code editor for Mac, Windows and Linux",
+    "from": "description",
+    "at": "2026-12-29T13:28:56.291Z"
   }
 }
