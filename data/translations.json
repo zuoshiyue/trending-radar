@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "zernio-dev/madison": {
-    "key": "3200059426db",
-    "zh": "Madison 是一款开源 AI 代理，可用于您的 Google 和 Meta 广告",
-    "en": "Madison is an open source AI agent for your Google and Meta ads",
-    "from": "description",
-    "at": "2026-12-24T00:13:47.603Z"
-  },
   "missuo/MitmCat": {
     "key": "5b8cdf523167",
     "zh": "一款精简的 iOS 网络扩展应用，内置 Go HTTP/HTTPS MITM 代理。",
@@ -2798,5 +2791,12 @@
     "en": "See what Claude Code does and work faster with it: an open-source code editor for Mac, Windows and Linux",
     "from": "description",
     "at": "2026-12-29T13:28:56.291Z"
+  },
+  "kevinzhow/mili-tts": {
+    "key": "3dfa503b2c83",
+    "zh": "一个微型中文神经语音合成器：纯 Rust 和 GGUF 中的文本到 24 kHz 音频",
+    "en": "A tiny Chinese neural speech synthesizer: text to 24 kHz audio in pure Rust & GGUF",
+    "from": "description",
+    "at": "2026-12-29T14:44:07.255Z"
   }
 }
