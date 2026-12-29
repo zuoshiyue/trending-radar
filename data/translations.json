@@ -20,20 +20,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "1kleos1/Last-Drop": {
-    "key": "9e89a73ca53e",
-    "zh": "为什么摇晃永远不管用。对最后一滴的流体模拟，在1000名虚拟男性身上进行了测试。包括一个补丁、一个游戏和针对拳击手的回归测试。",
-    "en": "Why shaking never works. A fluid simulation of the last drop, tested on 1,000 virtual men. Includes a patch, a game and regression tests for boxers.",
-    "from": "description",
-    "at": "2026-12-23T15:37:59.610Z"
-  },
-  "erfanzar/inferrax": {
-    "key": "d079ce0b29c5",
-    "zh": "适用于 Apple Silicon 的独立 Rust + Metal 4.1 LLM 推理和Serving引擎——在约 23 GiB 的内存中运行 950 亿参数的 MoE 模型",
-    "en": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
-    "from": "description",
-    "at": "2026-12-23T16:52:36.181Z"
-  },
   "HKUDS/Vibe-Trading": {
     "key": "b68c16100d01",
     "zh": "“Vibe-Trading：您的私人交易代理”",
@@ -2798,5 +2784,19 @@
     "en": "Reloc (SSL By Pass): CVE-2026-114015 + Apple network location rewriting proxy",
     "from": "description",
     "at": "2026-12-29T00:41:54.160Z"
+  },
+  "nocmtriosmith-h1/hoat-hinh-2.5d-blender": {
+    "key": "c36992107fad",
+    "zh": "2.5D动画框架：3D背景中的平面角色，使用Blender和Python制作",
+    "en": "Khung làm phim hoạt hình 2.5D: nhân vật phẳng trong bối cảnh 3D, dựng bằng Blender và Python",
+    "from": "description",
+    "at": "2026-12-29T02:23:13.507Z"
+  },
+  "LowerStarlingKnow/mgsv-stutter-fix": {
+    "key": "149b919d15b8",
+    "zh": "一款原生Windows工具，用于调整MGSV本地配置文件（帧同步、线程优先级、着色器缓存），以解决卡顿问题。不进行DLL注入，不编辑内存。",
+    "en": "Native Windows tool that adjusts MGSV local configuration files (frame pacing, thread priority, shader cache) to fix stutter. No DLL injection, no memory edits.",
+    "from": "description",
+    "at": "2026-12-29T02:23:16.231Z"
   }
 }
