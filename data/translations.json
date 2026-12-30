@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "sangcodex/OpenUniGames": {
-    "key": "53109274b799",
-    "zh": "Origami Campus — 一款开源的纸质大学游戏",
-    "en": "Origami Campus — an open-source paper university game",
-    "from": "description",
-    "at": "2026-12-24T08:14:19.317Z"
-  },
   "cvhris144/uncensored-ai-photo-video-generators": {
     "key": "b6cd04f7152f",
     "zh": "完全未经审查的 AI 图像和视频生成器，适合成人（18 岁以上），具有自然的语音和文本。在这里选择最好的生成器：https://aicompaniondesk.com",
@@ -2798,5 +2791,12 @@
     "en": "A Claude Desktop skill that finds data brokers and people-search sites exposing your personal information, then helps you opt out.",
     "from": "description",
     "at": "2026-12-30T05:04:54.735Z"
+  },
+  "kjktokto/GTA6-UltraFix": {
+    "key": "56c96d6f4485",
+    "zh": "GTA6-UltraFix — 适用于 GTA 6 的终极漏洞修复和帧率提升模组，现在任何显卡都可以玩了",
+    "en": "GTA6-UltraFix — The definitive bugfix and FPS boost mod for GTA 6, Any GPU Can Play It Now",
+    "from": "description",
+    "at": "2026-12-30T05:50:07.326Z"
   }
 }
