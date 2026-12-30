@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-25T01:07:11.559Z"
   },
-  "zidhuship/silvex": {
-    "key": "87ce1c2f11b7",
-    "zh": "适用于 Apple Silicon 的游戏启动器，具有 1080p 预设、60 Hz 帧生成和稳定的声音",
-    "en": "A game launcher for Apple Silicon with 1080p presets, 60 Hz frame generation and steady sound",
-    "from": "description",
-    "at": "2026-12-24T12:14:18.983Z"
-  },
   "morluto/rea": {
     "key": "11fe23a36d3f",
     "zh": "对任何东西进行逆向工程，重新想象一切。从应用程序行为到本机二进制文件的任何东西。Discord：https://discord.gg/reatools",
@@ -2798,5 +2791,12 @@
     "en": "Film simulation and single-photo lens bokeh for iPhone",
     "from": "description",
     "at": "2026-12-30T15:46:58.793Z"
+  },
+  "public-apis/public-apis": {
+    "key": "3dc1b747a73c",
+    "zh": "免费 API 的汇总列表",
+    "en": "A collective list of free APIs",
+    "from": "description",
+    "at": "2026-12-30T16:02:01.988Z"
   }
 }
