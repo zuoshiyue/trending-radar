@@ -27,27 +27,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "codecrafters-io/build-your-own-x": {
-    "key": "f291e7252742",
-    "zh": "通过从头开始重新创建您最喜欢的技术来掌握编程。",
-    "en": "Master programming by recreating your favorite technologies from scratch.",
-    "from": "description",
-    "at": "2026-12-24T14:36:48.497Z"
-  },
-  "TheAlgorithms/Python": {
-    "key": "fa7e6ca742bc",
-    "zh": "所有算法均用Python实现",
-    "en": "All Algorithms implemented in Python",
-    "from": "description",
-    "at": "2026-12-24T14:36:48.670Z"
-  },
-  "ohmyzsh/ohmyzsh": {
-    "key": "e6bdfae460c5",
-    "zh": "🙃 一个令人愉快的、社区驱动的框架，用于管理您的 zsh 配置。由 2,600 多名贡献者构建，具有数百个插件（git、rails、laravel、node、python、docker、kubectl、aws 等）、为您的终端增添趣味的主题，以及让您的命令行感觉像家一样的自动更新。",
-    "en": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
-    "from": "description",
-    "at": "2026-12-24T14:36:49.010Z"
-  },
   "ollama/ollama": {
     "key": "d365883ffe6c",
     "zh": "启动并运行 Inkling、Kimi、GLM、MiniMax、DeepSeek、gpt-oss、Qwen、Gemma 和其他模型。",
@@ -2798,5 +2777,26 @@
     "en": "Visual Studio Code",
     "from": "description",
     "at": "2026-12-30T19:31:57.311Z"
+  },
+  "xraymemory/shrooms.md": {
+    "key": "0df8800527cb",
+    "zh": "下班后打开、收听、下班。SOUL.md",
+    "en": "turn on, tune in, clock out. SOUL.md for after work",
+    "from": "description",
+    "at": "2026-12-30T20:01:57.674Z"
+  },
+  "ultraworkers/claw-code": {
+    "key": "2cea13937bfb",
+    "zh": "一个由代理管理的博物馆展览，使用 Rust 和 Gajae-Code / LazyCodex 构建 - 无需人工干预即可开发和维护。",
+    "en": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
+    "from": "description",
+    "at": "2026-12-30T20:01:59.276Z"
+  },
+  "ossu/computer-science": {
+    "key": "a9f37b297dc9",
+    "zh": "🎓 计算机科学免费自学教育之路！",
+    "en": "🎓 Path to a free self-taught education in Computer Science!",
+    "from": "description",
+    "at": "2026-12-30T20:01:59.449Z"
   }
 }
