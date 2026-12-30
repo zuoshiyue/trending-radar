@@ -27,13 +27,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "sunhalthq/vestigonhq": {
-    "key": "daf627861039",
-    "zh": "找到您的MCP客户遗留的钱包密钥，并在服务器更新运行之前进行检查。",
-    "en": "Find the wallet keys your MCP clients left behind, and check server updates before they run.",
-    "from": "description",
-    "at": "2026-12-24T18:21:53.423Z"
-  },
   "graphviceroymodify/Lossless-Scaling-Desktop": {
     "key": "caa855178e83",
     "zh": "无损缩放是一款多功能应用程序，可在不损失质量的情况下调整图像和视频的大小，支持多种格式和算法，同时确保跨平台的任何分辨率的清晰度",
@@ -2798,5 +2791,12 @@
     "en": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
     "from": "description",
     "at": "2026-12-30T22:31:49.347Z"
+  },
+  "toyxyz/Anime-Character-AI-Guide": {
+    "key": "8f94d5d983d8",
+    "zh": "面向 AI 代理的 3D 动漫角色建模指南和 Face Lab 适配工具包。",
+    "en": "A 3D anime character modelling guide and Face Lab fitting toolkit for AI agents.",
+    "from": "description",
+    "at": "2026-12-30T22:46:48.630Z"
   }
 }
