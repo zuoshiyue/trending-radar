@@ -27,20 +27,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "massgravel/Microsoft-Activation-Scripts": {
-    "key": "6e0246d8579f",
-    "zh": "开源 Windows 和 Office 激活器，具有 HWID、Ohook、TSforge 和在线 KMS 激活方法，以及高级故障排除功能。",
-    "en": "Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting.",
-    "from": "description",
-    "at": "2026-12-24T14:51:52.549Z"
-  },
-  "NousResearch/hermes-agent": {
-    "key": "c26b1a7cdd92",
-    "zh": "与您共同成长的代理商",
-    "en": "The agent that grows with you",
-    "from": "description",
-    "at": "2026-12-24T15:06:54.030Z"
-  },
   "ArcticDictatorVeil/Lossless-Scaling-Desktop": {
     "key": "caa855178e83",
     "zh": "无损缩放是一款多功能应用程序，可在不损失质量的情况下调整图像和视频的大小，支持多种格式和算法，同时确保跨平台的任何分辨率的清晰度",
@@ -2798,5 +2784,19 @@
     "en": "All Algorithms implemented in Python",
     "from": "description",
     "at": "2026-12-30T20:17:15.597Z"
+  },
+  "ollama/ollama": {
+    "key": "d365883ffe6c",
+    "zh": "启动并运行 Inkling、Kimi、GLM、MiniMax、DeepSeek、gpt-oss、Qwen、Gemma 和其他模型。",
+    "en": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+    "from": "description",
+    "at": "2026-12-30T20:32:20.689Z"
+  },
+  "jwasham/coding-interview-university": {
+    "key": "b59a50d197ae",
+    "zh": "成为软件工程师的完整计算机科学研究计划。",
+    "en": "A complete computer science study plan to become a software engineer.",
+    "from": "description",
+    "at": "2026-12-30T20:32:20.840Z"
   }
 }
