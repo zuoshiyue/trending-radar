@@ -20,27 +20,6 @@
     "from": "description",
     "at": "2026-12-25T01:07:11.559Z"
   },
-  "microsoft/vscode": {
-    "key": "8e998620fa5f",
-    "zh": "视觉工作室代码",
-    "en": "Visual Studio Code",
-    "from": "description",
-    "at": "2026-12-24T14:06:43.822Z"
-  },
-  "Networkraclippers/AI-Image-Video-Generator": {
-    "key": "4c4283d4b5a3",
-    "zh": "由人工智能驱动的图像生成器，用于创建面向成人的数字艺术作品。 - https://top-nsfw-ai.pages.dev/ 自定义提示，探索艺术风格，并将创意变为现实。",
-    "en": "AI-powered image generator for creating adult-oriented digital artwork. - https://top-nsfw-ai.pages.dev/ Customize prompts, explore artistic styles, and bring creative ideas to life.",
-    "from": "description",
-    "at": "2026-12-24T14:21:42.755Z"
-  },
-  "walidboulanouar/freefall": {
-    "key": "7cafa5cb1b8d",
-    "zh": "OpenAI Skydive.Talk 的排名第一的开源替代品，它点击。适用于 macOS 的语音 + 屏幕代理，可与任何型号配合使用。",
-    "en": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-    "from": "description",
-    "at": "2026-12-24T14:21:44.073Z"
-  },
   "ultraworkers/claw-code": {
     "key": "2cea13937bfb",
     "zh": "一个由代理管理的博物馆展览，使用 Rust 和 Gajae-Code / LazyCodex 构建 - 无需人工干预即可开发和维护。",
@@ -2597,11 +2576,11 @@
     "at": "2026-12-30T10:49:59.325Z"
   },
   "physicsdolphin/nv-uefi-unlocker": {
-    "key": "e246d6c11de9",
-    "zh": "适用于 Windows Linux Hackintosh 和所有 EFI 可启动系统 (Rust) 的 UEFI 预驱动程序 NVIDIA GPU 解锁器（SS+rebar+TPC 等）：SEC2 洗涤器 -> FWSEC/WPR2 -> 签名引导程序 -> 通用任意 PLM 攻击 falcgen-payload。在大多数 RTX 20 30 40 和 GTX 16 系列上经过验证。",
-    "en": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+    "key": "3b74f8839cc7",
+    "zh": "适用于 Windows、Linux、Hackintosh 和所有 EFI 可引导系统的 UEFI 预驱动 NVIDIA GPU 解锁器（SS+rebar+GPC/TPC 等）（Rust）：SEC2 清洗器 -> FWSEC/WPR2 -> 签名引导器 -> 通用任意 PLM 攻击 falcgen 负载。已在大多数 RTX 20、30、40 和 GTX 16 系列上验证。",
+    "en": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
     "from": "description",
-    "at": "2026-12-30T10:50:00.812Z"
+    "at": "2026-12-30T19:16:37.828Z"
   },
   "togg53192-cmd/jailbreaks": {
     "key": "2b4be155aa44",
@@ -2798,5 +2777,26 @@
     "en": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
     "from": "description",
     "at": "2026-12-30T19:01:53.670Z"
+  },
+  "avelino/awesome-go": {
+    "key": "042d1c31213a",
+    "zh": "精选的优秀Go框架、库和软件列表",
+    "en": "A curated list of awesome Go frameworks, libraries and software",
+    "from": "description",
+    "at": "2026-12-30T19:16:56.816Z"
+  },
+  "tensorflow/tensorflow": {
+    "key": "ca705a486b95",
+    "zh": "面向所有人的开源机器学习框架",
+    "en": "An Open Source Machine Learning Framework for Everyone",
+    "from": "description",
+    "at": "2026-12-30T19:16:59.258Z"
+  },
+  "microsoft/markitdown": {
+    "key": "d8e5622eb124",
+    "zh": "用于将文件和办公文档转换为 Markdown 的 Python 工具。",
+    "en": "Python tool for converting files and office documents to Markdown.",
+    "from": "description",
+    "at": "2026-12-30T19:17:01.575Z"
   }
 }
