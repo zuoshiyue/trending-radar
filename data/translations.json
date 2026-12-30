@@ -20,20 +20,6 @@
     "from": "description",
     "at": "2026-12-25T01:07:11.559Z"
   },
-  "ultraworkers/claw-code": {
-    "key": "2cea13937bfb",
-    "zh": "一个由代理管理的博物馆展览，使用 Rust 和 Gajae-Code / LazyCodex 构建 - 无需人工干预即可开发和维护。",
-    "en": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
-    "from": "description",
-    "at": "2026-12-24T14:21:44.493Z"
-  },
-  "ossu/computer-science": {
-    "key": "a9f37b297dc9",
-    "zh": "🎓 计算机科学免费自学教育之路！",
-    "en": "🎓 Path to a free self-taught education in Computer Science!",
-    "from": "description",
-    "at": "2026-12-24T14:21:44.647Z"
-  },
   "Thysrael/Horizon": {
     "key": "070281867dd1",
     "zh": "📡 您的个人人工智能新闻雷达。少些噪音，多些信号。",
@@ -2798,5 +2784,19 @@
     "en": "Python tool for converting files and office documents to Markdown.",
     "from": "description",
     "at": "2026-12-30T19:17:01.575Z"
+  },
+  "walidboulanouar/freefall": {
+    "key": "7cafa5cb1b8d",
+    "zh": "OpenAI Skydive 的首选开源替代品。Talk,it clicks。适用于 macOS 的语音 + 屏幕代理，可与任何模型配合使用。",
+    "en": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+    "from": "description",
+    "at": "2026-12-30T19:31:54.526Z"
+  },
+  "microsoft/vscode": {
+    "key": "8e998620fa5f",
+    "zh": "Visual Studio Code",
+    "en": "Visual Studio Code",
+    "from": "description",
+    "at": "2026-12-30T19:31:57.311Z"
   }
 }
