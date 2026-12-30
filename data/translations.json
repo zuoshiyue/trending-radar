@@ -20,27 +20,6 @@
     "from": "description",
     "at": "2026-12-25T01:07:11.559Z"
   },
-  "microsoft/markitdown": {
-    "key": "d8e5622eb124",
-    "zh": "用于将文件和 Office 文档转换为 Markdown 的 Python 工具。",
-    "en": "Python tool for converting files and office documents to Markdown.",
-    "from": "description",
-    "at": "2026-12-24T13:51:39.247Z"
-  },
-  "avelino/awesome-go": {
-    "key": "042d1c31213a",
-    "zh": "很棒的 Go 框架、库和软件的精选列表",
-    "en": "A curated list of awesome Go frameworks, libraries and software",
-    "from": "description",
-    "at": "2026-12-24T14:06:43.499Z"
-  },
-  "tensorflow/tensorflow": {
-    "key": "ca705a486b95",
-    "zh": "适合所有人的开源机器学习框架",
-    "en": "An Open Source Machine Learning Framework for Everyone",
-    "from": "description",
-    "at": "2026-12-24T14:06:43.659Z"
-  },
   "microsoft/vscode": {
     "key": "8e998620fa5f",
     "zh": "视觉工作室代码",
@@ -2798,5 +2777,26 @@
     "en": "The open source coding agent.",
     "from": "description",
     "at": "2026-12-30T18:46:51.101Z"
+  },
+  "Spynovastaple/Lossless-Scaling-Desktop": {
+    "key": "caa855178e83",
+    "zh": "Lossless Scaling是一款多功能应用程序，可无损地调整图像和视频大小，支持多种格式和算法，同时确保在各种平台上以任何分辨率呈现清晰画质。",
+    "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+    "from": "description",
+    "at": "2026-12-30T19:01:47.187Z"
+  },
+  "yt-dlp/yt-dlp": {
+    "key": "ae019a50a00e",
+    "zh": "功能丰富的命令行音频/视频下载器",
+    "en": "A feature-rich command-line audio/video downloader",
+    "from": "description",
+    "at": "2026-12-30T19:01:50.797Z"
+  },
+  "n8n-io/n8n": {
+    "key": "7c8a512f88d1",
+    "zh": "具备原生人工智能功能的公平代码工作流自动化平台。将可视化构建与自定义代码相结合，可自托管或部署在云端，提供400多项集成。",
+    "en": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+    "from": "description",
+    "at": "2026-12-30T19:01:53.670Z"
   }
 }
