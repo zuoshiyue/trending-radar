@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "wangyenjen/MimicNow": {
-    "key": "2c833cd94063",
-    "zh": "MimicNow：通过世界模型课程在几分钟内实现全覆盖的大规模运动跟踪",
-    "en": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
-    "from": "description",
-    "at": "2026-12-24T04:14:33.186Z"
-  },
   "mxhm11cr/WSM": {
     "key": "5ddb5e88db0f",
     "zh": "在 Windows 上以独立窗口运行 Mac 应用，或在 Mac 模式下使用完整桌面。macOS Tahoe 通常较为稳定；macOS 27 仍处于实验阶段。请仅从官方仓库下载：https://github.com/mxhm11cr/WSM/releases",
@@ -2798,5 +2791,12 @@
     "en": "Android 15 for PlayStation Portal",
     "from": "description",
     "at": "2026-12-30T02:49:38.552Z"
+  },
+  "MURAD135/TinyPaws": {
+    "key": "0e7f7d4e02fa",
+    "zh": "适用于 Windows 10 和 11 的轻量级桌面宠物。原生 C++20 和 Win32、五个同伴、窗边跳跃和互动玩具。",
+    "en": "Lightweight desktop pets for Windows 10 and 11. Native C++20 and Win32, five companions, window-edge jumps and interactive toys.",
+    "from": "description",
+    "at": "2026-12-30T03:34:40.122Z"
   }
 }
