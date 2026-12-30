@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "cvhris144/uncensored-ai-photo-video-generators": {
-    "key": "b6cd04f7152f",
-    "zh": "完全未经审查的 AI 图像和视频生成器，适合成人（18 岁以上），具有自然的语音和文本。在这里选择最好的生成器：https://aicompaniondesk.com",
-    "en": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com",
-    "from": "description",
-    "at": "2026-12-24T08:59:22.773Z"
-  },
   "RealCodeGutter/Lossless-Scaling-Desktop": {
     "key": "caa855178e83",
     "zh": "无损缩放是一款多功能应用程序，可在不损失质量的情况下调整图像和视频的大小，支持多种格式和算法，同时确保跨平台的任何分辨率的清晰度",
@@ -2798,5 +2791,12 @@
     "en": "GTA6-UltraFix — The definitive bugfix and FPS boost mod for GTA 6, Any GPU Can Play It Now",
     "from": "description",
     "at": "2026-12-30T05:50:07.326Z"
+  },
+  "perfree/deskglaze": {
+    "key": "7c996857d1a9",
+    "zh": "适用于 Windows 10/11 的可自定义 Dock 和顶部栏，使用 Rust 和 Win32 构建。",
+    "en": "A customizable Dock and top bar for Windows 10/11, built with Rust and Win32.",
+    "from": "native",
+    "at": "2026-12-30T07:04:48.990Z"
   }
 }
