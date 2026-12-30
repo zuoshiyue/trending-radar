@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "LewisOrton/tailremote": {
-    "key": "0a937d192f23",
-    "zh": "最快的远程桌面。0.5 MB本机主机（macOS·Windows·Linux），超低延迟，黄油般流畅，通过Tailscale和LAN。",
-    "en": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
-    "from": "description",
-    "at": "2026-12-24T09:44:34.028Z"
-  },
   "Reukix/Reloc": {
     "key": "5cc55151a6e6",
     "zh": "iOS 配件级位置模拟器（iAP2/MFi-v3/NMEA）",
@@ -2798,5 +2791,12 @@
     "en": "An experimental fully GPU-based C compiler",
     "from": "description",
     "at": "2026-12-30T07:34:52.216Z"
+  },
+  "alecharmon/smear": {
+    "key": "88116eed0c5b",
+    "zh": "Blood 中的音频和视频工具，具有适用于 macOS 和 Linux 的 FFmpeg 兼容命令行。",
+    "en": "Audio and video tools in Blood with an FFmpeg-compatible command line for macOS and Linux.",
+    "from": "description",
+    "at": "2026-12-30T08:19:58.949Z"
   }
 }
