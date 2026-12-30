@@ -13,41 +13,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "thom-heinrich/piratecontextprotocol": {
-    "key": "dd1699494d0e",
-    "zh": "您只需一个链接即可将大语言模型 (LLM) 连接到您控制的任何内容。这就是 PCP（海盗上下文协议）背后的前提。无需插件、SDK 或供应商批准。PCP 会覆盖 GET（我们知道这很糟糕），因为打开链接是几乎所有 AI 代理都能做的一件事。",
-    "en": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do.",
-    "from": "description",
-    "at": "2026-12-24T01:59:12.490Z"
-  },
-  "Sujalx77/Rustyrar": {
-    "key": "15961edeeaa0",
-    "zh": "使用 Rust 和 Tauri v2 构建的快速、内存安全、多线程桌面归档管理器",
-    "en": "Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2",
-    "from": "description",
-    "at": "2026-12-24T02:29:07.899Z"
-  },
-  "rokartur/rscode": {
-    "key": "d03204993261",
-    "zh": "使用 Rust 重建的 Visual Studio Code",
-    "en": "Visual Studio Code, rebuilt in Rust",
-    "from": "description",
-    "at": "2026-12-24T02:44:10.045Z"
-  },
-  "aminulzisan/kinetic-reel-editor": {
-    "key": "9a5fee5d28fc",
-    "zh": "适用于 Claude、Codex、Gemini CLI 和 Cursor 的 AI 视频编辑器技能。将“说话的头像”视频转变为带有动态字幕、动态图形、说话者背后的文字、音效和音乐的成品短片。",
-    "en": "AI video editor skill for Claude, Codex, Gemini CLI and Cursor. Turns a talking-head video into a finished reel with kinetic captions, motion graphics, text behind the speaker, sound effects and music.",
-    "from": "description",
-    "at": "2026-12-24T02:59:20.544Z"
-  },
-  "nvdriver/nvdriver": {
-    "key": "515f0a51d525",
-    "zh": "适用于 NVIDIA GPU（Maxwell 至 Blackwell）的无尘室 Rust Linux 内核驱动程序，具有原厂 580/620 CUDA、NVML、Vulkan 和 DRM/KMS 兼容性",
-    "en": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
-    "from": "description",
-    "at": "2026-12-24T02:59:23.841Z"
-  },
   "alesha-pro/llm.asm": {
     "key": "2cb59ebbbbb7",
     "zh": "超越 Linux、CUDA 和操作系统：裸机 UEFI Ring-0 自进化 AI 操作系统，在单块 RTX 3090 上运行 Qwen4-35B-A3B，采用纯 x86-64 NASM 和 SM86 SASS（150 个 token/秒，64K 上下文，22 GB VRAM，Tiny C + 热重载）。",
@@ -2798,5 +2763,40 @@
     "en": "Binance Trading Bot Free – Automate Spot and Futures Trades on Windows — Binance Trading Bot Free for Windows: automate spot and futures crypto trading with configurable strategies, backtesting and risk controls. Page updated 29 December 2026.",
     "from": "description",
     "at": "2026-12-30T00:11:47.142Z"
+  },
+  "wrong-nebula/sculta": {
+    "key": "1cbc10b6b8b3",
+    "zh": "一款 1.2 MB 的纯 Rust 3D 建模引擎，适用于 AI 代理，是无界面 Blender 的独立替代方案：B-rep 建模、CLI 和 MCP 服务器",
+    "en": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+    "from": "description",
+    "at": "2026-12-30T00:26:03.590Z"
+  },
+  "tiann/iDroid": {
+    "key": "37b0bc5cda03",
+    "zh": "在普通应用中，在Android上原生运行未修改的iOS。同样适用于iPadOS、macOS、watchOS和tvOS。无需Root，无需模拟。",
+    "en": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
+    "from": "description",
+    "at": "2026-12-30T00:26:06.355Z"
+  },
+  "51bodila/all-uncensored-ai": {
+    "key": "47f785b85921",
+    "zh": "您自己的无审查人工智能，在您的电脑或手机上运行。一条命令即可检查您的设备，选择排名最高的模型，并在Ollama中安装和调优。免费、离线、私密。",
+    "en": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+    "from": "description",
+    "at": "2026-12-30T00:26:09.037Z"
+  },
+  "ACE-Music/ACE-Music-V1-Flash": {
+    "key": "e2fb9f94d235",
+    "zh": "ACE Music V1 Flash：在您自己的电脑上将文本转换为完整歌曲，流式传输速度比播放速度更快。一个循环的2B语言模型、一个DiT和一个适用于MLX、PyTorch/vLLM和C++的音频解码器。",
+    "en": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+    "from": "description",
+    "at": "2026-12-30T00:26:11.537Z"
+  },
+  "RitOnchain/awesome-claude-trading": {
+    "key": "e5036326cf24",
+    "zh": "精选的优秀Claude交易资源列表。",
+    "en": "Curated list of awesome Claude trading resources.",
+    "from": "description",
+    "at": "2026-12-30T00:26:13.713Z"
   }
 }
