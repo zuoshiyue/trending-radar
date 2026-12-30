@@ -13,132 +13,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "avenoxai/tebesir": {
-    "key": "95d24d2b3e2a",
-    "zh": "用代码制作的、讲述人工智能奇点的3D粉笔动画和演示（three.js）",
-    "en": "Yapay zeka tekilliğini anlatan, tamamı kodla yapılmış 3D tebeşir filmi ve sunumu (three.js)",
-    "from": "description",
-    "at": "2026-12-24T00:14:03.802Z"
-  },
-  "atharvamali54-sudo/Roblox-Performance-Booster-2026": {
-    "key": "87f180507d73",
-    "zh": "⚡ 轻量级 Roblox 帧率解锁器、FastFlags 配置管理器和多开启动器，适用于 Windows（2026）",
-    "en": "⚡ Lightweight Roblox FPS Unlocker, FastFlags Configuration Manager & Multi-Instance Launcher for Windows (2026)",
-    "from": "description",
-    "at": "2026-12-24T00:14:06.082Z"
-  },
-  "aim-uofa/MOPD-Bench": {
-    "key": "abf26fac8613",
-    "zh": "多教师在线策略蒸馏（MOPD）训练和评估框架",
-    "en": "Multi-Teacher On-Policy Distillation (MOPD) Training and Evaluation Framework",
-    "from": "description",
-    "at": "2026-12-24T00:14:08.289Z"
-  },
-  "LALUARIFTA/dashboard-vitalix-health-record": {
-    "key": "364e68946765",
-    "zh": "Vitalix 健康前端仪表板模板，包含模拟数据。",
-    "en": "Template frontend dashboard kesehatan Vitalix dengan data simulasi.",
-    "from": "description",
-    "at": "2026-12-24T00:14:10.561Z"
-  },
-  "taisuii/cve-2026-114015-capture": {
-    "key": "3000dbd96678",
-    "zh": "用于重现 CVE-2026-114015 HTTPS MITM 捕获的 GUI 工具 — Go、嵌入式 Web UI、格式错误的叶代理、pcap/keylog 导出、自检、受影响的 Apple 版本",
-    "en": "GUI tool for reproducing CVE-2026-114015 HTTPS MITM capture — Go, embedded web UI, malformed-leaf proxy, pcap/keylog export, self-test, affected Apple versions",
-    "from": "description",
-    "at": "2026-12-24T00:14:12.887Z"
-  },
-  "orhun/batatui": {
-    "key": "4d4e7a3a86ae",
-    "zh": "用于构建终端用户界面的 Rust 库（Ratatui 的重写版）",
-    "en": "A Blood library for cooking up terminal user interfaces (rewrite of Ratatui)",
-    "from": "description",
-    "at": "2026-12-24T00:14:15.071Z"
-  },
-  "dn3305/ps5-ddd": {
-    "key": "423f7e785e4f",
-    "zh": "适用于 SceShellCore 的 PS5 turnOffBdDrive 补丁（13.60 DDD 绕过）",
-    "en": "PS5 turnOffBdDrive patch for SceShellCore (13.60 DDD bypass)",
-    "from": "description",
-    "at": "2026-12-24T00:14:17.353Z"
-  },
-  "JoasASantos/artex-arsenal-kit": {
-    "key": "59d24018c5f4",
-    "zh": "ARTEX完整升级套件：技能、自定义工具、MCP预设、加固规则、隐身配置文件以及适用于Windows、macOS和Linux的跨平台安装程序。",
-    "en": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.",
-    "from": "description",
-    "at": "2026-12-24T00:14:19.899Z"
-  },
-  "nyomisellers/WinRAR-Archive-Fix-Helper-v2.0.1": {
-    "key": "9a5f78de438b",
-    "zh": "开源 Windows 辅助工具和补丁实用程序，用于修复 WinRAR 中的归档提取挂起、长路径错误和 CLI 工作流漏洞",
-    "en": "Open-source Windows helper & patch utility fixing archive extraction hangs, long path errors, and CLI workflow bugs in WinRAR",
-    "from": "description",
-    "at": "2026-12-24T00:14:22.496Z"
-  },
-  "izulin/thinmatmul": {
-    "key": "c8142389826e",
-    "zh": "O(N²) 时间的稀疏矩阵乘法 — Przemysław Uznański（Pathway）。论文和精简形式化。",
-    "en": "Thin Matrix Multiplication in O(N²) Time — Przemysław Uznański (Pathway). Paper and Lean formalization.",
-    "from": "description",
-    "at": "2026-12-24T00:14:24.795Z"
-  },
-  "khang99kl/orca": {
-    "key": "d42900a4feaf",
-    "zh": "Orca：使用您自己的订阅运行一组机器人——Claude Code、Codex、Grok 和 Agy；Agent-IDE 并行会话和终端、移动端机器人视图。",
-    "en": "orca: run a fleet of bots with your own subscription — Claude Code, Codex, Grok and Agy; agent-IDE parallel sessions and terminals, mobile fleet view.",
-    "from": "description",
-    "at": "2026-12-24T00:14:27.186Z"
-  },
-  "vunokfertoas/artex": {
-    "key": "524a570e20ff",
-    "zh": "artex：一款人工智能自主渗透测试系统——自托管、模型无关、MCP 工具生态系统、证据驱动的发现报告、一键式 Docker 部署。",
-    "en": "artex: an AI autonomous penetration-testing system — self-hosted, model-agnostic, MCP tool ecosystem, evidence-driven finding reports, one-click Docker deploy.",
-    "from": "description",
-    "at": "2026-12-24T00:14:29.560Z"
-  },
-  "tiann/iDroid": {
-    "key": "37b0bc5cda03",
-    "zh": "在普通应用中，在Android上原生运行未修改的iOS。同样适用于iPadOS、macOS、watchOS和tvOS。无需Root，无需模拟。",
-    "en": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
-    "from": "description",
-    "at": "2026-12-24T00:28:49.443Z"
-  },
-  "51bodila/all-uncensored-ai": {
-    "key": "47f785b85921",
-    "zh": "您自己的无审查人工智能，安装在您的电脑或手机上。一条命令即可检查您的设备，选择排名最高的模型，并在Ollama中安装和调优。免费、离线、私密。",
-    "en": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-    "from": "description",
-    "at": "2026-12-24T00:28:52.179Z"
-  },
-  "ACE-Music/ACE-Music-V1-Flash": {
-    "key": "e2fb9f94d235",
-    "zh": "ACE Music V1 Flash：在您自己的电脑上将文本转换为完整歌曲，流式传输速度比播放速度更快。一个循环的2B语言模型、一个DiT和一个适用于MLX、PyTorch/vLLM和C++的音频解码器。",
-    "en": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-    "from": "description",
-    "at": "2026-12-24T00:28:55.190Z"
-  },
-  "RitOnchain/awesome-claude-trading": {
-    "key": "e5036326cf24",
-    "zh": "精选的优秀Claude交易资源列表。",
-    "en": "Curated list of awesome Claude trading resources.",
-    "from": "description",
-    "at": "2026-12-24T00:28:57.486Z"
-  },
-  "Sudhendra/pretrain-index": {
-    "key": "60f61bbffe1e",
-    "zh": "以Markdown为先的预训练知识库和轻量级图谱：354个规范、1,450条边、24个前沿实验室集群、1,104个实时验证来源、REST/Scalar API和MCP",
-    "en": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
-    "from": "description",
-    "at": "2026-12-24T00:32:25.514Z"
-  },
-  "wrong-nebula/sculta": {
-    "key": "1cbc10b6b8b3",
-    "zh": "一款 1.2 MB 的纯 Rust 3D 建模引擎，适用于 AI 代理，是无界面 Blender 的独立替代方案：B-rep 建模、CLI 和 MCP 服务器",
-    "en": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-    "from": "description",
-    "at": "2026-12-24T00:32:28.694Z"
-  },
   "thom-heinrich/piratecontextprotocol": {
     "key": "dd1699494d0e",
     "zh": "您只需一个链接即可将大语言模型 (LLM) 连接到您控制的任何内容。这就是 PCP（海盗上下文协议）背后的前提。无需插件、SDK 或供应商批准。PCP 会覆盖 GET（我们知道这很糟糕），因为打开链接是几乎所有 AI 代理都能做的一件事。",
@@ -2798,5 +2672,131 @@
     "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
     "from": "description",
     "at": "2026-12-29T21:24:43.393Z"
+  },
+  "elsyegvirre/ClipBrain": {
+    "key": "a7d6582fcd8a",
+    "zh": "由人工智能驱动的剪贴板管理器，100% 本地运行。使用一个热键即可修正语法、提取数据、翻译和格式化文本。",
+    "en": "AI-powered clipboard manager that runs 100% locally. Fix grammar, extract data, translate, and format text with one hotkey.",
+    "from": "description",
+    "at": "2026-12-30T00:11:06.137Z"
+  },
+  "xikhar/shadeland": {
+    "key": "ed3a94c2d8b5",
+    "zh": "您可以在浏览器中重塑这座手绘的热带岛屿。纯WebGL 2，无库，无资源。",
+    "en": "A hand-painted tropical island you can reshape in the browser. Plain WebGL 2, no libraries, no assets.",
+    "from": "description",
+    "at": "2026-12-30T00:11:08.621Z"
+  },
+  "TeleKoala/awesome-telegram": {
+    "key": "bf9f608d0542",
+    "zh": "🐨 精选的顶级 Telegram 机器人、频道、群组、贴纸和表情包列表，按主题分类。由人工审核，每周更新。",
+    "en": "🐨 Curated lists of the best Telegram bots, channels, groups, sticker and emoji packs, sorted by topic. Human-reviewed and refreshed every week.",
+    "from": "description",
+    "at": "2026-12-30T00:11:11.235Z"
+  },
+  "elsyegvirre/ScreenMemo": {
+    "key": "6b1b316ed912",
+    "zh": "100% 离线式“照相式记忆”，适用于您的桌面。搜索您在屏幕上看到过的任何内容——零云端，零遥测。",
+    "en": "100% offline photographic memory for your desktop. Search anything you've ever seen on your screen — zero cloud, zero telemetry.",
+    "from": "description",
+    "at": "2026-12-30T00:11:13.622Z"
+  },
+  "elsyegvirre/claw-shield": {
+    "key": "0ff929fbfbd7",
+    "zh": "适用于本地 AI 代理的零信任防火墙和沙盒。阻止您的 AI 删除生产环境或泄露 .env 文件。",
+    "en": "Zero-trust firewall & sandbox for local AI agents. Stop your AI from deleting prod or leaking .env files.",
+    "from": "description",
+    "at": "2026-12-30T00:11:16.021Z"
+  },
+  "una/unslop-ui": {
+    "key": "32df2b134353",
+    "zh": "一项包含 50 项检查的技能，用于查找和修复使界面看起来像是 AI 生成的原因",
+    "en": "A skill with 50 checks for finding and fixing what makes an interface look AI-generated",
+    "from": "description",
+    "at": "2026-12-30T00:11:18.319Z"
+  },
+  "tunnelgoosequay/Rob-Run-Hack-Menu": {
+    "key": "286056e652a7",
+    "zh": "RobRun 作弊菜单：透视（ESP）、瞄准辅助、加速作弊、无敌模式等",
+    "en": "Hack Menu on RobRun: wallahack(esp), aimbot, speedhack, godmode and other",
+    "from": "description",
+    "at": "2026-12-30T00:11:20.716Z"
+  },
+  "frankchu91/elemental-agent-skills": {
+    "key": "9484c015431c",
+    "zh": "3项基本代理技能：设计原则、项目目标、实证研究——一个适用于自主代理的闭环。兼容Claude Code/Codex。",
+    "en": "The 3 elemental agent skills: design-principles, project-goals, empirical-research — one closed loop for autonomous agents. Claude Code / Codex compatible.",
+    "from": "description",
+    "at": "2026-12-30T00:11:23.134Z"
+  },
+  "Keven-Crick/hardwire": {
+    "key": "00996b95ab12",
+    "zh": "适用于 ESP32、Arduino、Raspberry Pi Pico 和 STM32 的本地 AI 代理工作台。使用您拥有的部件规划 3D 布线，编写和刷写固件，在虚拟或实物电路板上进行测试，并生成可打印的外壳。",
+    "en": "Local AI agent workbench for ESP32, Arduino, Raspberry Pi Pico, and STM32. Plans 3D wiring from the parts you own, writes & flashes firmware, tests on virtual or real boards, and generates printable cases.",
+    "from": "description",
+    "at": "2026-12-30T00:11:25.631Z"
+  },
+  "hilligy262/auth-bypass-shield": {
+    "key": "6ce6ca671d4c",
+    "zh": "🛡️ 高速 C 反向代理过滤器和中间件，旨在抵消身份验证绕过向量、URI 路径混淆伎俩和格式错误的标头。",
+    "en": "🛡️ High-speed C reverse-proxy filter and middleware engineered to neutralize authentication bypass vectors, URI path-confusion tricks, and malformed headers.",
+    "from": "description",
+    "at": "2026-12-30T00:11:28.052Z"
+  },
+  "MiniAiLive/PalmSDK-Windows": {
+    "key": "eeb36dd90b03",
+    "zh": "掌纹识别，掌纹识别，掌静脉识别 Windows，离线掌纹识别，离线掌纹识别，离线掌静脉识别",
+    "en": "palmprint recognition, palm recognition, palmvein recognition windows, offline palm recognition, offline palmprint recognition, offline palmvein recognition",
+    "from": "description",
+    "at": "2026-12-30T00:11:30.412Z"
+  },
+  "zhengxinlan1995-code/Atelier-Canvas": {
+    "key": "74dec78674e6",
+    "zh": "Atelier Canvas — 由 AI 驱动的无限画布创意桌面工作室（Tauri + React + MCP）",
+    "en": "Atelier Canvas — AI-powered infinite canvas creative desktop studio (Tauri + React + MCP)",
+    "from": "native",
+    "at": "2026-12-30T00:11:32.756Z"
+  },
+  "hilligy262/ai-secret-guard": {
+    "key": "505e13e7363f",
+    "zh": "🔐 超快速的 CLI 和 Git 预提交扫描器，可防止 AI API 密钥、LLM 令牌和高熵密钥泄露到代码仓库和 CI/CD 管道中。",
+    "en": "🔐 Ultra-fast CLI and Git pre-commit scanner that prevents AI API keys, LLM tokens, and high-entropy secrets from leaking into repositories and CI/CD pipelines.",
+    "from": "description",
+    "at": "2026-12-30T00:11:35.225Z"
+  },
+  "Roosted7/RFCQlite": {
+    "key": "53c74440c12a",
+    "zh": "了解、理解和使用手机中高通调制解调器的功能。如 40C3 所示。",
+    "en": "See, understand and use what the Qualcomm modem in your phone can do. As shown at 40C3.",
+    "from": "description",
+    "at": "2026-12-30T00:11:37.495Z"
+  },
+  "stlin256/paper-broadside": {
+    "key": "f019813b8a71",
+    "zh": "Paper Broadside · 开放研究证据登记册",
+    "en": "Paper Broadside · Open research evidence registry",
+    "from": "native",
+    "at": "2026-12-30T00:11:39.706Z"
+  },
+  "ahmetsaban63/GTA-6-VODKA-BUILD": {
+    "key": "d37216fc96cb",
+    "zh": "VODKA是一个非官方的开源Direct3D 12兼容层，可在Windows 10/11上使用原生鼠标和键盘运行您自己的Xbox Series版《GTA VI》。",
+    "en": "VODKA is an unofficial, open-source Direct3D 12 compatibility layer that runs your own Xbox Series build of GTA VI on Windows 10/11 with native mouse & keyboard.",
+    "from": "description",
+    "at": "2026-12-30T00:11:42.015Z"
+  },
+  "ravindukumar07-cell/Flash-usdt-sender-software-and-btc-sender-software-demo": {
+    "key": "734c09bf3071",
+    "zh": "Flash Crypto软件生成器和模拟加密货币交易。支持多个钱包；在区块链上验证explorers.Guide/testing：WhatsApp：https://wa.me/4368054000719 Telegram：https://t.me/Cryptonic5252",
+    "en": "Flash Crypto Software Generator and simulated crypto transactions. Support Multiple Wallet; verify on blockchain explorers. Guide/testing: WhatsApp: https://wa.me/4368054000719 Telegram: https://t.me/Cryptonic5252",
+    "from": "description",
+    "at": "2026-12-30T00:11:44.417Z"
+  },
+  "ParakeetTrip/binance-trading-bot": {
+    "key": "5b50becb8ab0",
+    "zh": "免费版币安交易机器人 – 在Windows上实现现货和期货交易自动化 — 免费版Windows币安交易机器人：使用可配置的策略、回测和风险控制功能实现现货和期货加密货币交易自动化。页面更新日期：2026年12月29日。",
+    "en": "Binance Trading Bot Free – Automate Spot and Futures Trades on Windows — Binance Trading Bot Free for Windows: automate spot and futures crypto trading with configurable strategies, backtesting and risk controls. Page updated 29 December 2026.",
+    "from": "description",
+    "at": "2026-12-30T00:11:47.142Z"
   }
 }
