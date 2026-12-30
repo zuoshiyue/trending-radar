@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "gary23w/f-ck_data_brokers": {
-    "key": "cb3bbc1f5266",
-    "zh": "f*ck_data_brokers.py 是一款免费的开源 Python 脚本，可代您向数据经纪商发送退出和删除请求。",
-    "en": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-    "from": "description",
-    "at": "2026-12-24T03:44:24.407Z"
-  },
   "wangyenjen/MimicNow": {
     "key": "2c833cd94063",
     "zh": "MimicNow：通过世界模型课程在几分钟内实现全覆盖的大规模运动跟踪",
@@ -2798,5 +2791,12 @@
     "en": "AI-powered MEV arbitrage bot for DEXs (Uniswap, SushiSwap, 1inch). Solidity smart contract, flash-loan arbitrage, mempool scanning.",
     "from": "description",
     "at": "2026-12-30T01:19:21.797Z"
+  },
+  "TheOfficialFloW/Q-HEN": {
+    "key": "b7c4991f7dcd",
+    "zh": "适用于 PlayStation 门户的 Android 15",
+    "en": "Android 15 for PlayStation Portal",
+    "from": "description",
+    "at": "2026-12-30T02:49:38.552Z"
   }
 }
