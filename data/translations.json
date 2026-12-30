@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "RealCodeGutter/Lossless-Scaling-Desktop": {
-    "key": "caa855178e83",
-    "zh": "无损缩放是一款多功能应用程序，可在不损失质量的情况下调整图像和视频的大小，支持多种格式和算法，同时确保跨平台的任何分辨率的清晰度",
-    "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
-    "from": "description",
-    "at": "2026-12-24T09:29:29.501Z"
-  },
   "LewisOrton/tailremote": {
     "key": "0a937d192f23",
     "zh": "最快的远程桌面。0.5 MB本机主机（macOS·Windows·Linux），超低延迟，黄油般流畅，通过Tailscale和LAN。",
@@ -2798,5 +2791,12 @@
     "en": "A customizable Dock and top bar for Windows 10/11, built with Rust and Win32.",
     "from": "native",
     "at": "2026-12-30T07:04:48.990Z"
+  },
+  "kklemon/gpucc": {
+    "key": "e6ab8942fb97",
+    "zh": "完全基于 GPU 的实验性 C 编译器",
+    "en": "An experimental fully GPU-based C compiler",
+    "from": "description",
+    "at": "2026-12-30T07:34:52.216Z"
   }
 }
