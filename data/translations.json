@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-25T01:07:11.559Z"
   },
-  "google/anneal": {
-    "key": "cebef061feae",
-    "zh": "Lean 4 中 Rust 程序的形式化验证",
-    "en": "Formal verification for Rust programs in Lean 4",
-    "from": "description",
-    "at": "2026-12-24T11:44:12.823Z"
-  },
   "public-apis/public-apis": {
     "key": "3dc1b747a73c",
     "zh": "免费 API 的汇总列表",
@@ -2798,5 +2791,12 @@
     "en": "Fast CLI tool to monitor website uptime, response latency, and SSL certificate expiration.",
     "from": "description",
     "at": "2026-12-30T12:34:54.981Z"
+  },
+  "AffPapa/Kaban": {
+    "key": "36cafd2641c0",
+    "zh": "Kaban для macOS — браузер на Swift и WebKit с отдельными профилями,документами,таблицами,заметками и почтой。包含英文指南。",
+    "en": "Kaban для macOS — браузер на Swift и WebKit с отдельными профилями, документами, таблицами, заметками и почтой. English guide included.",
+    "from": "description",
+    "at": "2026-12-30T15:16:54.880Z"
   }
 }
