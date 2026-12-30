@@ -27,13 +27,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "stablyai/orca": {
-    "key": "0c627aabcd3a",
-    "zh": "Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远程运行时使用。",
-    "en": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-    "from": "description",
-    "at": "2026-12-24T18:06:22.447Z"
-  },
   "sai2fast/zword": {
     "key": "f499d8d9cb73",
     "zh": "为人工智能代理构建的逆向工程引擎。在几秒钟内反编译整个二进制文件；每个答案都有原始字节支持。",
@@ -2798,5 +2791,12 @@
     "en": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
     "from": "description",
     "at": "2026-12-30T21:16:36.285Z"
+  },
+  "ai-forever/Kandinsky3D": {
+    "key": "e9f00f78e2a2",
+    "zh": "使用 PBR 材质的图像转 3D 生成",
+    "en": "Image-to-3D Generation with PBR Materials",
+    "from": "description",
+    "at": "2026-12-30T22:01:44.009Z"
   }
 }
