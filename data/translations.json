@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-25T01:07:11.559Z"
   },
-  "EbookFoundation/free-programming-books": {
-    "key": "57e49207ce48",
-    "zh": "：书籍：免费提供的编程书籍",
-    "en": ":books: Freely available programming books",
-    "from": "description",
-    "at": "2026-12-24T12:36:30.773Z"
-  },
   "openclaw/openclaw": {
     "key": "c4ee1465327a",
     "zh": "真正做事的人工智能。任何操作系统。任何平台。龙虾方式。🦞",
@@ -2798,5 +2791,12 @@
     "en": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
     "from": "description",
     "at": "2026-12-30T16:32:09.309Z"
+  },
+  "freeCodeCamp/freeCodeCamp": {
+    "key": "501300117adb",
+    "zh": "freeCodeCamp.org 的开源代码库和课程。免费学习数学、编程和计算机科学。",
+    "en": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
+    "from": "description",
+    "at": "2026-12-30T16:47:18.824Z"
   }
 }
