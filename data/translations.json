@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-25T01:07:11.559Z"
   },
-  "ABurakk/paywall-expert": {
-    "key": "e5684479f396",
-    "zh": "克劳德代码付费专区和定价决策技巧：发货、保留或回滚，背后有钱。",
-    "en": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
-    "from": "description",
-    "at": "2026-12-24T11:29:18.504Z"
-  },
   "google/anneal": {
     "key": "cebef061feae",
     "zh": "Lean 4 中 Rust 程序的形式化验证",
@@ -2798,5 +2791,12 @@
     "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
     "from": "description",
     "at": "2026-12-30T11:05:28.150Z"
+  },
+  "BillMcneil7/PulseCheck-CLI": {
+    "key": "a7c44031434b",
+    "zh": "快速 CLI 工具，用于监控网站正常运行时间、响应延迟和 SSL 证书过期。",
+    "en": "Fast CLI tool to monitor website uptime, response latency, and SSL certificate expiration.",
+    "from": "description",
+    "at": "2026-12-30T12:34:54.981Z"
   }
 }
