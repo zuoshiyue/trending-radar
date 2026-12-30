@@ -27,27 +27,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "ollama/ollama": {
-    "key": "d365883ffe6c",
-    "zh": "启动并运行 Inkling、Kimi、GLM、MiniMax、DeepSeek、gpt-oss、Qwen、Gemma 和其他模型。",
-    "en": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-    "from": "description",
-    "at": "2026-12-24T14:36:49.558Z"
-  },
-  "mksglu/context-mode": {
-    "key": "f7fb265f8717",
-    "zh": "免费的本地插件，可将工具输出保留在编码代理的上下文窗口之外。沙箱和 SQLite FTS5 搜索，上下文中的字节数减少 99%。可与 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 和另外 4 个代理一起使用。零遥测。",
-    "en": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-    "from": "description",
-    "at": "2026-12-24T14:51:40.001Z"
-  },
-  "jwasham/coding-interview-university": {
-    "key": "b59a50d197ae",
-    "zh": "成为软件工程师的完整计算机科学研究计划。",
-    "en": "A complete computer science study plan to become a software engineer.",
-    "from": "description",
-    "at": "2026-12-24T14:51:51.353Z"
-  },
   "massgravel/Microsoft-Activation-Scripts": {
     "key": "6e0246d8579f",
     "zh": "开源 Windows 和 Office 激活器，具有 HWID、Ohook、TSforge 和在线 KMS 激活方法，以及高级故障排除功能。",
@@ -2798,5 +2777,26 @@
     "en": "🎓 Path to a free self-taught education in Computer Science!",
     "from": "description",
     "at": "2026-12-30T20:01:59.449Z"
+  },
+  "codecrafters-io/build-your-own-x": {
+    "key": "f291e7252742",
+    "zh": "通过从头开始重新创建您最喜欢的技术来掌握编程。",
+    "en": "Master programming by recreating your favorite technologies from scratch.",
+    "from": "description",
+    "at": "2026-12-30T20:17:10.613Z"
+  },
+  "ohmyzsh/ohmyzsh": {
+    "key": "e6bdfae460c5",
+    "zh": "🙃 一个由社区驱动的愉快框架，用于管理您的 zsh 配置。由 2600 多名贡献者打造，提供数百个插件（git、rails、laravel、node、python、docker、kubectl、aws 等）、主题，让您的终端更具个性，并提供自动更新功能，让您的命令行始终如一。",
+    "en": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
+    "from": "description",
+    "at": "2026-12-30T20:17:14.300Z"
+  },
+  "TheAlgorithms/Python": {
+    "key": "fa7e6ca742bc",
+    "zh": "所有算法均用Python实现",
+    "en": "All Algorithms implemented in Python",
+    "from": "description",
+    "at": "2026-12-30T20:17:15.597Z"
   }
 }
