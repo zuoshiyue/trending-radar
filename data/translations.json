@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "baidu/Unlimited-SVG": {
-    "key": "0862943d9f44",
-    "zh": "无限SVG作品：描摹开启——将视觉世界投射到SVG-Anything中",
-    "en": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
-    "from": "description",
-    "at": "2026-12-24T10:44:50.184Z"
-  },
   "google-gemini/demolab": {
     "key": "41e98e55cb19",
     "zh": "用于构建和重现 Gemini 模型演示的技能、提示和脚本",
@@ -2798,5 +2791,12 @@
     "en": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
     "from": "description",
     "at": "2026-12-30T08:34:58.339Z"
+  },
+  "GTA-Vl-VODKA/VODKA-PORT-PC---New-Build-Release": {
+    "key": "a0523a89f8f7",
+    "zh": "适用于 PC 的 GTA 6 启动器。VODKA GTA VI — GPL-3.0 D3D12 层和适用于 GTA VI PC 端口的启动器：DLSS 5、预设、着色器预热、Linux GUI。重新加载 0.9.1。",
+    "en": "GTA 6 Launcher for PC. VODKA GTA VI — GPL-3.0 D3D12 layer & launcher for the GTA VI PC port: DLSS 5, presets, shader prewarm, Linux GUI. Reload 0.9.1.",
+    "from": "description",
+    "at": "2026-12-30T09:05:05.557Z"
   }
 }
