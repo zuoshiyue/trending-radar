@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-25T01:07:11.559Z"
   },
-  "nilbuild/developer-roadmap": {
-    "key": "dfdca60b66db",
-    "zh": "交互式路线图、指南和其他教育内容可帮助开发人员在职业生涯中成长。",
-    "en": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
-    "from": "description",
-    "at": "2026-12-24T12:51:31.378Z"
-  },
   "awesome-selfhosted/awesome-selfhosted": {
     "key": "470cdafe29dc",
     "zh": "可以在您自己的服务器上托管的自由软件网络服务和 Web 应用程序的列表",
@@ -2798,5 +2791,12 @@
     "en": ":books: Freely available programming books",
     "from": "description",
     "at": "2026-12-30T17:02:12.054Z"
+  },
+  "openclaw/openclaw": {
+    "key": "c4ee1465327a",
+    "zh": "真正做事的人工智能。任何操作系统。任何平台。龙虾方式。🦞",
+    "en": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+    "from": "description",
+    "at": "2026-12-30T17:17:07.640Z"
   }
 }
