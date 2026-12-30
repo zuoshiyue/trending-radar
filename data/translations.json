@@ -13,13 +13,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "alesha-pro/llm.asm": {
-    "key": "2cb59ebbbbb7",
-    "zh": "超越 Linux、CUDA 和操作系统：裸机 UEFI Ring-0 自进化 AI 操作系统，在单块 RTX 3090 上运行 Qwen4-35B-A3B，采用纯 x86-64 NASM 和 SM86 SASS（150 个 token/秒，64K 上下文，22 GB VRAM，Tiny C + 热重载）。",
-    "en": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
-    "from": "description",
-    "at": "2026-12-24T03:29:26.278Z"
-  },
   "gary23w/f-ck_data_brokers": {
     "key": "cb3bbc1f5266",
     "zh": "f*ck_data_brokers.py 是一款免费的开源 Python 脚本，可代您向数据经纪商发送退出和删除请求。",
@@ -2798,5 +2791,12 @@
     "en": "Curated list of awesome Claude trading resources.",
     "from": "description",
     "at": "2026-12-30T00:26:13.713Z"
+  },
+  "Jackwebs77/flashloan-arbitrage-bot": {
+    "key": "fd95650bfeb9",
+    "zh": "适用于 DEX（Uniswap、SushiSwap、1inch）的 AI 驱动型 MEV 套利机器人。Solidity 智能合约、闪电贷套利、mempool 扫描。",
+    "en": "AI-powered MEV arbitrage bot for DEXs (Uniswap, SushiSwap, 1inch). Solidity smart contract, flash-loan arbitrage, mempool scanning.",
+    "from": "description",
+    "at": "2026-12-30T01:19:21.797Z"
   }
 }
