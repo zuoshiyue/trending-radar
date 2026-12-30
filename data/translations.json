@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-25T01:07:11.559Z"
   },
-  "awesome-selfhosted/awesome-selfhosted": {
-    "key": "470cdafe29dc",
-    "zh": "可以在您自己的服务器上托管的自由软件网络服务和 Web 应用程序的列表",
-    "en": "A list of Free Software network services and web applications which can be hosted on your own servers",
-    "from": "description",
-    "at": "2026-12-24T12:51:32.774Z"
-  },
   "vinta/awesome-python": {
     "key": "f1e429cec358",
     "zh": "回答“我想用 Python 做 X，我应该使用哪个工具？”的最终列表",
@@ -2798,5 +2791,12 @@
     "en": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
     "from": "description",
     "at": "2026-12-30T17:17:07.640Z"
+  },
+  "nilbuild/developer-roadmap": {
+    "key": "dfdca60b66db",
+    "zh": "互动式路线图、指南和其他教育内容，帮助开发者在职业生涯中成长。",
+    "en": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
+    "from": "description",
+    "at": "2026-12-30T17:32:17.981Z"
   }
 }
