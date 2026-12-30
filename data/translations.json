@@ -13,34 +13,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "google-gemini/demolab": {
-    "key": "41e98e55cb19",
-    "zh": "用于构建和重现 Gemini 模型演示的技能、提示和脚本",
-    "en": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-    "from": "description",
-    "at": "2026-12-24T11:13:44.992Z"
-  },
-  "BerriAI/litellm": {
-    "key": "2cb5055f9bfe",
-    "zh": "最快、最精简的 AI 网关。带有 Python SDK 的 Rust 核心。以 OpenAI（或本机）格式调用 100 多个 LLM API，具有成本跟踪、护栏、负载平衡和日志记录 [Bedrock、Azure、OpenAI、Anthropic、OpenAI、VertexAI、vLLM、Nvidia NIM]",
-    "en": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
-    "from": "description",
-    "at": "2026-12-24T11:13:47.557Z"
-  },
-  "anthropics/sandbox-runtime": {
-    "key": "13707dbbebbe",
-    "zh": "一种轻量级沙箱工具，用于在操作系统级别对任意进程实施文件系统和网络限制，而无需容器。",
-    "en": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
-    "from": "description",
-    "at": "2026-12-24T11:13:48.954Z"
-  },
-  "pydantic/monty": {
-    "key": "b2e88a45dacf",
-    "zh": "一个安全的 Python 沙箱，用 Rust 编写，用于 AI 编写的代码。",
-    "en": "A secure Python sandbox, written in Rust, for code written by AI.",
-    "from": "description",
-    "at": "2026-12-24T11:13:49.439Z"
-  },
   "x119/OpenIHU": {
     "key": "77f8a1950fbc",
     "zh": "掌控您的沃尔沃。",
@@ -2798,5 +2770,33 @@
     "en": "GTA 6 Launcher for PC. VODKA GTA VI — GPL-3.0 D3D12 layer & launcher for the GTA VI PC port: DLSS 5, presets, shader prewarm, Linux GUI. Reload 0.9.1.",
     "from": "description",
     "at": "2026-12-30T09:05:05.557Z"
+  },
+  "OpenBMB/VoxCPM": {
+    "key": "fdc141b49810",
+    "zh": "VoxCPM2：用于多语言语音生成、创意语音设计和逼真克隆的无分词器 TTS",
+    "en": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+    "from": "description",
+    "at": "2026-12-30T10:49:57.940Z"
+  },
+  "coreyhaines31/marketingskills": {
+    "key": "793452c22ef9",
+    "zh": "Claude Code 和 AI 代理的营销技能。CRO、文案、SEO、分析和增长工程。",
+    "en": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+    "from": "description",
+    "at": "2026-12-30T10:49:59.325Z"
+  },
+  "physicsdolphin/nv-uefi-unlocker": {
+    "key": "e246d6c11de9",
+    "zh": "适用于 Windows Linux Hackintosh 和所有 EFI 可启动系统 (Rust) 的 UEFI 预驱动程序 NVIDIA GPU 解锁器（SS+rebar+TPC 等）：SEC2 洗涤器 -> FWSEC/WPR2 -> 签名引导程序 -> 通用任意 PLM 攻击 falcgen-payload。在大多数 RTX 20 30 40 和 GTX 16 系列上经过验证。",
+    "en": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+    "from": "description",
+    "at": "2026-12-30T10:50:00.812Z"
+  },
+  "togg53192-cmd/jailbreaks": {
+    "key": "2b4be155aa44",
+    "zh": "我所有越狱的列表",
+    "en": "LIST OF ALL MY JAILBREAKS",
+    "from": "description",
+    "at": "2026-12-30T10:50:01.595Z"
   }
 }
