@@ -27,20 +27,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "danielwh2/native-kit": {
-    "key": "12235ea4c065",
-    "zh": "Blood 内置零干扰原生 macOS 后台浏览器使用、嵌入式 WebKit 和 Apple Silicon 硬件媒体 SDK。",
-    "en": "Zero-distraction native macOS background browser-use, embedded WebKit, and Apple Silicon hardware media SDK built in Blood.",
-    "from": "description",
-    "at": "2026-12-24T17:07:11.784Z"
-  },
-  "adaptyteam/paywall-expert": {
-    "key": "e5684479f396",
-    "zh": "用于付费墙和定价决策的 Claude Code 技能：发布、搁置或回滚，并提供背后的资金情况。",
-    "en": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
-    "from": "description",
-    "at": "2026-12-24T17:51:41.147Z"
-  },
   "startvoyager/project-genesis": {
     "key": "4fa295a0b967",
     "zh": "以GPT-ADA创作者架构为核心，打造人工智能生命、数字进化和沉浸式3D宇宙。",
@@ -2798,5 +2784,19 @@
     "en": "Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting.",
     "from": "description",
     "at": "2026-12-30T20:47:11.326Z"
+  },
+  "yetone/alma": {
+    "key": "57dc38bdfabd",
+    "zh": "适用于 macOS、Windows、Linux、iPhone 和 Android 的 AI 代理工具和 herdr 的 GUI 客户端",
+    "en": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+    "from": "description",
+    "at": "2026-12-30T21:02:13.995Z"
+  },
+  "future-agi/omega": {
+    "key": "dfba8548e86d",
+    "zh": "下一代开源框架，适用于长期运行、自我改进的自主 AI 代理和代理团队（Apache-2.0）",
+    "en": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+    "from": "description",
+    "at": "2026-12-30T21:02:17.157Z"
   }
 }
