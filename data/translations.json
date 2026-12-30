@@ -27,13 +27,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "startvoyager/project-genesis": {
-    "key": "4fa295a0b967",
-    "zh": "以GPT-ADA创作者架构为核心，打造人工智能生命、数字进化和沉浸式3D宇宙。",
-    "en": "Artificial life, digital evolution, and immersive 3D universes - built around the GPT-ADA creator architecture.",
-    "from": "description",
-    "at": "2026-12-24T17:51:44.429Z"
-  },
   "stablyai/orca": {
     "key": "0c627aabcd3a",
     "zh": "Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远程运行时使用。",
@@ -2798,5 +2791,12 @@
     "en": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
     "from": "description",
     "at": "2026-12-30T21:02:17.157Z"
+  },
+  "adaptyteam/paywall-expert": {
+    "key": "e5684479f396",
+    "zh": "用于付费墙和定价决策的 Claude Code 技能：发布、搁置或回滚，并提供背后的资金情况。",
+    "en": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+    "from": "description",
+    "at": "2026-12-30T21:16:36.285Z"
   }
 }
