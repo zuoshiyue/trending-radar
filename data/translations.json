@@ -20,20 +20,6 @@
     "from": "description",
     "at": "2026-12-25T01:07:11.559Z"
   },
-  "morluto/rea": {
-    "key": "11fe23a36d3f",
-    "zh": "对任何东西进行逆向工程，重新想象一切。从应用程序行为到本机二进制文件的任何东西。Discord：https://discord.gg/reatools",
-    "en": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
-    "from": "description",
-    "at": "2026-12-24T12:14:20.296Z"
-  },
-  "vestigonhq/vestigonhq": {
-    "key": "daf627861039",
-    "zh": "找到您的 MCP 客户端留下的钱包密钥，并在运行之前检查服务器更新。",
-    "en": "Find the wallet keys your MCP clients left behind, and check server updates before they run.",
-    "from": "description",
-    "at": "2026-12-24T12:36:29.191Z"
-  },
   "freeCodeCamp/freeCodeCamp": {
     "key": "501300117adb",
     "zh": "freeCodeCamp.org 的开源代码库和课程。免费学习数学、编程和计算机科学。",
@@ -2798,5 +2784,19 @@
     "en": "A collective list of free APIs",
     "from": "description",
     "at": "2026-12-30T16:02:01.988Z"
+  },
+  "anomalyco/bleed": {
+    "key": "d18927711d33",
+    "zh": "一款浏览器中的设计工具。布局、照片编辑、实时着色器和代码都在一个画布上，适用于人和代理。免费，无需账号。",
+    "en": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+    "from": "description",
+    "at": "2026-12-30T16:17:04.539Z"
+  },
+  "topailab/wan-clip-planner": {
+    "key": "4c2f50adf9c2",
+    "zh": "在https://aicompaniondesk.com/上比较用于生成图像、视频和聊天的最佳NSFW AI生成器（18+）· 使用帧数计算器和镜头清单离线规划Wan2.2片段。",
+    "en": "Compare the best NSFW AI generators for images, video and chat (18+) at https://aicompaniondesk.com/ · Plan Wan2.2 clips offline with the frame calculator and shot checklist.",
+    "from": "description",
+    "at": "2026-12-30T16:17:07.480Z"
   }
 }
