@@ -13,20 +13,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "x119/OpenIHU": {
-    "key": "77f8a1950fbc",
-    "zh": "掌控您的沃尔沃。",
-    "en": "Take control of your Volvo.",
-    "from": "description",
-    "at": "2026-12-24T11:13:49.734Z"
-  },
-  "immich-app/immich": {
-    "key": "0db011c2cfaa",
-    "zh": "高性能自托管照片和视频管理解决方案。",
-    "en": "High performance self-hosted photo and video management solution.",
-    "from": "description",
-    "at": "2026-12-24T11:13:53.472Z"
-  },
   "wondelai/skills": {
     "key": "0fbd6f45bdb5",
     "zh": "使用知名书籍中的方法解决业务、设计和代码问题。67 项代理技能，其中 14 项为引导式项目，适用于 Claude、ChatGPT、Codex、Gemini、Grok、Cursor、Copilot 等 AI 代理。",
@@ -2798,5 +2784,19 @@
     "en": "LIST OF ALL MY JAILBREAKS",
     "from": "description",
     "at": "2026-12-30T10:50:01.595Z"
+  },
+  "google-gemini/demolab": {
+    "key": "41e98e55cb19",
+    "zh": "用于构建和重现 Gemini 模型演示的技能、提示和脚本",
+    "en": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+    "from": "description",
+    "at": "2026-12-30T11:05:16.324Z"
+  },
+  "Shadowolattract/Lossless-Scaling-Desktop": {
+    "key": "caa855178e83",
+    "zh": "无损缩放是一款多功能应用程序，可在不损失质量的情况下调整图像和视频的大小，支持多种格式和算法，同时确保跨平台的任何分辨率的清晰度",
+    "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+    "from": "description",
+    "at": "2026-12-30T11:05:28.150Z"
   }
 }
