@@ -13,20 +13,6 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "nexu-io/opengame": {
-    "key": "6c910d222400",
-    "zh": "超级游戏代理——使用 AI 发布您的首款 10 万美元游戏。Unity 和 Unreal 提供 20 多款编码代理（Claude Code、Codex、DeepSeek），以及 100 多款爆款游戏供您混音。将 3D 游戏和迷你游戏发布到 TapTap、微信、抖音、Telegram 和 itch.io，并将可玩广告发布到 9 个网络（AppLovin、Meta、TikTok 等）。",
-    "en": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
-    "from": "description",
-    "at": "2026-12-24T06:14:01.421Z"
-  },
-  "binkljinokef/hyperframes": {
-    "key": "9414e63de4ac",
-    "zh": "hyperframes 是一款开源 AI 视频编辑器：使用 Claude Code 在帧精确的时间轴上编辑素材、创建和重新制作任何视频。",
-    "en": "hyperframes is an open-source AI video editor: edit footage, create and remake any video with Claude Code on a frame-accurate timeline.",
-    "from": "description",
-    "at": "2026-12-24T07:29:11.748Z"
-  },
   "sangcodex/OpenUniGames": {
     "key": "53109274b799",
     "zh": "Origami Campus — 一款开源的纸质大学游戏",
@@ -2798,5 +2784,19 @@
     "en": "Game-Anything: Play Games. Learn Anything",
     "from": "description",
     "at": "2026-12-30T04:34:50.968Z"
+  },
+  "sinaty-ae/Ultimate-Channel-Agent": {
+    "key": "56823de52b6c",
+    "zh": "YouTube 创作者的本地工作区。在 Windows 上探索频道分析、查找视频创意、编写脚本和渲染带旁白的视频。包括 13 种界面语言和可选的 AI 模型。",
+    "en": "A local workspace for YouTube creators. Explore channel analytics, find video ideas, write scripts and render narrated videos on Windows. Includes 13 interface languages and optional AI models.",
+    "from": "description",
+    "at": "2026-12-30T05:04:53.959Z"
+  },
+  "ghostayame/data-broker-opt-out-skill": {
+    "key": "6aa6310a5f94",
+    "zh": "克劳德桌面技能可以找到暴露您个人信息的数据经纪人和人员搜索网站，然后帮助您选择退出。",
+    "en": "A Claude Desktop skill that finds data brokers and people-search sites exposing your personal information, then helps you opt out.",
+    "from": "description",
+    "at": "2026-12-30T05:04:54.735Z"
   }
 }
