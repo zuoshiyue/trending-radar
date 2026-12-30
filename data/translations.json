@@ -20,13 +20,6 @@
     "from": "description",
     "at": "2026-12-25T01:07:11.559Z"
   },
-  "openclaw/openclaw": {
-    "key": "c4ee1465327a",
-    "zh": "真正做事的人工智能。任何操作系统。任何平台。龙虾方式。🦞",
-    "en": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
-    "from": "description",
-    "at": "2026-12-24T12:51:30.038Z"
-  },
   "nilbuild/developer-roadmap": {
     "key": "dfdca60b66db",
     "zh": "交互式路线图、指南和其他教育内容可帮助开发人员在职业生涯中成长。",
@@ -2798,5 +2791,12 @@
     "en": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
     "from": "description",
     "at": "2026-12-30T16:47:18.824Z"
+  },
+  "EbookFoundation/free-programming-books": {
+    "key": "57e49207ce48",
+    "zh": "：书籍：免费提供的编程书籍",
+    "en": ":books: Freely available programming books",
+    "from": "description",
+    "at": "2026-12-30T17:02:12.054Z"
   }
 }
