@@ -20,34 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "AgentlyLabs/OpenFactory": {
-    "key": "c49bfd8be772",
-    "zh": "用于使用 AI 代理构建软件的开放标准。它定义了什么是软件工厂，根据该标准测试您的项目并为您设置项目，并且最上层的所有内容均可由您更改。",
-    "en": "The open standard for building software with AI agents. It defines what a software factory is, tests your project against it and sets yours up, and everything on top is yours to change.",
-    "from": "description",
-    "at": "2026-12-25T01:37:21.543Z"
-  },
-  "ombrine/ombrine": {
-    "key": "74b3d49b4a82",
-    "zh": "Ombrine 网页浏览器",
-    "en": "The Ombrine web browser",
-    "from": "description",
-    "at": "2026-12-25T01:52:25.374Z"
-  },
-  "Abomination81/magic-scraper": {
-    "key": "257961f9be5b",
-    "zh": "一款适用于终端或 AI 助手的本地 Python 网络爬虫。从网站、API 和文档中提取 JSON 和 CSV，跟踪产品字段并恢复中断的采集。",
-    "en": "A local Python web scraper for your terminal or AI assistant. Extract JSON and CSV from websites, APIs and documents, trace product fields and resume interrupted collections.",
-    "from": "description",
-    "at": "2026-12-25T02:37:05.642Z"
-  },
-  "xingrui7878-crypto/LokoSpace-AI-Desktop": {
-    "key": "5c561a096ca8",
-    "zh": "LokoSpace AI 桌面",
-    "en": "LokoSpace AI Desktop",
-    "from": "native",
-    "at": "2026-12-25T03:22:05.789Z"
-  },
   "fursonek/smooth": {
     "key": "3877184c7c32",
     "zh": "一款用 Rust 编写的适用于 Windows 11 的任务栏、主面板、开始菜单和窗口切换器",
@@ -2798,5 +2770,33 @@
     "en": "See, listen, and speak while thinking and acting.",
     "from": "description",
     "at": "2026-12-31T10:20:26.500Z"
+  },
+  "cursor/plugins": {
+    "key": "87cbe2567bbc",
+    "zh": "Cursor 插件规范和官方插件",
+    "en": "Cursor plugin specification and official plugins",
+    "from": "description",
+    "at": "2026-12-31T10:35:20.539Z"
+  },
+  "wondelai/skills": {
+    "key": "0fbd6f45bdb5",
+    "zh": "使用知名书籍中的方法解决业务、设计和代码问题。67 项代理技能，其中 14 项为引导式项目，适用于 Claude、ChatGPT、Codex、Gemini、Grok、Cursor、Copilot 和其他 AI 代理。",
+    "en": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
+    "from": "description",
+    "at": "2026-12-31T10:35:23.809Z"
+  },
+  "obra/superpowers": {
+    "key": "aa98c139b597",
+    "zh": "一个行之有效的代理技能框架和软件开发方法。",
+    "en": "An agentic skills framework & software development methodology that works.",
+    "from": "description",
+    "at": "2026-12-31T10:35:35.456Z"
+  },
+  "anthropics/skills": {
+    "key": "55b993d22419",
+    "zh": "客服代表技能的公共存储库",
+    "en": "Public repository for Agent Skills",
+    "from": "description",
+    "at": "2026-12-31T10:35:37.760Z"
   }
 }
