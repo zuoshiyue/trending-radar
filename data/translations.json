@@ -20,13 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "fursonek/smooth": {
-    "key": "3877184c7c32",
-    "zh": "一款用 Rust 编写的适用于 Windows 11 的任务栏、主面板、开始菜单和窗口切换器",
-    "en": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-    "from": "description",
-    "at": "2026-12-25T06:49:47.509Z"
-  },
   "brocketdesign/cat-cursor": {
     "key": "23c7c8d73bfb",
     "zh": "您的Mac指针被一只动画猫（或狐狸、兔子）取代。打造您的专属风格。",
@@ -2798,5 +2791,12 @@
     "en": "Public repository for Agent Skills",
     "from": "description",
     "at": "2026-12-31T10:35:37.760Z"
+  },
+  "AgentlyLabs/OpenFactory": {
+    "key": "c57e864edd5a",
+    "zh": "这是适用于 AI 工厂的开放标准，可在您已付费的 AI 计划上运行。在一个终端中连接 Claude Code、Codex、Grok 等：一个 AI 进行构建，另一个 AI 进行审核，而您来做出决策。",
+    "en": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
+    "from": "description",
+    "at": "2026-12-31T10:50:33.683Z"
   }
 }
