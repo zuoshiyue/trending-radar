@@ -20,13 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "openai/plugins": {
-    "key": "0c52a3a12e65",
-    "zh": "OpenAI 插件",
-    "en": "OpenAI Plugins",
-    "from": "description",
-    "at": "2026-12-25T08:50:01.045Z"
-  },
   "Symbolia-Assurance/hybrid-cls-v2": {
     "key": "4936c0faaa2a",
     "zh": "高效的 KV 缓存和快速权重预填充，适用于编码和语言",
@@ -2798,5 +2791,12 @@
     "en": "a random injection tool for sb and apps",
     "from": "description",
     "at": "2026-12-31T12:50:14.382Z"
+  },
+  "mattpocock/skills": {
+    "key": "1e3161ec0161",
+    "zh": "适合真正工程师的技能。直接来自我的.agents目录。",
+    "en": "Skills for Real Engineers. Straight from my .agents directory.",
+    "from": "description",
+    "at": "2026-12-31T13:05:01.850Z"
   }
 }
