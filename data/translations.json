@@ -20,20 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "Bitbenhandcuff/potassium-executor": {
-    "key": "65b2de28013d",
-    "zh": "Potassium Executor — Roblox 脚本执行器下载和 Windows 安装信息。页面更新日期：2026 年 12 月 25 日。",
-    "en": "Potassium Executor — Roblox script executor download and Windows setup information. Page updated 25 December 2026.",
-    "from": "description",
-    "at": "2026-12-25T07:50:05.746Z"
-  },
-  "MengTo/Skills": {
-    "key": "eb1766c470c7",
-    "zh": "面向使用Codex、Claude、Cursor和其他AI编码代理的设计师和开发者的代理技能。在DesignCode，我教授使用AI工具构建应用程序和游戏的课程。",
-    "en": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
-    "from": "description",
-    "at": "2026-12-25T08:04:56.970Z"
-  },
   "qybaihe/skyphone": {
     "key": "002e897734d9",
     "zh": "与您的安卓手机对话：一款单二进制 Rust CLI，通过 WebRTC 将您的手机屏幕流式传输到 ChatGPT 的 Skydive 实时计算机使用引擎，并实时执行语音或文本命令。",
@@ -2798,5 +2784,19 @@
     "en": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
     "from": "description",
     "at": "2026-12-31T11:05:29.420Z"
+  },
+  "heartypicket/solana-rust-arbitrage-bot": {
+    "key": "8e21de6899cd",
+    "zh": "使用Rust编写的高性能Solana DEX套利和交易机器人，配备原生TUI——通过Jupiter在Raydium、Orca和Meteora之间进行三角套利，并具备模拟运行和风险控制功能",
+    "en": "High-performance Solana DEX arbitrage & trading bot in Rust with a native TUI — triangular arb routed via Jupiter across Raydium, Orca & Meteora with dry-run & risk controls",
+    "from": "description",
+    "at": "2026-12-31T11:20:30.934Z"
+  },
+  "brocketdesign/cat-cursor": {
+    "key": "23c7c8d73bfb",
+    "zh": "您的 Mac 指针将被一只动画猫（或狐狸、兔子）取代。打造您的专属风格。",
+    "en": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
+    "from": "description",
+    "at": "2026-12-31T11:20:33.623Z"
   }
 }
