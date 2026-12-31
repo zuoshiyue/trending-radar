@@ -27,27 +27,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "pingdotgg/t3code": {
-    "key": "76c1f8200bf7",
-    "zh": "从任何计算机或手机控制 Claude Code、Codex 等的最佳方式",
-    "en": "The best way to control Claude Code, Codex and more from any computer or phone",
-    "from": "description",
-    "at": "2026-12-25T00:21:52.342Z"
-  },
-  "BaaRai/ARTEX": {
-    "key": "0017ac89299c",
-    "zh": "ARTEX：人工智能自主渗透测试系统。自托管、模型不可知、有证据支持的结果。Autumn-27/ARTEX、AGPL-3.0 的社区延续。",
-    "en": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-    "from": "description",
-    "at": "2026-12-25T00:21:57.173Z"
-  },
-  "p-e-w/heretic": {
-    "key": "7b2607788a93",
-    "zh": "免训练语言模型修改：消除审查、抑制言论、减少阿谀奉承等",
-    "en": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-    "from": "description",
-    "at": "2026-12-25T00:21:57.700Z"
-  },
   "mvanhorn/last30days-skill": {
     "key": "bae7ea3255e1",
     "zh": "排名第一的代理社交搜索引擎。人工智能代理技能，可研究 Reddit、X、YouTube、TikTok、HN、Polymarket 和 15 多个来源中的任何主题。",
@@ -2798,5 +2777,26 @@
     "en": "Fast, concurrent HTTP/HTTPS endpoint health & latency CLI monitor written in pure Go.",
     "from": "description",
     "at": "2026-12-31T08:20:08.616Z"
+  },
+  "martinezehw992/khex": {
+    "key": "bd6823a65e66",
+    "zh": "用C语言编写的快速、零依赖的十六进制和ASCII文件查看器",
+    "en": "Fast, zero-dependency hex and ASCII file viewer written in C",
+    "from": "description",
+    "at": "2026-12-31T08:50:13.200Z"
+  },
+  "muzammilbraingames/GTA-6-PC": {
+    "key": "1cb832931945",
+    "zh": "VODKA是一个非官方的开源Direct3D 12兼容层，可在Windows 10-11上使用原生鼠标和键盘运行您自己的Xbox Series版《GTA VI》。",
+    "en": "VODKA is an unofficial, open-source Direct3D 12 compatibility layer that runs your own Xbox Series build of GTA VI on Windows 10-11 with native mouse & keyboard.",
+    "from": "description",
+    "at": "2026-12-31T08:50:15.963Z"
+  },
+  "martinezehw992/ksum": {
+    "key": "e3ef9af87012",
+    "zh": "用 C11 编写的快速、零依赖文件校验和完整性 CLI 工具。计算 CRC32、64 位 FNV-1a 和 DJB2 哈希值。",
+    "en": "Fast, zero-dependency file checksum & integrity CLI utility written in C11. Computes CRC32, 64-bit FNV-1a, and DJB2 hashes.",
+    "from": "description",
+    "at": "2026-12-31T08:50:18.624Z"
   }
 }
