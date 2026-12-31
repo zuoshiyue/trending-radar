@@ -27,20 +27,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "rdj415/vodka-is-better": {
-    "key": "bb14d7bbd020",
-    "zh": "伏特加更好 • 大屏幕模式、rdj415 的控制器导航和启动器诊断。VODKA 的独立社区工作，最初由 skuza 创建。",
-    "en": "Vodka is Better • Big Screen Mode, controller navigation and launcher diagnostics by rdj415. Independent community work for VODKA, originally created by skuza.",
-    "from": "description",
-    "at": "2026-12-25T00:07:15.613Z"
-  },
-  "Gl0ttis/ps5-ddd-bypass": {
-    "key": "ff14d09f2d66",
-    "zh": "绕过 PS5 固件 7.00–13.60 上的可拆卸磁盘驱动器配对要求",
-    "en": "Bypass the detachable disc drive pairing requirement on PS5 firmware 7.00–13.60",
-    "from": "description",
-    "at": "2026-12-25T00:07:15.927Z"
-  },
   "vixhal-baraiya/microgpt-blood": {
     "key": "8dae19d58672",
     "zh": "在纯净、无依赖的血液中训练和推理 GPT 的最原子方法",
@@ -2798,5 +2784,19 @@
     "en": "Mystify is an independent Spotify desktop client for Windows, built in Rust. Customize the sidebar, create themes, follow synced lyrics, and manage your queue with undo.",
     "from": "description",
     "at": "2026-12-31T00:02:34.749Z"
+  },
+  "melonlee/NeoHub": {
+    "key": "51b7b298adce",
+    "zh": "自托管的 AI 原生兴趣小组。与人和 AI 助手聊天、共享参考资料以及在 Web 和 macOS 上的个人工作区中创建可重复使用的文件。",
+    "en": "Self-hosted AI-native interest groups. Chat with people and an AI assistant, share references, and create reusable files in a personal workspace on web and macOS.",
+    "from": "description",
+    "at": "2026-12-31T00:17:05.744Z"
+  },
+  "colombo-77/Trapman": {
+    "key": "c693a518425a",
+    "zh": "AI攻击代理的无尽蜜罐迷宫",
+    "en": "Endless honeypot maze for AI attack agents",
+    "from": "description",
+    "at": "2026-12-31T00:17:06.285Z"
   }
 }
