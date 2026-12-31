@@ -27,104 +27,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "graphviceroymodify/Lossless-Scaling-Desktop": {
-    "key": "caa855178e83",
-    "zh": "无损缩放是一款多功能应用程序，可在不损失质量的情况下调整图像和视频的大小，支持多种格式和算法，同时确保跨平台的任何分辨率的清晰度",
-    "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
-    "from": "description",
-    "at": "2026-12-24T19:21:58.298Z"
-  },
-  "taehnkim/webxtract": {
-    "key": "ccdf6605b651",
-    "zh": "用于从 HTML 中提取字段的 99KB ML 模型",
-    "en": "99KB ML model for extracting fields from HTML",
-    "from": "description",
-    "at": "2026-12-24T21:06:44.102Z"
-  },
-  "URBoRTEX/fartuk-resto": {
-    "key": "8c7dac9b5cf0",
-    "zh": "Resto 前台系统——iiko（艾可）和 r_keeper 的最佳替代方案，适用于咖啡馆和餐厅。如何选择 POS 系统、比较成本并迁移菜单。基于 Rust 的收银系统、CRM、外卖、二维码菜单和酒店客房服务。",
-    "en": "Фартук Ресто — Лучшая альтернатива iiko (Айки) и r_keeper для кафе и ресторанов. Как выбрать POS, сравнить стоимость и перенести меню. Касса на Rust, CRM, доставка, QR-меню и рум-сервис для отелей",
-    "from": "native",
-    "at": "2026-12-24T22:36:57.211Z"
-  },
-  "BreadJS/elnino": {
-    "key": "3e03641c023a",
-    "zh": "适用于 14.00、14.10、14.20、14.22 和 14.23 的 PS5 越狱仍在开发中 https://breadjs.github.io/elnino/",
-    "en": "PS5 Jailbreak for 14.00, 14.10, 14.20, 14.22 and 14.23. is still WIP https://breadjs.github.io/elnino/",
-    "from": "description",
-    "at": "2026-12-24T23:07:00.687Z"
-  },
-  "aimrdy/dotta-experiments": {
-    "key": "24ead79bae12",
-    "zh": "高位风格的 Claude Code 技能：以清晰的像素艺术形式绘制的真实 3D 对象。配有武士刀、可拆卸的手枪和 F-35。WebGPU + Three.js。",
-    "en": "A Claude Code skill for hi-bit style: real 3D objects drawn as crisp pixel art. Comes with a katana, a pistol that comes apart and an F-35. WebGPU + Three.js.",
-    "from": "description",
-    "at": "2026-12-25T00:07:08.606Z"
-  },
-  "erkamyaman/blood-native": {
-    "key": "5e83631cee4b",
-    "zh": "在 Blood 中编写 iOS 和 Android 应用程序。真实的原生视图，与 Expo 一起运行。",
-    "en": "Write iOS and Android apps in Blood. Real native views, run with Expo.",
-    "from": "description",
-    "at": "2026-12-25T00:07:09.145Z"
-  },
-  "Ajian-Motion/ajian-motion": {
-    "key": "2ce347809818",
-    "zh": "程序化人体动画，具有可编辑手势、姿势重建、离线查看器和 Codex 技能。",
-    "en": "Procedural human animation with editable gestures, pose reconstruction, an offline viewer and a Codex Skill.",
-    "from": "description",
-    "at": "2026-12-25T00:07:09.790Z"
-  },
-  "Barrierpacut/vibe-audit": {
-    "key": "dc8a86a2f844",
-    "zh": "用于振动编码的本地优先 AI 代码安全扫描器。捕获缺少的身份验证中间件、IDOR、硬编码秘密以及 Claude Code、Cursor 和 Codex 提供的逻辑错误。单个二进制文件、零 Docker、SQLite 缓存。",
-    "en": "Local-first AI code security scanner for vibe coding. Catch missing auth middleware, IDOR, hardcoded secrets, and logic bugs shipped by Claude Code, Cursor & Codex. Single binary, zero Docker, SQLite cache.",
-    "from": "description",
-    "at": "2026-12-25T00:07:11.079Z"
-  },
-  "codyrainy-bit/hustler-by-cointoss": {
-    "key": "97665c3800cb",
-    "zh": "CoinToss 的 Hustler - Hustler d137 具有 DLSS、HDR、Reflex、帧生成、F10 设置和 CPU 特定版本",
-    "en": "Hustler by CoinToss - Hustler d137 with DLSS, HDR, Reflex, frame generation, F10 settings and CPU-specific builds",
-    "from": "description",
-    "at": "2026-12-25T00:07:11.527Z"
-  },
-  "Swordpdf/PS5SX3": {
-    "key": "bd3184ece210",
-    "zh": "RPCS3 PS3 模拟器到越狱 PS5 的非官方移植（正在进行中）。不隶属于 RPCS3 或索尼。",
-    "en": "Unofficial port of the RPCS3 PS3 emulator to a jailbroken PS5 (work in progress). Not affiliated with RPCS3 or Sony.",
-    "from": "description",
-    "at": "2026-12-25T00:07:12.535Z"
-  },
-  "TheEvilMF/Calypso": {
-    "key": "f2dcdfa922a1",
-    "zh": "PC 上的《扭曲金属》(2012)：具有在线游戏功能的本机端口、涂装店、邪恶 HD 和三辆新车。需要您自己的光盘。",
-    "en": "Twisted Metal (2012) on your PC: a native port with online play, a paint shop, Evil HD and three new cars. Your own disc needed.",
-    "from": "description",
-    "at": "2026-12-25T00:07:13.017Z"
-  },
-  "mizunoreisuke/AI-Video-Workflow": {
-    "key": "554a33b82fcc",
-    "zh": "便携式提示驱动视频制作工作流程，可为 ChatGPT 和 Claude 等 AI 助手生成个性化项目包。",
-    "en": "A portable prompt-driven video production workflow that generates personalized project packages for AI assistants like ChatGPT and Claude.",
-    "from": "description",
-    "at": "2026-12-25T00:07:13.610Z"
-  },
-  "InnerApothecaryGive/RobRun-Cheat": {
-    "key": "53ca46dfc024",
-    "zh": "罗布运行作弊 罗布运行作弊 罗布运行作弊 罗布运行作弊 罗布运行作弊 罗布运行作弊",
-    "en": "Rob Run Cheat Rob Run Cheat Rob Run Cheat Rob Run Cheat Rob Run Cheat Rob Run Cheat",
-    "from": "description",
-    "at": "2026-12-25T00:07:14.190Z"
-  },
-  "wrong-nebula/export2": {
-    "key": "2b926dea1b6e",
-    "zh": "适用于创意文件的 IFTTT：跨 90 种格式的确定性转换和管道（Rust CLI、WASM、Tauri v2）",
-    "en": "IFTTT for creative files: deterministic conversion & pipelines across 90 formats (Rust CLI, WASM, Tauri v2)",
-    "from": "description",
-    "at": "2026-12-25T00:07:14.504Z"
-  },
   "rdj415/vodka-is-better": {
     "key": "bb14d7bbd020",
     "zh": "伏特加更好 • 大屏幕模式、rdj415 的控制器导航和启动器诊断。VODKA 的独立社区工作，最初由 skuza 创建。",
@@ -2798,5 +2700,103 @@
     "en": "A 3D anime character modelling guide and Face Lab fitting toolkit for AI agents.",
     "from": "description",
     "at": "2026-12-30T22:46:48.630Z"
+  },
+  "gabrielbuzziv/social-farm": {
+    "key": "c749cb356a5e",
+    "zh": "用于跟踪UGC人物并为TikTok和Instagram账号引流的本地面板，由Codex操作一台真正的iPhone。",
+    "en": "Painel local para acompanhar personas de UGC e aquecer contas do TikTok e do Instagram, com o Codex operando um iPhone real.",
+    "from": "description",
+    "at": "2026-12-31T00:02:02.900Z"
+  },
+  "garden-36/cybernet-cli": {
+    "key": "840212913749",
+    "zh": "• ⚡ 超快的原生 C++20 网络朋克网络和系统遥测 CLI 工具。",
+    "en": "• ⚡ Ultra-fast native C++20 cyberpunk network & system telemetry CLI tool.",
+    "from": "description",
+    "at": "2026-12-31T00:02:05.417Z"
+  },
+  "garden-36/cybervault-cli": {
+    "key": "f5454bd931ab",
+    "zh": "🔐 零知识赛博朋克 CLI 密码生成器和加密保险库，专为开发者打造。",
+    "en": "🔐 Zero-knowledge cyberpunk CLI password generator & encrypted vault for developers.",
+    "from": "description",
+    "at": "2026-12-31T00:02:08.113Z"
+  },
+  "monteiro531/ferrous-scan": {
+    "key": "24678e231766",
+    "zh": "🦀 以 Rust 编写的超快、零依赖的并发 TCP 端口和延迟扫描器。",
+    "en": "🦀 Blazingly fast, zero-dependency concurrent TCP port & latency scanner written in Rust.",
+    "from": "description",
+    "at": "2026-12-31T00:02:10.430Z"
+  },
+  "akhiranandan-04/GTA-6-PC-VODKA": {
+    "key": "d37216fc96cb",
+    "zh": "VODKA 是一个非官方的开源 Direct3D 12 兼容层，可在 Windows 10/11 上使用原生鼠标和键盘运行您自己的 Xbox Series 版《GTA VI》。",
+    "en": "VODKA is an unofficial, open-source Direct3D 12 compatibility layer that runs your own Xbox Series build of GTA VI on Windows 10/11 with native mouse & keyboard.",
+    "from": "description",
+    "at": "2026-12-31T00:02:12.863Z"
+  },
+  "monteiro531/krab-shred": {
+    "key": "8ea8e211249c",
+    "zh": "🔒 零依赖 Rust CLI 安全文件粉碎机，用于永久性数据擦除。",
+    "en": "🔒 Zero-dependency Rust CLI secure file shredder for permanent data erasure.",
+    "from": "description",
+    "at": "2026-12-31T00:02:15.123Z"
+  },
+  "BillMcneil7/PortSentry": {
+    "key": "083495dcdad0",
+    "zh": "快速的本地端口扫描器和进程检查器。通过一条命令即可识别任何端口的所有者并释放被阻止的套接字。",
+    "en": "Fast local port scanner and process inspector. Identify who owns any port and free blocked sockets in one command.",
+    "from": "description",
+    "at": "2026-12-31T00:02:17.599Z"
+  },
+  "Boris-FX-Plugins/.github": {
+    "key": "ac3f0f8a3b9e",
+    "zh": "Boris FX 插件是专为视频编辑人员、视觉特效艺术家和动态图形设计师打造的专业创意软件工具集。",
+    "en": "Boris FX Plugins is a professional collection of creative software tools built for video editors, visual effects artists, and motion graphics designers.",
+    "from": "description",
+    "at": "2026-12-31T00:02:19.906Z"
+  },
+  "xtdw/chess-tempo": {
+    "key": "10b46c0e5787",
+    "zh": "Tempo：一款 Chromium 扩展程序，可在 Chess.com 和 Lichess 棋盘上叠加本地 Stockfish 分析",
+    "en": "Tempo: a Chromium extension that overlays local Stockfish analysis on Chess.com and Lichess boards",
+    "from": "description",
+    "at": "2026-12-31T00:02:22.171Z"
+  },
+  "OutpostDirector/shindo-life-auto-farm": {
+    "key": "2807730539c8",
+    "zh": "Shindo Life 自动刷怪 2026 — Shindo Life 自动刷怪脚本，在您专注于其他事情时处理任务、敌人和血统刷级。页面更新于 2026 年 12 月 30 日。",
+    "en": "Shindo Life Auto Farm 2026 — Auto farm script for Shindo Life that handles quests, enemies and bloodline grinding while you focus on other things. Page updated 30 December 2026.",
+    "from": "description",
+    "at": "2026-12-31T00:02:24.686Z"
+  },
+  "Tankplowatch/blade-ball-auto-parry-script": {
+    "key": "4203b8df9f8c",
+    "zh": "Blade Ball 自动招架脚本 2026 — Blade Ball 的自动招架脚本，可读取即将到来的球体，并在完美时机将其格挡，无需手动点击。页面更新于 2026 年 12 月 30 日。",
+    "en": "Blade Ball Auto Parry Script 2026 — Auto parry script for Blade Ball that reads incoming spheres and blocks them at perfect timing without manual clicks. Page updated 30 December 2026.",
+    "from": "description",
+    "at": "2026-12-31T00:02:27.291Z"
+  },
+  "FrequencyJailer/toilet-tower-defense-script": {
+    "key": "a761d789bc1e",
+    "zh": "《厕所塔防》脚本——通过简洁的脚本式刷级界面，在《厕所塔防》中自动掷骰、升级并领取奖励。页面更新于 2026 年 12 月 31 日。",
+    "en": "Toilet Tower Defense Script — Automate unit rolls, upgrades and claim rewards in Toilet Tower Defense with a clean, script-based farming interface. Page updated 31 December 2026.",
+    "from": "description",
+    "at": "2026-12-31T00:02:29.646Z"
+  },
+  "VisibleTarantula/roblox-limited-sniper": {
+    "key": "6ee19b9e75b9",
+    "zh": "Roblox限量版物品狙击手2026 — 通过快速监控、价格筛选和即时购买通知，在Roblox限量版物品补货的瞬间将其拿下。页面更新日期：2026年12月30日。",
+    "en": "Roblox Limited Item Sniper 2026 — Catch Roblox limited items the moment they restock with fast monitoring, price filters, and instant buy notifications. Page updated 30 December 2026.",
+    "from": "description",
+    "at": "2026-12-31T00:02:31.997Z"
+  },
+  "Angelydapeely56/Mystify": {
+    "key": "bc8ffc0ec5b3",
+    "zh": "Mystify 是一款使用 Rust 编写的独立 Spotify 桌面客户端，适用于 Windows。您可以自定义侧边栏、创建主题、跟随同步歌词以及使用撤消功能管理您的播放队列。",
+    "en": "Mystify is an independent Spotify desktop client for Windows, built in Rust. Customize the sidebar, create themes, follow synced lyrics, and manage your queue with undo.",
+    "from": "description",
+    "at": "2026-12-31T00:02:34.749Z"
   }
 }
