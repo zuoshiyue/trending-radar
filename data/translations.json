@@ -20,20 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "armanlife/arman-vpn-client": {
-    "key": "6554d246901a",
-    "zh": "适用于 Android、Windows、macOS 和 Linux 的非官方 Firefox VPN 客户端。可与您的 Mozilla 账户配合使用。",
-    "en": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
-    "from": "description",
-    "at": "2026-12-25T10:20:14.531Z"
-  },
-  "0x0funky/agent-sprite-forge": {
-    "key": "faa8902519e1",
-    "zh": "将请求转化为 2D 游戏美术的智能体技能：角色、动作、地图，现在还有您可以在浏览器中游玩的完整游戏。",
-    "en": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-    "from": "description",
-    "at": "2026-12-25T10:20:18.042Z"
-  },
   "1jehuang/jcode": {
     "key": "38e5ec747437",
     "zh": "高性能编码代理工具集，使用 Rust 编写，专为繁重的多代理开发工作流而打造",
@@ -2798,5 +2784,19 @@
     "en": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
     "from": "description",
     "at": "2026-12-31T13:35:24.025Z"
+  },
+  "Gamer92000/echo-dot-assist": {
+    "key": "0b2d470ce8f1",
+    "zh": "将 Amazon Echo（Echo Dot 3、Echo Dot 2、Echo 2）变为本地 Home Assistant 语音卫星。保留亚马逊的麦克风处理和唤醒词引擎，用一个小型 C 守护进程代替 Alexa，该守护进程使用 ESPHome 或 Wyoming。通过 Music Assistant、蓝牙扬声器和代理实现多房间音乐，无需云端。",
+    "en": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+    "from": "description",
+    "at": "2026-12-31T13:50:08.964Z"
+  },
+  "yasirnoori/unslop-dashboard": {
+    "key": "641aa534faef",
+    "zh": "这是一种 Claude 技能，可将“氛围编码”的仪表板转变为看起来经过精心设计的仪表板。",
+    "en": "A Claude skill that turns a vibecoded dashboard into one that looks designed.",
+    "from": "description",
+    "at": "2026-12-31T13:50:24.166Z"
   }
 }
