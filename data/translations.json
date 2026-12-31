@@ -20,13 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "spacesarmat/RustTVOS": {
-    "key": "91c39d22d4cd",
-    "zh": "在 Redox OS 上提出 Rust-first 智能电视平台，具有单独的 Tizen 兼容性/迁移轨道。研究和架构脚手架；不是可安装的操作系统。",
-    "en": "Proposed Rust-first Smart TV platform on Redox OS, with a separate Tizen compatibility/migration track. Research and architecture scaffold; not an installable OS.",
-    "from": "description",
-    "at": "2026-12-25T14:50:19.168Z"
-  },
   "truezardfadilah/gta6-vodka-port": {
     "key": "857d66e3940d",
     "zh": "Vodka Launcher 是 Grand Theft Auto VI 的跨平台 PC 启动器和模组平台。它提供游戏安装和启动管理、具有依赖项解析、配置文件、版本控制、可恢复下载的模组管理器、插件 API 和主题化 ImGui UI。内置于 C++20/CMake。不隶属于 Rockstar Games。",
@@ -2798,5 +2791,12 @@
     "en": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
     "from": "description",
     "at": "2026-12-31T16:05:45.853Z"
+  },
+  "fr4gout/glide": {
+    "key": "72329dc1f72c",
+    "zh": "一款适用于Windows的鼠标光标，由液态玻璃、金属、墨水或黏土制成，采用Rust编程语言开发。",
+    "en": "A mouse cursor for Windows that glides, made of liquid glass, metal, ink or clay. Built with Rust.",
+    "from": "description",
+    "at": "2026-12-31T19:22:03.422Z"
   }
 }
