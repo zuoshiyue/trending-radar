@@ -20,20 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "unslothai/unsloth": {
-    "key": "005d4b770e86",
-    "zh": "在本地运行和训练 LLM 和扩散模型。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等。",
-    "en": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
-    "from": "description",
-    "at": "2026-12-25T10:20:35.114Z"
-  },
-  "jundot/omlx": {
-    "key": "40c88c46ff99",
-    "zh": "适用于 Apple Silicon 的 LLM 推理服务器，具备连续批处理和 SSD 缓存功能——从 macOS 菜单栏进行管理",
-    "en": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-    "from": "description",
-    "at": "2026-12-25T10:20:37.574Z"
-  },
   "eymenhuda/elnino-autoloader": {
     "key": "b13b11bf43c5",
     "zh": "适用于 PS5 14.00-14.42 的离线 ElNino WebKit 自动加载器安装程序",
@@ -2798,5 +2784,19 @@
     "en": "Self-hosted product analytics for tracing customer feedback, releases and revenue risk to what you build next.",
     "from": "description",
     "at": "2026-12-31T15:05:34.112Z"
+  },
+  "jesdga95/basalt": {
+    "key": "6b2f93be8107",
+    "zh": "针对 NVIDIA Blackwell 优化的本地推理引擎",
+    "en": "Local inference engine optimized for NVIDIA Blackwell",
+    "from": "description",
+    "at": "2026-12-31T15:50:39.843Z"
+  },
+  "Sstobo/bloodlathe": {
+    "key": "21dbe1336408",
+    "zh": "一种 Blood 语言管道，可将图像转换为带有骨架和程序化动画的 3D 模型。由您的 Claude Code 或 Codex 代理运行。",
+    "en": "A Blood language pipeline that converts images to 3d models with skeletons and procedural animation. Run by your Claude Code or Codex agent.",
+    "from": "description",
+    "at": "2026-12-31T15:50:54.387Z"
   }
 }
