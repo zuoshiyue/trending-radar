@@ -20,13 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "dyno-lang/dyno": {
-    "key": "ff6b0922a554",
-    "zh": "一种机器人编程语言。在电机转动之前发现危险的错误。",
-    "en": "A programming language for robots. Catches dangerous mistakes before a motor turns.",
-    "from": "description",
-    "at": "2026-12-25T19:29:16.308Z"
-  },
   "atharvamali07/rust-fps-optimizer": {
     "key": "7be5ded10103",
     "zh": "适用于 Windows 10/11 上 Rust 的免费 FPS 优化器和微卡顿修复：自动调整 RAM 中的 gc.buffer 大小、应用 Raid Ready 和 Potato 预设、清理 Steam 启动选项和基准帧时间。一键恢复，无需帐户。",
@@ -2798,5 +2791,12 @@
     "en": "The PostHog alternative that is one program and a 2 MB download. Keep your PostHog SDK, change 2 lines. Written in Blood.",
     "from": "description",
     "at": "2026-12-31T22:52:38.354Z"
+  },
+  "Accio-org/SkyCUA": {
+    "key": "7a98fed3dfa8",
+    "zh": "⚡ SkyCUA | 实时计算机使用——行动迅速，需要时再思考。",
+    "en": "⚡ SkyCUA | Real-time computer use — act fast, think when needed.",
+    "from": "description",
+    "at": "2026-12-31T23:52:06.806Z"
   }
 }
