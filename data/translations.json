@@ -20,13 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "Symbolia-Assurance/hybrid-cls-v2": {
-    "key": "4936c0faaa2a",
-    "zh": "高效的 KV 缓存和快速权重预填充，适用于编码和语言",
-    "en": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
-    "from": "description",
-    "at": "2026-12-25T10:05:27.012Z"
-  },
   "Gamer92000/echo-dot-assist": {
     "key": "0b2d470ce8f1",
     "zh": "将 Amazon Echo（Echo Dot 3、Echo Dot 2、Echo 2）转变为本地 Home Assistant 语音卫星。保留 Amazon 的麦克风处理和唤醒词引擎，用一个小型 C 守护进程代替 Alexa，该守护进程使用 ESPHome 或 Wyoming。通过 Music Assistant、蓝牙音箱和代理实现多房间音乐，无需云端。",
@@ -2798,5 +2791,12 @@
     "en": "Skills for Real Engineers. Straight from my .agents directory.",
     "from": "description",
     "at": "2026-12-31T13:05:01.850Z"
+  },
+  "openai/plugins": {
+    "key": "0c52a3a12e65",
+    "zh": "OpenAI 插件",
+    "en": "OpenAI Plugins",
+    "from": "description",
+    "at": "2026-12-31T13:20:12.127Z"
   }
 }
