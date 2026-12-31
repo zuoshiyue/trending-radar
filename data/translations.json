@@ -20,13 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "jesdga95/basalt": {
-    "key": "6b2f93be8107",
-    "zh": "针对 NVIDIA Blackwell 优化的本地推理引擎",
-    "en": "Local inference engine optimized for NVIDIA Blackwell",
-    "from": "description",
-    "at": "2026-12-25T10:20:29.248Z"
-  },
   "unslothai/unsloth": {
     "key": "005d4b770e86",
     "zh": "在本地运行和训练 LLM 和扩散模型。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等。",
@@ -2798,5 +2791,12 @@
     "en": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
     "from": "description",
     "at": "2026-12-31T14:05:11.590Z"
+  },
+  "hitrich/prodspan": {
+    "key": "f8dc112d6f96",
+    "zh": "自托管产品分析，用于跟踪客户反馈、版本和收入风险，以指导您接下来开发什么。",
+    "en": "Self-hosted product analytics for tracing customer feedback, releases and revenue risk to what you build next.",
+    "from": "description",
+    "at": "2026-12-31T15:05:34.112Z"
   }
 }
