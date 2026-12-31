@@ -20,13 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "Gamer92000/echo-dot-assist": {
-    "key": "0b2d470ce8f1",
-    "zh": "将 Amazon Echo（Echo Dot 3、Echo Dot 2、Echo 2）转变为本地 Home Assistant 语音卫星。保留 Amazon 的麦克风处理和唤醒词引擎，用一个小型 C 守护进程代替 Alexa，该守护进程使用 ESPHome 或 Wyoming。通过 Music Assistant、蓝牙音箱和代理实现多房间音乐，无需云端。",
-    "en": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
-    "from": "description",
-    "at": "2026-12-25T10:20:11.203Z"
-  },
   "armanlife/arman-vpn-client": {
     "key": "6554d246901a",
     "zh": "适用于 Android、Windows、macOS 和 Linux 的非官方 Firefox VPN 客户端。可与您的 Mozilla 账户配合使用。",
@@ -2798,5 +2791,12 @@
     "en": "OpenAI Plugins",
     "from": "description",
     "at": "2026-12-31T13:20:12.127Z"
+  },
+  "Symbolia-Assurance/hybrid-cls-v2": {
+    "key": "4936c0faaa2a",
+    "zh": "高效的 KV 缓存和快速权重预填充，适用于编码和语言",
+    "en": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
+    "from": "description",
+    "at": "2026-12-31T13:35:24.025Z"
   }
 }
