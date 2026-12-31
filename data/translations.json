@@ -27,13 +27,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "f/prompts.chat": {
-    "key": "66627d334a2f",
-    "zh": "又名很棒的 ChatGPT 提示。从社区分享、发现和收集提示。免费且开源 — 为您的组织自行托管，并具有完全的隐私。",
-    "en": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-    "from": "description",
-    "at": "2026-12-25T00:21:50.525Z"
-  },
   "pingdotgg/t3code": {
     "key": "76c1f8200bf7",
     "zh": "从任何计算机或手机控制 Claude Code、Codex 等的最佳方式",
@@ -2798,5 +2791,12 @@
     "en": "Tesla INFOZ (2026.26.300.12) USB LVM root research + offline PlaidBox installer tooling",
     "from": "description",
     "at": "2026-12-31T06:49:54.432Z"
+  },
+  "martinezehw992/kping": {
+    "key": "af6d87f2ecd2",
+    "zh": "用纯 Go 编写的快速、并发 HTTP/HTTPS 端点运行状况和延迟 CLI 监视器。",
+    "en": "Fast, concurrent HTTP/HTTPS endpoint health & latency CLI monitor written in pure Go.",
+    "from": "description",
+    "at": "2026-12-31T08:20:08.616Z"
   }
 }
