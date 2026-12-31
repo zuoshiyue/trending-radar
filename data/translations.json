@@ -20,13 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "eymenhuda/elnino-autoloader": {
-    "key": "b13b11bf43c5",
-    "zh": "适用于 PS5 14.00-14.42 的离线 ElNino WebKit 自动加载器安装程序",
-    "en": "Offline ElNino WebKit autoloader installer for PS5 14.00-14.42",
-    "from": "description",
-    "at": "2026-12-25T11:34:52.505Z"
-  },
   "spacesarmat/RustTVOS": {
     "key": "91c39d22d4cd",
     "zh": "在 Redox OS 上提出 Rust-first 智能电视平台，具有单独的 Tizen 兼容性/迁移轨道。研究和架构脚手架；不是可安装的操作系统。",
@@ -2798,5 +2791,12 @@
     "en": "A Blood language pipeline that converts images to 3d models with skeletons and procedural animation. Run by your Claude Code or Codex agent.",
     "from": "description",
     "at": "2026-12-31T15:50:54.387Z"
+  },
+  "unslothai/unsloth": {
+    "key": "005d4b770e86",
+    "zh": "在本地运行和训练大语言模型（LLM）及扩散模型。支持GGUF、MLX、Qwen4、DeepSeek-V4.1、Gemma 4、FLUX等。",
+    "en": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+    "from": "description",
+    "at": "2026-12-31T16:05:45.853Z"
   }
 }
