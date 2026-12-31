@@ -27,13 +27,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "Edigax/ps5-14xx-host": {
-    "key": "742fd8c48cbf",
-    "zh": "具有离线功能的 PS5 14.00 - 14.40 WebKit 和内核漏洞利用主机（由 ElNino 提供支持），具有 AppCache 缓存",
-    "en": "Offline-capable PS5 14.00 - 14.40 WebKit & kernel exploit host (powered by ElNino) with AppCache caching",
-    "from": "description",
-    "at": "2026-12-25T00:07:17.420Z"
-  },
   "blakecyze/smart-fonts": {
     "key": "42b91dc83752",
     "zh": "Geist 的八个版本会对您输入的内容做出反应。十六进制代码显示其颜色，列表变成图表。没有 JavaScript。",
@@ -2798,5 +2791,12 @@
     "en": "TinyASR's model in Blood and Metal - 190x Faster than realtime ( GPU Version )",
     "from": "description",
     "at": "2026-12-31T01:32:19.010Z"
+  },
+  "knottyapartme/gta6-pc-port-launcher": {
+    "key": "b6d36667ad7a",
+    "zh": "GTA 6 启动器和 GTA 6 PC 版启动器（VI 启动器）——基于 Rust 的 Windows 10/11 安装程序、模组管理器和服务器浏览器，适用于 GTA VI/GTA 6 PC 版。SHA-256 验证的安装、一键式“立即下载”、配置文件、修复和模组加载顺序。GTA6 PC 版启动器、GTA 6 安装程序、GTA VI 模组启动器。",
+    "en": "GTA 6 Launcher & GTA 6 PC Port Launcher (VI Launcher) — Rust-powered Windows 10/11 installer, mod manager & server browser for GTA VI / GTA 6 PC ports. SHA-256 verified installs, one-click Download Now, profiles, repair & mod load order. GTA6 PC launcher, GTA 6 installer, GTA VI mod launcher.",
+    "from": "description",
+    "at": "2026-12-31T02:46:47.863Z"
   }
 }
