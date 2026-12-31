@@ -20,13 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "1jehuang/jcode": {
-    "key": "38e5ec747437",
-    "zh": "高性能编码代理工具集，使用 Rust 编写，专为繁重的多代理开发工作流而打造",
-    "en": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-    "from": "description",
-    "at": "2026-12-25T10:20:23.910Z"
-  },
   "jesdga95/basalt": {
     "key": "6b2f93be8107",
     "zh": "针对 NVIDIA Blackwell 优化的本地推理引擎",
@@ -2798,5 +2791,12 @@
     "en": "A Claude skill that turns a vibecoded dashboard into one that looks designed.",
     "from": "description",
     "at": "2026-12-31T13:50:24.166Z"
+  },
+  "0x0funky/agent-sprite-forge": {
+    "key": "faa8902519e1",
+    "zh": "将请求转化为 2D 游戏美术的智能体技能：角色、动作、地图，现在还有您可以在浏览器中游玩的完整游戏。",
+    "en": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "from": "description",
+    "at": "2026-12-31T14:05:11.590Z"
   }
 }
