@@ -20,13 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "mattpocock/skills": {
-    "key": "1e3161ec0161",
-    "zh": "适合真正工程师的技能。直接来自我的.agents目录。",
-    "en": "Skills for Real Engineers. Straight from my .agents directory.",
-    "from": "description",
-    "at": "2026-12-25T08:35:12.759Z"
-  },
   "openai/plugins": {
     "key": "0c52a3a12e65",
     "zh": "OpenAI 插件",
@@ -2798,5 +2791,12 @@
     "en": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
     "from": "description",
     "at": "2026-12-31T11:49:57.033Z"
+  },
+  "34306/jinsb": {
+    "key": "efd5cc40a28b",
+    "zh": "用于沙盒和应用程序的随机注入工具",
+    "en": "a random injection tool for sb and apps",
+    "from": "description",
+    "at": "2026-12-31T12:50:14.382Z"
   }
 }
