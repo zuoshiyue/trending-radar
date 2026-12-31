@@ -20,13 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "truezardfadilah/gta6-vodka-port": {
-    "key": "857d66e3940d",
-    "zh": "Vodka Launcher 是 Grand Theft Auto VI 的跨平台 PC 启动器和模组平台。它提供游戏安装和启动管理、具有依赖项解析、配置文件、版本控制、可恢复下载的模组管理器、插件 API 和主题化 ImGui UI。内置于 C++20/CMake。不隶属于 Rockstar Games。",
-    "en": "Vodka Launcher is a cross-platform PC launcher and modding platform for Grand Theft Auto VI. It provides game installation and launch management, a mod manager with dependency resolution, profiles, version control, resumable downloads, a plugin API, and a themeable ImGui UI. Built in C++20/CMake. Not affiliated with Rockstar Games.",
-    "from": "description",
-    "at": "2026-12-25T17:29:04.621Z"
-  },
   "rammcodes/rust-studio": {
     "key": "d7a029e38e68",
     "zh": "基于 Rust 的 Screen Studio 替代品，可实现精美流畅的屏幕录制",
@@ -2798,5 +2791,12 @@
     "en": "A mouse cursor for Windows that glides, made of liquid glass, metal, ink or clay. Built with Rust.",
     "from": "description",
     "at": "2026-12-31T19:22:03.422Z"
+  },
+  "indahcajames65/wan-video-cost-comparison": {
+    "key": "54275a3625f7",
+    "zh": "在 https://aicompanionexplorer.com 上探索 AI 视频工具和评价。按每秒可用成本比较 Wan 2.2 的文本转视频和图像转视频运行情况。",
+    "en": "Explore AI video tools and reviews at https://aicompanionexplorer.com . Compare Wan 2.2 text-to-video and image-to-video runs by cost per usable second.",
+    "from": "description",
+    "at": "2026-12-31T21:07:25.514Z"
   }
 }
