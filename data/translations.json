@@ -20,13 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "brocketdesign/cat-cursor": {
-    "key": "23c7c8d73bfb",
-    "zh": "您的Mac指针被一只动画猫（或狐狸、兔子）取代。打造您的专属风格。",
-    "en": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
-    "from": "description",
-    "at": "2026-12-25T06:49:50.220Z"
-  },
   "Bitbenhandcuff/potassium-executor": {
     "key": "65b2de28013d",
     "zh": "Potassium Executor — Roblox 脚本执行器下载和 Windows 安装信息。页面更新日期：2026 年 12 月 25 日。",
@@ -2798,5 +2791,12 @@
     "en": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
     "from": "description",
     "at": "2026-12-31T10:50:33.683Z"
+  },
+  "fursonek/smooth": {
+    "key": "3877184c7c32",
+    "zh": "一款适用于 Windows 11 的任务栏、主面板、开始菜单和窗口切换器，使用 Rust 编写",
+    "en": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+    "from": "description",
+    "at": "2026-12-31T11:05:29.420Z"
   }
 }
