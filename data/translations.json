@@ -27,13 +27,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "blakecyze/smart-fonts": {
-    "key": "42b91dc83752",
-    "zh": "Geist 的八个版本会对您输入的内容做出反应。十六进制代码显示其颜色，列表变成图表。没有 JavaScript。",
-    "en": "Eight versions of Geist that react to what you type. Hex codes show their colour, lists turn into charts. No JavaScript.",
-    "from": "description",
-    "at": "2026-12-25T00:07:17.958Z"
-  },
   "justianbuilds/OpenPersonGS": {
     "key": "b0a20537444e",
     "zh": "适用于单个 GPU (RTX 3090/4090/5090) 的开源单张照片到 3D 高斯泼溅 (3DGS) 人体头像和肖像管道。将 1 个图像转换为 1.63M-splat 60fps 3D 人体 — 包括 Codex/Claude 技能、QA 扫描和离线 WebGL 查看器。",
@@ -2798,5 +2791,12 @@
     "en": "GTA 6 Launcher & GTA 6 PC Port Launcher (VI Launcher) — Rust-powered Windows 10/11 installer, mod manager & server browser for GTA VI / GTA 6 PC ports. SHA-256 verified installs, one-click Download Now, profiles, repair & mod load order. GTA6 PC launcher, GTA 6 installer, GTA VI mod launcher.",
     "from": "description",
     "at": "2026-12-31T02:46:47.863Z"
+  },
+  "Clippy95/VI.QSSR": {
+    "key": "2dfb96f7e67e",
+    "zh": "PS5 版《侠盗猎车手 VI》的快速频谱超分辨率。",
+    "en": "Quick Spectral Super Resolution for Grand Theft Auto VI on PS5.",
+    "from": "description",
+    "at": "2026-12-31T03:16:53.160Z"
   }
 }
