@@ -13,47 +13,12 @@
     "from": "description",
     "at": "2026-12-27T09:48:26.877Z"
   },
-  "wondelai/skills": {
-    "key": "0fbd6f45bdb5",
-    "zh": "使用知名书籍中的方法解决业务、设计和代码问题。67 项代理技能，其中 14 项为引导式项目，适用于 Claude、ChatGPT、Codex、Gemini、Grok、Cursor、Copilot 等 AI 代理。",
-    "en": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
-    "from": "description",
-    "at": "2026-12-25T01:07:11.559Z"
-  },
   "Thysrael/Horizon": {
     "key": "070281867dd1",
     "zh": "📡 您的个人人工智能新闻雷达。少些噪音，多些信号。",
     "en": "📡 Your personal AI news radar. Less noise, more signal.",
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
-  },
-  "google-labs-code/stitch-skills": {
-    "key": "9168d61fd1da",
-    "zh": "旨在与 Stitch MCP 服务器配合使用的代理技能库。每个技能都遵循代理技能开放标准，以与 Antigravity、Gemini CLI、Claude Code、Cursor 等编码代理兼容。",
-    "en": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-    "from": "description",
-    "at": "2026-12-25T00:22:00.706Z"
-  },
-  "anthropics/skills": {
-    "key": "55b993d22419",
-    "zh": "客服代表技能的公共存储库",
-    "en": "Public repository for Agent Skills",
-    "from": "description",
-    "at": "2026-12-25T00:36:59.410Z"
-  },
-  "cursor/plugins": {
-    "key": "87cbe2567bbc",
-    "zh": "Cursor 插件规范和官方插件",
-    "en": "Cursor plugin specification and official plugins",
-    "from": "description",
-    "at": "2026-12-25T00:37:09.212Z"
-  },
-  "obra/superpowers": {
-    "key": "aa98c139b597",
-    "zh": "一个行之有效的代理技能框架和软件开发方法。",
-    "en": "An agentic skills framework & software development methodology that works.",
-    "from": "description",
-    "at": "2026-12-25T00:37:22.563Z"
   },
   "AgentlyLabs/OpenFactory": {
     "key": "c49bfd8be772",
@@ -2798,5 +2763,40 @@
     "en": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
     "from": "description",
     "at": "2026-12-31T09:05:06.361Z"
+  },
+  "KeygraphHQ/shannon": {
+    "key": "96baabb31a01",
+    "zh": "Shannon 是一款用于 Web 应用和 API 的 AI 渗透测试工具。它会分析您的源代码，识别攻击向量，并执行真实漏洞利用，以便在漏洞进入生产环境之前证明其存在。",
+    "en": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+    "from": "description",
+    "at": "2026-12-31T10:20:14.831Z"
+  },
+  "soxoj/maigret": {
+    "key": "daf8acffeb05",
+    "zh": "🕵️‍♂️ 从 3 万个网站上按用户名收集某人的档案",
+    "en": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+    "from": "description",
+    "at": "2026-12-31T10:20:17.821Z"
+  },
+  "hatchet-dev/hatchet": {
+    "key": "0143b582f2cc",
+    "zh": "🪓 用于后台任务、AI 代理和持久工作流的编排引擎",
+    "en": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+    "from": "description",
+    "at": "2026-12-31T10:20:21.161Z"
+  },
+  "bytedance/deer-flow": {
+    "key": "22aaebfa89a2",
+    "zh": "一款开源的面向未来的SuperAgent框架，具备研究、编码和创作能力。在沙盒、记忆、工具、技能、子代理和消息网关的帮助下，它能够处理不同级别的任务，处理时间从几分钟到数小时不等。",
+    "en": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+    "from": "description",
+    "at": "2026-12-31T10:20:23.815Z"
+  },
+  "OpenBMB/MiniCPM-o": {
+    "key": "a697f91fd9c3",
+    "zh": "在思考和行动时，要看、要听、要说。",
+    "en": "See, listen, and speak while thinking and acting.",
+    "from": "description",
+    "at": "2026-12-31T10:20:26.500Z"
   }
 }
