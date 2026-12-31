@@ -27,13 +27,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "justianbuilds/OpenPersonGS": {
-    "key": "b0a20537444e",
-    "zh": "适用于单个 GPU (RTX 3090/4090/5090) 的开源单张照片到 3D 高斯泼溅 (3DGS) 人体头像和肖像管道。将 1 个图像转换为 1.63M-splat 60fps 3D 人体 — 包括 Codex/Claude 技能、QA 扫描和离线 WebGL 查看器。",
-    "en": "Open-source single-photo to 3D Gaussian Splatting (3DGS) human avatar & portrait pipeline for a single GPU (RTX 3090/4090/5090). Turn 1 image into a 1.63M-splat 60fps 3D human — includes Codex/Claude skill, QA sweep & offline WebGL viewer.",
-    "from": "description",
-    "at": "2026-12-25T00:07:18.733Z"
-  },
   "f/prompts.chat": {
     "key": "66627d334a2f",
     "zh": "又名很棒的 ChatGPT 提示。从社区分享、发现和收集提示。免费且开源 — 为您的组织自行托管，并具有完全的隐私。",
@@ -2798,5 +2791,12 @@
     "en": "Quick Spectral Super Resolution for Grand Theft Auto VI on PS5.",
     "from": "description",
     "at": "2026-12-31T03:16:53.160Z"
+  },
+  "Bruce-Ming/tesla-infoz-usb-lvm-root": {
+    "key": "2f8a8e2d4db5",
+    "zh": "特斯拉 INFOZ (2026.26.300.12) USB LVM 根目录研究 + 离线 PlaidBox 安装程序工具",
+    "en": "Tesla INFOZ (2026.26.300.12) USB LVM root research + offline PlaidBox installer tooling",
+    "from": "description",
+    "at": "2026-12-31T06:49:54.432Z"
   }
 }
