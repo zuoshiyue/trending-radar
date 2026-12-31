@@ -20,13 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "rammcodes/rust-studio": {
-    "key": "d7a029e38e68",
-    "zh": "基于 Rust 的 Screen Studio 替代品，可实现精美流畅的屏幕录制",
-    "en": "A Rust-based alternative to Screen Studio for polished and smooth screen recordings",
-    "from": "description",
-    "at": "2026-12-25T18:14:06.471Z"
-  },
   "NVIDIA/garak": {
     "key": "4ddd5d9fa833",
     "zh": "LLM漏洞扫描器",
@@ -2798,5 +2791,12 @@
     "en": "Explore AI video tools and reviews at https://aicompanionexplorer.com . Compare Wan 2.2 text-to-video and image-to-video runs by cost per usable second.",
     "from": "description",
     "at": "2026-12-31T21:07:25.514Z"
+  },
+  "Clementine5555/GTA-6-PC": {
+    "key": "1abec66419ab",
+    "zh": "VODKA是一个非官方的开源Direct3D 12兼容层，可在Windows 10/11上使用原生鼠标和键盘运行您自己的Xbox Series版《GTA VI》。最后更新日期：2027年1月1日",
+    "en": "VODKA is an unofficial, open-source Direct3D 12 compatibility layer that runs your own Xbox Series build of GTA VI on Windows 10/11 with native mouse & keyboard. Last update 01.01.2027",
+    "from": "description",
+    "at": "2026-12-31T22:22:26.918Z"
   }
 }
