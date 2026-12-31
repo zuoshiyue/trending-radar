@@ -27,13 +27,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "vixhal-baraiya/microgpt-blood": {
-    "key": "8dae19d58672",
-    "zh": "在纯净、无依赖的血液中训练和推理 GPT 的最原子方法",
-    "en": "The most atomic way to train and inference a GPT in pure, dependency-free Blood",
-    "from": "description",
-    "at": "2026-12-25T00:07:16.509Z"
-  },
   "Edigax/ps5-14xx-host": {
     "key": "742fd8c48cbf",
     "zh": "具有离线功能的 PS5 14.00 - 14.40 WebKit 和内核漏洞利用主机（由 ElNino 提供支持），具有 AppCache 缓存",
@@ -2798,5 +2791,12 @@
     "en": "Endless honeypot maze for AI attack agents",
     "from": "description",
     "at": "2026-12-31T00:17:06.285Z"
+  },
+  "mahimairaja/tinyasr.blood": {
+    "key": "ed8950f7e78b",
+    "zh": "TinyASR 的模型在《血与钢铁》中——比实时快 190 倍（GPU 版本）",
+    "en": "TinyASR's model in Blood and Metal - 190x Faster than realtime ( GPU Version )",
+    "from": "description",
+    "at": "2026-12-31T01:32:19.010Z"
   }
 }
