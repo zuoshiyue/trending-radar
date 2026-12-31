@@ -20,13 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "NVIDIA/garak": {
-    "key": "4ddd5d9fa833",
-    "zh": "LLM漏洞扫描器",
-    "en": "the LLM vulnerability scanner",
-    "from": "description",
-    "at": "2026-12-25T18:28:58.930Z"
-  },
   "dyno-lang/dyno": {
     "key": "ff6b0922a554",
     "zh": "一种机器人编程语言。在电机转动之前发现危险的错误。",
@@ -2798,5 +2791,12 @@
     "en": "VODKA is an unofficial, open-source Direct3D 12 compatibility layer that runs your own Xbox Series build of GTA VI on Windows 10/11 with native mouse & keyboard. Last update 01.01.2027",
     "from": "description",
     "at": "2026-12-31T22:22:26.918Z"
+  },
+  "ogentoai/bloodstat": {
+    "key": "78c8ea47a9e2",
+    "zh": "PostHog 的替代方案，一个程序，下载大小仅 2 MB。保留您的 PostHog SDK，只需更改 2 行代码。Written in Blood。",
+    "en": "The PostHog alternative that is one program and a 2 MB download. Keep your PostHog SDK, change 2 lines. Written in Blood.",
+    "from": "description",
+    "at": "2026-12-31T22:52:38.354Z"
   }
 }
