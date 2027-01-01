@@ -20,27 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "Raythekitty/t-racks-6-max": {
-    "key": "0c7811448d03",
-    "zh": "T-Racks 6 Max 将均衡器、动态和效果串联起来，以比较四种母带处理设置。",
-    "en": "T Racks 6 Max chains EQ, dynamics, and effects to compare four mastering settings.",
-    "from": "description",
-    "at": "2026-12-26T00:09:35.255Z"
-  },
-  "loaihachani4-svg/copytrans-contacts": {
-    "key": "470e5e3c55af",
-    "zh": "CopyTrans Contacts 可将联系人导出为 VCF、CSV、XLS 格式，并对其进行编辑和分组。",
-    "en": "CopyTrans Contacts exports contacts to VCF, CSV, XLS — edit and group them.",
-    "from": "description",
-    "at": "2026-12-26T00:09:37.461Z"
-  },
-  "Glegen65/imazing-kanoron": {
-    "key": "89e8e69224d0",
-    "zh": "iMazing Kanoron可以备份iPhone、导出聊天记录并恢复选定数据。",
-    "en": "Imazing Kanoron backs up iPhones, exports chats, and restores selected data.",
-    "from": "description",
-    "at": "2026-12-26T00:09:39.732Z"
-  },
   "lbmdias/youtube-accountgenerator": {
     "key": "4311d403b664",
     "zh": "Youtube Accountgenerator 会填写注册字段、生成个人资料并记录登录凭据。",
@@ -2798,5 +2777,26 @@
     "en": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
     "from": "description",
     "at": "2027-01-01T10:23:21.533Z"
+  },
+  "anomalyco/bloodshot": {
+    "key": "7e93210d2c51",
+    "zh": "一部用鲜血写成的代码优先电影工作室",
+    "en": "A code-first film studio written in Blood",
+    "from": "description",
+    "at": "2027-01-01T10:38:00.012Z"
+  },
+  "doorlessai/explainer-video": {
+    "key": "b23949e66f94",
+    "zh": "使用纯粹的 Three.js 和 Canvas 代码重现 100 多个热门 YouTube 3D 和动画频道的视觉风格（Vox、Kurzgesagt、Fern、3Blue1Brown 等）—— AI 视频成本为 0 美元。适用于 Claude Code、Codex、Antigravity 和 Cursor 的技能。",
+    "en": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+    "from": "description",
+    "at": "2027-01-01T10:38:03.664Z"
+  },
+  "lymvista/DeskDive": {
+    "key": "908779acb166",
+    "zh": "OpenAI Skydive（<= 25 MiB）的原生Rust替代方案，适用于Linux、macOS和Windows。重复使用您的编码代理订阅，或连接实时语音和视觉模型。",
+    "en": "Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. Reuse your coding agent subscription or connect live voice and vision models.",
+    "from": "description",
+    "at": "2027-01-01T10:38:06.396Z"
   }
 }
