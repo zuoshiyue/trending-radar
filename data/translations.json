@@ -20,13 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "davynaut/mcp-compat": {
-    "key": "6981ef762ac1",
-    "zh": "在 Windows、macOS 和 Linux 上测试 MCP 捆绑包。用于打包检查、stdio 协商和工具发现的 CLI 和 GitHub Action。",
-    "en": "Test MCP bundles on Windows, macOS and Linux. A CLI and GitHub Action for packaging checks, stdio negotiation and tool discovery.",
-    "from": "description",
-    "at": "2026-12-26T02:39:46.695Z"
-  },
   "rysana-os/ftlc": {
     "key": "3fa529b2aff4",
     "zh": "FTLC 是一款 C 和 C++ 编译器",
@@ -2798,5 +2791,12 @@
     "en": "Therapy Workspace — учебный кабинет для разбора вымышленных случаев в схема-терапии, КПТ и ДБТ.",
     "from": "description",
     "at": "2027-01-01T21:05:15.988Z"
+  },
+  "context-dot-dev/blood-browser": {
+    "key": "7fd5a7a5bda2",
+    "zh": "使用 Blood 从头开始编写的无头浏览器：HTML、Markdown、屏幕截图、Playwright、Puppeteer、Selenium 和 MCP 都在一个文件中",
+    "en": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+    "from": "description",
+    "at": "2027-01-01T21:20:20.833Z"
   }
 }
