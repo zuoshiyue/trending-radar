@@ -20,13 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "essamalaa5500-hue/aida64-extreme": {
-    "key": "bed272d9059c",
-    "zh": "在可定制的 SensorPanel 表盘中监测温度、风扇转速和功耗。",
-    "en": "Monitor temperatures, fan speeds, and power draw in customizable SensorPanel gauges.",
-    "from": "description",
-    "at": "2026-12-25T22:14:51.754Z"
-  },
   "marcoelinsaclemente-cyber/total-commander-x64-custom": {
     "key": "becbfe7161e3",
     "zh": "Total Commander X64 Custom 在双窗格中比较文件夹，并批量重命名文件。",
@@ -2798,5 +2791,12 @@
     "en": "A code-first sound studio written in Blood",
     "from": "description",
     "at": "2027-01-01T04:07:41.976Z"
+  },
+  "donnascottp228/mempeek": {
+    "key": "3319a7e67777",
+    "zh": "一款快速、零依赖的 CLI 工具，用于检查 C11 和 Rust 中的进程内存映射和系统指标。",
+    "en": "Fast, zero-dependency CLI utility for inspecting process memory maps and system metrics in C11 & Rust.",
+    "from": "description",
+    "at": "2027-01-01T05:22:58.196Z"
   }
 }
