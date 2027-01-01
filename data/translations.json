@@ -20,13 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "j05294392-tech/nitro-prem-belor": {
-    "key": "2770aa8c2ce0",
-    "zh": "创建交互式 PDF 表单并添加页面注释，而无需更改原始文本。",
-    "en": "Build interactive PDF forms and annotate pages without altering original text.",
-    "from": "description",
-    "at": "2026-12-26T00:09:53.402Z"
-  },
   "yashtyagi1113/active-file-recovery": {
     "key": "8a57de0fa56d",
     "zh": "Active File Recovery 会扫描已删除或已损坏的分区，并预览可恢复的文件。",
@@ -2798,5 +2791,12 @@
     "en": "GTA 6 GTA 6 GTA6 GTA6 GTA6 GTAVI GTAVI GTAVI GTAVI GTA VI GTA VI GTA VI GTA VI GTA 6 GTA6 GTA VI GTA 6 GTA6 GTA VI PC PORT KYTY PS5",
     "from": "description",
     "at": "2027-01-01T13:49:52.072Z"
+  },
+  "chenhonggang-dev/astra-playbook": {
+    "key": "76090874325d",
+    "zh": "用于跨文件跟踪值的手动 Claude 代码技能。在一项角色筛选任务的四对配对运行中，DeepSeek V4.1 Flash 使用指令的总时间减少了 60.55%；两组均通过了 4/4 功能检查。",
+    "en": "Manual Claude Code skill for tracing values across files. In four paired runs of one role-filter task, DeepSeek V4.1 Flash took 60.55% less total time with the instructions; both groups passed 4/4 functional checks.",
+    "from": "description",
+    "at": "2027-01-01T16:05:31.115Z"
   }
 }
