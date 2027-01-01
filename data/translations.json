@@ -20,13 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "jumatikah99/beeswarm": {
-    "key": "e810ebcee73a",
-    "zh": "欢迎使用最新版本的 Bee Swarm Simulator 脚本——一款精心打造的自动化工具包，专为希望更快进步、收集更多花粉并轻松征服 Boss 的玩家而设计。",
-    "en": "Welcome to the newest release of the Bee Swarm Simulator Script - a carefully crafted automation toolkit built for players who want to progress faster, collect more pollen, and dominate boss encounters without burning out.",
-    "from": "description",
-    "at": "2026-12-26T10:13:49.881Z"
-  },
   "vetrovdj356/rivalls": {
     "key": "2a803dae024a",
     "zh": "欢迎各位射击游戏爱好者和竞技游戏玩家！如果您一直在苦练竞技场模式，并希望在比赛中获得显著优势，那么这款Rivals工具包就是为此而打造的。",
@@ -2798,5 +2791,12 @@
     "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
     "from": "description",
     "at": "2027-01-01T23:11:14.907Z"
+  },
+  "shanraisshan/claude-code-best-practice": {
+    "key": "113bf07ec38b",
+    "zh": "从氛围编码到代理工程——实践出真知",
+    "en": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "from": "description",
+    "at": "2027-01-01T23:26:07.874Z"
   }
 }
