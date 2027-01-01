@@ -20,13 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "Misakago/langcore-live2d-studio": {
-    "key": "3959b9ff8680",
-    "zh": "LangCore Live2D 工作室",
-    "en": "LangCore Live2D Studio",
-    "from": "native",
-    "at": "2026-12-26T00:10:00.795Z"
-  },
   "context-dot-dev/blood-browser": {
     "key": "7fd5a7a5bda2",
     "zh": "使用 Blood 从头开始编写的无头浏览器：HTML、Markdown、屏幕截图、Playwright、Puppeteer、Selenium 和 MCP 都在一个文件中",
@@ -2798,5 +2791,12 @@
     "en": "Open-source 3D character creator & animation editor in the browser — zero install, 2,113+ animations, cloth sim, sculpting, scriptable by AI agents (AGENTS.md), and GLB/FBX/VRM/USDZ exports for Blender, Unity, Unreal, Godot & Three.js.",
     "from": "description",
     "at": "2027-01-01T19:20:02.655Z"
+  },
+  "chayanforyou/OpenScanner": {
+    "key": "dc61ad5f42b0",
+    "zh": "一款免费的开源应用，可替代付费扫描应用。在 Android 和 iOS 上扫描、清理、编辑和分享文档，完全离线。无需账号，无广告。",
+    "en": "A free, open source alternative to paid scanner apps. Scan, clean up, edit and share documents on Android and iOS, fully offline. No account, no ads.",
+    "from": "description",
+    "at": "2027-01-01T20:05:10.647Z"
   }
 }
