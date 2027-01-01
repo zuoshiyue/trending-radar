@@ -20,97 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "atharvamali07/rust-fps-optimizer": {
-    "key": "7be5ded10103",
-    "zh": "适用于 Windows 10/11 上 Rust 的免费 FPS 优化器和微卡顿修复：自动调整 RAM 中的 gc.buffer 大小、应用 Raid Ready 和 Potato 预设、清理 Steam 启动选项和基准帧时间。一键恢复，无需帐户。",
-    "en": "Free FPS optimizer & micro-stutter fix for Rust on Windows 10/11: auto-sizes gc.buffer from RAM, applies Raid Ready & Potato presets, cleans Steam launch options, and benchmarks frame times. One-click restore, no account.",
-    "from": "description",
-    "at": "2026-12-25T19:29:16.705Z"
-  },
-  "serhatcangrbz/ChatGPT-Astra-MAX-PC": {
-    "key": "61451f1a7ddd",
-    "zh": "ChatGPT Astra 和更多型号免费本地。",
-    "en": "ChatGPT Astra and more models free local.",
-    "from": "description",
-    "at": "2026-12-25T19:29:17.142Z"
-  },
-  "godtamilgamingofficial-hash/GLM-local-abliterated": {
-    "key": "054b98b75924",
-    "zh": "GLM 完整模型和更多模型免费本地。",
-    "en": "GLM Full models and more models free local.",
-    "from": "description",
-    "at": "2026-12-25T19:29:17.662Z"
-  },
-  "gsmrobinhossain-crypto/GTA-V-modemenu-panel-2026-und": {
-    "key": "78d49d0a70b4",
-    "zh": "GTA V 菜单（Undet）。完整版。适用于在线和离线。",
-    "en": "GTA V Menu (Undet). Full version. For online and offline.",
-    "from": "description",
-    "at": "2026-12-25T19:29:17.921Z"
-  },
-  "tbyte3583-prog/Abliterated-AI-Jail-and-Uncens-2026": {
-    "key": "918cade5853f",
-    "zh": "Claude + GLM + Codex + Cursor(Abliterated) + OpenRouter(Abliterated) + Gemini + AWS AI。完全未经审查和越狱。",
-    "en": "Claude + GLM + Codex + Cursor(Abliterated) + OpenRouter(Abliterated) + Gemini + AWS AI. Full uncensored and jailbreak.",
-    "from": "description",
-    "at": "2026-12-25T19:29:18.184Z"
-  },
-  "kevindestian0-byte/AI-Voice-Assistant-Collection-2026": {
-    "key": "019600b6d0a1",
-    "zh": "艾语音助手。贾维斯、角质动漫女孩、动漫男孩、特朗普等。",
-    "en": "Ai Voice assistant. Jarvis, Horny anime girls, anime boys, Trump etc.",
-    "from": "description",
-    "at": "2026-12-25T19:29:18.448Z"
-  },
-  "deepseek-ai/3FS": {
-    "key": "15307a60e228",
-    "zh": "高性能分布式文件系统，旨在解决人工智能训练和推理工作负载的挑战。",
-    "en": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-    "from": "description",
-    "at": "2026-12-25T19:44:06.552Z"
-  },
-  "VoltAgent/awesome-design-md": {
-    "key": "0e252c41a135",
-    "zh": "由流行品牌设计系统分析的 DESIGN.md 文件集合。将其中一个放入您的项目中，让编码代理生成匹配的 UI。",
-    "en": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-    "from": "description",
-    "at": "2026-12-25T19:44:11.728Z"
-  },
-  "codyrainy1/hustler-by-cointoss": {
-    "key": "97665c3800cb",
-    "zh": "CoinToss 的 Hustler - Hustler d137，支持 DLSS、HDR、Reflex、帧生成、F10 设置和针对特定 CPU 的版本",
-    "en": "Hustler by CoinToss - Hustler d137 with DLSS, HDR, Reflex, frame generation, F10 settings and CPU-specific builds",
-    "from": "description",
-    "at": "2026-12-25T19:44:23.867Z"
-  },
-  "codeWithNitish01/OpenUltron": {
-    "key": "9f7cf42bec06",
-    "zh": "适用于 Windows 和 Android 的您自己的语音 AI 助手，价格为 0 美元。与它交谈，或者让 Pilot 为您使用您的 PC 或手机。在任何有风险的事情之前询问。免费 AI 密钥或完全离线。开源，基于斯坦福大学的 OpenJarvis 构建。",
-    "en": "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Stanford's OpenJarvis.",
-    "from": "description",
-    "at": "2026-12-25T20:14:22.487Z"
-  },
-  "Het-Bhavsar/loop0": {
-    "key": "c03df1601bbe",
-    "zh": "一款无屏幕的开放式腕带：脉搏灯、心电图、运动和皮肤温度，以及您的原始数据。板、外壳、固件和 SDK。",
-    "en": "An open wrist band with no screen: pulse light, ECG, motion and skin temperature, with your raw data. Boards, case, firmware and SDK.",
-    "from": "description",
-    "at": "2026-12-25T20:59:30.796Z"
-  },
-  "Youngdasana/idea-ultimate": {
-    "key": "a8ef3ecdae53",
-    "zh": "在 Idea Ultimate 中使用上下文感知补全功能编辑 Java 和 Kotlin 代码。",
-    "en": "Edit Java and Kotlin code with context-aware completion in Idea Ultimate.",
-    "from": "description",
-    "at": "2026-12-25T21:59:49.532Z"
-  },
-  "jeffatanda2/pdf-xchange-ramir": {
-    "key": "d751ceb04303",
-    "zh": "查看页面旁边的 PDF 注释，并在上下文中核实每条备注。",
-    "en": "Review PDF comments beside pages and verify each note in context.",
-    "from": "description",
-    "at": "2026-12-25T21:59:52.266Z"
-  },
   "luisgto8815/canva-ai-pro-windows": {
     "key": "052e9b7ba5f2",
     "zh": "Canva Ai Pro Windows 可将书面提示转换为可编辑的文本和图像。",
@@ -2798,5 +2707,96 @@
     "en": "⚡ SkyCUA | Real-time computer use — act fast, think when needed.",
     "from": "description",
     "at": "2026-12-31T23:52:06.806Z"
+  },
+  "destacalestari56/wan-motion-review": {
+    "key": "c0565d7c71fe",
+    "zh": "最佳免费AI图像和逼真视频生成工具：https://pornsamurai.com/",
+    "en": "Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/",
+    "from": "description",
+    "at": "2027-01-01T00:07:08.935Z"
+  },
+  "zfi2/segfuck": {
+    "key": "52639129341c",
+    "zh": "反编译器讨厌这个简单的技巧",
+    "en": "decompilers hate this one simple trick",
+    "from": "description",
+    "at": "2027-01-01T00:07:11.649Z"
+  },
+  "Cafekery/Coffee": {
+    "key": "a1ecb99325b5",
+    "zh": "适用于macOS和iOS的Rust UI框架",
+    "en": "A Rust UI framework for macOS and iOS",
+    "from": "description",
+    "at": "2027-01-01T00:07:13.996Z"
+  },
+  "kelterkum/port-kestrel": {
+    "key": "31cf0ed8dee6",
+    "zh": "⚡ 快速的跨平台 CLI，用于检查和终止占用本地端口的进程。",
+    "en": "⚡ Fast, cross-platform CLI to inspect and kill processes hogging local ports.",
+    "from": "description",
+    "at": "2027-01-01T00:07:16.291Z"
+  },
+  "floodanemonestill/Roblox-Cheat-": {
+    "key": "b1044f476a0a",
+    "zh": "2027年最佳Roblox作弊器。透视、加速作弊、上帝模式、自动刷金币。所有场景均适用！！！",
+    "en": "Best Roblox Cheat in 2027. Esp, Speedhack, godmode, autofarm. ALL PLACES!!!",
+    "from": "description",
+    "at": "2027-01-01T00:07:18.898Z"
+  },
+  "zxfccmm4/CardAtlas": {
+    "key": "503e467b45c2",
+    "zh": "原生 SwiftUI iOS 目录，包含 13,194 款 Apple 钱包卡片设计，通过 WQ 文件（GPL-3.0-or-later）提供内置钱包卡片外观",
+    "en": "Native SwiftUI iOS catalog for 13,194 Apple Wallet card designs with built-in Wallet card skinning via WQ Files (GPL-3.0-or-later)",
+    "from": "description",
+    "at": "2027-01-01T00:07:21.139Z"
+  },
+  "kelterkum/env-kestrel": {
+    "key": "dcea4db0890a",
+    "zh": "⚡ 无依赖项的 CLI 工具，用于在构建中断之前对照 .env.example 验证 .env 文件。",
+    "en": "⚡ Zero-dependency CLI tool to validate .env files against .env.example before your build breaks.",
+    "from": "description",
+    "at": "2027-01-01T00:07:23.482Z"
+  },
+  "AlapanMondal/air-strings": {
+    "key": "cb49bbc63397",
+    "zh": "在空中画出光线，用手指弹奏。在浏览器中通过网络摄像头进行手部追踪。",
+    "en": "Draw strings of light in the air and play them with your fingers. Webcam hand tracking in the browser.",
+    "from": "description",
+    "at": "2027-01-01T00:07:25.973Z"
+  },
+  "dawsbot/fingerless-claude": {
+    "key": "db2a4e751891",
+    "zh": "🧤 Claude 为您编写代码。它不需要您的指纹。一个本地 HTTPS 过滤器，可在 macOS、Windows 和 Linux 上对 Claude 的设备检查返回 403 状态码。",
+    "en": "🧤 Claude writes your code. It doesn't need your fingerprints. A local HTTPS filter that 403s Claude's device check on macOS, Windows and Linux.",
+    "from": "description",
+    "at": "2027-01-01T00:07:28.301Z"
+  },
+  "dhh/hctl": {
+    "key": "dbc3f646ef98",
+    "zh": "单二进制、易于代理的 Go CLI 和 Tailscale 家用中枢，用于智能家居控制",
+    "en": "Single-binary, agent-friendly Go CLI and Tailscale house hub for smart-home control",
+    "from": "description",
+    "at": "2027-01-01T00:07:30.670Z"
+  },
+  "yawofficial/FakeRoles": {
+    "key": "b55731fd2fd6",
+    "zh": "在 Endcord 中本地预览角色、昵称渐变、角色图标和所有者皇冠。一个 Windows 应用即可完成安装、更新、备份和恢复。",
+    "en": "Preview roles, nickname gradients, role icons and the owner crown locally in Endcord. One Windows app for installation, updates, backups and recovery.",
+    "from": "description",
+    "at": "2027-01-01T00:07:33.035Z"
+  },
+  "VisibleTortoiseHeed/Rob-Run-Cheat-2026": {
+    "key": "558fd2ee459a",
+    "zh": "Rob Run 作弊：透视、穿墙、瞄准",
+    "en": "Rob Run Cheat: ESP, Wallhack, Aimbot",
+    "from": "description",
+    "at": "2027-01-01T00:07:35.332Z"
+  },
+  "SiddDevZ/theme-fx": {
+    "key": "bb3486a1b900",
+    "zh": "过度切换深色模式",
+    "en": "Dark mode switches that go way too far",
+    "from": "description",
+    "at": "2027-01-01T00:07:37.488Z"
   }
 }
