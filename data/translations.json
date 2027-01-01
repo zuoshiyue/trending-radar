@@ -20,20 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "montalesdennis877-cmd/wonder-share-full": {
-    "key": "5535701a0653",
-    "zh": "使用 Wondershare Full 编辑 PDF 文本、图像和布局，同时保留周围内容。",
-    "en": "Edit PDF text, images, and layouts while preserving surrounding content in Wonder Share Full.",
-    "from": "description",
-    "at": "2026-12-25T22:14:44.747Z"
-  },
-  "josuepastran080-ux/directory-opus-full": {
-    "key": "7315fce7731a",
-    "zh": "Directory Opus Full 可比较文件夹、排队复制文件和预览批量重命名。",
-    "en": "Directory Opus Full compares folders, queues copies, and previews batch renames.",
-    "from": "description",
-    "at": "2026-12-25T22:14:47.279Z"
-  },
   "oluwaphonez/filmora": {
     "key": "ae2f1f1255ab",
     "zh": "在 Filmora 中调整关键帧和速度曲线，以改变运动和节奏。",
@@ -2798,5 +2784,19 @@
     "en": "The Law of Physics",
     "from": "description",
     "at": "2027-01-01T03:07:44.546Z"
+  },
+  "kaoticon/qlens": {
+    "key": "dba6e187c2dc",
+    "zh": "QLens 社区 (qlens)",
+    "en": "QLens Community (qlens)",
+    "from": "description",
+    "at": "2027-01-01T03:37:42.406Z"
+  },
+  "axismanagerbay/Bodycam-Cheat-2026": {
+    "key": "c1aed3625ce0",
+    "zh": "BODYCAM 作弊器 2027 — 瞄准辅助、透视、穿墙、触发辅助、无后坐力、2D 雷达、直播防护。绕过 EasyAntiCheat。外部。未被检测到。截至 2027 年 1 月 1 日有效。",
+    "en": "BODYCAM Cheat 2027 — Aimbot, ESP, Wallhack, Triggerbot, No Recoil, 2D Radar, Stream Proof. EasyAntiCheat Bypass. External. Undetected. Working 01 January 2027.",
+    "from": "description",
+    "at": "2027-01-01T03:37:45.515Z"
   }
 }
