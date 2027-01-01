@@ -20,13 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "filipjunczyk6-cmd/originpro-fajamir": {
-    "key": "8c5db2c7c1c5",
-    "zh": "OriginPro Fajamir 可拟合多个峰值，并在多个文件间重复使用已保存的分析模板。",
-    "en": "OriginPro Fajamir fits multiple peaks and replays saved analysis templates across files.",
-    "from": "description",
-    "at": "2026-12-26T00:09:48.900Z"
-  },
   "amirchamon312-hash/postman-ent": {
     "key": "3a5fbdfbeaef",
     "zh": "使用Postman Ent跟踪API治理警告并扫描暴露的密钥。",
@@ -2798,5 +2791,12 @@
     "en": "Ultra-fast, memory-safe AnyDesk/RustDesk reimagined in Blood: 1.2 MB single binary, 5.4 MiB RAM, 64x64 dirty-tile codec, unified hbbs+hbbr server, formal pkg/verify proofs, and zero-install 60 FPS browser viewer.",
     "from": "description",
     "at": "2027-01-01T12:52:46.367Z"
+  },
+  "pstpn/bloody": {
+    "key": "a56ac766a476",
+    "zh": "Bloody：一个用 Blood 编写的小型、快速的 macOS 终端",
+    "en": "bloody: a small, fast macOS terminal written in Blood",
+    "from": "description",
+    "at": "2027-01-01T13:07:43.289Z"
   }
 }
