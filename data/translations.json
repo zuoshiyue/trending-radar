@@ -20,13 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "lapardeo4-blip/updf-ravelin": {
-    "key": "d463e0aa0c0a",
-    "zh": "直接在 Updf Ravelin 中编辑文本和图像，并对敏感内容进行密文处理",
-    "en": "Edit text and images directly in Updf Ravelin and redact sensitive content",
-    "from": "description",
-    "at": "2026-12-26T00:09:44.412Z"
-  },
   "NOToggy67/dxo-photolab": {
     "key": "0343d9f42e62",
     "zh": "使用 DxO PhotoLab 减少高 ISO RAW 噪点并校正镜头畸变",
@@ -2798,5 +2791,12 @@
     "en": "Free, open-source, fan-made VALORANT trainer with its own engine.",
     "from": "description",
     "at": "2027-01-01T10:53:04.894Z"
+  },
+  "7shdcd77cb-ship-it/awesome-free-ai-apis": {
+    "key": "4161fdfbdb4d",
+    "zh": "3992+项经过真实性审核的免费AI、图片/视频生成、解析/SERP、AI同事、沙盒、开发工具和资助，覆盖9个部门，并提供每日自动验证器——由@AlStack提供",
+    "en": "3,992+ live truth-audited free AI, Photo/Video Gen, Parsing/SERP, AI Coworkers, Sandboxes, Dev Tools & Grants across 9 departments with daily auto-validator — by @AlStack",
+    "from": "description",
+    "at": "2027-01-01T11:38:15.682Z"
   }
 }
