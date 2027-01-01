@@ -20,13 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "luisgto8815/canva-ai-pro-windows": {
-    "key": "052e9b7ba5f2",
-    "zh": "Canva Ai Pro Windows 可将书面提示转换为可编辑的文本和图像。",
-    "en": "Canva Ai Pro Windows converts written prompts into editable text and images.",
-    "from": "description",
-    "at": "2026-12-25T21:59:54.752Z"
-  },
   "Samuel-senai-goias/microstation-defamar": {
     "key": "35ed0c90da07",
     "zh": "放置精确的2D/3D几何图形，对齐到捕捉点，并检查模型是否存在冲突。",
@@ -2798,5 +2791,12 @@
     "en": "Dark mode switches that go way too far",
     "from": "description",
     "at": "2027-01-01T00:07:37.488Z"
+  },
+  "VoltAgent/awesome-design-md": {
+    "key": "0e252c41a135",
+    "zh": "由热门品牌设计系统分析的 DESIGN.md 文件集合。将一个文件拖入您的项目，让编码代理生成匹配的 UI。",
+    "en": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+    "from": "description",
+    "at": "2027-01-01T00:36:57.846Z"
   }
 }
