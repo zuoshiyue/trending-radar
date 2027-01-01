@@ -2282,11 +2282,11 @@
     "at": "2026-12-31T08:50:18.624Z"
   },
   "BaaRai/ARTEX": {
-    "key": "0017ac89299c",
-    "zh": "ARTEX：AI自主渗透测试系统。自托管、模型无关、有证据支持的发现。Autumn-27/ARTEX的社区延续，AGPL-3.0。",
-    "en": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+    "key": "881910f1327a",
+    "zh": "自托管自主渗透测试平台，具有可重放的证明包、确定性 Go 验证器和隔离沙箱。",
+    "en": "Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.",
     "from": "description",
-    "at": "2026-12-31T09:05:06.361Z"
+    "at": "2027-01-01T13:34:36.006Z"
   },
   "KeygraphHQ/shannon": {
     "key": "96baabb31a01",
