@@ -20,13 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "janezek1234/nicelabel-cedelen": {
-    "key": "6075abc6f4b4",
-    "zh": "Nicelabel Cedelen设计带有条形码和数据库字段的标签，并预览打印输出。",
-    "en": "Nicelabel Cedelen designs labels with barcodes and database fields, previewing print output.",
-    "from": "description",
-    "at": "2026-12-25T22:14:56.308Z"
-  },
   "abiboss/fabfilter-saturn-2": {
     "key": "24d62247bdcf",
     "zh": "FabFilter Saturn 2 将音频分割成六个频段，以便对每个频段进行失真和饱和处理。",
@@ -2798,5 +2791,12 @@
     "en": "Fast, zero-dependency CLI tool written in Go for checking TCP port availability and measuring endpoint latency.",
     "from": "description",
     "at": "2027-01-01T06:23:06.691Z"
+  },
+  "achimala/superdream": {
+    "key": "ee82b42773fd",
+    "zh": "一款为经典游戏提供现代图形的 iOS 模拟器。",
+    "en": "An iOS emulator that gives classic games modern graphics.",
+    "from": "description",
+    "at": "2027-01-01T07:20:10.954Z"
   }
 }
