@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T23:53:57.923Z",
+  "generatedAt": "2027-01-01T23:56:20.674Z",
   "source": "https://github.com/trending",
   "windows": {
     "daily": [
@@ -11,7 +11,7 @@
         "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
         "language": "Rust",
         "languageColor": "#dea584",
-        "stars": 9518,
+        "stars": 9523,
         "forks": 644,
         "periodStars": 1568,
         "topics": [
@@ -57,7 +57,7 @@
         "language": "Shell",
         "languageColor": "#89e051",
         "stars": 364784,
-        "forks": 30847,
+        "forks": 30848,
         "periodStars": 1052,
         "topics": [],
         "license": "MIT",
@@ -82,7 +82,7 @@
         "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 228315,
+        "stars": 228316,
         "forks": 11923,
         "periodStars": 912,
         "topics": [
@@ -110,7 +110,7 @@
         "homepage": "https://firecrawl.dev",
         "defaultBranch": "main",
         "avatarUrl": "https://avatars.githubusercontent.com/u/135057108?v=4",
-        "openIssues": 1329,
+        "openIssues": 1330,
         "watchers": 548,
         "pushedAt": "2027-01-01T23:22:11Z",
         "createdAt": "2024-04-15T21:02:29Z",
@@ -171,7 +171,7 @@
         "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
         "language": "Rust",
         "languageColor": "#dea584",
-        "stars": 42456,
+        "stars": 42459,
         "forks": 2812,
         "periodStars": 37,
         "topics": [
@@ -235,7 +235,7 @@
         "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 56447,
+        "stars": 56448,
         "forks": 6652,
         "periodStars": 450,
         "topics": [
@@ -282,7 +282,7 @@
         "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 43737,
+        "stars": 43739,
         "forks": 3629,
         "periodStars": 683,
         "topics": [
@@ -329,7 +329,7 @@
         "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
         "language": "Go",
         "languageColor": "#00ADD8",
-        "stars": 12621,
+        "stars": 12623,
         "forks": 978,
         "periodStars": 160,
         "topics": [
@@ -345,7 +345,7 @@
         "homepage": "https://google.github.io/osv-scanner/",
         "defaultBranch": "main",
         "avatarUrl": "https://avatars.githubusercontent.com/u/1342004?v=4",
-        "openIssues": 121,
+        "openIssues": 122,
         "watchers": 79,
         "pushedAt": "2027-01-01T21:17:15Z",
         "createdAt": "2022-11-14T01:05:20Z",
@@ -363,7 +363,7 @@
         "description": "Truly independent web browser",
         "language": "Rust",
         "languageColor": "#dea584",
-        "stars": 73601,
+        "stars": 73602,
         "forks": 3563,
         "periodStars": 168,
         "topics": [
@@ -374,7 +374,7 @@
         "homepage": "https://ladybird.org",
         "defaultBranch": "master",
         "avatarUrl": "https://avatars.githubusercontent.com/u/134672918?v=4",
-        "openIssues": 977,
+        "openIssues": 979,
         "watchers": 312,
         "pushedAt": "2027-01-01T23:51:30Z",
         "createdAt": "2024-05-30T09:18:10Z",
@@ -439,7 +439,7 @@
         "description": "Build voice agents with open-source models",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 14742,
+        "stars": 14743,
         "forks": 1812,
         "periodStars": 225,
         "topics": [
@@ -475,7 +475,7 @@
         "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
         "language": "Go",
         "languageColor": "#00ADD8",
-        "stars": 9125,
+        "stars": 9126,
         "forks": 620,
         "periodStars": 313,
         "topics": [
@@ -515,7 +515,7 @@
         "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 5849,
+        "stars": 5851,
         "forks": 517,
         "periodStars": 153,
         "topics": [
@@ -607,7 +607,7 @@
         "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 16683,
+        "stars": 16684,
         "forks": 1349,
         "periodStars": 8531,
         "topics": [
@@ -734,7 +734,7 @@
         "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 18342,
+        "stars": 18344,
         "forks": 1683,
         "periodStars": 7424,
         "topics": [],
@@ -760,7 +760,7 @@
         "description": "Autonomous Hacking Agent for Red Team",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 34194,
+        "stars": 34196,
         "forks": 6052,
         "periodStars": 9499,
         "topics": [
@@ -784,7 +784,7 @@
         "avatarUrl": "https://avatars.githubusercontent.com/u/211282590?v=4",
         "openIssues": 40,
         "watchers": 192,
-        "pushedAt": "2027-01-01T23:52:57Z",
+        "pushedAt": "2027-01-01T23:53:55Z",
         "createdAt": "2025-06-06T12:55:02Z",
         "htmlUrl": "https://github.com/BitterSecurity/Decepticon",
         "readme": "<p align=\"center\">\n<a href=\"https://decepticon.red\"><picture><source media=\"(max-width: 760px)\" srcset=\"assets/readme/decepticon-hero-compact.webp\"><img align=\"top\" src=\"assets/readme/decepticon-hero.webp\" width=\"100%\" alt=\"Decepticon by Bitter Security — autonomous red team agent\"></picture></a>\n</p>\n\n<p align=\"center\">\n<a href=\"https://github.com/BitterSecurity/Decepticon/stargazers\"><picture><source media=\"(max-width: 760px)\" srcset=\"https://raw.githubusercontent.com/BitterSecurity/Decepticon/readme-stats/stars-compact.svg\"><img align=\"top\" src=\"https://raw.githubusercontent.com/BitterSecurity/Decepticon/readme-stats/stars.svg\" width=\"33.333%\" alt=\"GitHub stars, live count\"></picture></a\n><a href=\"benchmark/results/README.md\"><picture><source media=\"(max-width: 760px)\" srcset=\"https://raw.githubusercontent.com/BitterSecurity/Decepticon/readme-stats/score-compact.svg\"><img align=\"top\" src=\"https://raw.githubusercontent.com/BitterSecurity/Decepticon/readme-stats/score.svg\" width=\"33.333%\" alt=\"XBOW challenges solved, from the published results\"></picture></a\n><a href=\"benchmark/results/README.md#confirmed-exploit-coverage-by-web-attack-class\"><picture><source media=\"(max-width: 760px)\" srcset=\"https://raw.githubusercontent.com/BitterSecurity/Decepticon/readme-stats/classes-compact.svg\"><img align=\"top\" src=\"https://raw.githubusercontent.com/BitterSecurity/Decepticon/readme-stats/classes.svg\" width=\"33.333%\" alt=\"Web attack classes covered, from the published results\"></picture></a>\n</p>\n\n<p align=\"center\"><i>\"Another AI hacker? Let us guess — it runs nmap and writes a report.\"</i></p>\n\n<p align=\"center\">\n<a href=\"README.md\"><img src=\"https://img.shields.io/badge/English-8f292a?style=flat\" alt=\"English\"></a>\n<a href=\"README_KO.md\"><img src=\"https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-292d34?style=flat\" alt=\"한국어\"></a>\n<a href=\"README_TR.md\"><img src=\"https://img.shields.io/badge/T%C3%BCrk%C3%A7e-292d34?style=flat\" alt=\"Türkçe\"></a>\n<a href=\"https://zdoc.app/de/BitterSecurity/Decepticon\" title=\"Deutsch — external automatic translation\"><img src=\"https://img.shields.io/badge/Deutsch-292d34?style=flat\" alt=\"Deutsch\"></a>\n<a href=\"https://zdoc.app/es/BitterSecurity/Decepticon\" title=\"Español — external automatic translation\"><img src=\"https://img.shields.io/badge/Espa%C3%B1ol-292d34?style=flat\" alt=\"Español\"></a>\n<a href=\"https://zdoc.app/fr/BitterSecurity/Decepticon\" title=\"Français — external automatic translation\"><img src=\"https://img.shields.io/badge/Fran%C3%A7ais-292d34?style=flat\" alt=\"Français\"></a>\n<a href=\"https://zdoc.app/ja/BitterSecurity/Decepticon\" title=\"日本語 — external automatic translation\"><img src=\"https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-292d34?style=flat\" alt=\"日本語\"></a>\n<a href=\"https://zdoc.app/pt/BitterSecurity/Decepticon\" title=\"Português — external automatic translation\"><img src=\"https://img.shields.io/badge/Portugu%C3%AAs-292d34?style=flat\" alt=\"Português\"></a>",
@@ -800,7 +800,7 @@
         "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 132192,
+        "stars": 132193,
         "forks": 11868,
         "periodStars": 8475,
         "topics": [
@@ -889,7 +889,7 @@
         "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 177958,
+        "stars": 177959,
         "forks": 18371,
         "periodStars": 8164,
         "topics": [
@@ -935,7 +935,7 @@
         "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 10289,
+        "stars": 10290,
         "forks": 731,
         "periodStars": 2488,
         "topics": [
@@ -1069,7 +1069,7 @@
         "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 88606,
+        "stars": 88607,
         "forks": 12700,
         "periodStars": 1368,
         "topics": [
@@ -1184,7 +1184,7 @@
         "description": "Autonomous Hacking Agent for Red Team",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 34194,
+        "stars": 34196,
         "forks": 6052,
         "periodStars": 9499,
         "topics": [
@@ -1208,7 +1208,7 @@
         "avatarUrl": "https://avatars.githubusercontent.com/u/211282590?v=4",
         "openIssues": 40,
         "watchers": 192,
-        "pushedAt": "2027-01-01T23:52:57Z",
+        "pushedAt": "2027-01-01T23:53:55Z",
         "createdAt": "2025-06-06T12:55:02Z",
         "htmlUrl": "https://github.com/BitterSecurity/Decepticon",
         "readme": "<p align=\"center\">\n<a href=\"https://decepticon.red\"><picture><source media=\"(max-width: 760px)\" srcset=\"assets/readme/decepticon-hero-compact.webp\"><img align=\"top\" src=\"assets/readme/decepticon-hero.webp\" width=\"100%\" alt=\"Decepticon by Bitter Security — autonomous red team agent\"></picture></a>\n</p>\n\n<p align=\"center\">\n<a href=\"https://github.com/BitterSecurity/Decepticon/stargazers\"><picture><source media=\"(max-width: 760px)\" srcset=\"https://raw.githubusercontent.com/BitterSecurity/Decepticon/readme-stats/stars-compact.svg\"><img align=\"top\" src=\"https://raw.githubusercontent.com/BitterSecurity/Decepticon/readme-stats/stars.svg\" width=\"33.333%\" alt=\"GitHub stars, live count\"></picture></a\n><a href=\"benchmark/results/README.md\"><picture><source media=\"(max-width: 760px)\" srcset=\"https://raw.githubusercontent.com/BitterSecurity/Decepticon/readme-stats/score-compact.svg\"><img align=\"top\" src=\"https://raw.githubusercontent.com/BitterSecurity/Decepticon/readme-stats/score.svg\" width=\"33.333%\" alt=\"XBOW challenges solved, from the published results\"></picture></a\n><a href=\"benchmark/results/README.md#confirmed-exploit-coverage-by-web-attack-class\"><picture><source media=\"(max-width: 760px)\" srcset=\"https://raw.githubusercontent.com/BitterSecurity/Decepticon/readme-stats/classes-compact.svg\"><img align=\"top\" src=\"https://raw.githubusercontent.com/BitterSecurity/Decepticon/readme-stats/classes.svg\" width=\"33.333%\" alt=\"Web attack classes covered, from the published results\"></picture></a>\n</p>\n\n<p align=\"center\"><i>\"Another AI hacker? Let us guess — it runs nmap and writes a report.\"</i></p>\n\n<p align=\"center\">\n<a href=\"README.md\"><img src=\"https://img.shields.io/badge/English-8f292a?style=flat\" alt=\"English\"></a>\n<a href=\"README_KO.md\"><img src=\"https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-292d34?style=flat\" alt=\"한국어\"></a>\n<a href=\"README_TR.md\"><img src=\"https://img.shields.io/badge/T%C3%BCrk%C3%A7e-292d34?style=flat\" alt=\"Türkçe\"></a>\n<a href=\"https://zdoc.app/de/BitterSecurity/Decepticon\" title=\"Deutsch — external automatic translation\"><img src=\"https://img.shields.io/badge/Deutsch-292d34?style=flat\" alt=\"Deutsch\"></a>\n<a href=\"https://zdoc.app/es/BitterSecurity/Decepticon\" title=\"Español — external automatic translation\"><img src=\"https://img.shields.io/badge/Espa%C3%B1ol-292d34?style=flat\" alt=\"Español\"></a>\n<a href=\"https://zdoc.app/fr/BitterSecurity/Decepticon\" title=\"Français — external automatic translation\"><img src=\"https://img.shields.io/badge/Fran%C3%A7ais-292d34?style=flat\" alt=\"Français\"></a>\n<a href=\"https://zdoc.app/ja/BitterSecurity/Decepticon\" title=\"日本語 — external automatic translation\"><img src=\"https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-292d34?style=flat\" alt=\"日本語\"></a>\n<a href=\"https://zdoc.app/pt/BitterSecurity/Decepticon\" title=\"Português — external automatic translation\"><img src=\"https://img.shields.io/badge/Portugu%C3%AAs-292d34?style=flat\" alt=\"Português\"></a>",
@@ -1225,7 +1225,7 @@
         "language": "TypeScript",
         "languageColor": "#3178c6",
         "stars": 17346,
-        "forks": 1122,
+        "forks": 1123,
         "periodStars": 15206,
         "topics": [
           "agent-skills",
@@ -1290,7 +1290,7 @@
         "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 16683,
+        "stars": 16684,
         "forks": 1349,
         "periodStars": 8531,
         "topics": [
@@ -1383,7 +1383,7 @@
         "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 229850,
+        "stars": 229854,
         "forks": 15054,
         "periodStars": 82420,
         "topics": [
@@ -1412,9 +1412,9 @@
         "homepage": "https://orca.dev",
         "defaultBranch": "main",
         "avatarUrl": "https://avatars.githubusercontent.com/u/127256420?v=4",
-        "openIssues": 15466,
+        "openIssues": 15467,
         "watchers": 264,
-        "pushedAt": "2027-01-01T23:50:29Z",
+        "pushedAt": "2027-01-01T23:56:06Z",
         "createdAt": "2026-03-17T03:28:57Z",
         "htmlUrl": "https://github.com/stablyai/orca",
         "readme": "<h1 align=\"center\">\n  <a href=\"https://orca.dev\"><img src=\"resources/build/icon.png\" alt=\"Orca\" width=\"64\" valign=\"middle\" /></a> Orca\n</h1>\n\n<p align=\"center\">\n  <a href=\"https://github.com/stablyai/orca\"><img src=\"https://img.shields.io/github/stars/stablyai/orca?style=flat&amp;label=%E2%98%85&amp;color=08C\" alt=\"GitHub stars\" /></a>\n  <a href=\"https://github.com/stablyai/orca/releases\"><img src=\"docs/assets/readme-downloads.svg\" alt=\"Total downloads across all releases\" /></a>\n  <img src=\"https://img.shields.io/badge/license-MIT-08C?style=flat\" alt=\"License: MIT\" />\n  <a href=\"https://discord.gg/fzjDKHxv8Q\"><img src=\"https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=white\" alt=\"Join the Orca Discord\" /></a>\n  <a href=\"https://x.com/orca_build\"><img src=\"https://img.shields.io/badge/X-000000?logo=x&logoColor=white\" alt=\"Follow Orca on X\" /></a>\n  <img src=\"https://img.shields.io/badge/macOS%20%7C%20Windows%20%7C%20Linux-4493F8?style=flat-square\" alt=\"Supported platforms: macOS, Windows, and Linux\" />\n</p>\n\n<p align=\"center\">\n  <sub><a href=\"docs/readme/README.zh-CN.md\">中文</a> · <a href=\"docs/readme/README.ja.md\">日本語</a> · <a href=\"docs/readme/README.ko.md\">한국어</a> · <a href=\"docs/readme/README.es.md\">Español</a> · <a href=\"docs/readme/README.fr.md\">Français</a> · <a href=\"docs/readme/README.pt.md\">Português</a> · <a href=\"docs/readme/README.tr.md\">Türkçe</a> · <a href=\"docs/readme/README.ru.md\">Русский</a> · <a href=\"docs/readme/README.uk.md\">Українська</a></sub>\n</p>\n\n<h2 align=\"center\">Bots inside of your ADE</h2>\n\n<p align=\"center\">\n  Open source. Bring your own everything: your Claude Code or Codex, your local or remote machines, your tools. Ask from Slack or your phone. When it needs you, it's one tab away.\n</p>\n\n<h3 align=\"center\"><a href=\"https://orca.dev/download\"><ins>Download Orca</ins></a> &nbsp;·&nbsp; <a href=\"https://orca.dev/bots\"><ins>Explore bots →</ins></a></h3>\n\n<p align=\"center\">\n  <img src=\"docs/assets/readme-hero.jpg\" alt=\"Orca desktop app with bots, an agent chat, a diff and its changed files, and the Orca mobile app in front showing the same fix in a bot chat\" width=\"960\" />\n</p>\n\n## Features\n\n<table>\n<tr>\n<td width=\"50%\" valign=\"middle\">\n\n### Orca Bots\n\nAsk a bot in Slack, Linear, or GitHub to fix a bug, and come back to a tested pull request. It runs on your own Claude Code or Codex. Open its work in Orca to review it or step in.\n\n[Overview](https://orca.dev/bots) · [Security](https://orca.dev/docs/bots/security) · [Docs →](https://orca.dev/docs/bots)\n\n</td>\n<td width=\"50%\">\n  <a href=\"https://orca.dev/bots\"><picture><source srcset=\"docs/assets/readme-features/bots.webp\" type=\"image/webp\"><img src=\"docs/assets/readme-features/bots.poster.jpg\" alt=\"A bot in Orca that fixed a checkout bug with two workers, linked the pull request, and is waiting on a question under Needs you\" width=\"100%\" /></picture></a>\n</td>\n</tr>\n<tr>\n<td width=\"50%\" valign=\"middle\">\n\n### Chat or Terminal\n",
@@ -1430,8 +1430,8 @@
         "description": "Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.",
         "language": "Go",
         "languageColor": "#00ADD8",
-        "stars": 61839,
-        "forks": 22341,
+        "stars": 61841,
+        "forks": 22343,
         "periodStars": 34539,
         "topics": [
           "ai",
@@ -1601,7 +1601,7 @@
         "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 18342,
+        "stars": 18344,
         "forks": 1683,
         "periodStars": 7424,
         "topics": [],
@@ -1735,7 +1735,7 @@
         "description": "Cursor plugin specification and official plugins",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 34380,
+        "stars": 34382,
         "forks": 3664,
         "periodStars": 13327,
         "topics": [],
@@ -4119,5 +4119,5 @@
       "from": "description"
     }
   },
-  "translatedAt": "2027-01-01T23:54:18.221Z"
+  "translatedAt": "2027-01-01T23:56:41.072Z"
 }
