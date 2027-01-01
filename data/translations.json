@@ -20,20 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "isleonardo78/fox-it-editor-rajaron": {
-    "key": "8547c034fa6e",
-    "zh": "FoxIt Editor Rajaron 使用重排功能编辑 PDF 文本，并对扫描件进行 OCR 处理。",
-    "en": "Fox It Editor Rajaron edits PDF text with reflow and OCRs scans.",
-    "from": "description",
-    "at": "2026-12-25T22:00:03.891Z"
-  },
-  "Enzoboq/mathcad-prime": {
-    "key": "c822d984b8b2",
-    "zh": "在可追溯的 Mathcad Prime 工作表中结合实时计算、单位、绘图和文本",
-    "en": "Combine live calculations, units, plots, and text in traceable Mathcad Prime worksheets",
-    "from": "description",
-    "at": "2026-12-25T22:14:42.093Z"
-  },
   "montalesdennis877-cmd/wonder-share-full": {
     "key": "5535701a0653",
     "zh": "使用 Wondershare Full 编辑 PDF 文本、图像和布局，同时保留周围内容。",
@@ -2798,5 +2784,19 @@
     "en": "Firecracker as a native macOS process on Apple Silicon, for development",
     "from": "description",
     "at": "2027-01-01T02:07:27.456Z"
+  },
+  "artemnovitckii/claude-animation-skills": {
+    "key": "9bae43ebda27",
+    "zh": "16 种 Claude Code 技能，可用于制作 Reels 动画，无需素材：PS2、模拟人生、Roblox、Anthropic、Vox、低多边形、我的世界、Kurzgesagt 等。输入技能名称和您的创意。",
+    "en": "Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea.",
+    "from": "description",
+    "at": "2027-01-01T03:07:31.325Z"
+  },
+  "emad-ii/physics": {
+    "key": "2d0b01745c90",
+    "zh": "物理定律",
+    "en": "The Law of Physics",
+    "from": "description",
+    "at": "2027-01-01T03:07:44.546Z"
   }
 }
