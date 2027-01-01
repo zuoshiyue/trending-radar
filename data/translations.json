@@ -20,13 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "pingdotgg/t3os": {
-    "key": "320966dd7d94",
-    "zh": "一款面向客服代表的操作系统。相当粗糙。早期α版。请谨慎使用。",
-    "en": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
-    "from": "description",
-    "at": "2026-12-26T00:09:58.388Z"
-  },
   "Misakago/langcore-live2d-studio": {
     "key": "3959b9ff8680",
     "zh": "LangCore Live2D 工作室",
@@ -2798,5 +2791,12 @@
     "en": "YouTube and YouTube Music in one small, fast app for Mac, Android and Linux. Written in Blood.",
     "from": "description",
     "at": "2027-01-01T18:35:39.584Z"
+  },
+  "hyp3rclaw/crayon-humans": {
+    "key": "92b02d71cfc5",
+    "zh": "基于浏览器的开源 3D 角色创建器和动画编辑器——无需安装，提供 2,113+ 种动画、布料模拟、雕刻、可由 AI 代理编写脚本 (AGENTS.md)，以及适用于 Blender、Unity、Unreal、Godot 和 Three.js 的 GLB/FBX/VRM/USDZ 导出功能。",
+    "en": "Open-source 3D character creator & animation editor in the browser — zero install, 2,113+ animations, cloth sim, sculpting, scriptable by AI agents (AGENTS.md), and GLB/FBX/VRM/USDZ exports for Blender, Unity, Unreal, Godot & Three.js.",
+    "from": "description",
+    "at": "2027-01-01T19:20:02.655Z"
   }
 }
