@@ -20,13 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "marcoelinsaclemente-cyber/total-commander-x64-custom": {
-    "key": "becbfe7161e3",
-    "zh": "Total Commander X64 Custom 在双窗格中比较文件夹，并批量重命名文件。",
-    "en": "Total Commander X64 Custom compares folders in dual panes and batch-renames files.",
-    "from": "description",
-    "at": "2026-12-25T22:14:54.028Z"
-  },
   "janezek1234/nicelabel-cedelen": {
     "key": "6075abc6f4b4",
     "zh": "Nicelabel Cedelen设计带有条形码和数据库字段的标签，并预览打印输出。",
@@ -2798,5 +2791,12 @@
     "en": "Fast, zero-dependency CLI utility for inspecting process memory maps and system metrics in C11 & Rust.",
     "from": "description",
     "at": "2027-01-01T05:22:58.196Z"
+  },
+  "donnascottp228/portpulse": {
+    "key": "5c15ef7627e2",
+    "zh": "使用 Go 编写的快速、零依赖 CLI 工具，用于检查 TCP 端口可用性并测量端点延迟。",
+    "en": "Fast, zero-dependency CLI tool written in Go for checking TCP port availability and measuring endpoint latency.",
+    "from": "description",
+    "at": "2027-01-01T06:23:06.691Z"
   }
 }
