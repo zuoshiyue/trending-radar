@@ -2415,11 +2415,11 @@
     "at": "2026-12-31T13:50:24.166Z"
   },
   "0x0funky/agent-sprite-forge": {
-    "key": "faa8902519e1",
-    "zh": "将请求转化为 2D 游戏美术的智能体技能：角色、动作、地图，现在还有您可以在浏览器中游玩的完整游戏。",
-    "en": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "key": "b1f667651059",
+    "zh": "制作 2D 游戏资源的客服代表技能：像素画角色、精灵图集、角色动画、图块地图、特效以及您可以在浏览器中游玩的完整游戏。一款适用于 Claude Code、Codex、Grok 和 Antigravity 的 AI 精灵生成器，可导出到 Godot 和 Tiled。",
+    "en": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot and Tiled.",
     "from": "description",
-    "at": "2026-12-31T14:05:11.590Z"
+    "at": "2027-01-01T17:05:08.981Z"
   },
   "hitrich/prodspan": {
     "key": "f8dc112d6f96",
