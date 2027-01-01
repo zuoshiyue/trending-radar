@@ -20,13 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "Samuel-senai-goias/microstation-defamar": {
-    "key": "35ed0c90da07",
-    "zh": "放置精确的2D/3D几何图形，对齐到捕捉点，并检查模型是否存在冲突。",
-    "en": "Place precise 2D/3D geometry, align to snaps, and check models for clashes.",
-    "from": "description",
-    "at": "2026-12-25T21:59:57.060Z"
-  },
   "Portela121414/phoenix-fx-kabelen": {
     "key": "db0a109ec4a6",
     "zh": "使用 Phoenix Fx Kabelen 在 3ds Max 和 Maya 中模拟火焰和烟雾",
@@ -2798,5 +2791,12 @@
     "en": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
     "from": "description",
     "at": "2027-01-01T00:36:57.846Z"
+  },
+  "anton-shuravin/anticancer-molecules-72": {
+    "key": "b5d4f0707ad6",
+    "zh": "针对12种耐药性人类癌症突变，通过计算发现72种新型抗癌小分子先导化合物（在PubChem 1.19亿+条记录或专利中未见0/72）：372个显性H 0.001 Å复合物、444次显性水分子MD模拟、2步合成路线、离线3D可视化工具、OpenMM及预印本。",
+    "en": "72 new computational anticancer small-molecule leads across 12 drug-resistant human cancer mutations (0/72 in PubChem 119M+ or patents): 372 explicit-H 0.001 A complexes, 444 explicit-water MD runs, 2-step synthesis routes, offline 3D viewer, OpenMM & preprint.",
+    "from": "description",
+    "at": "2027-01-01T01:07:15.255Z"
   }
 }
