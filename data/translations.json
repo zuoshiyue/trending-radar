@@ -20,13 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "everettjf/PocketNT": {
-    "key": "65351d9a3542",
-    "zh": "一种用户模式的 NT 内核，可在 Android 上原生运行基于 ARM64 的 Windows 程序：无需虚拟机、无需翻译、无需 JIT。",
-    "en": "A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation, no JIT.",
-    "from": "description",
-    "at": "2026-12-26T07:58:21.455Z"
-  },
   "ThornMinister31/Lossless-Scaling-Desktop": {
     "key": "caa855178e83",
     "zh": "Lossless Scaling 是一款多功能应用程序，可无损地调整图像和视频大小，支持多种格式和算法，同时确保在各种平台上以任何分辨率呈现清晰画质。",
@@ -2798,5 +2791,12 @@
     "en": "FTLC is a C and C++ compiler",
     "from": "description",
     "at": "2027-01-01T22:26:14.036Z"
+  },
+  "iagoesteevezz/toysRust": {
+    "key": "810228166079",
+    "zh": "一款轻量级的 Microsoft PowerToys 替代品，用 Rust 编写：42 款 Windows 实用工具集成在一个小巧的进程中。",
+    "en": "A lightweight, drop-in replacement for Microsoft PowerToys, written in Rust: 42 Windows utilities in one tiny process.",
+    "from": "description",
+    "at": "2027-01-01T22:41:15.657Z"
   }
 }
