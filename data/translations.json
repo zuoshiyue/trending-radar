@@ -20,62 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "doorlessai/explainer-video": {
-    "key": "b23949e66f94",
-    "zh": "使用纯 Three.js 和 Canvas 代码重现 100 多个热门 YouTube 3D 和动画频道的视觉风格（Vox、Kurzgesagt、Fern、3Blue1Brown 等）—— AI 视频成本为 0 美元。适用于 Claude Code、Codex、Antigravity 和 Cursor 的技能。",
-    "en": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
-    "from": "description",
-    "at": "2026-12-25T22:29:55.155Z"
-  },
-  "anomalyco/bloodshot": {
-    "key": "7e93210d2c51",
-    "zh": "一部用鲜血写成的代码优先电影工作室",
-    "en": "A code-first film studio written in Blood",
-    "from": "description",
-    "at": "2026-12-25T22:44:08.261Z"
-  },
-  "lymvista/DeskDive": {
-    "key": "6d83c0e66d13",
-    "zh": "OpenAI Skydive（<= 21 MiB）的原生 Rust 替代方案，适用于 Linux、macOS 和 Windows。<6 毫秒捕获、即时接管、零遥测、任何模型 + MCP。",
-    "en": "Native Rust alternative to OpenAI Skydive (<= 21 MiB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, any model + MCP.",
-    "from": "description",
-    "at": "2026-12-25T23:29:19.150Z"
-  },
-  "traxprahzz/nolly-x-noralin": {
-    "key": "9cb3e9075a85",
-    "zh": "Nolly X Noralin 使用建模放大器和定制脉冲响应（IR）塑造吉他音色。",
-    "en": "Nolly X Noralin shapes guitar tones with modeled amps and custom IRs.",
-    "from": "description",
-    "at": "2026-12-26T00:09:23.214Z"
-  },
-  "budimaru/xy-plorer-manager": {
-    "key": "f718065aeb67",
-    "zh": "在选项卡中比较文件夹，并在 XYplorer Manager 中运行布尔搜索",
-    "en": "Compare folders in tabs and run Boolean searches in Xy Plorer Manager",
-    "from": "description",
-    "at": "2026-12-26T00:09:25.826Z"
-  },
-  "Abhinav00163/slack-daleven": {
-    "key": "d5b09622149d",
-    "zh": "Slack Daleven 在聊天中发布频道更新、回答命令并传送提醒。",
-    "en": "Slack Daleven posts channel updates, answers commands, and routes alerts inside chat.",
-    "from": "description",
-    "at": "2026-12-26T00:09:28.373Z"
-  },
-  "nithishvsbec2023-a11y/3ds-max-mavelin": {
-    "key": "abab16c8af60",
-    "zh": "使用可编辑的修改器和粒子模拟，在 3Ds Max Mavelin 中建模和动画化 3D 场景。",
-    "en": "Model and animate 3D scenes in 3Ds Max Mavelin with editable modifiers and particle simulation.",
-    "from": "description",
-    "at": "2026-12-26T00:09:30.704Z"
-  },
-  "GhubbTestingIdk/disk-drill-beleron": {
-    "key": "17b08d489e87",
-    "zh": "扫描内部驱动器和存储卡——在保存之前预览可恢复的文件。",
-    "en": "Scan internal drives and memory cards — preview recoverable files before saving.",
-    "from": "description",
-    "at": "2026-12-26T00:09:32.939Z"
-  },
   "Raythekitty/t-racks-6-max": {
     "key": "0c7811448d03",
     "zh": "T-Racks 6 Max 将均衡器、动态和效果串联起来，以比较四种母带处理设置。",
@@ -2798,5 +2742,61 @@
     "en": "Fast pre-push CLI tool that scans git diffs for leaked secrets, debug leftovers, and generates clean PR summaries.",
     "from": "description",
     "at": "2027-01-01T10:07:56.857Z"
+  },
+  "t8y2/motty": {
+    "key": "14153ef8cc10",
+    "zh": "SSH、SFTP、端口转发、VNC/RDP、AI 助手和 MCP 都在一个原生窗口中——Viva 上的 Go 桌面应用，无需 WebView。也可通过 Docker 在浏览器中运行。",
+    "en": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+    "from": "description",
+    "at": "2027-01-01T10:22:45.047Z"
+  },
+  "AlexsJones/llmfit": {
+    "key": "3da2ffd2402e",
+    "zh": "数百种模型和提供商。只需一个命令即可找到适用于您硬件的选项。",
+    "en": "Hundreds of models & providers. One command to find what runs on your hardware.",
+    "from": "description",
+    "at": "2027-01-01T10:22:47.682Z"
+  },
+  "google/osv-scanner": {
+    "key": "d4b3eecd5a25",
+    "zh": "用Go编写的漏洞扫描器，使用https://osv.dev提供的数据",
+    "en": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+    "from": "description",
+    "at": "2027-01-01T10:22:51.129Z"
+  },
+  "LadybirdBrowser/ladybird": {
+    "key": "88fe2d5dee69",
+    "zh": "真正独立的网络浏览器",
+    "en": "Truly independent web browser",
+    "from": "description",
+    "at": "2027-01-01T10:22:53.467Z"
+  },
+  "huggingface/speech-to-speech": {
+    "key": "fe790684d3d5",
+    "zh": "使用开源模型构建语音代理",
+    "en": "Build voice agents with open-source models",
+    "from": "description",
+    "at": "2027-01-01T10:22:56.092Z"
+  },
+  "NVIDIA/SkillEvaluator": {
+    "key": "3eaca37452c4",
+    "zh": "用于评估 AI 代理技能和插件的多层框架，包含质量关卡、安全扫描、Harness 兼容性检查、语义重叠检测、合成评估数据集生成以及实时代理评估（用于衡量技能如何影响代理行为）。提供可重复使用的 CI 模板，将各项检查引入任何代码仓库。",
+    "en": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+    "from": "description",
+    "at": "2027-01-01T10:22:59.252Z"
+  },
+  "DavidHDev/react-bits": {
+    "key": "4e090a667de8",
+    "zh": "这是用于构建出众的网页产品和体验的最大开源库，其中包含动画、交互式和可定制的 React 和 Next.js 组件。专为人类和 AI 代理打造。",
+    "en": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+    "from": "description",
+    "at": "2027-01-01T10:23:01.822Z"
+  },
+  "DietrichGebert/ponytail": {
+    "key": "bfe92bdbc2b5",
+    "zh": "让您的 AI 代理像房间里最懒的高级开发人员一样思考。最好的代码是您从未写过的代码。",
+    "en": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+    "from": "description",
+    "at": "2027-01-01T10:23:21.533Z"
   }
 }
