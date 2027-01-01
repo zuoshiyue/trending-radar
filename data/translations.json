@@ -20,13 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "oluwaphonez/filmora": {
-    "key": "ae2f1f1255ab",
-    "zh": "在 Filmora 中调整关键帧和速度曲线，以改变运动和节奏。",
-    "en": "Adjust keyframes and speed curves to change motion and pacing in Filmora.",
-    "from": "description",
-    "at": "2026-12-25T22:14:49.488Z"
-  },
   "essamalaa5500-hue/aida64-extreme": {
     "key": "bed272d9059c",
     "zh": "在可定制的 SensorPanel 表盘中监测温度、风扇转速和功耗。",
@@ -2798,5 +2791,12 @@
     "en": "BODYCAM Cheat 2027 — Aimbot, ESP, Wallhack, Triggerbot, No Recoil, 2D Radar, Stream Proof. EasyAntiCheat Bypass. External. Undetected. Working 01 January 2027.",
     "from": "description",
     "at": "2027-01-01T03:37:45.515Z"
+  },
+  "anomalyco/blood-sound": {
+    "key": "53db27198f2f",
+    "zh": "一个以代码为先的录音棚，用血写就",
+    "en": "A code-first sound studio written in Blood",
+    "from": "description",
+    "at": "2027-01-01T04:07:41.976Z"
   }
 }
