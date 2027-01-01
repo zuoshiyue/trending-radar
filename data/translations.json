@@ -20,13 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "simonmerhawi83-dotcom/wps-office-prem": {
-    "key": "76c2f2d72810",
-    "zh": "在 WPS Office 高级版中创建和编辑 DOCX、XLSX 和 PPTX 文件。",
-    "en": "Create and edit DOCX, XLSX, and PPTX files in WPS Office Premium.",
-    "from": "description",
-    "at": "2026-12-25T22:00:01.517Z"
-  },
   "isleonardo78/fox-it-editor-rajaron": {
     "key": "8547c034fa6e",
     "zh": "FoxIt Editor Rajaron 使用重排功能编辑 PDF 文本，并对扫描件进行 OCR 处理。",
@@ -2798,5 +2791,12 @@
     "en": "Cross-platform local & self-hosted Hong Kong Cantonese narration and subtitling Agent Skill (Apple Silicon MLX + OpenAI-compatible backends, HK-ASR QA, 25s single-cue patching, and pure-MLX personal LoRA).",
     "from": "description",
     "at": "2027-01-01T01:22:14.745Z"
+  },
+  "exoharness/firecracker-macos": {
+    "key": "e5d5cbaa90c6",
+    "zh": "Firecracker 作为 Apple Silicon 上的原生 macOS 进程，用于开发",
+    "en": "Firecracker as a native macOS process on Apple Silicon, for development",
+    "from": "description",
+    "at": "2027-01-01T02:07:27.456Z"
   }
 }
