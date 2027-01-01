@@ -20,13 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "madewithcue/cuedesign": {
-    "key": "6263b8effbec",
-    "zh": "75 多个免费 React 组件，适合每个买不起高级但值得品质的人。400 多个专业组件随时可用",
-    "en": "75+ free React components, for everyone who can't afford premium but deserves quality. 400+ pro ones on cue",
-    "from": "description",
-    "at": "2026-12-26T06:13:08.257Z"
-  },
   "everettjf/PocketNT": {
     "key": "65351d9a3542",
     "zh": "一种用户模式的 NT 内核，可在 Android 上原生运行基于 ARM64 的 Windows 程序：无需虚拟机、无需翻译、无需 JIT。",
@@ -2798,5 +2791,12 @@
     "en": "Built with Grok 5",
     "from": "description",
     "at": "2027-01-01T22:11:08.979Z"
+  },
+  "rysana-os/ftlc": {
+    "key": "3fa529b2aff4",
+    "zh": "FTLC 是一种 C 和 C++ 编译器",
+    "en": "FTLC is a C and C++ compiler",
+    "from": "description",
+    "at": "2027-01-01T22:26:14.036Z"
   }
 }
