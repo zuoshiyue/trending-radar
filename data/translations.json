@@ -20,13 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "rysana-os/ftlc": {
-    "key": "3fa529b2aff4",
-    "zh": "FTLC 是一款 C 和 C++ 编译器",
-    "en": "FTLC is a C and C++ compiler",
-    "from": "description",
-    "at": "2026-12-26T05:10:07.398Z"
-  },
   "madewithcue/cuedesign": {
     "key": "6263b8effbec",
     "zh": "75 多个免费 React 组件，适合每个买不起高级但值得品质的人。400 多个专业组件随时可用",
@@ -2798,5 +2791,12 @@
     "en": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "from": "description",
     "at": "2027-01-01T21:20:20.833Z"
+  },
+  "poteto/grok-5-aaa-experiments": {
+    "key": "f06498df93b9",
+    "zh": "由 Grok 5 构建",
+    "en": "Built with Grok 5",
+    "from": "description",
+    "at": "2027-01-01T22:11:08.979Z"
   }
 }
