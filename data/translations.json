@@ -20,13 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "lbmdias/youtube-accountgenerator": {
-    "key": "4311d403b664",
-    "zh": "Youtube Accountgenerator 会填写注册字段、生成个人资料并记录登录凭据。",
-    "en": "Youtube Accountgenerator fills signup fields, generates profiles, and records login credentials.",
-    "from": "description",
-    "at": "2026-12-26T00:09:42.084Z"
-  },
   "lapardeo4-blip/updf-ravelin": {
     "key": "d463e0aa0c0a",
     "zh": "直接在 Updf Ravelin 中编辑文本和图像，并对敏感内容进行密文处理",
@@ -2798,5 +2791,12 @@
     "en": "Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. Reuse your coding agent subscription or connect live voice and vision models.",
     "from": "description",
     "at": "2027-01-01T10:38:06.396Z"
+  },
+  "koalabrezo/ValEngine": {
+    "key": "944cc224b61f",
+    "zh": "一款免费、开源、由粉丝打造的《无畏契约》辅助工具，搭载自有引擎。",
+    "en": "Free, open-source, fan-made VALORANT trainer with its own engine.",
+    "from": "description",
+    "at": "2027-01-01T10:53:04.894Z"
   }
 }
