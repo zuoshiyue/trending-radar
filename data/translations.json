@@ -20,13 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "yashtyagi1113/active-file-recovery": {
-    "key": "8a57de0fa56d",
-    "zh": "Active File Recovery 会扫描已删除或已损坏的分区，并预览可恢复的文件。",
-    "en": "Active File Recovery scans deleted or damaged partitions and previews recoverable files.",
-    "from": "description",
-    "at": "2026-12-26T00:09:55.682Z"
-  },
   "pingdotgg/t3os": {
     "key": "320966dd7d94",
     "zh": "一款面向客服代表的操作系统。相当粗糙。早期α版。请谨慎使用。",
@@ -2798,5 +2791,12 @@
     "en": "Manual Claude Code skill for tracing values across files. In four paired runs of one role-filter task, DeepSeek V4.1 Flash took 60.55% less total time with the instructions; both groups passed 4/4 functional checks.",
     "from": "description",
     "at": "2027-01-01T16:05:31.115Z"
+  },
+  "harshabuddala/bloodytube": {
+    "key": "44163bd06336",
+    "zh": "一款适用于 Mac、Android 和 Linux 的小巧、快速应用，集成了 YouTube 和 YouTube Music。Written in Blood。",
+    "en": "YouTube and YouTube Music in one small, fast app for Mac, Android and Linux. Written in Blood.",
+    "from": "description",
+    "at": "2027-01-01T18:35:39.584Z"
   }
 }
