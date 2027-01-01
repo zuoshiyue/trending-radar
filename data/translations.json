@@ -20,13 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "Portela121414/phoenix-fx-kabelen": {
-    "key": "db0a109ec4a6",
-    "zh": "使用 Phoenix Fx Kabelen 在 3ds Max 和 Maya 中模拟火焰和烟雾",
-    "en": "Simulate fire, smoke in 3ds Max and Maya with Phoenix Fx Kabelen",
-    "from": "description",
-    "at": "2026-12-25T21:59:59.276Z"
-  },
   "simonmerhawi83-dotcom/wps-office-prem": {
     "key": "76c2f2d72810",
     "zh": "在 WPS Office 高级版中创建和编辑 DOCX、XLSX 和 PPTX 文件。",
@@ -2798,5 +2791,12 @@
     "en": "72 new computational anticancer small-molecule leads across 12 drug-resistant human cancer mutations (0/72 in PubChem 119M+ or patents): 372 explicit-H 0.001 A complexes, 444 explicit-water MD runs, 2-step synthesis routes, offline 3D viewer, OpenMM & preprint.",
     "from": "description",
     "at": "2027-01-01T01:07:15.255Z"
+  },
+  "AFewWordsFromLeo/Cantonese-TTS-Skill": {
+    "key": "693794959168",
+    "zh": "跨平台本地与自托管的香港粤语旁白和字幕代理技能（Apple Silicon MLX + OpenAI 兼容后端、HK-ASR QA、25 秒单句补丁以及纯 MLX 个人 LoRA）。",
+    "en": "Cross-platform local & self-hosted Hong Kong Cantonese narration and subtitling Agent Skill (Apple Silicon MLX + OpenAI-compatible backends, HK-ASR QA, 25s single-cue patching, and pure-MLX personal LoRA).",
+    "from": "description",
+    "at": "2027-01-01T01:22:14.745Z"
   }
 }
