@@ -20,20 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "DietrichGebert/ponytail": {
-    "key": "bfe92bdbc2b5",
-    "zh": "让您的 AI 代理像房间里最懒的高级开发人员一样思考。最好的代码是您从未写过的代码。",
-    "en": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-    "from": "description",
-    "at": "2026-12-25T22:15:01.712Z"
-  },
-  "Drakenzxi/camtasia-dakamir": {
-    "key": "1e97cabf45a9",
-    "zh": "录制屏幕、摄像头、麦克风和系统音频；在单独的轨道上编辑直播。",
-    "en": "Capture screen, camera, microphone, and system audio; edit streams on separate tracks.",
-    "from": "description",
-    "at": "2026-12-25T22:29:51.517Z"
-  },
   "doorlessai/explainer-video": {
     "key": "b23949e66f94",
     "zh": "使用纯 Three.js 和 Canvas 代码重现 100 多个热门 YouTube 3D 和动画频道的视觉风格（Vox、Kurzgesagt、Fern、3Blue1Brown 等）—— AI 视频成本为 0 美元。适用于 Claude Code、Codex、Antigravity 和 Cursor 的技能。",
@@ -2798,5 +2784,19 @@
     "en": "GTA 6 Mod Manager is an unofficial desktop tool that installs, updates, and manages GTA VI mods from GitHub - with profiles, backups, and clean uninstalls.",
     "from": "description",
     "at": "2027-01-01T09:37:49.196Z"
+  },
+  "RodolfoNavarro4251/token-meter": {
+    "key": "5b9514aff8db",
+    "zh": "零依赖性 CLI 工具，用于在发送提示之前估算 GPT、Claude 和 Gemini 的 LLM token 数和 API 成本。",
+    "en": "Zero-dependency CLI tool to estimate LLM token counts and API costs across GPT, Claude, and Gemini before sending prompts.",
+    "from": "description",
+    "at": "2027-01-01T10:07:54.096Z"
+  },
+  "RodolfoNavarro4251/diff-sentinel": {
+    "key": "4f0b02e9d0b0",
+    "zh": "快速的预推送 CLI 工具，可扫描 Git 差异以查找泄露的机密、调试残留信息，并生成简洁的 PR 摘要。",
+    "en": "Fast pre-push CLI tool that scans git diffs for leaked secrets, debug leftovers, and generates clean PR summaries.",
+    "from": "description",
+    "at": "2027-01-01T10:07:56.857Z"
   }
 }
