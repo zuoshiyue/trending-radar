@@ -20,20 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "ThornMinister31/Lossless-Scaling-Desktop": {
-    "key": "caa855178e83",
-    "zh": "Lossless Scaling 是一款多功能应用程序，可无损地调整图像和视频大小，支持多种格式和算法，同时确保在各种平台上以任何分辨率呈现清晰画质。",
-    "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
-    "from": "description",
-    "at": "2026-12-26T09:13:39.347Z"
-  },
-  "Motionsites-AI/cinematic-scroll": {
-    "key": "285d547af94e",
-    "zh": "电影式滚动网站：让您的 AI 代理构建在滚动时播放的电影式网站。这是 Claude Code、Codex 和 Cursor 的一项免费技能，提供十种滚动设计及其构建提示。由 MotionSites 提供。",
-    "en": "Cinematic Scroll Websites: make your AI agent build cinematic websites that play as you scroll. A free skill for Claude Code, Codex and Cursor, with ten scroll designs and their build prompts. By MotionSites.",
-    "from": "description",
-    "at": "2026-12-26T09:13:42.430Z"
-  },
   "shanraisshan/claude-code-best-practice": {
     "key": "113bf07ec38b",
     "zh": "从氛围编码到代理工程——实践出真知",
@@ -2798,5 +2784,19 @@
     "en": "A lightweight, drop-in replacement for Microsoft PowerToys, written in Rust: 42 Windows utilities in one tiny process.",
     "from": "description",
     "at": "2027-01-01T22:41:15.657Z"
+  },
+  "wenfengwang/paddock": {
+    "key": "791f4bed9264",
+    "zh": "用于大规模构建自我改进、始终在线的代理的顶级开源平台。",
+    "en": "#1 open-source platform for building self-improving, always-on agents at scale.",
+    "from": "description",
+    "at": "2027-01-01T22:56:16.018Z"
+  },
+  "everettjf/PocketNT": {
+    "key": "141cf95bc237",
+    "zh": "在 Android 上运行 Windows 程序，无需虚拟机：ARM64 原生支持，x64 和 32 位 x86 使用 Windows 自带的转换器。用户模式 NT 内核。",
+    "en": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+    "from": "description",
+    "at": "2027-01-01T22:56:18.808Z"
   }
 }
