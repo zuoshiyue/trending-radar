@@ -20,13 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "abiboss/fabfilter-saturn-2": {
-    "key": "24d62247bdcf",
-    "zh": "FabFilter Saturn 2 将音频分割成六个频段，以便对每个频段进行失真和饱和处理。",
-    "en": "FabFilter Saturn 2 splits audio into six bands for per-band distortion and saturation.",
-    "from": "description",
-    "at": "2026-12-25T22:14:58.620Z"
-  },
   "DietrichGebert/ponytail": {
     "key": "bfe92bdbc2b5",
     "zh": "让您的 AI 代理像房间里最懒的高级开发人员一样思考。最好的代码是您从未写过的代码。",
@@ -2798,5 +2791,12 @@
     "en": "An iOS emulator that gives classic games modern graphics.",
     "from": "description",
     "at": "2027-01-01T07:20:10.954Z"
+  },
+  "Clementine5555/GTA-6-Mod-Manager": {
+    "key": "2573785c2130",
+    "zh": "GTA 6 Mod Manager是一款非官方桌面工具，用于从GitHub安装、更新和管理GTA VI的模组，并提供配置文件、备份和干净卸载功能。",
+    "en": "GTA 6 Mod Manager is an unofficial desktop tool that installs, updates, and manages GTA VI mods from GitHub - with profiles, backups, and clean uninstalls.",
+    "from": "description",
+    "at": "2027-01-01T09:37:49.196Z"
   }
 }
