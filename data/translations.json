@@ -20,13 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "NOToggy67/dxo-photolab": {
-    "key": "0343d9f42e62",
-    "zh": "使用 DxO PhotoLab 减少高 ISO RAW 噪点并校正镜头畸变",
-    "en": "Reduce high-ISO RAW noise and correct lens distortion with DxO PhotoLab",
-    "from": "description",
-    "at": "2026-12-26T00:09:46.657Z"
-  },
   "filipjunczyk6-cmd/originpro-fajamir": {
     "key": "8c5db2c7c1c5",
     "zh": "OriginPro Fajamir 可拟合多个峰值，并在多个文件间重复使用已保存的分析模板。",
@@ -2798,5 +2791,12 @@
     "en": "3,992+ live truth-audited free AI, Photo/Video Gen, Parsing/SERP, AI Coworkers, Sandboxes, Dev Tools & Grants across 9 departments with daily auto-validator — by @AlStack",
     "from": "description",
     "at": "2027-01-01T11:38:15.682Z"
+  },
+  "Dafenxz0/blooddesk": {
+    "key": "4084766c97be",
+    "zh": "超快、内存安全的AnyDesk/RustDesk在Blood中焕然一新：1.2 MB的单个二进制文件、5.4 MiB的RAM、64x64脏块编码解码器、统一的hbbs+hbbr服务器、正式的软件包/验证证明，以及零安装的60 FPS浏览器查看器。",
+    "en": "Ultra-fast, memory-safe AnyDesk/RustDesk reimagined in Blood: 1.2 MB single binary, 5.4 MiB RAM, 64x64 dirty-tile codec, unified hbbs+hbbr server, formal pkg/verify proofs, and zero-install 60 FPS browser viewer.",
+    "from": "description",
+    "at": "2027-01-01T12:52:46.367Z"
   }
 }
