@@ -20,20 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "neerajthevillager/HappyTools-Roblox-FPS-Booster": {
-    "key": "7e1354f4a548",
-    "zh": "⚡ HappyTools — 终极 Roblox 帧率提升工具、性能优化工具、帧率解锁工具和卡顿修复工具，适用于 Windows（2026）。游戏加速器和图形增强工具，配备 FastFlags 管理器和多开启动器，可提升 Roblox 运行速度、提高帧率并消除低端电脑的卡顿现象。",
-    "en": "⚡ HappyTools — The ultimate Roblox FPS Booster, Performance Optimizer, FPS Unlocker & Lag Fixer for Windows (2026). Game accelerator and graphics enhancer with FastFlags Manager & Multi-Instance Launcher to speed up Roblox, boost frames, and eliminate stutters on low-end PCs.",
-    "from": "description",
-    "at": "2026-12-27T00:07:48.704Z"
-  },
-  "windeconomicsouk/solara-executor": {
-    "key": "10c0a16abadd",
-    "zh": "Solara Executor 2026 — Solara Executor 2026 — 免费、完全无密钥的外部 Luau 执行器，适用于 Windows。带选项卡的 Lua 编辑器、应用内脚本搜索、自定义主题、已固定的 Roblox 版本。属于执行器包的一部分。页面更新日期：2026 年 12 月 26 日。",
-    "en": "Solara Executor 2026 — Solara Executor 2026 — free, fully keyless external Luau executor for Windows. Tabbed Lua editor, in-app script search, custom themes, pinned Roblox version. Part of the executor-pack. Page updated 26 December 2026.",
-    "from": "description",
-    "at": "2026-12-27T00:07:51.200Z"
-  },
   "MortalDomain/potassium-executor": {
     "key": "129959c10153",
     "zh": "Potassium Executor 2026 — Potassium Executor — 适用于 Roblox 的无密钥 Windows Luau 执行器，具有 99% 的 UNC 覆盖率、内置反编译器、RakNet 库和多实例附加功能。页面更新于 2026 年 12 月 26 日。",
@@ -2798,5 +2784,19 @@
     "en": "lara customization toolbox ported to the ANE kernel R/W exploit.",
     "from": "description",
     "at": "2027-01-02T12:56:45.572Z"
+  },
+  "RiteshwarDunzo/GTA-6-PC": {
+    "key": "e6dd4d95d439",
+    "zh": "VODKA 是一款开源的 Direct3D 12 兼容层，可在 Windows 10/11 上使用原生鼠标和键盘运行您自己的 Xbox Series 版《GTA VI》。",
+    "en": "VODKA is an open-source Direct3D 12 compatibility layer that runs your own Xbox Series build of GTA VI on Windows 10/11 with native mouse & keyboard",
+    "from": "description",
+    "at": "2027-01-02T13:41:51.341Z"
+  },
+  "34306/TrollStore3-Installer": {
+    "key": "d1264a0b1502",
+    "zh": "To",
+    "en": "To",
+    "from": "description",
+    "at": "2027-01-02T13:41:54.232Z"
   }
 }
