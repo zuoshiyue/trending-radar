@@ -20,27 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "ashhart/HKV": {
-    "key": "0b2136c62c3c",
-    "zh": "地平线KV",
-    "en": "HorizonKV",
-    "from": "description",
-    "at": "2026-12-26T15:29:02.979Z"
-  },
-  "luisrex8/a-premiere-befaren": {
-    "key": "3a0209ee1da2",
-    "zh": "通过在 Adob​​e Premiere Pro 中编辑脚本来剪切和重新排序素材。",
-    "en": "Cut and reorder footage by editing a transcript in Adobe Premiere Pro.",
-    "from": "description",
-    "at": "2026-12-26T15:59:05.472Z"
-  },
-  "wellmade-play/deepseek-jailbreak-proxy": {
-    "key": "49cc6b709da7",
-    "zh": "兼容 OpenAI 的本地代理，具备拒绝检测和重试管道功能。已在 DeepSeek V4.1 Flash 1214 Ultra-fast 上测试。",
-    "en": "OpenAI-compatible local proxy with refusal detection and retry pipeline. Tested on DeepSeek V4.1 Flash 1214 Ultra-fast.",
-    "from": "description",
-    "at": "2026-12-26T17:17:37.755Z"
-  },
   "andrewtdiz/anime-pilot": {
     "key": "780f8ba74b8d",
     "zh": "使用 Clay Engine 中的代码构建的动漫角色",
@@ -2798,5 +2777,26 @@
     "en": "An Agent Skill for making pixel art games and animations",
     "from": "description",
     "at": "2027-01-02T00:12:03.818Z"
+  },
+  "opendatalab/MinerU": {
+    "key": "982abff7ad25",
+    "zh": "将 PDF 和 Office 文档等复杂文档转换为 LLM 可用的 Markdown/JSON 格式，以用于您的 Agentic 工作流。",
+    "en": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+    "from": "description",
+    "at": "2027-01-02T00:26:16.716Z"
+  },
+  "sergebulaev/linkedin-skills": {
+    "key": "b223cfe0b591",
+    "zh": "适用于 LinkedIn 的 Claude 技能。12 项 Claude Code 和 Codex 技能，可撰写像人写的 LinkedIn 帖子、撰写引人注目的评论、分析您的动态，并建立发布节奏，所有这些都可以在您的终端上完成。内容由 Creative Content Crafts 策划。MIT。",
+    "en": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+    "from": "description",
+    "at": "2027-01-02T00:26:21.248Z"
+  },
+  "azakhary/humanoit": {
+    "key": "0980b7d3a10a",
+    "zh": "开源 3D 角色编辑器，用于身体和面部雕刻、基于发丝的头发修饰、服装设计和动画。",
+    "en": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+    "from": "description",
+    "at": "2027-01-02T00:26:35.214Z"
   }
 }
