@@ -20,13 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "samyin999/busy-clawd": {
-    "key": "1b10b30b244d",
-    "zh": "Claude桌面应用消息框中的一个小Clawd，会模仿Claude的动作",
-    "en": "A small Clawd on the Claude desktop app's message box who acts out what Claude is doing",
-    "from": "description",
-    "at": "2026-12-26T21:18:21.109Z"
-  },
   "Enderfga/PixRenderer": {
     "key": "6e857c8cb27e",
     "zh": "无 VAE 流式生成参考渲染",
@@ -2798,5 +2791,12 @@
     "en": "An anime character built from code in Clay Engine",
     "from": "description",
     "at": "2027-01-02T01:26:50.008Z"
+  },
+  "PestoPost/claude-marketing-skills": {
+    "key": "b990e1da6b9b",
+    "zh": "适用于社交媒体的免费 Claude 技能：审核、报告、人性化、钩子、内容再利用、个人资料和内容规划",
+    "en": "Free Claude skills for social media: audit, report, humanizer, hooks, repurposing, profile and content plan",
+    "from": "description",
+    "at": "2027-01-02T06:26:28.213Z"
   }
 }
