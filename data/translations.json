@@ -1470,11 +1470,11 @@
     "at": "2026-12-30T10:49:59.325Z"
   },
   "physicsdolphin/nv-uefi-unlocker": {
-    "key": "3b74f8839cc7",
-    "zh": "适用于 Windows、Linux、Hackintosh 和所有 EFI 可引导系统的 UEFI 预驱动 NVIDIA GPU 解锁器（SS+rebar+GPC/TPC 等）（Rust）：SEC2 清洗器 -> FWSEC/WPR2 -> 签名引导器 -> 通用任意 PLM 攻击 falcgen 负载。已在大多数 RTX 20、30、40 和 GTX 16 系列上验证。",
-    "en": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+    "key": "628574737139",
+    "zh": "适用于 Windows、Linux、Hackintosh 和所有 EFI 可引导系统的 UEFI 预驱动 NVIDIA GPU 解锁器（SS+rebar+GPC/TPC 等）（Rust）：SEC2 清洗器 -> FWSEC/WPR2 -> 签名引导器 -> 通用任意 PLM 攻击 falcgen 有效载荷。已在大多数 RTX 20、30、40 和 GTX 16、10 系列上验证。",
+    "en": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 10 Series.",
     "from": "description",
-    "at": "2026-12-30T19:16:37.828Z"
+    "at": "2027-01-02T09:41:36.129Z"
   },
   "togg53192-cmd/jailbreaks": {
     "key": "2b4be155aa44",
