@@ -20,13 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "platoonlordheal/wave-executor": {
-    "key": "4aabeef585c3",
-    "zh": "Wave Executor 2026 — Wave Executor — 适用于 Roblox 的内部 Windows Luau 执行器，具备 100% sUNC、Luau 反编译器、RakNet 库、AI 脚本助手和 1200+ 脚本中心。页面更新于 2026 年 12 月 27 日。",
-    "en": "Wave Executor 2026 — Wave Executor — internal Windows Luau executor for Roblox with 100% sUNC, Luau decompiler, RakNet library, AI script assistant and 1200+ script hub. Page updated 27 December 2026.",
-    "from": "description",
-    "at": "2026-12-27T00:07:46.080Z"
-  },
   "neerajthevillager/HappyTools-Roblox-FPS-Booster": {
     "key": "7e1354f4a548",
     "zh": "⚡ HappyTools — 终极 Roblox 帧率提升工具、性能优化工具、帧率解锁工具和卡顿修复工具，适用于 Windows（2026）。游戏加速器和图形增强工具，配备 FastFlags 管理器和多开启动器，可提升 Roblox 运行速度、提高帧率并消除低端电脑的卡顿现象。",
@@ -2798,5 +2791,12 @@
     "en": "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required.",
     "from": "description",
     "at": "2027-01-02T12:41:51.277Z"
+  },
+  "Ping-2o/lara-f2": {
+    "key": "e4597af08d03",
+    "zh": "Lara 定制工具箱移植到 ANE 内核读写漏洞利用。",
+    "en": "lara customization toolbox ported to the ANE kernel R/W exploit.",
+    "from": "description",
+    "at": "2027-01-02T12:56:45.572Z"
   }
 }
