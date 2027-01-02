@@ -20,13 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "andrewtdiz/anime-pilot": {
-    "key": "780f8ba74b8d",
-    "zh": "使用 Clay Engine 中的代码构建的动漫角色",
-    "en": "An anime character built from code in Clay Engine",
-    "from": "description",
-    "at": "2026-12-26T17:46:25.615Z"
-  },
   "davidfowl/wirelab": {
     "key": "ad50716d05da",
     "zh": "最安全、性能最高的 HTTP 服务器和客户端。",
@@ -2798,5 +2791,12 @@
     "en": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
     "from": "description",
     "at": "2027-01-02T00:26:35.214Z"
+  },
+  "ashhart/HKV": {
+    "key": "0b2136c62c3c",
+    "zh": "HorizonKV",
+    "en": "HorizonKV",
+    "from": "description",
+    "at": "2027-01-02T00:41:32.449Z"
   }
 }
