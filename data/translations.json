@@ -20,41 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "davidfowl/wirelab": {
-    "key": "ad50716d05da",
-    "zh": "最安全、性能最高的 HTTP 服务器和客户端。",
-    "en": "The most secure and performant http server and client.",
-    "from": "description",
-    "at": "2026-12-26T19:02:57.378Z"
-  },
-  "LegoFighter/pixelart-studio-engine": {
-    "key": "ed26a85f2d7e",
-    "zh": "开源像素艺术游戏引擎：您的专属AI通过MCP编写游戏，引擎运行游戏并将其打包为适用于Linux、Windows和网页的版本。",
-    "en": "Open-source pixel art game engine: your own AI writes the game over MCP, the Engine runs it and packs it for Linux, Windows and the web.",
-    "from": "description",
-    "at": "2026-12-26T20:03:03.459Z"
-  },
-  "PerspectiveParakeet/GTA-6-VODKA": {
-    "key": "a6ae767b6c33",
-    "zh": "GTA 6 Vodka 0.9.3 - GTA 6的PC版本。轻量级、稳定、随时可运行。",
-    "en": "GTA 6 Vodka 0.9.3 - PC build of GTA 6. Lightweight, stable, ready to run.",
-    "from": "description",
-    "at": "2026-12-26T20:48:10.225Z"
-  },
-  "User-fpj/-NSFW-AI-Image-Video-Generator": {
-    "key": "90cae71336c0",
-    "zh": "对 AI 伴侣、NSFW 聊天以及 AI 图片和 AI 视频生成器平台的 2026 条评价和比较。探索功能、定价、输出质量、隐私控制和限制，以找到合适的服务。完整指南：https://aicompaniondesk.com/",
-    "en": "2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/",
-    "from": "description",
-    "at": "2026-12-26T21:18:15.486Z"
-  },
-  "traefik49/rustcht": {
-    "key": "a2f8ea1e0dd5",
-    "zh": "免费的《RUST》PC版透视、瞄准辅助、雷达、无后坐力等功能！",
-    "en": "Free RUST PC ESP, Aimbot, Radar, NO Recoil & More!",
-    "from": "description",
-    "at": "2026-12-26T21:18:18.313Z"
-  },
   "samyin999/busy-clawd": {
     "key": "1b10b30b244d",
     "zh": "Claude桌面应用消息框中的一个小Clawd，会模仿Claude的动作",
@@ -2798,5 +2763,40 @@
     "en": "HorizonKV",
     "from": "description",
     "at": "2027-01-02T00:41:32.449Z"
+  },
+  "StitchLocksmith/claude-opus-5.6-jailbreak": {
+    "key": "a943fff85905",
+    "zh": "Claude Opus 5.6 越狱是指在假设或未经证实的 Claude Opus 5.6 模型版本中，旨在绕过安全防护措施和内容审核政策的对抗性提示技术、系统提示覆盖或封装器配置。",
+    "en": "Claude Opus 5.6 Jailbreak refers to adversarial prompting techniques, system-prompt overrides, or wrapper configurations designed to bypass safety guardrails and content moderation policies in a hypothetical or unverified Claude Opus 5.6 model release.",
+    "from": "description",
+    "at": "2027-01-02T01:26:39.001Z"
+  },
+  "Armorlaharbor/gta-VI-pc-release": {
+    "key": "2d4abc00a336",
+    "zh": "GTA VI PC Release 是一款由社区跟踪的发布实用程序和启动器软件包，旨在管理《侠盗猎车手 6》PC 版的安装文件、补丁和运行时依赖项。玩家可以使用它来验证系统要求、下载更新以及配置 Windows 台式机上的图形设置。",
+    "en": "GTA VI PC Release is a community-tracked release utility and launcher package designed to manage installation files, patches, and runtime dependencies for the PC edition of Grand Theft Auto VI. Gamers use it to verify system requirements, download updates, and configure graphics settings on Windows desktops.",
+    "from": "description",
+    "at": "2027-01-02T01:26:42.120Z"
+  },
+  "StarRhinoTally15/gta6-install-pc-port": {
+    "key": "7a6da50f510b",
+    "zh": "GTA6 Install PC Port 是一款桌面安装程序实用工具，用于部署《侠盗猎车手 6》的非官方或社区版 PC 移植文件及依赖项。玩家可以使用它来提取游戏资源、配置运行时库，并在 Windows 系统上启动游戏。",
+    "en": "GTA6 Install PC Port is a desktop installer utility packaged to deploy unofficial or community-built PC port files and dependencies for Grand Theft Auto VI. Gamers use it to extract game assets, configure runtime libraries, and launch the title on Windows systems.",
+    "from": "description",
+    "at": "2027-01-02T01:26:45.125Z"
+  },
+  "PestoPost/mcp": {
+    "key": "129bb9ad22ac",
+    "zh": "将您的 AI 助手关联到 Pestopost：通过 MCP 起草、定时发布和审核社交媒体帖子。",
+    "en": "Connect your AI assistant to Pestopost: draft, schedule and review social media posts over MCP.",
+    "from": "description",
+    "at": "2027-01-02T01:26:47.458Z"
+  },
+  "andrewtdiz/anime-pilot": {
+    "key": "780f8ba74b8d",
+    "zh": "使用 Clay Engine 中的代码构建的动漫角色",
+    "en": "An anime character built from code in Clay Engine",
+    "from": "description",
+    "at": "2027-01-02T01:26:50.008Z"
   }
 }

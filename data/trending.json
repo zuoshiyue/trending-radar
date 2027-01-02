@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T01:11:24.338Z",
+  "generatedAt": "2027-01-02T01:26:16.448Z",
   "source": "https://github.com/trending",
   "windows": {
     "daily": [
@@ -11,7 +11,7 @@
         "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
         "language": "Rust",
         "languageColor": "#dea584",
-        "stars": 9615,
+        "stars": 9628,
         "forks": 651,
         "periodStars": 1564,
         "topics": [
@@ -39,7 +39,7 @@
         "defaultBranch": "main",
         "avatarUrl": "https://avatars.githubusercontent.com/u/93106514?v=4",
         "openIssues": 111,
-        "watchers": 49,
+        "watchers": 50,
         "pushedAt": "2027-01-01T20:25:42Z",
         "createdAt": "2026-10-26T06:22:24Z",
         "htmlUrl": "https://github.com/physicsdolphin/nv-uefi-unlocker",
@@ -56,8 +56,8 @@
         "description": "Skills for Real Engineers. Straight from my .agents directory.",
         "language": "Shell",
         "languageColor": "#89e051",
-        "stars": 364848,
-        "forks": 30853,
+        "stars": 364872,
+        "forks": 30854,
         "periodStars": 1051,
         "topics": [],
         "license": "MIT",
@@ -82,7 +82,7 @@
         "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 228363,
+        "stars": 228377,
         "forks": 11925,
         "periodStars": 909,
         "topics": [
@@ -128,7 +128,7 @@
         "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
         "language": "Go",
         "languageColor": "#00ADD8",
-        "stars": 6916,
+        "stars": 6928,
         "forks": 626,
         "periodStars": 124,
         "topics": [
@@ -171,7 +171,7 @@
         "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
         "language": "Rust",
         "languageColor": "#dea584",
-        "stars": 42480,
+        "stars": 42484,
         "forks": 2813,
         "periodStars": 45,
         "topics": [
@@ -204,7 +204,7 @@
         "description": "See, listen, and speak while thinking and acting.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 28378,
+        "stars": 28381,
         "forks": 2229,
         "periodStars": 362,
         "topics": [
@@ -235,7 +235,7 @@
         "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 56476,
+        "stars": 56483,
         "forks": 6654,
         "periodStars": 444,
         "topics": [
@@ -282,7 +282,7 @@
         "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 43769,
+        "stars": 43786,
         "forks": 3632,
         "periodStars": 684,
         "topics": [
@@ -329,7 +329,7 @@
         "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
         "language": "Go",
         "languageColor": "#00ADD8",
-        "stars": 12641,
+        "stars": 12646,
         "forks": 980,
         "periodStars": 144,
         "topics": [
@@ -363,7 +363,7 @@
         "description": "Truly independent web browser",
         "language": "Rust",
         "languageColor": "#dea584",
-        "stars": 73627,
+        "stars": 73632,
         "forks": 3564,
         "periodStars": 161,
         "topics": [
@@ -374,9 +374,9 @@
         "homepage": "https://ladybird.org",
         "defaultBranch": "master",
         "avatarUrl": "https://avatars.githubusercontent.com/u/134672918?v=4",
-        "openIssues": 981,
+        "openIssues": 980,
         "watchers": 312,
-        "pushedAt": "2027-01-02T00:48:57Z",
+        "pushedAt": "2027-01-02T01:25:58Z",
         "createdAt": "2024-05-30T09:18:10Z",
         "htmlUrl": "https://github.com/LadybirdBrowser/ladybird",
         "readme": "# Ladybird\n\n[Ladybird](https://ladybird.org) is a truly independent web browser, using a novel engine based on web standards.\n\n> [!IMPORTANT]\n> Ladybird is alpha software, so some websites won’t work, and it will crash sometimes.\n> When that happens, tell us! You can report a broken site from inside the browser.\n> After a crash, you can read the crash report and decide whether to send it.\n> Our [privacy policy](https://ladybird.org/privacy/) has the details.\n\n## Features\n\nWe aim to build a complete, usable browser for the modern web.\n\nLadybird uses a [multi-process architecture](Documentation/ProcessArchitecture.md) with a main UI process,\nWebContent renderer processes, and helper processes for tasks such as networking, image decoding, compositing and media.\n\nDocuments from different sites run in separate renderer processes, each sandboxed from the rest of the system.\nImage decoding and network connections are done out of process, separately for each site, to be more robust against\nmalicious content.\n\nAt the moment, many core library support components are inherited from SerenityOS:\n\n- LibWeb: Web rendering engine\n- LibJS: JavaScript engine\n- LibWasm: WebAssembly implementation\n- LibCrypto/LibTLS: Cryptography primitives and Transport Layer Security\n- LibHTTP: HTTP/1.1 client\n- LibGfx: 2D Graphics Library, Image Decoding and Rendering\n- LibUnicode: Unicode and locale support\n- LibMedia: Audio and video playback\n- LibCore: Event loop, OS abstraction layer\n- LibIPC: Inter-process communication\n\n## How do I run this?\n\nDownload the alpha release for Linux, macOS or Windows from [ladybird.org](https://ladybird.org/download/).\n\nTo build it yourself, see the [build instructions](Documentation/BuildInstructionsLadybird.md).\n\nLadybird runs on Linux, macOS, many other \\*Nixes, and Windows.\n\n## How do I read the documentation?\n\nCode-related documentation can be found in the [documentation](Documentation/) folder.\n\n## Get in touch and participate!\n\nJoin [our Discord server](https://discord.gg/nvfjVJ4Svh) to participate in issue and development discussions.\n\nPlease read [Getting involved with Ladybird](Documentation/GettingStartedContributing.md) if you're new to Ladybird and want to help.\n\nBefore opening an issue, please see the [issue policy](CONTRIBUTING.md#issue-policy) and the [detailed issue-reporting guidelines](ISSUES.md).\n\nThe project participation guidelines can be found in [`CONTRIBUTING.md`](CONTRIBUTING.md).\n\n## License\n\nLadybird is licensed under a 2-clause BSD license.",
@@ -392,8 +392,8 @@
         "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 86612,
-        "forks": 8131,
+        "stars": 86616,
+        "forks": 8132,
         "periodStars": 200,
         "topics": [
           "agent",
@@ -421,9 +421,9 @@
         "homepage": "https://unsloth.ai",
         "defaultBranch": "main",
         "avatarUrl": "https://avatars.githubusercontent.com/u/150920049?v=4",
-        "openIssues": 1194,
+        "openIssues": 1195,
         "watchers": 407,
-        "pushedAt": "2027-01-02T01:10:07Z",
+        "pushedAt": "2027-01-02T01:24:34Z",
         "createdAt": "2023-11-29T16:50:09Z",
         "htmlUrl": "https://github.com/unslothai/unsloth",
         "readme": "<h1 align=\"center\" style=\"margin:0;\">\n  <a href=\"https://unsloth.ai/docs#gh-light-mode-only\"><img alt=\"Unsloth logo\" src=\"https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth%20logo%20black%20text.png\" height=\"76\" style=\"max-width:100%;\"></a>\n  <a href=\"https://unsloth.ai/docs#gh-dark-mode-only\"><img alt=\"Unsloth logo\" src=\"https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth%20logo%20white%20text.png\" height=\"76\" style=\"max-width:100%;\"></a>\n</h1>\n<h3 align=\"center\" style=\"margin: 0; margin-top: 0;\">\nUnsloth is the first desktop app to run and train models.\n</h3>\n\n<p align=\"center\">\n  <a href=\"#-features\">Features</a> •\n  <a href=\"#-get-started\">Quickstart</a> •\n  <a href=\"#-free-notebooks\">Notebooks</a> •\n  <a href=\"https://unsloth.ai/docs\">Documentation</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://unsloth.ai/docs/desktop\">\n    <img height=\"400\" alt=\"unsloth desktop\" src=\"https://unsloth.ai/cgi/asset/unsloth_promo_rounded_DLzDCbBtPDWoZ1K2U7WZx.webp\" />\n  </a>\n</p>\n\n## ⚡ Get started\nDownload the native Unsloth Desktop app for your operating system:\n<table>\n  <tr>\n    <td><b>Platform</b></td>\n    <td><b>Link</b></td>\n  </tr>\n  <tr>\n    <td><b>Windows (x64 and ARM64)</b></td>\n    <td><a href='https://github.com/unslothai/unsloth/releases/latest/download/Unsloth-Desktop-Windows.exe'>Download</a></td>\n  </tr>\n  <tr>\n    <td><b>macOS</b></td>\n    <td><a href='https://github.com/unslothai/unsloth/releases/latest/download/Unsloth-Desktop-MacOS.dmg'>Download</a></td>\n  </tr>\n  <tr>\n    <td><b>Linux / Ubuntu (deb)</b></td>\n    <td><a href='https://github.com/unslothai/unsloth/releases/latest/download/Unsloth-Desktop-Ubuntu.deb'>Download</a></td>\n  </tr>\n  <tr>\n    <td><b>Linux / Ubuntu (ARM64) (deb)</b></td>\n    <td><a href='https://github.com/unslothai/unsloth/releases/latest/download/Unsloth-Desktop-Ubuntu-ARM64.deb'>Download</a></td>\n  </tr>\n  <tr>\n    <td><b>Linux (AppImage)</b></td>\n    <td><a href='https://github.com/unslothai/unsloth/releases/latest/download/Unsloth-Desktop-Linux.AppImage'>Download</a></td>\n  </tr>\n</table>\n\nDownload from [Unsloth](https://unsloth.ai/download) or [GitHub Releases](https://github.com/unslothai/unsloth/releases).\n\nOr if you prefer to install manually:\n\n#### macOS, Linux, WSL:\n```bash\ncurl -fsSL https://unsloth.ai/install.sh | sh\n```\n\n#### Windows:\n```powershell\nirm https://unsloth.ai/install.ps1 | iex\n```\n#### Docker:\n\nThe [Unsloth Docker image](https://hub.docker.com/r/unsloth/unsloth) `unsloth/unsloth` is available on Docker. [Read guide.](https://unsloth.ai/docs/get-started/install/docker)\n\n#### Homebrew:\n```bash\nbrew install --cask unsloth\n```\n\n#### Winget (Windows):\n```powershell\nwinget install --id UnslothAI.Unsloth -e\n```\nIf endpoint protection blocks `irm ... | iex` on a managed PC, use winget.\n\n#### Community:\n\n- [Discord](https://discord.gg/unsloth)\n- [𝕏 (Twitter)](https://x.com/UnslothAI)\n- [Reddit](https://reddit.com/r/unsloth)\n\n## ⭐ Features",
@@ -439,7 +439,7 @@
         "description": "Build voice agents with open-source models",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 14764,
+        "stars": 14768,
         "forks": 1812,
         "periodStars": 195,
         "topics": [
@@ -475,7 +475,7 @@
         "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
         "language": "Go",
         "languageColor": "#00ADD8",
-        "stars": 9141,
+        "stars": 9147,
         "forks": 620,
         "periodStars": 309,
         "topics": [
@@ -515,7 +515,7 @@
         "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 5886,
+        "stars": 5898,
         "forks": 523,
         "periodStars": 177,
         "topics": [
@@ -562,7 +562,7 @@
         "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "stars": 56716,
+        "stars": 56728,
         "forks": 2959,
         "periodStars": 397,
         "topics": [
@@ -607,7 +607,7 @@
         "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 16710,
+        "stars": 16717,
         "forks": 1351,
         "periodStars": 9273,
         "topics": [
@@ -653,8 +653,8 @@
         "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 25281,
-        "forks": 3243,
+        "stars": 25282,
+        "forks": 3242,
         "periodStars": 7767,
         "topics": [
           "aggregator",
@@ -689,8 +689,8 @@
         "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 91014,
-        "forks": 7308,
+        "stars": 91017,
+        "forks": 7309,
         "periodStars": 5320,
         "topics": [
           "ai4science",
@@ -734,8 +734,8 @@
         "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 18394,
-        "forks": 1688,
+        "stars": 18403,
+        "forks": 1690,
         "periodStars": 7012,
         "topics": [],
         "license": "MIT",
@@ -760,8 +760,8 @@
         "description": "Autonomous Hacking Agent for Red Team",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 34262,
-        "forks": 6062,
+        "stars": 34272,
+        "forks": 6063,
         "periodStars": 9949,
         "topics": [
           "agent",
@@ -784,7 +784,7 @@
         "avatarUrl": "https://avatars.githubusercontent.com/u/211282590?v=4",
         "openIssues": 40,
         "watchers": 192,
-        "pushedAt": "2027-01-02T01:11:05Z",
+        "pushedAt": "2027-01-02T01:24:41Z",
         "createdAt": "2025-06-06T12:55:02Z",
         "htmlUrl": "https://github.com/BitterSecurity/Decepticon",
         "readme": "<p align=\"center\">\n<a href=\"https://decepticon.red\"><picture><source media=\"(max-width: 760px)\" srcset=\"assets/readme/decepticon-hero-compact.webp\"><img align=\"top\" src=\"assets/readme/decepticon-hero.webp\" width=\"100%\" alt=\"Decepticon by Bitter Security — autonomous red team agent\"></picture></a>\n</p>\n\n<p align=\"center\">\n<a href=\"https://github.com/BitterSecurity/Decepticon/stargazers\"><picture><source media=\"(max-width: 760px)\" srcset=\"https://raw.githubusercontent.com/BitterSecurity/Decepticon/readme-stats/stars-compact.svg\"><img align=\"top\" src=\"https://raw.githubusercontent.com/BitterSecurity/Decepticon/readme-stats/stars.svg\" width=\"33.333%\" alt=\"GitHub stars, live count\"></picture></a\n><a href=\"benchmark/results/README.md\"><picture><source media=\"(max-width: 760px)\" srcset=\"https://raw.githubusercontent.com/BitterSecurity/Decepticon/readme-stats/score-compact.svg\"><img align=\"top\" src=\"https://raw.githubusercontent.com/BitterSecurity/Decepticon/readme-stats/score.svg\" width=\"33.333%\" alt=\"XBOW challenges solved, from the published results\"></picture></a\n><a href=\"benchmark/results/README.md#confirmed-exploit-coverage-by-web-attack-class\"><picture><source media=\"(max-width: 760px)\" srcset=\"https://raw.githubusercontent.com/BitterSecurity/Decepticon/readme-stats/classes-compact.svg\"><img align=\"top\" src=\"https://raw.githubusercontent.com/BitterSecurity/Decepticon/readme-stats/classes.svg\" width=\"33.333%\" alt=\"Web attack classes covered, from the published results\"></picture></a>\n</p>\n\n<p align=\"center\"><i>\"Another AI hacker? Let us guess — it runs nmap and writes a report.\"</i></p>\n\n<p align=\"center\">\n<a href=\"README.md\"><img src=\"https://img.shields.io/badge/English-8f292a?style=flat\" alt=\"English\"></a>\n<a href=\"README_KO.md\"><img src=\"https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-292d34?style=flat\" alt=\"한국어\"></a>\n<a href=\"README_TR.md\"><img src=\"https://img.shields.io/badge/T%C3%BCrk%C3%A7e-292d34?style=flat\" alt=\"Türkçe\"></a>\n<a href=\"https://zdoc.app/de/BitterSecurity/Decepticon\" title=\"Deutsch — external automatic translation\"><img src=\"https://img.shields.io/badge/Deutsch-292d34?style=flat\" alt=\"Deutsch\"></a>\n<a href=\"https://zdoc.app/es/BitterSecurity/Decepticon\" title=\"Español — external automatic translation\"><img src=\"https://img.shields.io/badge/Espa%C3%B1ol-292d34?style=flat\" alt=\"Español\"></a>\n<a href=\"https://zdoc.app/fr/BitterSecurity/Decepticon\" title=\"Français — external automatic translation\"><img src=\"https://img.shields.io/badge/Fran%C3%A7ais-292d34?style=flat\" alt=\"Français\"></a>\n<a href=\"https://zdoc.app/ja/BitterSecurity/Decepticon\" title=\"日本語 — external automatic translation\"><img src=\"https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-292d34?style=flat\" alt=\"日本語\"></a>\n<a href=\"https://zdoc.app/pt/BitterSecurity/Decepticon\" title=\"Português — external automatic translation\"><img src=\"https://img.shields.io/badge/Portugu%C3%AAs-292d34?style=flat\" alt=\"Português\"></a>",
@@ -800,7 +800,7 @@
         "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 132203,
+        "stars": 132207,
         "forks": 11871,
         "periodStars": 8655,
         "topics": [
@@ -844,7 +844,7 @@
         "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 14010,
+        "stars": 14014,
         "forks": 3499,
         "periodStars": 2851,
         "topics": [
@@ -889,8 +889,8 @@
         "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 177982,
-        "forks": 18374,
+        "stars": 177994,
+        "forks": 18378,
         "periodStars": 6816,
         "topics": [
           "ai-skills",
@@ -935,8 +935,8 @@
         "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 10306,
-        "forks": 732,
+        "stars": 10314,
+        "forks": 733,
         "periodStars": 3557,
         "topics": [
           "3d",
@@ -981,7 +981,7 @@
         "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 9963,
+        "stars": 9965,
         "forks": 1247,
         "periodStars": 3072,
         "topics": [
@@ -1028,7 +1028,7 @@
         "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 47270,
+        "stars": 47274,
         "forks": 5336,
         "periodStars": 2621,
         "topics": [
@@ -1069,7 +1069,7 @@
         "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 88618,
+        "stars": 88620,
         "forks": 12702,
         "periodStars": 1784,
         "topics": [
@@ -1114,7 +1114,7 @@
         "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
         "language": "C",
         "languageColor": "#555555",
-        "stars": 4951,
+        "stars": 4954,
         "forks": 440,
         "periodStars": 1356,
         "topics": [
@@ -1166,7 +1166,7 @@
         "avatarUrl": "https://avatars.githubusercontent.com/u/1728152?v=4",
         "openIssues": 705,
         "watchers": 64,
-        "pushedAt": "2027-01-02T01:09:11Z",
+        "pushedAt": "2027-01-02T01:20:58Z",
         "createdAt": "2022-03-18T21:56:23Z",
         "htmlUrl": "https://github.com/NVIDIA/warp",
         "readme": "[![PyPI version](https://badge.fury.io/py/warp-lang.svg)](https://badge.fury.io/py/warp-lang)\n[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/license/Apache-2.0)\n![GitHub commit activity](https://img.shields.io/github/commit-activity/m/NVIDIA/warp?link=https%3A%2F%2Fgithub.com%2FNVIDIA%2Fwarp%2Fcommits%2Fmain)\n[![Downloads](https://api.pepy.tech/badge/warp-lang/month)](https://pepy.tech/projects/warp-lang)\n[![codecov](https://codecov.io/github/NVIDIA/warp/graph/badge.svg?token=7O1KSM79FG)](https://codecov.io/github/NVIDIA/warp)\n![GitHub - CI](https://github.com/NVIDIA/warp/actions/workflows/ci.yml/badge.svg)\n\n# NVIDIA Warp\n\n**[Documentation](https://nvidia.github.io/warp/stable/)** | [Changelog](https://github.com/NVIDIA/warp/blob/main/CHANGELOG.md)\n\nWarp is a Python framework for GPU-accelerated simulation, robotics, and machine learning. Warp takes\nregular Python functions and JIT compiles them to efficient kernel code that can run on the CPU or GPU.\n\nWarp comes with a rich set of primitives for physics simulation, robotics, geometry processing,\nand more. Warp kernels are differentiable and can be used as part of machine-learning pipelines\nwith frameworks such as PyTorch, JAX and Paddle.\n\n<div align=\"center\">\n    <img src=\"https://github.com/NVIDIA/warp/raw/main/docs/img/header.jpg\">\n    <p><i>A selection of physical simulations computed with Warp</i></p>\n</div>\n\n## Quick Start\n\nSimulate one million particles under gravitational attraction, in 20 lines:\n\n```python\nimport warp as wp\nimport numpy as np\n\nnum_particles = 1_000_000\ndt = 0.01\n\n@wp.kernel\ndef gravity_step(pos: wp.array[wp.vec3], vel: wp.array[wp.vec3]):\n    i = wp.tid()\n    position = pos[i]\n    dist_sq = wp.length_sq(position) + 0.01  # softened distance\n    acc = -1000.0 / dist_sq * wp.normalize(position)  # gravitational pull toward origin\n    vel[i] = vel[i] + acc * dt\n    pos[i] = pos[i] + vel[i] * dt\n\nrng = np.random.default_rng(42)\npositions = wp.array(rng.normal(size=(num_particles, 3)), dtype=wp.vec3)\nvelocities = wp.array(rng.normal(size=(num_particles, 3)), dtype=wp.vec3)\n\nfor _ in range(100):\n    wp.launch(gravity_step, dim=num_particles, inputs=[positions, velocities])\n\nprint(positions.numpy())\n```\n\n## Installing\n\nWarp requires Python 3.11 or newer. We publish `warp-lang` wheels on PyPI for Windows (x86-64 and experimental Arm64), Linux (x86-64 and AArch64), and macOS (Apple Silicon). The Windows and Linux wheels support CPU execution and CUDA acceleration. The macOS wheels support CPU execution but not Metal acceleration.\n\nPyPI and nightly wheels for Linux and Windows use CUDA Toolkit 13.4. They require an NVIDIA R580-series or newer driver and a Turing (`sm_75`) or newer GPU for CUDA acceleration. For CUDA 12 environments, download a `+cu12` wheel from [GitHub Releases](https://github.com/NVIDIA/warp/releases) or build Warp from source with CUDA 12.\n",
@@ -1184,8 +1184,8 @@
         "description": "Autonomous Hacking Agent for Red Team",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 34262,
-        "forks": 6062,
+        "stars": 34272,
+        "forks": 6063,
         "periodStars": 9949,
         "topics": [
           "agent",
@@ -1208,7 +1208,7 @@
         "avatarUrl": "https://avatars.githubusercontent.com/u/211282590?v=4",
         "openIssues": 40,
         "watchers": 192,
-        "pushedAt": "2027-01-02T01:11:05Z",
+        "pushedAt": "2027-01-02T01:24:41Z",
         "createdAt": "2025-06-06T12:55:02Z",
         "htmlUrl": "https://github.com/BitterSecurity/Decepticon",
         "readme": "<p align=\"center\">\n<a href=\"https://decepticon.red\"><picture><source media=\"(max-width: 760px)\" srcset=\"assets/readme/decepticon-hero-compact.webp\"><img align=\"top\" src=\"assets/readme/decepticon-hero.webp\" width=\"100%\" alt=\"Decepticon by Bitter Security — autonomous red team agent\"></picture></a>\n</p>\n\n<p align=\"center\">\n<a href=\"https://github.com/BitterSecurity/Decepticon/stargazers\"><picture><source media=\"(max-width: 760px)\" srcset=\"https://raw.githubusercontent.com/BitterSecurity/Decepticon/readme-stats/stars-compact.svg\"><img align=\"top\" src=\"https://raw.githubusercontent.com/BitterSecurity/Decepticon/readme-stats/stars.svg\" width=\"33.333%\" alt=\"GitHub stars, live count\"></picture></a\n><a href=\"benchmark/results/README.md\"><picture><source media=\"(max-width: 760px)\" srcset=\"https://raw.githubusercontent.com/BitterSecurity/Decepticon/readme-stats/score-compact.svg\"><img align=\"top\" src=\"https://raw.githubusercontent.com/BitterSecurity/Decepticon/readme-stats/score.svg\" width=\"33.333%\" alt=\"XBOW challenges solved, from the published results\"></picture></a\n><a href=\"benchmark/results/README.md#confirmed-exploit-coverage-by-web-attack-class\"><picture><source media=\"(max-width: 760px)\" srcset=\"https://raw.githubusercontent.com/BitterSecurity/Decepticon/readme-stats/classes-compact.svg\"><img align=\"top\" src=\"https://raw.githubusercontent.com/BitterSecurity/Decepticon/readme-stats/classes.svg\" width=\"33.333%\" alt=\"Web attack classes covered, from the published results\"></picture></a>\n</p>\n\n<p align=\"center\"><i>\"Another AI hacker? Let us guess — it runs nmap and writes a report.\"</i></p>\n\n<p align=\"center\">\n<a href=\"README.md\"><img src=\"https://img.shields.io/badge/English-8f292a?style=flat\" alt=\"English\"></a>\n<a href=\"README_KO.md\"><img src=\"https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-292d34?style=flat\" alt=\"한국어\"></a>\n<a href=\"README_TR.md\"><img src=\"https://img.shields.io/badge/T%C3%BCrk%C3%A7e-292d34?style=flat\" alt=\"Türkçe\"></a>\n<a href=\"https://zdoc.app/de/BitterSecurity/Decepticon\" title=\"Deutsch — external automatic translation\"><img src=\"https://img.shields.io/badge/Deutsch-292d34?style=flat\" alt=\"Deutsch\"></a>\n<a href=\"https://zdoc.app/es/BitterSecurity/Decepticon\" title=\"Español — external automatic translation\"><img src=\"https://img.shields.io/badge/Espa%C3%B1ol-292d34?style=flat\" alt=\"Español\"></a>\n<a href=\"https://zdoc.app/fr/BitterSecurity/Decepticon\" title=\"Français — external automatic translation\"><img src=\"https://img.shields.io/badge/Fran%C3%A7ais-292d34?style=flat\" alt=\"Français\"></a>\n<a href=\"https://zdoc.app/ja/BitterSecurity/Decepticon\" title=\"日本語 — external automatic translation\"><img src=\"https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-292d34?style=flat\" alt=\"日本語\"></a>\n<a href=\"https://zdoc.app/pt/BitterSecurity/Decepticon\" title=\"Português — external automatic translation\"><img src=\"https://img.shields.io/badge/Portugu%C3%AAs-292d34?style=flat\" alt=\"Português\"></a>",
@@ -1224,7 +1224,7 @@
         "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 17360,
+        "stars": 17365,
         "forks": 1126,
         "periodStars": 15627,
         "topics": [
@@ -1257,8 +1257,8 @@
         "description": "Local inference engine optimized for NVIDIA Blackwell",
         "language": "C++",
         "languageColor": "#f34b7d",
-        "stars": 11661,
-        "forks": 2070,
+        "stars": 11662,
+        "forks": 2072,
         "periodStars": 9088,
         "topics": [
           "blackwell",
@@ -1290,7 +1290,7 @@
         "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 16710,
+        "stars": 16717,
         "forks": 1351,
         "periodStars": 9273,
         "topics": [
@@ -1336,7 +1336,7 @@
         "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 28447,
+        "stars": 28450,
         "forks": 2662,
         "periodStars": 9245,
         "topics": [
@@ -1365,9 +1365,9 @@
         "homepage": "https://space.langbot.app/cloud",
         "defaultBranch": "master",
         "avatarUrl": "https://avatars.githubusercontent.com/u/189527454?v=4",
-        "openIssues": 190,
+        "openIssues": 189,
         "watchers": 290,
-        "pushedAt": "2027-01-02T01:07:43Z",
+        "pushedAt": "2027-01-02T01:17:11Z",
         "createdAt": "2022-12-07T08:48:02Z",
         "htmlUrl": "https://github.com/langbot-app/LangBot",
         "readme": "<h1 align=\"center\">\n  <a href=\"https://langbot.app/#gh-light-mode-only\"><img src=\"res/brand/readme-light-en.png\" width=\"100%\" alt=\"LangBot — AI agents that work in your chats.\"></a>\n  <a href=\"https://langbot.app/#gh-dark-mode-only\"><img src=\"res/brand/readme-dark-en.png\" width=\"100%\" alt=\"LangBot — AI agents that work in your chats.\"></a>\n</h1>\n\n<div align=\"center\">\n\n<p>Bring AI assistants into Slack, Discord, Telegram, WeChat, QQ, Lark and other chat apps to look after your community, take routine work off your team and answer customer questions. Open source: host it yourself or use it online.</p>\n\n<a href=\"https://langbot.app\">Website</a> ｜\n<a href=\"https://langbot.app/docs/en/insight/guide\">Docs</a> ｜\n<a href=\"https://cloud.langbot.app?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=signup&amp;utm_content=readme_cloud\">Use Online</a> ｜\n<a href=\"https://space.langbot.app/market?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=signup&amp;utm_content=readme_market\">Extension Marketplace</a> ｜\n<a href=\"https://langbot.app/en/roadmap\">Roadmap</a>\n\nEnglish / [简体中文](README_CN.md) / [繁體中文](README_TW.md) / [日本語](README_JP.md) / [Español](README_ES.md) / [Français](README_FR.md) / [한국어](README_KO.md) / [Русский](README_RU.md) / [Tiếng Việt](README_VI.md) / [Türkçe](README_TR.md) / [Português](README_PT.md) / [हिन्दी](README_HI.md) / [العربية](README_AR.md) / [ไทย](README_TH.md)\n\n[![Discord](https://img.shields.io/discord/1335141740050649118?logo=discord&labelColor=%20%235462eb&logoColor=%20%23f5f5f5&color=%20%235462eb)](https://discord.gg/wdNEHETs87)\n[![X](https://img.shields.io/badge/X-%40langbotapp-000000?logo=x&logoColor=white)](https://x.com/langbotapp)\n[![GitHub release (latest by date)](https://img.shields.io/github/v/release/langbot-app/LangBot)](https://github.com/langbot-app/LangBot/releases/latest)\n[![GitHub stars](https://img.shields.io/github/stars/langbot-app/LangBot?style=social)](https://github.com/langbot-app/LangBot/stargazers)\n\n<a href=\"https://trendshift.io/repositories/15848?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-15848\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/repositories/15848\" alt=\"langbot-app%2FLangBot | Trendshift\" width=\"250\" height=\"55\"/></a>\n\n</div>\n\n---\n\n<p align=\"center\">\n<img src=\"res/langbot-overview.png\" alt=\"LangBot web dashboard showing the workflow editor, live debug chat, monitoring, and model settings\" width=\"720\"/>\n</p>\n\n## What LangBot Can Do\n\n- **Look after your community**: Answer questions, join discussions and help keep order in Discord, Telegram or QQ groups. When new members ask where to begin, the bot replies using your community docs. See [deploy a multi-platform AI bot in 5 minutes](https://langbot.app/en/blog/deploy-ai-bot-in-5-minutes/) and [connect DeepSeek to WeChat, Discord, and Telegram](https://langbot.app/en/blog/connect-deepseek-to-wechat/).",
@@ -1383,7 +1383,7 @@
         "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 229919,
+        "stars": 229932,
         "forks": 15060,
         "periodStars": 81861,
         "topics": [
@@ -1412,9 +1412,9 @@
         "homepage": "https://orca.dev",
         "defaultBranch": "main",
         "avatarUrl": "https://avatars.githubusercontent.com/u/127256420?v=4",
-        "openIssues": 15504,
+        "openIssues": 15509,
         "watchers": 264,
-        "pushedAt": "2027-01-02T01:11:13Z",
+        "pushedAt": "2027-01-02T01:25:29Z",
         "createdAt": "2026-03-17T03:28:57Z",
         "htmlUrl": "https://github.com/stablyai/orca",
         "readme": "<h1 align=\"center\">\n  <a href=\"https://orca.dev\"><img src=\"resources/build/icon.png\" alt=\"Orca\" width=\"64\" valign=\"middle\" /></a> Orca\n</h1>\n\n<p align=\"center\">\n  <a href=\"https://github.com/stablyai/orca\"><img src=\"https://img.shields.io/github/stars/stablyai/orca?style=flat&amp;label=%E2%98%85&amp;color=08C\" alt=\"GitHub stars\" /></a>\n  <a href=\"https://github.com/stablyai/orca/releases\"><img src=\"docs/assets/readme-downloads.svg\" alt=\"Total downloads across all releases\" /></a>\n  <img src=\"https://img.shields.io/badge/license-MIT-08C?style=flat\" alt=\"License: MIT\" />\n  <a href=\"https://discord.gg/fzjDKHxv8Q\"><img src=\"https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=white\" alt=\"Join the Orca Discord\" /></a>\n  <a href=\"https://x.com/orca_build\"><img src=\"https://img.shields.io/badge/X-000000?logo=x&logoColor=white\" alt=\"Follow Orca on X\" /></a>\n  <img src=\"https://img.shields.io/badge/macOS%20%7C%20Windows%20%7C%20Linux-4493F8?style=flat-square\" alt=\"Supported platforms: macOS, Windows, and Linux\" />\n</p>\n\n<p align=\"center\">\n  <sub><a href=\"docs/readme/README.zh-CN.md\">中文</a> · <a href=\"docs/readme/README.ja.md\">日本語</a> · <a href=\"docs/readme/README.ko.md\">한국어</a> · <a href=\"docs/readme/README.es.md\">Español</a> · <a href=\"docs/readme/README.fr.md\">Français</a> · <a href=\"docs/readme/README.pt.md\">Português</a> · <a href=\"docs/readme/README.tr.md\">Türkçe</a> · <a href=\"docs/readme/README.ru.md\">Русский</a> · <a href=\"docs/readme/README.uk.md\">Українська</a></sub>\n</p>\n\n<h2 align=\"center\">Bots inside of your ADE</h2>\n\n<p align=\"center\">\n  Open source. Bring your own everything: your Claude Code or Codex, your local or remote machines, your tools. Ask from Slack or your phone. When it needs you, it's one tab away.\n</p>\n\n<h3 align=\"center\"><a href=\"https://orca.dev/download\"><ins>Download Orca</ins></a> &nbsp;·&nbsp; <a href=\"https://orca.dev/bots\"><ins>Explore bots →</ins></a></h3>\n\n<p align=\"center\">\n  <img src=\"docs/assets/readme-hero.jpg\" alt=\"Orca desktop app with bots, an agent chat, a diff and its changed files, and the Orca mobile app in front showing the same fix in a bot chat\" width=\"960\" />\n</p>\n\n## Features\n\n<table>\n<tr>\n<td width=\"50%\" valign=\"middle\">\n\n### Orca Bots\n\nAsk a bot in Slack, Linear, or GitHub to fix a bug, and come back to a tested pull request. It runs on your own Claude Code or Codex. Open its work in Orca to review it or step in.\n\n[Overview](https://orca.dev/bots) · [Security](https://orca.dev/docs/bots/security) · [Docs →](https://orca.dev/docs/bots)\n\n</td>\n<td width=\"50%\">\n  <a href=\"https://orca.dev/bots\"><picture><source srcset=\"docs/assets/readme-features/bots.webp\" type=\"image/webp\"><img src=\"docs/assets/readme-features/bots.poster.jpg\" alt=\"A bot in Orca that fixed a checkout bug with two workers, linked the pull request, and is waiting on a question under Needs you\" width=\"100%\" /></picture></a>\n</td>\n</tr>\n<tr>\n<td width=\"50%\" valign=\"middle\">\n\n### Chat or Terminal\n",
@@ -1430,8 +1430,8 @@
         "description": "Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.",
         "language": "Go",
         "languageColor": "#00ADD8",
-        "stars": 61879,
-        "forks": 22354,
+        "stars": 61884,
+        "forks": 22358,
         "periodStars": 34058,
         "topics": [
           "ai",
@@ -1459,8 +1459,8 @@
         "homepage": "",
         "defaultBranch": "main",
         "avatarUrl": "https://avatars.githubusercontent.com/u/130491490?v=4",
-        "openIssues": 320,
-        "watchers": 360,
+        "openIssues": 322,
+        "watchers": 359,
         "pushedAt": "2027-01-02T00:27:09Z",
         "createdAt": "2026-10-08T21:14:39Z",
         "htmlUrl": "https://github.com/BaaRai/ARTEX",
@@ -1477,8 +1477,8 @@
         "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 25281,
-        "forks": 3243,
+        "stars": 25282,
+        "forks": 3242,
         "periodStars": 7767,
         "topics": [
           "aggregator",
@@ -1513,8 +1513,8 @@
         "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "stars": 12452,
-        "forks": 764,
+        "stars": 12455,
+        "forks": 765,
         "periodStars": 8586,
         "topics": [],
         "license": "Apache-2.0",
@@ -1565,7 +1565,7 @@
         "description": "Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea.",
         "language": "HTML",
         "languageColor": "#e34c26",
-        "stars": 5034,
+        "stars": 5037,
         "forks": 777,
         "periodStars": 3323,
         "topics": [
@@ -1601,8 +1601,8 @@
         "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 18394,
-        "forks": 1688,
+        "stars": 18403,
+        "forks": 1690,
         "periodStars": 7012,
         "topics": [],
         "license": "MIT",
@@ -1627,7 +1627,7 @@
         "description": "Skills for the Gemini API, SDK and model/agent interactions",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 8982,
+        "stars": 8983,
         "forks": 867,
         "periodStars": 3993,
         "topics": [
@@ -1657,7 +1657,7 @@
         "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
         "language": "Rust",
         "languageColor": "#dea584",
-        "stars": 15572,
+        "stars": 15573,
         "forks": 1133,
         "periodStars": 5578,
         "topics": [
@@ -1697,7 +1697,7 @@
         "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
         "language": "Dart",
         "languageColor": "#00B4AB",
-        "stars": 88802,
+        "stars": 88813,
         "forks": 3634,
         "periodStars": 54919,
         "topics": [
@@ -1735,7 +1735,7 @@
         "description": "Cursor plugin specification and official plugins",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 34402,
+        "stars": 34405,
         "forks": 3666,
         "periodStars": 13642,
         "topics": [],
@@ -1761,7 +1761,7 @@
         "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
         "language": "",
         "languageColor": "",
-        "stars": 150366,
+        "stars": 150373,
         "forks": 15874,
         "periodStars": 20557,
         "topics": [
@@ -1797,7 +1797,7 @@
         "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
         "language": "Shell",
         "languageColor": "#89e051",
-        "stars": 5096,
+        "stars": 5101,
         "forks": 455,
         "periodStars": 2209,
         "topics": [
@@ -1843,7 +1843,7 @@
         "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "stars": 45638,
+        "stars": 45640,
         "forks": 3001,
         "periodStars": 11168,
         "topics": [
@@ -1874,7 +1874,7 @@
         "avatarUrl": "https://avatars.githubusercontent.com/u/6067714?v=4",
         "openIssues": 56,
         "watchers": 136,
-        "pushedAt": "2027-01-02T01:10:46Z",
+        "pushedAt": "2027-01-02T01:20:30Z",
         "createdAt": "2026-02-23T05:56:28Z",
         "htmlUrl": "https://github.com/mksglu/context-mode",
         "readme": "# Context Mode\n\n**A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever.**\n\nAgents installing this repo: read [install.md](install.md).\n\n[![npm downloads](https://img.shields.io/npm/dt/context-mode?label=npm%20downloads)](https://www.npmjs.com/package/context-mode) [![GitHub stars](https://img.shields.io/github/stars/mksglu/context-mode?style=flat&color=yellow)](https://github.com/mksglu/context-mode) [![Discord](https://img.shields.io/discord/1478479412700909750?label=Discord&logo=discord&color=5865f2)](https://discord.gg/DCN9jUgN5v) [![License: ELv2](https://img.shields.io/badge/License-ELv2-blue.svg)](LICENSE)\n\n**45K GitHub stars · 1.4M npm downloads** (read 2027-01-01, [stats.json](stats.json)) · on the Hacker News front page and GitHub Trending: [charts and sources](#adoption-stars-and-npm-downloads)\n\n> The Context Mode plugin is free and local, with its source open on GitHub. **Context Mode Gateway** is a separate hosted service with its own account and subscription. It takes the same idea from tool output to the whole conversation: Gateway Recall keeps long sessions searchable, and Gateway Memory shares what your agents learn across sessions and tools. [See how the Gateway works](https://contextmode.ai/docs/how-saving-works?utm_source=github&utm_medium=readme&utm_content=quote)\n\n<picture>\n  <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/assets/readme/hero-dark.png\">\n  <img src=\"docs/assets/readme/hero-light.png\" alt=\"Context Mode plugin: free and local, zero telemetry, the plugin keeps your data on your machine. Bench of 2026-11-01: 99.4% of output bytes saved (median of 36 rows with 10 KB or more of raw output). A full debugging session (row g-session-total): 281,261 B raw to 3,266 B in context, about 70K to 817 tokens (an estimate at 4 B per token). Resume after compaction (row e-long-session): a 442,893 B transcript to a 2,019 B block, about 111K to 505 tokens (an estimate). Runs in 11 coding agents with 9 MCP tools.\">\n</picture>\n\n**Contents:** [Why](#why) · [Adoption](#adoption-stars-and-npm-downloads) · [Install](#install) · [Try it](#try-it) · [Use cases](#use-cases) · [Benchmarks](#benchmarks) · [How it works](#how-it-works) · [Tools](#tools) · [Security and privacy](#security-and-privacy) · [Context Mode Gateway](#context-mode-gateway) · [License](#license) · [Community](#community)\n\n## Why\n\nA coding agent reads files, runs commands and fetches pages, and every result goes into its context window.\nThe Context Mode plugin runs that work in a local sandbox, keeps the full output in a SQLite index on your machine, and gives the agent the part it asks for.\n\n- **The plugin is free forever.** Use it at home and at work, free of charge, under a source-available license.\n- **Runs on your machine.** The hooks, the sandbox and search run as local processes next to your agent.",
@@ -1890,7 +1890,7 @@
         "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
         "language": "HTML",
         "languageColor": "#e34c26",
-        "stars": 15003,
+        "stars": 15005,
         "forks": 1516,
         "periodStars": 6186,
         "topics": [],
@@ -1916,7 +1916,7 @@
         "description": "from vibe coding to agentic engineering - practice makes claude perfect",
         "language": "HTML",
         "languageColor": "#e34c26",
-        "stars": 77579,
+        "stars": 77581,
         "forks": 7437,
         "periodStars": 8161,
         "topics": [
@@ -1963,8 +1963,8 @@
         "description": "The Open Standard for Generative UI",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 29437,
-        "forks": 1898,
+        "stars": 29439,
+        "forks": 1899,
         "periodStars": 13793,
         "topics": [
           "ag-ui",
@@ -2000,8 +2000,8 @@
         "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 86612,
-        "forks": 8131,
+        "stars": 86616,
+        "forks": 8132,
         "periodStars": 200,
         "topics": [
           "agent",
@@ -2029,9 +2029,9 @@
         "homepage": "https://unsloth.ai",
         "defaultBranch": "main",
         "avatarUrl": "https://avatars.githubusercontent.com/u/150920049?v=4",
-        "openIssues": 1194,
+        "openIssues": 1195,
         "watchers": 407,
-        "pushedAt": "2027-01-02T01:10:07Z",
+        "pushedAt": "2027-01-02T01:24:34Z",
         "createdAt": "2023-11-29T16:50:09Z",
         "htmlUrl": "https://github.com/unslothai/unsloth",
         "readme": "<h1 align=\"center\" style=\"margin:0;\">\n  <a href=\"https://unsloth.ai/docs#gh-light-mode-only\"><img alt=\"Unsloth logo\" src=\"https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth%20logo%20black%20text.png\" height=\"76\" style=\"max-width:100%;\"></a>\n  <a href=\"https://unsloth.ai/docs#gh-dark-mode-only\"><img alt=\"Unsloth logo\" src=\"https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth%20logo%20white%20text.png\" height=\"76\" style=\"max-width:100%;\"></a>\n</h1>\n<h3 align=\"center\" style=\"margin: 0; margin-top: 0;\">\nUnsloth is the first desktop app to run and train models.\n</h3>\n\n<p align=\"center\">\n  <a href=\"#-features\">Features</a> •\n  <a href=\"#-get-started\">Quickstart</a> •\n  <a href=\"#-free-notebooks\">Notebooks</a> •\n  <a href=\"https://unsloth.ai/docs\">Documentation</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://unsloth.ai/docs/desktop\">\n    <img height=\"400\" alt=\"unsloth desktop\" src=\"https://unsloth.ai/cgi/asset/unsloth_promo_rounded_DLzDCbBtPDWoZ1K2U7WZx.webp\" />\n  </a>\n</p>\n\n## ⚡ Get started\nDownload the native Unsloth Desktop app for your operating system:\n<table>\n  <tr>\n    <td><b>Platform</b></td>\n    <td><b>Link</b></td>\n  </tr>\n  <tr>\n    <td><b>Windows (x64 and ARM64)</b></td>\n    <td><a href='https://github.com/unslothai/unsloth/releases/latest/download/Unsloth-Desktop-Windows.exe'>Download</a></td>\n  </tr>\n  <tr>\n    <td><b>macOS</b></td>\n    <td><a href='https://github.com/unslothai/unsloth/releases/latest/download/Unsloth-Desktop-MacOS.dmg'>Download</a></td>\n  </tr>\n  <tr>\n    <td><b>Linux / Ubuntu (deb)</b></td>\n    <td><a href='https://github.com/unslothai/unsloth/releases/latest/download/Unsloth-Desktop-Ubuntu.deb'>Download</a></td>\n  </tr>\n  <tr>\n    <td><b>Linux / Ubuntu (ARM64) (deb)</b></td>\n    <td><a href='https://github.com/unslothai/unsloth/releases/latest/download/Unsloth-Desktop-Ubuntu-ARM64.deb'>Download</a></td>\n  </tr>\n  <tr>\n    <td><b>Linux (AppImage)</b></td>\n    <td><a href='https://github.com/unslothai/unsloth/releases/latest/download/Unsloth-Desktop-Linux.AppImage'>Download</a></td>\n  </tr>\n</table>\n\nDownload from [Unsloth](https://unsloth.ai/download) or [GitHub Releases](https://github.com/unslothai/unsloth/releases).\n\nOr if you prefer to install manually:\n\n#### macOS, Linux, WSL:\n```bash\ncurl -fsSL https://unsloth.ai/install.sh | sh\n```\n\n#### Windows:\n```powershell\nirm https://unsloth.ai/install.ps1 | iex\n```\n#### Docker:\n\nThe [Unsloth Docker image](https://hub.docker.com/r/unsloth/unsloth) `unsloth/unsloth` is available on Docker. [Read guide.](https://unsloth.ai/docs/get-started/install/docker)\n\n#### Homebrew:\n```bash\nbrew install --cask unsloth\n```\n\n#### Winget (Windows):\n```powershell\nwinget install --id UnslothAI.Unsloth -e\n```\nIf endpoint protection blocks `irm ... | iex` on a managed PC, use winget.\n\n#### Community:\n\n- [Discord](https://discord.gg/unsloth)\n- [𝕏 (Twitter)](https://x.com/UnslothAI)\n- [Reddit](https://reddit.com/r/unsloth)\n\n## ⭐ Features",
@@ -2047,7 +2047,7 @@
         "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 21929,
+        "stars": 21930,
         "forks": 3134,
         "periodStars": 2867,
         "topics": [
@@ -2076,7 +2076,7 @@
         "description": "4,077+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 56256,
+        "stars": 56255,
         "forks": 8077,
         "periodStars": 5753,
         "topics": [
@@ -2118,6 +2118,31 @@
     ]
   },
   "translations": {
+    "andrewtdiz/anime-pilot": {
+      "zh": "使用 Clay Engine 中的代码构建的动漫角色",
+      "en": "An anime character built from code in Clay Engine",
+      "from": "description"
+    },
+    "PestoPost/mcp": {
+      "zh": "将您的 AI 助手关联到 Pestopost：通过 MCP 起草、定时发布和审核社交媒体帖子。",
+      "en": "Connect your AI assistant to Pestopost: draft, schedule and review social media posts over MCP.",
+      "from": "description"
+    },
+    "StarRhinoTally15/gta6-install-pc-port": {
+      "zh": "GTA6 Install PC Port 是一款桌面安装程序实用工具，用于部署《侠盗猎车手 6》的非官方或社区版 PC 移植文件及依赖项。玩家可以使用它来提取游戏资源、配置运行时库，并在 Windows 系统上启动游戏。",
+      "en": "GTA6 Install PC Port is a desktop installer utility packaged to deploy unofficial or community-built PC port files and dependencies for Grand Theft Auto VI. Gamers use it to extract game assets, configure runtime libraries, and launch the title on Windows systems.",
+      "from": "description"
+    },
+    "Armorlaharbor/gta-VI-pc-release": {
+      "zh": "GTA VI PC Release 是一款由社区跟踪的发布实用程序和启动器软件包，旨在管理《侠盗猎车手 6》PC 版的安装文件、补丁和运行时依赖项。玩家可以使用它来验证系统要求、下载更新以及配置 Windows 台式机上的图形设置。",
+      "en": "GTA VI PC Release is a community-tracked release utility and launcher package designed to manage installation files, patches, and runtime dependencies for the PC edition of Grand Theft Auto VI. Gamers use it to verify system requirements, download updates, and configure graphics settings on Windows desktops.",
+      "from": "description"
+    },
+    "StitchLocksmith/claude-opus-5.6-jailbreak": {
+      "zh": "Claude Opus 5.6 越狱是指在假设或未经证实的 Claude Opus 5.6 模型版本中，旨在绕过安全防护措施和内容审核政策的对抗性提示技术、系统提示覆盖或封装器配置。",
+      "en": "Claude Opus 5.6 Jailbreak refers to adversarial prompting techniques, system-prompt overrides, or wrapper configurations designed to bypass safety guardrails and content moderation policies in a hypothetical or unverified Claude Opus 5.6 model release.",
+      "from": "description"
+    },
     "ashhart/HKV": {
       "zh": "HorizonKV",
       "en": "HorizonKV",
@@ -4092,32 +4117,7 @@
       "zh": "Claude桌面应用消息框中的一个小Clawd，会模仿Claude的动作",
       "en": "A small Clawd on the Claude desktop app's message box who acts out what Claude is doing",
       "from": "description"
-    },
-    "traefik49/rustcht": {
-      "zh": "免费的《RUST》PC版透视、瞄准辅助、雷达、无后坐力等功能！",
-      "en": "Free RUST PC ESP, Aimbot, Radar, NO Recoil & More!",
-      "from": "description"
-    },
-    "User-fpj/-NSFW-AI-Image-Video-Generator": {
-      "zh": "对 AI 伴侣、NSFW 聊天以及 AI 图片和 AI 视频生成器平台的 2026 条评价和比较。探索功能、定价、输出质量、隐私控制和限制，以找到合适的服务。完整指南：https://aicompaniondesk.com/",
-      "en": "2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/",
-      "from": "description"
-    },
-    "PerspectiveParakeet/GTA-6-VODKA": {
-      "zh": "GTA 6 Vodka 0.9.3 - GTA 6的PC版本。轻量级、稳定、随时可运行。",
-      "en": "GTA 6 Vodka 0.9.3 - PC build of GTA 6. Lightweight, stable, ready to run.",
-      "from": "description"
-    },
-    "LegoFighter/pixelart-studio-engine": {
-      "zh": "开源像素艺术游戏引擎：您的专属AI通过MCP编写游戏，引擎运行游戏并将其打包为适用于Linux、Windows和网页的版本。",
-      "en": "Open-source pixel art game engine: your own AI writes the game over MCP, the Engine runs it and packs it for Linux, Windows and the web.",
-      "from": "description"
-    },
-    "davidfowl/wirelab": {
-      "zh": "最安全、性能最高的 HTTP 服务器和客户端。",
-      "en": "The most secure and performant http server and client.",
-      "from": "description"
     }
   },
-  "translatedAt": "2027-01-02T01:11:54.914Z"
+  "translatedAt": "2027-01-02T01:26:50.493Z"
 }
