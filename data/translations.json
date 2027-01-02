@@ -20,20 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "resarytrew/bookworm": {
-    "key": "d10d50a069b3",
-    "zh": "Bookworm是一款3D PDF、EPUB、FB2、TXT阅读器，具有逼真的翻页效果、手写注释、可调节的亮度以及浏览器本地书架。",
-    "en": "Bookworm is a 3D PDF, EPUB, FB2, TXT reader with realistic page turns, handwritten annotations, adjustable lighting and a browser-local bookshelf.",
-    "from": "description",
-    "at": "2026-12-27T00:07:33.516Z"
-  },
-  "IanCadle/synth-6k": {
-    "key": "781e75b1ddb0",
-    "zh": "Synth-6K v6.0：统一的3层神经PBR合成和纹理压缩（5 KiB无限NCA/126 KiB蓝图/523 KiB近1:1 NTC）— 38个便携式Slang内核（WGSL/SPIR-V/GLSL/HLSL），零运行时ML依赖项，MIT许可。",
-    "en": "Synth-6K v6.0: Unified 3-tier neural PBR synthesis & texture compression (5 KiB infinite NCA / 126 KiB Blueprint / 523 KiB near-1:1 NTC) — 38 portable Slang kernels (WGSL/SPIR-V/GLSL/HLSL), zero runtime ML deps, MIT licensed.",
-    "from": "description",
-    "at": "2026-12-27T00:07:36.066Z"
-  },
   "amessafri/Lossless-Scaling-Release": {
     "key": "c1cddecfda20",
     "zh": "Lossless Scaling 最新版本是一款旨在通过缩放图像、提高感知帧率和增强视觉流畅性来提升游戏性能的工具。它支持多种缩放方法和帧生成技术，可在不同显示器上提供更好的游戏体验。",
@@ -2798,5 +2784,19 @@
     "en": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
     "from": "description",
     "at": "2027-01-02T10:56:49.150Z"
+  },
+  "rbrncht/robrun": {
+    "key": "a92abc52755e",
+    "zh": "高级 Rob RUN 游戏工具包",
+    "en": "ADVANCED ROB RUN GAMING TOOLKIT",
+    "from": "description",
+    "at": "2027-01-02T12:11:36.474Z"
+  },
+  "owngoal-dev/TrollStore3": {
+    "key": "0ebd15821246",
+    "zh": "TrollStore 3.0.0 for iOS 26.0–26.7.5 — CoreTrust K52 多签名者链反向指针利用和产品化",
+    "en": "TrollStore 3.0.0 for iOS 26.0–26.7.5 — CoreTrust K52 multi-signer chain back-pointer exploit and productization",
+    "from": "description",
+    "at": "2027-01-02T12:11:37.383Z"
   }
 }
