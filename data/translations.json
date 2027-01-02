@@ -20,13 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "Enderfga/PixRenderer": {
-    "key": "6e857c8cb27e",
-    "zh": "无 VAE 流式生成参考渲染",
-    "en": "VAE-free streaming generative reference rendering",
-    "from": "description",
-    "at": "2026-12-26T21:18:23.359Z"
-  },
   "Serion89/gamedev": {
     "key": "eb39e05ee764",
     "zh": "Claude Code 技能，可改善游戏的外观、动作、声音和运行方式。已在 Godot 和 Unity 中经过测试。",
@@ -2798,5 +2791,12 @@
     "en": "Free Claude skills for social media: audit, report, humanizer, hooks, repurposing, profile and content plan",
     "from": "description",
     "at": "2027-01-02T06:26:28.213Z"
+  },
+  "FlashML-org/FreeDirector": {
+    "key": "fdee22aec920",
+    "zh": "借助潜在像素控制系统，实现精准高效的视频编辑",
+    "en": "Precise and efficient video editing with latent-pixel control systems",
+    "from": "description",
+    "at": "2027-01-02T09:11:51.733Z"
   }
 }
