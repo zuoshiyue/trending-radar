@@ -20,41 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "Serion89/gamedev": {
-    "key": "eb39e05ee764",
-    "zh": "Claude Code 技能，可改善游戏的外观、动作、声音和运行方式。已在 Godot 和 Unity 中经过测试。",
-    "en": "Claude Code skill that improves how a game looks, moves, sounds and runs. Tested in Godot and Unity.",
-    "from": "description",
-    "at": "2026-12-26T22:09:20.509Z"
-  },
-  "enleg2027-cryo/Flash-usdt-btc-eth-sender-software-and-free-demo-guide": {
-    "key": "734c09bf3071",
-    "zh": "Flash Crypto软件生成器和模拟加密货币交易。支持多个钱包；在区块链上验证explorers.Guide/testing：WhatsApp：https://wa.me/4368054000719 Telegram：https://t.me/Cryptonic5252",
-    "en": "Flash Crypto Software Generator and simulated crypto transactions. Support Multiple Wallet; verify on blockchain explorers. Guide/testing: WhatsApp: https://wa.me/4368054000719 Telegram: https://t.me/Cryptonic5252",
-    "from": "description",
-    "at": "2026-12-27T00:07:23.580Z"
-  },
-  "JacksonDam/32Silicon": {
-    "key": "53fe4b6ae6a3",
-    "zh": "在 Apple 硅片上运行 32 位 Intel Mac 应用程序和游戏，无需 Rosetta",
-    "en": "Run 32-bit Intel Mac apps and games on Apple silicon, without Rosetta",
-    "from": "description",
-    "at": "2026-12-27T00:07:26.040Z"
-  },
-  "QazSmartVision-AI/PalmSDK-Android-iOS": {
-    "key": "f7175fb19eef",
-    "zh": "适用于Android和iOS的掌纹识别SDK。使用标准手机摄像头进行非接触式掌纹检测、注册和匹配。在设备上和离线使用，提供示例应用程序。",
-    "en": "Palm recognition SDK for Android and iOS. Contactless palm detection, enrollment and matching with a standard phone camera. On-device and offline, with sample apps.",
-    "from": "description",
-    "at": "2026-12-27T00:07:28.882Z"
-  },
-  "ReedG20/chop": {
-    "key": "f3fc1bbff5bf",
-    "zh": "一款适用于 Mac 的免费开源视频编辑器。使用您的 Claude 或 Codex 订阅制作视频。",
-    "en": "A free, open source video editor for Mac. Make videos with your Claude or Codex subscription.",
-    "from": "description",
-    "at": "2026-12-27T00:07:31.171Z"
-  },
   "resarytrew/bookworm": {
     "key": "d10d50a069b3",
     "zh": "Bookworm是一款3D PDF、EPUB、FB2、TXT阅读器，具有逼真的翻页效果、手写注释、可调节的亮度以及浏览器本地书架。",
@@ -2798,5 +2763,40 @@
     "en": "Precise and efficient video editing with latent-pixel control systems",
     "from": "description",
     "at": "2027-01-02T09:11:51.733Z"
+  },
+  "anefzaoui/misterdownloadmanager": {
+    "key": "9b066b4c619f",
+    "zh": "isterdownloadmanager：终极开源、无尘室下载管理器，使用纯 Rust 从头编写，适用于 Windows、Mac 和 Linux",
+    "en": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
+    "from": "description",
+    "at": "2027-01-02T10:56:43.303Z"
+  },
+  "storytold/craft-anything": {
+    "key": "d7efb863d276",
+    "zh": "制作任何东西：了解任何软件的工作原理，并制作您自己的软件。",
+    "en": "Craft Anything: understand how any software works, and craft your own.",
+    "from": "description",
+    "at": "2027-01-02T10:56:44.058Z"
+  },
+  "stanfordnlp/dspy": {
+    "key": "92bbdfd658e8",
+    "zh": "DSPy：编程（而非提示）语言模型的框架",
+    "en": "DSPy: The framework for programming—not prompting—language models",
+    "from": "description",
+    "at": "2027-01-02T10:56:44.684Z"
+  },
+  "monicahq/monica": {
+    "key": "218a82eb4bb8",
+    "zh": "为您的代理提供个人 CRM 和后端。记住有关您的朋友、家人和业务关系的一切。",
+    "en": "Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.",
+    "from": "description",
+    "at": "2027-01-02T10:56:45.157Z"
+  },
+  "magnitudedev/magnitude": {
+    "key": "a03a83dd906c",
+    "zh": "开源推理引擎，可将模型分布在 GPU、RAM 和 SSD 上，以便它们在日常 Mac 和 PC 上运行。适用于 Apple Silicon、NVIDIA、AMD、Intel 或仅 CPU。",
+    "en": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+    "from": "description",
+    "at": "2027-01-02T10:56:49.150Z"
   }
 }
