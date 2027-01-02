@@ -20,27 +20,6 @@
     "from": "native",
     "at": "2026-12-28T05:15:14.769Z"
   },
-  "amessafri/Lossless-Scaling-Release": {
-    "key": "c1cddecfda20",
-    "zh": "Lossless Scaling 最新版本是一款旨在通过缩放图像、提高感知帧率和增强视觉流畅性来提升游戏性能的工具。它支持多种缩放方法和帧生成技术，可在不同显示器上提供更好的游戏体验。",
-    "en": "Lossless Scaling Latest Release is a tool designed to improve gaming performance by scaling images, increasing perceived frame rates, and enhancing visual smoothness. It supports multiple scaling methods and frame generation technologies to deliver a better gaming experience across different displays.",
-    "from": "description",
-    "at": "2026-12-27T00:07:38.600Z"
-  },
-  "bikinmotion/bloodmotion": {
-    "key": "f727171b9abb",
-    "zh": "Hyperframes替代方案，以血语言编写，HTML转视频引擎，无需浏览器",
-    "en": "Hyperframes alternative, written in blood language, HTML to video engine, without a browser",
-    "from": "description",
-    "at": "2026-12-27T00:07:40.889Z"
-  },
-  "Ping-2o/lara-f2": {
-    "key": "307dec3c3de0",
-    "zh": "Lara 定制工具箱已移植到 ANE F2 plane-ID 内核读写漏洞利用（iPhone17,5 / iOS 27.0 RC 24A435）：libkrw F2 后端、仅数据漏洞利用后 SBX/VFS（SBX 转义选项 B、VFS 覆盖、namecache 文件管理器、APFS、应用解密、OTA/ScreenTime）。",
-    "en": "lara customization toolbox ported to the ANE F2 plane-ID kernel R/W exploit (iPhone17,5 / iOS 27.0 RC 24A435): libkrw F2 backend, data-only post-exploit SBX/VFS (SBX escape Option B, VFS overwrite, namecache File Manager, APFS, App Decrypt, OTA/ScreenTime).",
-    "from": "description",
-    "at": "2026-12-27T00:07:43.567Z"
-  },
   "platoonlordheal/wave-executor": {
     "key": "4aabeef585c3",
     "zh": "Wave Executor 2026 — Wave Executor — 适用于 Roblox 的内部 Windows Luau 执行器，具备 100% sUNC、Luau 反编译器、RakNet 库、AI 脚本助手和 1200+ 脚本中心。页面更新于 2026 年 12 月 27 日。",
@@ -2798,5 +2777,26 @@
     "en": "TrollStore 3.0.0 for iOS 26.0–26.7.5 — CoreTrust K52 multi-signer chain back-pointer exploit and productization",
     "from": "description",
     "at": "2027-01-02T12:11:37.383Z"
+  },
+  "VaIorant-ModMenu/.github": {
+    "key": "72684a8961e6",
+    "zh": "Valorant Mod Menu 是一款第三方游戏自定义实用工具，可为 Riot Games 的战术射击游戏提供额外的界面选项和与游戏玩法相关的修改。",
+    "en": "Valorant Mod Menu is a third-party game customization utility associated with additional interface options and gameplay-related modifications for Riot Games' tactical shooter.",
+    "from": "description",
+    "at": "2027-01-02T12:41:45.128Z"
+  },
+  "GTA-Vl-PC-Port-Vodka/.github": {
+    "key": "83ca0ff1b6e8",
+    "zh": "《侠盗猎车手6》是Rockstar Games标志性开放世界系列的备受期待的下一章。",
+    "en": "Grand Theft Auto VI is the highly anticipated next chapter in Rockstar Games' iconic open-world franchise.",
+    "from": "description",
+    "at": "2027-01-02T12:41:48.023Z"
+  },
+  "adramelech-labs/not-just-x": {
+    "key": "d1eabb8c7599",
+    "zh": "适用于每种语言的防错误和人性化技能：英语和印尼语，以及测试版普通话、日语、韩语和法语。检测机器生成的习惯，保留事实和语气。无需前沿模型。",
+    "en": "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required.",
+    "from": "description",
+    "at": "2027-01-02T12:41:51.277Z"
   }
 }
